@@ -14,39 +14,10 @@ related:
 # Regole per le Chiavi di Traduzione
 
 ## Collegamenti correlati
-- [Documentazione centrale](README.md)
-- [Collegamenti documentazione](./collegamenti-documentazione.md)
-<<<<<<< .merge_file_8BHMff
-<<<<<<< .merge_file_0WMLIN
-=======
-<<<<<<< .merge_file_CiGhat
->>>>>>> .merge_file_VDGabZ
-- [Implementazione Auth Pages](../../user/docs/auth_pages_implementation.md)
-- [Regole Traduzioni User](../../user/docs/translation_keys_rules.md)
-- [Documentazione Lang](README.md)
-- [Documentazione centrale](./README.md)
-- [Collegamenti documentazione](./collegamenti-documentazione.md)
-- [Implementazione Auth Pages](../../user/docs/auth_pages_implementation.md)
-- [Regole Traduzioni User](../../user/docs/translation_keys_rules.md)
-=======
-- [Implementazione Auth Pages](../../User/docs/auth_pages_implementation.md)
-- [Regole Traduzioni User](../../User/docs/translation_keys_rules.md)
-- [Documentazione Lang](README.md)
-- [Documentazione centrale](./README.md)
-- [Collegamenti documentazione](./collegamenti-documentazione.md)
-- [Implementazione Auth Pages](../../User/docs/auth_pages_implementation.md)
-- [Regole Traduzioni User](../../User/docs/translation_keys_rules.md)
-<<<<<<< .merge_file_8BHMff
->>>>>>> .merge_file_sUHWGR
-=======
->>>>>>> .merge_file_Da25Mq
->>>>>>> .merge_file_VDGabZ
-- [Documentazione Lang](README.md)
-- [Documentazione centrale](./README.md)
-- [Collegamenti documentazione](./collegamenti-documentazione.md)
-- [Implementazione Auth Pages](auth_pages_implementation.md)
-- [Regole Traduzioni User](translation_keys_rules.md)
 - [Documentazione Lang](./README.md)
+- [Collegamenti documentazione](./collegamenti-documentazione.md)
+- [Implementazione Auth Pages](../../User/docs/auth_pages_implementation.md)
+- [Regole Traduzioni User](../../User/docs/translation_keys_rules.md)
 
 ## Regole Fondamentali per le Traduzioni
 
@@ -270,21 +241,11 @@ Seguire queste regole per le chiavi di traduzione è fondamentale per garantire 
 ## Collegamenti correlati
 - [Documentazione centrale](README.md)
 - [Collegamenti documentazione](./collegamenti-documentazione.md)
-<<<<<<< .merge_file_8BHMff
-<<<<<<< .merge_file_0WMLIN
-=======
-<<<<<<< .merge_file_CiGhat
->>>>>>> .merge_file_VDGabZ
 - [Implementazione Auth Pages](../../user/docs/auth_pages_implementation.md)
 - [Regole Traduzioni User](../../user/docs/translation_keys_rules.md)
-=======
+
 - [Implementazione Auth Pages](../../User/docs/auth_pages_implementation.md)
 - [Regole Traduzioni User](../../User/docs/translation_keys_rules.md)
-<<<<<<< .merge_file_8BHMff
->>>>>>> .merge_file_sUHWGR
-=======
->>>>>>> .merge_file_Da25Mq
->>>>>>> .merge_file_VDGabZ
 - [Documentazione Lang](README.md)
 - [Documentazione centrale](./README.md)
 - [Collegamenti documentazione](./collegamenti-documentazione.md)
@@ -505,21 +466,11 @@ Seguire queste regole per le chiavi di traduzione è fondamentale per garantire 
 ## Collegamenti correlati
 - [Documentazione centrale](README.md)
 - [Collegamenti documentazione](./collegamenti-documentazione.md)
-<<<<<<< .merge_file_8BHMff
-<<<<<<< .merge_file_0WMLIN
-=======
-<<<<<<< .merge_file_CiGhat
->>>>>>> .merge_file_VDGabZ
 - [Implementazione Auth Pages](../../user/docs/auth_pages_implementation.md)
 - [Regole Traduzioni User](../../user/docs/translation_keys_rules.md)
-=======
+
 - [Implementazione Auth Pages](../../User/docs/auth_pages_implementation.md)
 - [Regole Traduzioni User](../../User/docs/translation_keys_rules.md)
-<<<<<<< .merge_file_8BHMff
->>>>>>> .merge_file_sUHWGR
-=======
->>>>>>> .merge_file_Da25Mq
->>>>>>> .merge_file_VDGabZ
 - [Documentazione Lang](README.md)
 - [Documentazione centrale](./README.md)
 - [Collegamenti documentazione](./collegamenti-documentazione.md)
