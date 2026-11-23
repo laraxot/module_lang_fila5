@@ -74,3 +74,8 @@ grep -rl '^<<<<<<< \|^=======$\|^>>>>>>> ' docs/ --include='*.md'
 ```
 
 Commit: `7402d521`.
+
+## Wave docs 2026-11-23
+
+Vedi canonica [lang-docs-conflict-marker-cleanup.story.md](./lang-docs-conflict-marker-cleanup.story.md):
+45 file docs Lang a 0 marker (`/bin/grep` line-start).
