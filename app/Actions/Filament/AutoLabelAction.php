@@ -25,8 +25,22 @@ use Webmozart\Assert\Assert;
  * Etichette, intestazioni, segnaposto e testi d'aiuto dei componenti Filament presi dai file di lingua del modulo che
  * li usa; applicata a tutti i componenti con `configureUsing()` in LangServiceProvider.
  *
+<<<<<<< HEAD
  * @see Modules/Lang/docs/contracts/auto-label-action.md
  *
+=======
+<<<<<<< .merge_file_T7DPv5
+<<<<<<< .merge_file_Yr3d0V
+<<<<<<< .merge_file_DEFXN8
+ * @see docs/contracts/auto-label-action.md
+ *
+=======
+>>>>>>> .merge_file_wPmMZ0
+=======
+>>>>>>> .merge_file_ELDfl0
+=======
+>>>>>>> .merge_file_84TyPS
+>>>>>>> laraxot/dev
  * @contract docs/contracts/auto-label-action.md
  */
 class AutoLabelAction
@@ -64,9 +78,25 @@ class AutoLabelAction
      * («il primo frame fuori da questa classe») e' una modifica a se', da fare
      * sapendo che si riscrivono delle chiavi.
      *
+<<<<<<< HEAD
      * @see Modules/Lang/docs/contracts/auto-label-action.md
      *
      * @return array<string, mixed> il frame trovato, o `[]` se nessuno corrisponde
+=======
+<<<<<<< .merge_file_T7DPv5
+<<<<<<< .merge_file_Yr3d0V
+<<<<<<< .merge_file_DEFXN8
+     * @return array<string, mixed> il frame trovato, o `[]` se nessuno corrisponde
+=======
+     * @return array<string, mixed>  il frame trovato, o `[]` se nessuno corrisponde
+>>>>>>> .merge_file_wPmMZ0
+=======
+     * @return array<string, mixed>  il frame trovato, o `[]` se nessuno corrisponde
+>>>>>>> .merge_file_ELDfl0
+=======
+     * @return array<string, mixed>  il frame trovato, o `[]` se nessuno corrisponde
+>>>>>>> .merge_file_84TyPS
+>>>>>>> laraxot/dev
      */
     protected function findCallerFrame(Field|Entry|BaseFilter|Column|Step|Action|Section $component): array
     {
@@ -99,12 +129,15 @@ class AutoLabelAction
         return is_array($frame) ? $frame : [];
     }
 
+<<<<<<< HEAD
     /**
      * Applica al componente il testo di tipo `$type` preso dal file di lingua del modulo del chiamante;
      * se la traduzione manca, chiede di salvare solo l'etichetta (SaveTransAction, solo in locale).
      *
      * @see Modules/Lang/docs/contracts/auto-label-action.md
      */
+=======
+>>>>>>> laraxot/dev
     public function execute(Field|Entry|BaseFilter|Column|Step|Action|Section $component, string $type = 'label'): Field|Entry|BaseFilter|Column|Step|Action|Section
     {
         $class = $this->findCallerFrame($component);
@@ -213,7 +246,23 @@ class AutoLabelAction
         // Se la traduzione manca si salva (solo in locale, vedi SaveTransAction) ma solo per l'etichetta:
         // per helper_text, placeholder, description e tooltip il "valore di comodo" era il nome del campo,
         // che poi compariva sotto e dentro i campi ("route", "postal_code"). Meglio nessun testo d'aiuto.
+<<<<<<< HEAD
         if (is_string($label) && $label_key === $label && $type === 'label') {
+=======
+<<<<<<< .merge_file_T7DPv5
+<<<<<<< .merge_file_Yr3d0V
+<<<<<<< .merge_file_DEFXN8
+        if (is_string($label) && $label_key === $label && $type === 'label') {
+=======
+        if (is_string($label) && $label_key === $label && 'label' === $type) {
+>>>>>>> .merge_file_wPmMZ0
+=======
+        if (is_string($label) && $label_key === $label && 'label' === $type) {
+>>>>>>> .merge_file_ELDfl0
+=======
+        if (is_string($label) && $label_key === $label && 'label' === $type) {
+>>>>>>> .merge_file_84TyPS
+>>>>>>> laraxot/dev
             app(SaveTransAction::class)->execute($label_key, $default_val ?? $val);
         }
         if ($isAuxiliaryText && is_string($label) && ($label === '' || $label === $val)) {

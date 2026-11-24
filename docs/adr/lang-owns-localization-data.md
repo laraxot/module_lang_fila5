@@ -16,6 +16,10 @@ type: decision
 >>>>>>> .merge_file_glRkBQ
 status: accepted
 module: Lang
+<<<<<<< HEAD
+=======
+qmd: "lang owns localization data possiede dati"
+>>>>>>> laraxot/dev
 ---
 
 # Lang possiede i dati di localizzazione

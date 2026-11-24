@@ -1,6 +1,10 @@
 ---
 title: "Lang — manuale d'uso per attori"
 type: manual
+<<<<<<< HEAD
+=======
+qmd: "manuale uso attori lang duso"
+>>>>>>> laraxot/dev
 ---
 
 # Scopo

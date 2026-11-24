@@ -7,8 +7,19 @@ use Modules\Lang\Actions\ReadTranslationFileAction;
 use Modules\Lang\Database\Factories\TranslationFactory;
 use Modules\Lang\Models\BaseModel;
 use Modules\Lang\Models\Translation;
+<<<<<<< HEAD
 use Modules\Lang\Providers\LangServiceProvider;
 use Modules\Lang\Tests\TestCase;
+=======
+<<<<<<< .merge_file_s8xNUo
+<<<<<<< .merge_file_mayle4
+use Modules\Lang\Providers\LangServiceProvider;
+use Modules\Lang\Tests\TestCase;
+=======
+>>>>>>> .merge_file_y6nfSk
+=======
+>>>>>>> .merge_file_K0NyeN
+>>>>>>> laraxot/dev
 use PHPUnit\Framework\Assert;
 
 use function Safe\file_put_contents;
@@ -63,6 +74,7 @@ function makeLangBaseModel(): BaseModel
     };
 }
 
+<<<<<<< HEAD
 /**
  * Il provider Lang costruito dal TestCase del modulo, senza avviare l'intera applicazione.
  *
@@ -71,6 +83,23 @@ function makeLangBaseModel(): BaseModel
 function makeLangServiceProvider(): LangServiceProvider
 {
     return TestCase::makeLangServiceProvider();
+=======
+<<<<<<< .merge_file_s8xNUo
+<<<<<<< .merge_file_mayle4
+function makeLangServiceProvider(): LangServiceProvider
+{
+    return TestCase::makeLangServiceProvider();
+=======
+function makeLangServiceProvider(): Modules\Lang\Providers\LangServiceProvider
+{
+    return Modules\Lang\Tests\TestCase::makeLangServiceProvider();
+>>>>>>> .merge_file_y6nfSk
+=======
+function makeLangServiceProvider(): Modules\Lang\Providers\LangServiceProvider
+{
+    return Modules\Lang\Tests\TestCase::makeLangServiceProvider();
+>>>>>>> .merge_file_K0NyeN
+>>>>>>> laraxot/dev
 }
 
 /** @return array<string, mixed> */

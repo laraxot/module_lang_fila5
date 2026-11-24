@@ -9,6 +9,10 @@ phase: quality-gates
 priority: P1
 related:
   - cluster3-phpstan-swarm.story.md
+<<<<<<< HEAD
+=======
+qmd: "lang phpstan l10 story level fixes"
+>>>>>>> laraxot/dev
 ---
 
 # Lang — PHPStan Level 10 fixes (2026-10-06)

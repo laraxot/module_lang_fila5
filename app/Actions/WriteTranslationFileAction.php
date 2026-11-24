@@ -14,11 +14,25 @@ use function Safe\file_put_contents;
 use function Safe\tempnam;
 use function Safe\unlink;
 
+<<<<<<< HEAD
 /**
  * @see Modules/Lang/docs/contracts/write-translation-file-action.md
  *
  * @contract docs/contracts/write-translation-file-action.md
  */
+=======
+<<<<<<< .merge_file_bbRH5l
+<<<<<<< .merge_file_AYWuuz
+/**
+ * @see docs/contracts/write-translation-file-action.md
+ *
+ * @contract docs/contracts/write-translation-file-action.md
+ */
+=======
+>>>>>>> .merge_file_rAwdUL
+=======
+>>>>>>> .merge_file_ZnYNHE
+>>>>>>> laraxot/dev
 class WriteTranslationFileAction
 {
     use QueueableAction;

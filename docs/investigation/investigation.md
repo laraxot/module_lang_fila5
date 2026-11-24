@@ -2,7 +2,11 @@
 qmd: "lang investigation investigation md"
 type: investigation
 title: "Investigation Translation Pipeline"
+<<<<<<< HEAD
 links: {github_issue: #XXX}
+=======
+links: {github_issue: "#XXX"}
+>>>>>>> laraxot/dev
 ---
 # Investigation: Translation Pipeline
 

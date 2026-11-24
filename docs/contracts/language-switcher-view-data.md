@@ -16,6 +16,10 @@ type: contract
 >>>>>>> .merge_file_jpfzl0
 status: active
 updated: 2026-11-23
+<<<<<<< HEAD
+=======
+qmd: "language switcher view data lang dati"
+>>>>>>> laraxot/dev
 ---
 
 # Contratto: dati della vista language switcher

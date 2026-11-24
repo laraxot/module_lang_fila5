@@ -11,6 +11,10 @@ related:
   - ../../app/Providers/LangServiceProvider.php
   - ../contracts/auto-label-action.md
   - ../../tests/Feature/AutoLabelActionContractTest.php
+<<<<<<< HEAD
+=======
+qmd: "filament labels from translation files etichette"
+>>>>>>> laraxot/dev
 ---
 
 # ADR: le etichette Filament vengono dai file di lingua del modulo, applicate a tutti i componenti

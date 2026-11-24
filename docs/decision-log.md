@@ -2,7 +2,11 @@
 qmd: "lang decision log md"
 type: decision-log
 title: "Decision Log — Lang"
+<<<<<<< HEAD
 links: {github_issue: #XXX, discussion: #XXX}
+=======
+links: {github_issue: "#XXX", discussion: "#XXX"}
+>>>>>>> laraxot/dev
 ---
 # Decision Log — Lang
 

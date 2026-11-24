@@ -6,7 +6,11 @@ module: "Lang"
 type: concept
 tags: [ottimizzazioni, correzioni]
 created: 2026-07-14
+<<<<<<< HEAD
 updated: 2026-11-24
+=======
+updated: 2026-07-14
+>>>>>>> laraxot/dev
 qmd: "ottimizzazioni correzioni"
 related:
   - "./italian-text-refined-audit-report.md"
@@ -38,6 +42,7 @@ related:
 
 ## Backlinks
 - [Root conflict resolution report](../../../../docs/conflict-resolution-report.md)
+<<<<<<< HEAD
 
 ## Marcatori di conflitto nel codice dopo il sync del 24/11/2026
 
@@ -57,3 +62,5 @@ allo scopo (chiamanti, test, contratto in `docs/contracts/`), non si e' scelto u
 
 Attenzione: il repository del modulo (`laraxot/module_lang_fila5`, ramo `dev`) contiene ancora gli stessi marcatori in `Pest.php`, `Ensure.php`,
 `AutoLabelActionContractTest.php` e nella vista. Finche' non sono puliti la', il prossimo sync li riporta qui.
+=======
+>>>>>>> laraxot/dev
