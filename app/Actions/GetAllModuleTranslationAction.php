@@ -9,20 +9,14 @@ use Spatie\QueueableAction\QueueableAction;
 
 use function Safe\glob;
 
-<<<<<<< .merge_file_2VEYy2
-<<<<<<< .merge_file_Cq6Lgb
-<<<<<<< .merge_file_Xv33pm
 /**
- * @see docs/contracts/get-all-module-translation-action.md
+ * Elenca i file di traduzione di tutti i moduli (`Modules/<Modulo>/lang/<locale>/*.php`) per la lingua corrente,
+ * ciascuno con chiave `modulo::file`. Corpo identico a GetAllTranslationAction: il contratto spiega perche'.
+ *
+ * @see Modules/Lang/docs/contracts/get-all-module-translation-action.md
  *
  * @contract docs/contracts/get-all-module-translation-action.md
  */
-=======
->>>>>>> .merge_file_XpBHB6
-=======
->>>>>>> .merge_file_medXmT
-=======
->>>>>>> .merge_file_yvdDkQ
 class GetAllModuleTranslationAction
 {
     use QueueableAction;
