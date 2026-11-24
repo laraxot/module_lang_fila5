@@ -11,6 +11,10 @@ use Illuminate\Support\Facades\File;
 use Modules\Xot\Actions\Arr\SaveArrayAction;
 use Spatie\QueueableAction\QueueableAction;
 
+/**
+ * @see docs/contracts/save-trans-action.md
+ * @contract docs/contracts/save-trans-action.md
+ */
 class SaveTransAction
 {
     use QueueableAction;

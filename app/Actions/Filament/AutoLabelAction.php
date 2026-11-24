@@ -21,6 +21,10 @@ use Modules\Xot\Actions\GetTransKeyAction;
 use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
 
+/**
+ * @see docs/contracts/auto-label-action.md
+ * @contract docs/contracts/auto-label-action.md
+ */
 class AutoLabelAction
 {
     use QueueableAction;

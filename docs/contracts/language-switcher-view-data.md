@@ -1,6 +1,7 @@
 ---
 title: "Lang — dati della vista language switcher"
-type: contract
+type: presentation-contract
+contract: Modules\Lang\Filament\Widgets\LanguageSwitcherWidget
 status: active
 updated: 2026-11-23
 ---
