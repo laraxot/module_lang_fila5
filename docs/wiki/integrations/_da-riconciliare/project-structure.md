@@ -1,8 +1,10 @@
 ---
-qmd: "project structure"
+qmd: "Project Structure"
 issues: []
 discussions: []
 title: "Project Structure — Module Lang"
+
+title: "Project Structure"
 type: documentation
 created: 2026-05-11
 updated: 2026-05-11
@@ -39,6 +41,11 @@ tags: [structure, architecture, module]
 ├── QMD-SETUP.md                  # Configurazione QMD
 ├── PERFORMANCE-OPTIMIZATION.md    # Metriche e best practice
 ├── ARCHITECTURE.md               # (opzionale) Architettura modulo
+
+├── on-demand-pattern.md          # 🌟 QUESTO FILE — Pattern on-demand
+├── qmd-setup.md                  # Configurazione QMD
+├── performance-optimization.md    # Metriche e best practice
+├── architecture.md               # (opzionale) Architettura modulo
 └── README.md                     # (opzionale) Overview modulo
 \`\`\`
 
@@ -51,6 +58,8 @@ tags: [structure, architecture, module]
 | `wiki/rules/` | Regole + trigger map locale |
 | `wiki/concepts/` | Concetti specifici del modulo |
 | `ON-DEMAND-PATTERN.md` | **Leggi prima** — pattern da seguire |
+
+| `on-demand-pattern.md` | **Leggi prima** — pattern da seguire |
 
 ## Convenzioni
 

@@ -1,8 +1,10 @@
 ---
-qmd: "performance optimization"
+qmd: "Performance Optimization"
 issues: []
 discussions: []
 title: "Performance Optimization — Module Lang"
+
+title: "Performance Optimization"
 type: documentation
 created: 2026-05-11
 updated: 2026-05-11
@@ -22,6 +24,8 @@ related:
 
 \`\`\`diff
 - 150+ rules embeddate in agents.md
+
+- 150+ rules embeddate in AGENTS.md
 + 0 rules embeddate — tutte on-demand
 \`\`\`
 
@@ -117,8 +121,8 @@ context-mode ctx-stats
 ## Riferimenti
 
 - [Global Performance Guide](../../docs/wiki/concepts/performance-optimization.md)
-- [On-Demand Pattern](./ON-DEMAND-PATTERN.md)
-- [QMD Setup](./QMD-SETUP.md)
+- [On-Demand Pattern](./on-demand-pattern.md)
+- [QMD Setup](./qmd-setup.md)
 
 ---
 *Status: Ottimizzato | Token risparmiati: ~48K per session*

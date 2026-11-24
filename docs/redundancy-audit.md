@@ -23,6 +23,8 @@ Findings:
 - Anti-pattern annidato `database/migrations/Migrations/` — reintrodotto per errore in `f840e0cc0`, rimosso; guard in `audit-database-folder-lowercase.sh`.
 - Docs index variants include `INDEX.md`/`index.md` and `00-INDEX.md`/`00-index.md`.
 
+- Docs index variants include `index.md`/`index.md` and `00-index.md`/`00-index.md`.
+
 Risk:
 - Lang is foundational; stale translation rules can propagate wrong patterns across modules.
 - Migration case-only duplicate is high-risk for autoload/filesystem portability.

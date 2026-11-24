@@ -97,6 +97,13 @@ REDUNDANCY_ANALYSIS.md
 00-INDEX.md
 00-index.md
 INDEX.md
+
+redundancy_analysis.md
+
+# Index duplicates (consolidate into README.md)
+00-index.md
+00-index.md
+index.md
 ```
 
 ### 3. CONSOLIDATE TRANSLATION FILES (65 → 4)
@@ -149,6 +156,15 @@ mv SPRINT_PLANNING.md wiki/strategies/
 
 # Move how-to guides
 mv QMD-SETUP.md wiki/how-to/
+
+mv product_launch_plan.md wiki/strategies/
+mv TRANSLATION_STRATEGIES.md wiki/strategies/
+mv user_research.md wiki/strategies/
+mv performance-optimization.md wiki/overviews/
+mv sprint_planning.md wiki/strategies/
+
+# Move how-to guides
+mv qmd-setup.md wiki/how-to/
 mv QUICK_REFERENCE.md wiki/how-to/
 mv best-practices.md wiki/how-to/
 mv laravel-localization-reference.md wiki/how-to/
@@ -166,6 +182,8 @@ mv schema.md wiki/overviews/
 
 # Move rules/patterns
 mv ON-DEMAND-PATTERN.md wiki/rules/
+
+mv on-demand-pattern.md wiki/rules/
 mv MCAMARA_IMPLEMENTATION_GUIDE.md wiki/overviews/
 ```
 
@@ -179,6 +197,8 @@ laravel/Modules/Lang/docs/
 ├── PHPSTAN_L10.md                   # Technical status & fixes
 ├── MIGRATIONS.md                    # Schema/migrations
 ├── PRODUCT_STRATEGY.md              # Product vision (optional: move to wiki/)
+
+├── product_strategy.md              # Product vision (optional: move to wiki/)
 ├── LOCALE_MANAGEMENT.md             # Locale management basics
 │
 ├── translation-system.md            # Core: system arch + syntax
@@ -259,6 +279,8 @@ rm -f \
   docs-health.md \
   coverage.md \
   REDUNDANCY_ANALYSIS.md \
+
+redundancy_analysis.md \
   00-index.md \
   index.md
 ---
@@ -269,6 +291,10 @@ rm -f \
   00-INDEX.md \
   00-index.md \
   INDEX.md
+
+00-index.md \
+  00-index.md \
+  index.md
 
 # 3. Delete conflict-resolution snake_case variants
 rm -f conflict_resolution_*.md
@@ -288,6 +314,15 @@ mv SPRINT_PLANNING.md wiki/strategies/ 2>/dev/null || true
 
 # 7. Move how-to guides
 mv QMD-SETUP.md wiki/how-to/ 2>/dev/null || true
+
+mv product_launch_plan.md wiki/strategies/ 2>/dev/null || true
+mv TRANSLATION_STRATEGIES.md wiki/strategies/ 2>/dev/null || true
+mv user_research.md wiki/strategies/ 2>/dev/null || true
+mv performance-optimization.md wiki/overviews/ 2>/dev/null || true
+mv sprint_planning.md wiki/strategies/ 2>/dev/null || true
+
+# 7. Move how-to guides
+mv qmd-setup.md wiki/how-to/ 2>/dev/null || true
 mv QUICK_REFERENCE.md wiki/how-to/ 2>/dev/null || true
 mv best-practices.md wiki/how-to/ 2>/dev/null || true
 mv laravel-localization-reference.md wiki/how-to/ 2>/dev/null || true
@@ -306,6 +341,8 @@ mv MCAMARA_IMPLEMENTATION_GUIDE.md wiki/overviews/ 2>/dev/null || true
 
 # 9. Move rules
 mv ON-DEMAND-PATTERN.md wiki/rules/ 2>/dev/null || true
+
+mv on-demand-pattern.md wiki/rules/ 2>/dev/null || true
 
 # 10. Merge PHPSTAN files (manual step — see section below)
 # (Requires reading PHPSTAN-FIXES.md + PHPSTAN_STATUS.md into PHPSTAN_L10.md)

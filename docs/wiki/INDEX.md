@@ -43,6 +43,12 @@ related:
 - [Memories](memories/INDEX.md)
 - [Concepts](concepts/INDEX.md)
 
+- [Rules](rules/index.md)
+- [Skills](skills/index.md)
+- [Commands](commands/index.md)
+- [Memories](memories/index.md)
+- [Concepts](concepts/index.md)
+
 ## On-Demand Focus
 
 - [translation-key-governance](rules/translation-key-governance.md) — regola canonica su chiavi, path e ownership delle traduzioni

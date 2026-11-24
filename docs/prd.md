@@ -262,4 +262,11 @@ The Lang module provides a structured framework for managing lang operations wit
 ---
 - [Architecture](ARCHITECTURE.md)
 - [Technical Specification](TECH_SPEC.md)
+
+- [Architecture](architecture.md)
+---
+- [Architecture](architecture.md)
+---
+- [Architecture](architecture.md)
+- [Technical Specification](tech_spec.md)
 - [User Stories](epics/lang-epics-and-stories.md)

@@ -27,7 +27,24 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 3. [EXAMPLES.md](examples.md) - Esempi pratici e casi d'uso
 
 ### **Per Amministratori**
-1. [BEST_PRACTICES.md](best_practices.md) - Best practices e linee guida
+1. [best_practices.md](best_practices.md) - Best practices e linee guida
+2. [troubleshooting.md](troubleshooting.md) - Guida troubleshooting
+3. [config/lang.php](../config/lang.php) - Configurazione e ottimizzazioni
+
+### **Per Integratori**
+1. [API_REFERENCE.md](api_reference.md) - Riferimento API completo
+2. [EXAMPLES.md](examples.md) - Esempi di integrazione
+3. [BEST_PRACTICES.md](best_practices.md) - Pattern di implementazione
+
+3. [best_practices.md](best_practices.md) - Pattern di implementazione
+1. [README.md](README.md) - Documentazione principale e panoramica
+2. [config/lang.php](../config/lang.php) - Configurazione centralizzata
+3. [EXAMPLES.md](examples.md) - Esempi pratici e casi d'uso
+
+### **Per Amministratori**
+1. [BEST_PRACTICES.md](BEST_PRACTICES.md) - Best practices e linee guida
+
+1. [best_practices.md](best_practices.md) - Best practices e linee guida
 2. [TROUBLESHOOTING.md](troubleshooting.md) - Guida troubleshooting
 3. [config/lang.php](../config/lang.php) - Configurazione e ottimizzazioni
 
@@ -35,25 +52,16 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 1. [API_REFERENCE.md](api_reference.md) - Riferimento API completo
 2. [EXAMPLES.md](examples.md) - Esempi di integrazione
 3. [BEST_PRACTICES.md](best_practices.md) - Pattern di implementazione
+
+3. [best_practices.md](best_practices.md) - Pattern di implementazione
 1. [README.md](README.md) - Documentazione principale e panoramica
 2. [config/lang.php](../config/lang.php) - Configurazione centralizzata
 3. [EXAMPLES.md](examples.md) - Esempi pratici e casi d'uso
 
 ### **Per Amministratori**
 1. [BEST_PRACTICES.md](BEST_PRACTICES.md) - Best practices e linee guida
-2. [TROUBLESHOOTING.md](troubleshooting.md) - Guida troubleshooting
-3. [config/lang.php](../config/lang.php) - Configurazione e ottimizzazioni
 
-### **Per Integratori**
-1. [API_REFERENCE.md](api_reference.md) - Riferimento API completo
-2. [EXAMPLES.md](examples.md) - Esempi di integrazione
-3. [BEST_PRACTICES.md](best_practices.md) - Pattern di implementazione
-1. [README.md](README.md) - Documentazione principale e panoramica
-2. [config/lang.php](../config/lang.php) - Configurazione centralizzata
-3. [EXAMPLES.md](examples.md) - Esempi pratici e casi d'uso
-
-### **Per Amministratori**
-1. [BEST_PRACTICES.md](BEST_PRACTICES.md) - Best practices e linee guida
+1. [best_practices.md](best_practices.md) - Best practices e linee guida
 2. [TROUBLESHOOTING.md](troubleshooting.md) - Guida troubleshooting
 3. [config/lang.php](../config/lang.php) - Configurazione e ottimizzazioni
 
@@ -62,12 +70,14 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 2. [EXAMPLES.md](examples.md) - Esempi di integrazione
 3. [BEST_PRACTICES.md](BEST_PRACTICES.md) - Pattern di implementazione
 
+3. [best_practices.md](best_practices.md) - Pattern di implementazione
+
 ---
 
 ## 📖 **Documentazione per Argomento**
 
 ### **🏗️ Architettura e Design**
-- **Principi Fondamentali**: [BEST_PRACTICES.md](BEST_PRACTICES.md#principi-architetturali)
+- **Principi Fondamentali**: [best_practices.md](best_practices.md#principi-architetturali)
 - **Struttura Modulo**: [README.md](README.md#architettura)
 - **Configurazione**: [config/lang.php](../config/lang.php)
 
@@ -83,16 +93,18 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 - **Componenti Automatici**: [EXAMPLES.md](examples.md#integrazione-filament)
 - **Actions Personalizzate**: [EXAMPLES.md](examples.md#actions-personalizzate)
 - **Resources**: [EXAMPLES.md](examples.md#resource-base)
-- **Best Practices**: [BEST_PRACTICES.md](BEST_PRACTICES.md#integrazione-filament)
+- **Best Practices**: [best_practices.md](best_practices.md#integrazione-filament)
 
 ### **📁 Struttura File Traduzioni**
-- **Organizzazione**: [BEST_PRACTICES.md](BEST_PRACTICES.md#struttura-file-traduzioni)
-- **Convenzioni**: [BEST_PRACTICES.md](BEST_PRACTICES.md#convenzioni-naming)
+- **Organizzazione**: [best_practices.md](best_practices.md#struttura-file-traduzioni)
+- **Convenzioni**: [best_practices.md](best_practices.md#convenzioni-naming)
 - **Esempi Completi**: [EXAMPLES.md](examples.md#struttura-file-traduzioni)
-- **Validazione**: [BEST_PRACTICES.md](BEST_PRACTICES.md#validazione-e-controlli)
+- **Validazione**: [best_practices.md](best_practices.md#validazione-e-controlli)
 
 ### **🔒 Sicurezza e Validazione**
 - **Validazione File**: [BEST_PRACTICES.md](BEST_PRACTICES.md#sicurezza-e-validazione)
+
+- **Validazione File**: [best_practices.md](best_practices.md#sicurezza-e-validazione)
 - **Controlli Integrità**: [TROUBLESHOOTING.md](troubleshooting.md#problemi-di-sicurezza)
 - **Rate Limiting**: [TROUBLESHOOTING.md](troubleshooting.md#rate-limiting)
 
@@ -100,18 +112,22 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 - **Cache Strategy**: [BEST_PRACTICES.md](BEST_PRACTICES.md#performance-e-ottimizzazione)
 - **Lazy Loading**: [BEST_PRACTICES.md](BEST_PRACTICES.md#lazy-loading)
 - **Memory Management**: [BEST_PRACTICES.md](BEST_PRACTICES.md#memory-management)
+
+- **Cache Strategy**: [best_practices.md](best_practices.md#performance-e-ottimizzazione)
+- **Lazy Loading**: [best_practices.md](best_practices.md#lazy-loading)
+- **Memory Management**: [best_practices.md](best_practices.md#memory-management)
 - **Benchmark**: [TROUBLESHOOTING.md](troubleshooting.md#metriche-performance)
 
 ### **🧪 Testing e Qualità**
 - **Test Unitari**: [EXAMPLES.md](examples.md#testing)
 - **Test Feature**: [EXAMPLES.md](examples.md#test-feature)
-- **PHPStan Compliance**: [BEST_PRACTICES.md](BEST_PRACTICES.md#testing-e-qualità)
-- **Validazione Automatica**: [BEST_PRACTICES.md](BEST_PRACTICES.md#validazione-automatica)
+- **PHPStan Compliance**: [best_practices.md](best_practices.md#testing-e-qualità)
+- **Validazione Automatica**: [best_practices.md](best_practices.md#validazione-automatica)
 
 ### **🔄 Manutenzione e Aggiornamenti**
-- **Versioning**: [BEST_PRACTICES.md](BEST_PRACTICES.md#versioning-traduzioni)
-- **Migrazione**: [BEST_PRACTICES.md](BEST_PRACTICES.md#migrazione-versioni)
-- **Rollback**: [BEST_PRACTICES.md](BEST_PRACTICES.md#rollback-e-recovery)
+- **Versioning**: [best_practices.md](best_practices.md#versioning-traduzioni)
+- **Migrazione**: [best_practices.md](best_practices.md#migrazione-versioni)
+- **Rollback**: [best_practices.md](best_practices.md#rollback-e-recovery)
 - **Backup**: [TROUBLESHOOTING.md](troubleshooting.md#emergenze-e-rollback)
 - **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md)
 - **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md)
@@ -149,13 +165,15 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 - Validazione e controllo qualità
 
 **Documenti da Leggere**
-1. [BEST_PRACTICES.md](BEST_PRACTICES.md) - Tutte le sezioni
+1. [best_practices.md](best_practices.md) - Tutte le sezioni
 2. [EXAMPLES.md](examples.md) - Integrazione Filament e Testing
 3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi comuni
 1. [BEST_PRACTICES.md](best_practices.md) - Tutte le sezioni
+
+1. [best_practices.md](best_practices.md) - Tutte le sezioni
 2. [EXAMPLES.md](examples.md) - Integrazione Filament e Testing
 3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi comuni
-1. [BEST_PRACTICES.md](best_practices.md) - Tutte le sezioni
+1. [best_practices.md](best_practices.md) - Tutte le sezioni
 2. [EXAMPLES.md](examples.md) - Integrazione Filament e Testing
 3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi comuni
 
@@ -172,13 +190,15 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 
 **Documenti da Leggere**
 1. [API_REFERENCE.md](API_REFERENCE.md) - Tutte le sezioni
-2. [BEST_PRACTICES.md](BEST_PRACTICES.md) - Pattern avanzati
+2. [best_practices.md](best_practices.md) - Pattern avanzati
+3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi complessi
+1. [API_REFERENCE.md](api_reference.md) - Tutte le sezioni
+2. [best_practices.md](best_practices.md) - Pattern avanzati
 3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi complessi
 1. [API_REFERENCE.md](api_reference.md) - Tutte le sezioni
 2. [BEST_PRACTICES.md](best_practices.md) - Pattern avanzati
-3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi complessi
-1. [API_REFERENCE.md](api_reference.md) - Tutte le sezioni
-2. [BEST_PRACTICES.md](best_practices.md) - Pattern avanzati
+
+2. [best_practices.md](best_practices.md) - Pattern avanzati
 3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi complessi
 
 **Obiettivi**
@@ -192,6 +212,8 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 
 ### **Localizzazione**
 - **File PHP**: [BEST_PRACTICES.md](BEST_PRACTICES.md#sintassi-file-php)
+
+- **File PHP**: [best_practices.md](best_practices.md#sintassi-file-php)
 - **File JSON**: [README.md](README.md#file-php-vs-json)
 - **Fallback**: [TROUBLESHOOTING.md](troubleshooting.md#fallback-traduzioni)
 - **Pluralizzazione**: [EXAMPLES.md](examples.md#gestione-pluralizzazione)
@@ -211,6 +233,18 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 ### **Validazione**
 - **Sintassi**: [BEST_PRACTICES.md](BEST_PRACTICES.md#sintassi-valida)
 - **Struttura**: [BEST_PRACTICES.md](BEST_PRACTICES.md#struttura-gerarchica)
+
+- **Integrazione**: [best_practices.md](best_practices.md#integrazione-filament)
+
+### **Performance**
+- **Cache**: [best_practices.md](best_practices.md#cache-strategy)
+- **Lazy Loading**: [best_practices.md](best_practices.md#lazy-loading)
+- **Memory**: [best_practices.md](best_practices.md#memory-management)
+- **Benchmark**: [TROUBLESHOOTING.md](troubleshooting.md#benchmark-completo)
+
+### **Validazione**
+- **Sintassi**: [best_practices.md](best_practices.md#sintassi-valida)
+- **Struttura**: [best_practices.md](best_practices.md#struttura-gerarchica)
 - **Auto-fix**: [TROUBLESHOOTING.md](troubleshooting.md#fix-automatici)
 - **Report**: [TROUBLESHOOTING.md](troubleshooting.md#report-qualità)
 
@@ -219,6 +253,9 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 - **Feature Test**: [EXAMPLES.md](examples.md#test-feature)
 - **PHPStan**: [BEST_PRACTICES.md](BEST_PRACTICES.md#phpstan-compliance)
 - **Validazione**: [BEST_PRACTICES.md](BEST_PRACTICES.md#validazione-automatica)
+
+- **PHPStan**: [best_practices.md](best_practices.md#phpstan-compliance)
+- **Validazione**: [best_practices.md](best_practices.md#validazione-automatica)
 
 ---
 
