@@ -10,12 +10,12 @@ created: 2026-08-24
 updated: 2026-08-24
 ---
 
-# Divergenza: `validation_messages.md`
+# Divergenza: `validation-messages-3.md`
 
-Questo file veniva da `docs/wiki/integrations/modules/lang/validation_messages.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
+Questo file veniva da `validation-messages-3.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
-- versione del modulo: `laravel/Modules/Lang/docs/validation_messages.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/validation_messages.md`
+- versione del modulo: `laravel/Modules/Lang/docs/validation-messages-2.md`
+- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/validation-messages-2.md`
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 

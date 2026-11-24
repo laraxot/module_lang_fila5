@@ -6,15 +6,11 @@ title: "Source Title"
 type: source
 sources: ["raw/articles/source-filename.md"]
 confidence: high
-<<<<<<< HEAD
 created: {{date}}
 updated: {{date}}
-=======
-created: "{{date}}"
-updated: "{{date}}"
->>>>>>> laraxot/dev
 tags: [article, paper, documentation]
 related: []
+status: draft
 ---
 
 # {{title}}

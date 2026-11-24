@@ -5,10 +5,7 @@ status: accepted
 created: 2026-11-23
 updated: 2026-11-23
 module: Lang
-<<<<<<< HEAD
-=======
 qmd: "0001 cambio lingua url localizzato"
->>>>>>> laraxot/dev
 ---
 
 # ADR: cambio lingua con URL localizzato

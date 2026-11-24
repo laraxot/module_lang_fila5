@@ -5,10 +5,7 @@ owner: Lang
 status: accepted
 updated: 2026-11-23
 contract: Modules\\Lang\\View\\Components\\LanguageSwitcher
-<<<<<<< HEAD
-=======
 qmd: "language switcher component contratto componente"
->>>>>>> laraxot/dev
 ---
 
 # Contratto del componente language switcher

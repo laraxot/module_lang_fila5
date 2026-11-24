@@ -1,11 +1,8 @@
-<<<<<<< HEAD
-=======
 ---
 title: "Language switcher presentation contract"
 type: contract
 qmd: "language switcher presentation contract"
 ---
->>>>>>> laraxot/dev
 # Language switcher presentation contract
 
 ```yaml

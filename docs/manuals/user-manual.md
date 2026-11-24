@@ -4,10 +4,7 @@ type: user-manual
 status: active
 module: Lang
 updated: 2026-11-23
-<<<<<<< HEAD
-=======
 qmd: "user manual manuale utente lang"
->>>>>>> laraxot/dev
 ---
 
 # Manuale utente Lang

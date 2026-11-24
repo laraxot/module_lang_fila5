@@ -13,10 +13,7 @@ swarm:
     - Lang
     - UI
   story: laravel/Modules/Xot/docs/bmad/stories/phpstan-modules-swarm-random-20261006.story.md
-<<<<<<< HEAD
-=======
 qmd: "cluster3 phpstan swarm story lang 20261006"
->>>>>>> laraxot/dev
 ---
 
 # Lang — swarm cluster3 PHPStan 2026-10-06
