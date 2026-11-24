@@ -9,11 +9,8 @@ use Throwable;
 
 /**
  * PHPStan-safe assertion chain for Pest tests (avoids Pest\Mixins\Expectation @internal).
-<<<<<<< HEAD
  *
  * @see Modules/Lang/docs/testing.md
-=======
->>>>>>> laraxot/dev
  */
 final class Ensure
 {
@@ -76,21 +73,9 @@ final class Ensure
     }
 
     /**
-<<<<<<< HEAD
      * @see Modules/Lang/docs/testing.md
      *
      * @param  list<int|string>  $keys
-=======
-<<<<<<< .merge_file_CLGp1M
-<<<<<<< .merge_file_KdXBMf
-     * @param  list<int|string>  $keys
-=======
-     * @param list<int|string> $keys
->>>>>>> .merge_file_yf1JJz
-=======
-     * @param list<int|string> $keys
->>>>>>> .merge_file_QyAL5l
->>>>>>> laraxot/dev
      */
     public function toHaveKeys(array $keys): self
     {
@@ -116,25 +101,10 @@ final class Ensure
     }
 
     /**
-<<<<<<< HEAD
      * @see Modules/Lang/docs/testing.md
      *
      * @param  callable(): mixed  $callback
      * @param  class-string<Throwable>  $exception
-=======
-<<<<<<< .merge_file_CLGp1M
-<<<<<<< .merge_file_KdXBMf
-     * @param  callable(): mixed  $callback
-     * @param  class-string<Throwable>  $exception
-=======
-     * @param callable(): mixed $callback
-     * @param class-string<Throwable> $exception
->>>>>>> .merge_file_yf1JJz
-=======
-     * @param callable(): mixed $callback
-     * @param class-string<Throwable> $exception
->>>>>>> .merge_file_QyAL5l
->>>>>>> laraxot/dev
      */
     public static function throws(callable $callback, string $exception, ?string $message = null): void
     {
