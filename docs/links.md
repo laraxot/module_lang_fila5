@@ -97,7 +97,7 @@ public function handle(Request $request, Closure $next): Response
   > Gestione delle traduzioni per l'interfaccia utente e le notifiche.
 
 ### Moduli di Supporto
-- [Modulo Notify](../../../Notify/docs/links.md)
+- [Modulo Notify](../../../Notify/docs/raw/root-import/links-1.md)
   > Sistema di notifiche multilingua.
 
 - [Modulo CMS](../../../Cms/docs/links.md)
@@ -234,7 +234,7 @@ public function handle(Request $request, Closure $next): Response
   > Gestione delle traduzioni per l'interfaccia utente e le notifiche.
 
 ### Moduli di Supporto
-- [Modulo Notify](../../../Notify/docs/links.md)
+- [Modulo Notify](../../../Notify/docs/raw/root-import/links-1.md)
   > Sistema di notifiche multilingua.
 
 - [Modulo CMS](../../../Cms/docs/links.md)

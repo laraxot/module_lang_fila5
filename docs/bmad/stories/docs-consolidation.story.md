@@ -5,6 +5,8 @@ status: completed
 owner: Claude Haiku 4.5
 epic: module-bmad-audit
 qmd: "consolidation story lang organization"
+related:
+  - ../../../../Xot/docs/bmad/stories/docs-consolidate-redundant-md.story.md
 ---
 
 # Lang Module Docs Consolidation (2026-10-06)
@@ -157,3 +159,28 @@ docs/
 **Zero Breaking Changes**: All files retained, only reorganized
 
 Co-Authored-By: Claude Haiku 4.5 <noreply@anthropic.com>
+
+## Diario exact-dup wave (2026-11-25)
+
+Lane `docs-consolidate-Lang` (lock `bashscripts/lock/docs-consolidate-Lang.lock`).
+
+### Gruppi → canone
+
+| Gruppo | Canone | Stub |
+|--------|--------|------|
+| `stories/continuation{,-,-2,-3,-11}` | `stories/continuation.story.md` | 4 |
+| `stories/8.10.phpstan-cluster2*` (+ `8-3.10*`) | `stories/8.10.phpstan-cluster2-lang-pdnd-ui.story.md` | 3 |
+| `quality-gates-phpstan-swarm*` | `bmad/stories/quality-gates-phpstan-swarm.story.md` | 4 |
+| `cluster3-phpstan-swarm*` | `bmad/stories/cluster3-phpstan-swarm.story.md` | 3 |
+| `docs-consolidation{,-,-2,-3,-06}` | `bmad/stories/docs-consolidation.story.md` | 4 |
+| `lang-phpstan-l10{,-,-06,-2,-3}` | `bmad/stories/lang-phpstan-l10.story.md` | 4 |
+| `module-bmad-audit{,-,-2,-3}` (baseline) | `module-bmad-audit-lang-baseline-analisi-completa.story.md` | 3 |
+| larastan / services-to-actions | camel / `services-to-actions-lang.story.md` | 3 |
+
+Stub ≤14 righe, `status: superseded`, `superseded_by`, frontmatter+qmd. Nessun delete.
+
+### Residui
+
+- `module-bmad-audit.story.md` — audit profondo distinto dalla baseline (canone separato).
+- `continuazione-domani.md` vs `.story.md` — non exact (backlog vs note).
+- Exact-dup actionable restanti in `Lang/docs`: **0**.
