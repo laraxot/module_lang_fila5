@@ -2,6 +2,8 @@
 type: contract
 status: proposed
 action: <FQCN>
+title: "<operazione> — contratto comportamentale"
+qmd: "operazione contratto comportamentale lang input output invarianti effetti collaterali errori group"
 ---
 
 # <operazione> — contratto comportamentale

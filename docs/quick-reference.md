@@ -410,3 +410,7 @@ Poi modificare i file in `lang/vendor/{package}/{locale}/`.
 - **Console Commands**: Non registrarli mai manualmente, sono autoregistrati da XotBaseServiceProvider ([vedi](./lang-service-provider.md), [filosofia](philosophy.md))
 - **Console Commands**: Non registrarli mai manualmente, sono autoregistrati da XotBaseServiceProvider ([vedi](./lang-service-provider.md), [filosofia](philosophy.md))
 - **Console Commands**: Non registrarli mai manualmente, sono autoregistrati da XotBaseServiceProvider ([vedi](./lang-service-provider.md), [filosofia](philosophy.md))
+
+## Contenuto fuso (origine: QUICK-REFERENCE)
+
+See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep-Modules

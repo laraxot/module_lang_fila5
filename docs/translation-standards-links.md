@@ -14,12 +14,11 @@ related:
 # Collegamenti agli Standard di Traduzione
 
 ## Documentazione Principale
-- [Regole Generali Traduzioni](translation_standards.md)
+- [Regole Generali Traduzioni](translation-standards.md)
 - [Best Practices Filament](filament_translation_best_practices.md)
 - [Struttura File Traduzione](translation_file_structure.md)
 
 ## Moduli Specifici
-- [Modulo User - Traduzioni](laravel/Modules/User/docs/translations.md)
 - [Modulo Performance - Traduzioni](laravel/Modules/Performance/docs/translation_guidelines.md)
 - [Modulo UI - Componenti](laravel/Modules/UI/docs/components.md)
 - [Modulo Xot - Regole Base](laravel/Modules/Xot/docs/translation_rules.md)
@@ -27,7 +26,7 @@ related:
 ## Esempi e Fix
 - [Fix Traduzioni Performance](laravel/Modules/Performance/docs/organizzativa-migration-errors.md)
 - [Fix Traduzioni Xot Base](laravel/Modules/Xot/docs/xot_base_translation_fix.md)
-- [Fix Traduzioni Notify Send Email](laravel/Modules/Notify/docs/send_email_translation_fix.md)
+- [Fix Traduzioni Notify Send Email](laravel/Modules/Notify/docs/send-email-translation-fix.md)
 - [Fix Traduzioni UI Opening Hours](laravel/Modules/UI/docs/opening_hours_translation_fix.md)
 
 ## Traduzioni Temi
@@ -71,9 +70,9 @@ Stiamo standardizzando i file di traduzione nel modulo Notify che presentano pro
 
 ## Documentazione nel Modulo Lang
 
-- [Regole Generali per le Traduzioni](translation_keys_rules.md)
+- [Regole Generali per le Traduzioni](translation-keys-rules.md)
 - [Best Practices per le Traduzioni](translation-keys-best-practices.md)
-- [Standardizzazione Traduzioni Modulo Notify](translation_notify_conversion.md)
+- [Standardizzazione Traduzioni Modulo Notify](translation-notify-conversion.md)
 
 ## Riepilogo dei Problemi
 
@@ -107,3 +106,15 @@ Stiamo standardizzando i file di traduzione nel modulo Notify che presentano pro
 **Nota**: Questo lavoro è in corso e verrà continuato nei prossimi giorni per garantire la conformità di tutti i file di traduzione agli standard di <nome progetto>. 
 **Nota**: Questo lavoro è in corso e verrà continuato nei prossimi giorni per garantire la conformità di tutti i file di traduzione agli standard di <nome progetto>.
 **Nota**: Questo lavoro è in corso e verrà continuato nei prossimi giorni per garantire la conformità di tutti i file di traduzione agli standard di <nome progetto>.
+
+## Contenuto fuso (origine: translation_standards_links)
+
+- [Progresso della Standardizzazione](translation_standards_progress.md)
+- [Regole di Naming per i File di Traduzione](translation_file_naming_rules.md)
+- [Guida alla Struttura dei File di Traduzione](translation_file_structure_guide.md)
+- [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
+- [Guida alla Correzione dei File di Traduzione](translation_file_correction_guide.md)
+
+- [Regole Generali per le Traduzioni](translation-keys-rules.md)
+- [Best Practices per le Traduzioni](translation-keys-best-practices.md)
+- [Standardizzazione Traduzioni Modulo Notify](translation-notify-conversion.md)

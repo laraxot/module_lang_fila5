@@ -207,3 +207,7 @@ This migration pattern has been applied to:
 - See other module migrations for additional examples
 - Refer to XotBaseMigration class for available methods
 - Check module-specific model classes for proper references
+
+## Contenuto fuso (origine: migration_patterns)
+
+This document outlines the correct migration patterns to follow when creating database migrations for the Lang module and all other modules in the TechPlanner project.

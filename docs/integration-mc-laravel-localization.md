@@ -329,3 +329,7 @@ protected $middlewareGroups = [
 - [Documentazione Ufficiale](https://github.com/mcamara/laravel-localization)
 - [Laravel Localization su Laravel News](https://laravel-news.com/package/mcamara-laravel-localization)
 - [Guida all'Implementazione](https://laraveldaily.com/lesson/multi-language-laravel/mcamara-laravel-localization)
+
+## Contenuto fuso (origine: integration_mc_laravel_localization)
+
+Questo documento descrive come integrare e configurare il pacchetto `mcamara/laravel-localization` nel progetto <main module>.

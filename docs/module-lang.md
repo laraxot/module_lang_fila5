@@ -29,7 +29,6 @@ related:
 
 ### Moduli con Traduzioni
 - [Modulo Patient](../../Patient/docs/translations.md) - Traduzioni per il modulo paziente
-- [Modulo User](../../User/docs/translations.md) - Traduzioni per la gestione utenti
 - [Modulo UI](../../UI/docs/translations.md) - Traduzioni per i componenti UI
 - [Modulo Cms](../../Cms/docs/translations.md) - Traduzioni per il CMS
 - [Modulo Media](../../Media/docs/translations.md) - Traduzioni per la gestione media

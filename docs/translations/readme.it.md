@@ -21,7 +21,7 @@ related:
   <a href="https://phpstan.org/"><img src="https://img.shields.io/badge/PHPStan-Level%209-blue?style=flat-square&logo=php" alt="PHPStan Level"/></a>
   <a href="https://filamentphp.com/"><img src="https://img.shields.io/badge/Filament-Admin-green?style=flat-square&logo=laravel" alt="Filament"/></a>
   <a href="../README.md"><img src="https://img.shields.io/badge/🇬🇧-Read%20in%20English-blue?style=flat-square" alt="English"/></a>
-  <a href="README.es.md"><img src="https://img.shields.io/badge/🇪🇸-Leer%20en%20Espa%C3%B1ol-yellow?style=flat-square" alt="Español"/></a>
+  <a href="readme.es.md"><img src="https://img.shields.io/badge/🇪🇸-Leer%20en%20Espa%C3%B1ol-yellow?style=flat-square" alt="Español"/></a>
 </div>
 
 ---
@@ -111,7 +111,7 @@ Questo progetto è open-source e disponibile sotto la [Licenza MIT](../../LICENS
   <a href="https://phpstan.org/"><img src="https://img.shields.io/badge/PHPStan-Level%209-blue?style=flat-square&logo=php" alt="PHPStan Level"/></a>
   <a href="https://filamentphp.com/"><img src="https://img.shields.io/badge/Filament-Admin-green?style=flat-square&logo=laravel" alt="Filament"/></a>
   <a href="../README.md"><img src="https://img.shields.io/badge/🇬🇧-Read%20in%20English-blue?style=flat-square" alt="English"/></a>
-  <a href="README.es.md"><img src="https://img.shields.io/badge/🇪🇸-Leer%20en%20Espa%C3%B1ol-yellow?style=flat-square" alt="Español"/></a>
+  <a href="readme.es.md"><img src="https://img.shields.io/badge/🇪🇸-Leer%20en%20Espa%C3%B1ol-yellow?style=flat-square" alt="Español"/></a>
 </div>
 
 ---
@@ -190,4 +190,10 @@ Questo progetto è open-source e disponibile sotto la [Licenza MIT](../../LICENS
 
 <div align="center">
   <sub>Costruito con ❤️ dal team Base <nome progetto> Fila 5</sub>
+</div>
+
+## Contenuto fuso (origine: README.it)
+
+<div align="center">
+  <sub>Costruito con ❤️ dal team Base Predict Fila3 Mono</sub>
 </div>

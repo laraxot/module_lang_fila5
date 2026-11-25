@@ -76,3 +76,15 @@ qmd search "form" -c lang  # Solo questo modulo
 
 ---
 *Cache: ~/.cache/qmd-cache/ | Index: ~/.cache/qmd-cache/index*
+
+## Contenuto fuso (origine: QMD-SETUP)
+
+- **Cache path**: ${HOME}/.cache/qmd-cache/
+- **Fuori dal repo**: ✅ OK — non committata
+- **Pulizia cache**: `rm -rf ~/.cache/qmd-cache/`
+
+3. **Evita query troppo generiche** — più specifico = risultati migliori
+
+- [Global QMD Config](../qmd.md) (root docs)
+- [Operational Discipline](../../docs/wiki/concepts/llm-wiki-operational-discipline.md)
+- [On-Demand Pattern](./on-demand-pattern.md)

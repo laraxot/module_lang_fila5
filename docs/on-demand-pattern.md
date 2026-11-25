@@ -98,3 +98,27 @@ qmd search "<topic>"
 
 ---
 *Ultimo aggiornamento: 2026-05-11 | Pattern: on-demand via QMD*
+
+## Contenuto fuso (origine: ON-DEMAND-PATTERN)
+
+**Fonte canonica**: [../../docs/wiki/rules/on-demand-pattern.md](../../docs/wiki/rules/on-demand-pattern.md)
+
+- ✅ **Vivono solo nel wiki** — ../../docs/wiki/
+- ✅ **Caricati on-demand** — via trigger map o `qmd search`
+- ❌ **NON pre-caricati** — mai embeddare nei bootstrap files
+- ❌ **Nessuna duplicazione** — wiki = sorgente di verità unica
+
+1. **Contesto minimo** — Carico solo le regole pertinenti al task corrente
+2. **Token efficient** — Nessun carico inutile all'avvio (~50K → ~2K token)
+3. **Scalabile** — Aggiungere nuove rules non richiede modifiche ai bootstrap
+4. **Manutenibile** — Una sola fonte di verità (wiki)
+
+1. **Nessun bootstrap pesante** — Non elencare rules in AGENTS.md o CLAUDE.md
+2. **Carica only what you need** — Ogni task carica max 3-5 file
+3. **Mantieni la wiki aggiornata** — Dopo ogni task, aggiorna ./laravel/Modules/Lang/docs/wiki/log.md
+4. **Rispetta la trigger map** — Se esiste, usala; altrimenti usa qmd search
+
+- [Global On-Demand Pattern](../../docs/wiki/rules/on-demand-pattern.md)
+- [LLM Wiki Operational Discipline](../../docs/wiki/concepts/llm-wiki-operational-discipline.md)
+- [Trigger Map](../../docs/wiki/rules/00-TRIGGER_MAP.md)
+- [Module Wiki Index](./wiki/index.md)

@@ -20,7 +20,7 @@ estimated_effort: "1.25 dev-day"
 blocked_by: []
 related:
   - "lang-translation-loading-fix.story.md"
-  - "../conflict_resolution_autolabelaction.md"
+  - "../conflict-resolution-autolabelaction.md"
   - "../docs/performance-optimization.md"
 owned_scope:
   - laravel/Modules/Lang/app/Actions/Filament/AutoLabelAction.php

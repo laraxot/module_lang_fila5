@@ -1,7 +1,7 @@
 ---
 title: "Contratto — CleanPlaceholderTranslationsAction"
 type: contract
-action: "Modules\Lang\Actions\CleanPlaceholderTranslationsAction"
+action: 'Modules\Lang\Actions\CleanPlaceholderTranslationsAction'
 tags: [contract, action, translations, lang-files, cleanup]
 created: 2026-11-24
 updated: 2026-11-24
@@ -13,7 +13,7 @@ related:
 owner: Lang
 status: accepted
 updated: 2026-11-24
-action: "Modules\\Lang\\Actions\\CleanPlaceholderTranslationsAction"
+action: 'Modules\\Lang\\Actions\\CleanPlaceholderTranslationsAction'
 qmd: "CleanPlaceholderTranslationsAction segnaposto helper_text placeholder label uguale al nome campo file lingua pulizia LANG-CLEAN"
 ---
 

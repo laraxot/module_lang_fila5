@@ -209,3 +209,10 @@ Integrate a language selector in the navigation bar for easy access:
 ```
 
 This approach ensures that users can manually select their preferred language while maintaining SEO-friendly URLs with language prefixes.
+
+## Contenuto fuso (origine: advanced_language_switching)
+
+## Overview
+In a healthcare application like `saluteora`, providing a seamless multi-language experience is crucial for accessibility and user satisfaction. This document explores advanced strategies for language switching, building upon our existing URL-based approach.
+
+For optimal user experience and SEO benefits, `saluteora` can implement a hybrid approach combining URL-based language prefixes with session/database storage.

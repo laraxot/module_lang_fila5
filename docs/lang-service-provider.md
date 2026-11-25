@@ -537,3 +537,13 @@ Per dettagli tecnici, vedi anche la documentazione di `XotBaseServiceProvider` e
 ## Conclusioni e Raccomandazioni
 
 Il `
+
+## Contenuto fuso (origine: lang_service_provider)
+
+Il `LangServiceProvider` è un componente fondamentale di SaluteOra che gestisce automaticamente le traduzioni per i componenti Filament senza richiedere l'uso esplicito del metodo `->label()`. Questo approccio garantisce:
+
+Il file principale del provider si trova in:
+`/var/www/html/saluteora/laravel/Modules/Lang/app/Providers/LangServiceProvider.php`
+
+L'azione principale che gestisce l'etichettatura automatica è:
+`/var/www/html/saluteora/laravel/Modules/Lang/app/Actions/Filament/AutoLabelAction.php`

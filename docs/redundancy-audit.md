@@ -21,7 +21,7 @@ Findings:
 - `docs/archive` and `docs/translations/archive` duplicate active translation docs.
 - Migration directory case-only duplicate: `database/Migrations` vs `database/migrations` — **risolto 2026-07-01**; vedi [wiki/concepts/migration-path-canonical.md](wiki/concepts/migration-path-canonical.md).
 - Anti-pattern annidato `database/migrations/Migrations/` — reintrodotto per errore in `f840e0cc0`, rimosso; guard in `audit-database-folder-lowercase.sh`.
-- Docs index variants include `INDEX.md`/`index.md` and `00-INDEX.md`/`00-index.md`.
+- Docs index variants include `index.md`/`index.md` and `00-INDEX.md`/`00-index.md`.
 
 - Docs index variants include `index.md`/`index.md` and `00-index.md`/`00-index.md`.
 
@@ -37,3 +37,11 @@ Suggested cleanup order:
 Evidence commands:
 - Per-owner static scan for case-only paths, byte-identical files, and duplicate FQCN.
 - GitHub tracker: issue #89.
+
+## Contenuto fuso (origine: redundancy-audit-)
+
+Findings:
+- Heavy docs duplication: locale management, quick reference, translation strategies/process, implementation guide, and archive/historical copies.
+- `docs/archive` and `docs/translations/archive` duplicate active translation docs.
+- Migration directory case-only duplicate: `database/Migrations` vs `database/migrations`.
+- Docs index variants include `index.md`/`index.md` and `00-INDEX.md`/`00-index.md`.

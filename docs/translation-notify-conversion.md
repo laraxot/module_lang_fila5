@@ -119,13 +119,13 @@ La corretta implementazione degli standard di traduzione garantisce:
 
 ## Collegamenti alla Documentazione
 
-- [Regole Generali per le Traduzioni](translation_keys_rules.md)
+- [Regole Generali per le Traduzioni](translation-keys-rules.md)
 - [Best Practices per le Traduzioni](translation-keys-best-practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
-- [Regole Generali per le Traduzioni](translation_keys_rules.md)
+- [Regole Generali per le Traduzioni](translation-keys-rules.md)
 - [Best Practices per le Traduzioni](translation-keys-best-practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
-- [Regole Generali per le Traduzioni](translation_keys_rules.md)
+- [Regole Generali per le Traduzioni](translation-keys-rules.md)
 - [Best Practices per le Traduzioni](translation-keys-best-practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
 # Standardizzazione Traduzioni Modulo Notify
@@ -236,12 +236,31 @@ La corretta implementazione degli standard di traduzione garantisce:
 
 ## Collegamenti alla Documentazione
 
-- [Regole Generali per le Traduzioni](translation_keys_rules.md)
+- [Regole Generali per le Traduzioni](translation-keys-rules.md)
 - [Best Practices per le Traduzioni](translation-keys-best-practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
-- [Regole Generali per le Traduzioni](translation_keys_rules.md)
+- [Regole Generali per le Traduzioni](translation-keys-rules.md)
 - [Best Practices per le Traduzioni](translation-keys-best-practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
-- [Regole Generali per le Traduzioni](translation_keys_rules.md)
+- [Regole Generali per le Traduzioni](translation-keys-rules.md)
+- [Best Practices per le Traduzioni](translation-keys-best-practices.md)
+- [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
+
+## Contenuto fuso (origine: translation_notify_conversion)
+
+Durante l'analisi del codice è emerso che numerosi file di traduzione nel modulo Notify non rispettano gli standard definiti per <main module>. Questo documento riassume i problemi identificati e le strategie di correzione implementate.
+
+### Documenti di Riferimento
+- [Regole di Naming per i File di Traduzione](translation_file_naming_rules.md)
+- [Guida alla Struttura dei File di Traduzione](translation_file_structure_guide.md)
+- [Progresso della Standardizzazione](translation_standards_progress.md)
+
+La corretta implementazione degli standard di traduzione garantisce:
+- Coerenza nell'interfaccia utente
+- Facilità di manutenzione
+- Miglior supporto per la localizzazione
+- Conformità alle best practice di Laravel e <main module>
+
+- [Regole Generali per le Traduzioni](translation-keys-rules.md)
 - [Best Practices per le Traduzioni](translation-keys-best-practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)

@@ -45,26 +45,26 @@ discussions: []
 
 ### 1. DELETE DUPLICATES (Kebab vs Snake Case) — ~30 files
 
-Keep kebab-case (e.g., `translation-system.md`); delete snake_case (`translation_system.md`).
+Keep kebab-case (e.g., `translation-system.md`); delete snake_case (`translation-system.md`).
 
 **Delete:**
 ```
-advanced_language_switching.md
-automatic_translations.md
-cms_link.md
+advanced-language-switching.md
+automatic-translations.md
+cms-link.md
 conflict_resolution_*.md (all snake_case variants)
-docs_naming_convention_fix.md
-documentation_link_conventions.md
-errori_comuni_traduzione.md
-lang_link.md
-lang_service_helper_text_fix.md
-lang_service_provider.md (if duplicate)
-lang_service_provider_improvements.md
-laravel_localization.md
+docs-naming-convention-fix.md
+documentation-link-conventions.md
+errori-comuni-traduzione.md
+lang-link.md
+lang-service-helper-text-fix.md
+lang-service-provider.md (if duplicate)
+lang-service-provider-improvements.md
+laravel-localization.md
 translation_*.md (all snake_case)
 translating_*.md (all snake_case)
 validation_*.md (all snake_case)
-working_with_locales.md
+working-with-locales.md
 ```
 
 ### 2. DELETE OBSOLETE FILES — ~20 files
@@ -77,7 +77,7 @@ Italian corrections, outdated analyses, and non-canonical content.
 correzioni-*.md
 correzioni_*.md
 metodi-duplicati-analisi.md
-metodi_duplicati_analisi.md
+metodi-duplicati-analisi.md
 tradizioni-*.md
 traduzioni*.md
 translationes.md
@@ -130,8 +130,8 @@ Merge: `translating-plural-singular-forms.md`
 
 ### 6. CONSOLIDATE PHPSTAN (3 → 2)
 
-- **PHPSTAN_L10.md** — Merge PHPSTAN-FIXES.md + PHPSTAN_STATUS.md into this
-- Delete: `PHPSTAN-FIXES.md`, `PHPSTAN_STATUS.md`
+- **PHPSTAN_L10.md** — Merge phpstan-fixes.md + PHPSTAN_STATUS.md into this
+- Delete: `phpstan-fixes.md`, `PHPSTAN_STATUS.md`
 
 ### 7. MOVE TO WIKI/ SUBDIRECTORIES — ~40 files
 
@@ -141,20 +141,20 @@ Create subdirs and move strategy/research content (not essential to module root)
 mkdir -p wiki/strategies wiki/how-to wiki/overviews wiki/rules
 
 # Move strategy/research
-mv product_launch_plan.md wiki/strategies/
+mv roadmap/index.md wiki/strategies/
 mv TRANSLATION_STRATEGIES.md wiki/strategies/
-mv user_research.md wiki/strategies/
+mv prd.md wiki/strategies/
 mv performance-optimization.md wiki/overviews/
-mv sprint_planning.md wiki/strategies/
+mv roadmap/index.md wiki/strategies/
 
 # Move how-to guides
 mv qmd-setup.md wiki/how-to/
 mv QUICK_REFERENCE.md wiki/how-to/
 mv best-practices.md wiki/how-to/
 mv laravel-localization-reference.md wiki/how-to/
-mv laravel_localization_complete.md wiki/how-to/
-mv localizing_dates_and_currencies.md wiki/how-to/
-mv pluralization_and_localization.md wiki/how-to/
+mv laravel-localization-complete.md wiki/how-to/
+mv localizing-dates-and-currencies.md wiki/how-to/
+mv pluralization-and-localization.md wiki/how-to/
 mv working-with-locales.md wiki/how-to/
 
 # Move technical overviews
@@ -177,8 +177,8 @@ mv MCAMARA_IMPLEMENTATION_GUIDE.md wiki/overviews/
 laravel/Modules/Lang/docs/
 ├── README.md                         # Entry point (anchor for all docs)
 ├── PHPSTAN_L10.md                   # Technical status & fixes
-├── MIGRATIONS.md                    # Schema/migrations
-├── product_strategy.md              # Product vision (optional: move to wiki/)
+├── migrations.md                    # Schema/migrations
+├── prd.md              # Product vision (optional: move to wiki/)
 ├── LOCALE_MANAGEMENT.md             # Locale management basics
 │
 ├── translation-system.md            # Core: system arch + syntax
@@ -224,25 +224,25 @@ cd laravel/Modules/Lang/docs
 
 # 1. Delete duplicates (snake_case)
 rm -f \
-  advanced_language_switching.md \
-  automatic_translations.md \
-  cms_link.md \
-  docs_naming_convention_fix.md \
-  documentation_link_conventions.md \
-  errori_comuni_traduzione.md \
+  advanced-language-switching.md \
+  automatic-translations.md \
+  cms-link.md \
+  docs-naming-convention-fix.md \
+  documentation-link-conventions.md \
+  errori-comuni-traduzione.md \
   lang-link.md \
-  lang_service_helper_text_fix.md \
-  laravel_localization.md \
+  lang-service-helper-text-fix.md \
+  laravel-localization.md \
   translation_*.md \
   translating_*.md \
   validation_*.md \
-  working_with_locales.md
+  working-with-locales.md
 
 # 2. Delete obsolete Italian/analysis
 rm -f \
   correzioni-*.md \
   metodi-duplicati-analisi.md \
-  metodi_duplicati_analisi.md \
+  metodi-duplicati-analisi.md \
   tradizioni-*.md \
   traduzioni*.md \
   translationes.md \
@@ -263,26 +263,26 @@ rm -f \
 rm -f conflict_resolution_*.md
 
 # 4. Delete lang_service_provider variants (keep lang-service-provider.md)
-rm -f lang_service_provider.md lang_service_provider_improvements.md
+rm -f lang-service-provider.md lang-service-provider-improvements.md
 
 # 5. Create wiki subdirectories
 mkdir -p wiki/strategies wiki/how-to wiki/overviews wiki/rules
 
 # 6. Move strategy/research files
-mv product_launch_plan.md wiki/strategies/ 2>/dev/null || true
+mv roadmap/index.md wiki/strategies/ 2>/dev/null || true
 mv TRANSLATION_STRATEGIES.md wiki/strategies/ 2>/dev/null || true
-mv user_research.md wiki/strategies/ 2>/dev/null || true
+mv prd.md wiki/strategies/ 2>/dev/null || true
 mv performance-optimization.md wiki/overviews/ 2>/dev/null || true
-mv sprint_planning.md wiki/strategies/ 2>/dev/null || true
+mv roadmap/index.md wiki/strategies/ 2>/dev/null || true
 
 # 7. Move how-to guides
 mv qmd-setup.md wiki/how-to/ 2>/dev/null || true
 mv QUICK_REFERENCE.md wiki/how-to/ 2>/dev/null || true
 mv best-practices.md wiki/how-to/ 2>/dev/null || true
 mv laravel-localization-reference.md wiki/how-to/ 2>/dev/null || true
-mv laravel_localization_complete.md wiki/how-to/ 2>/dev/null || true
-mv localizing_dates_and_currencies.md wiki/how-to/ 2>/dev/null || true
-mv pluralization_and_localization.md wiki/how-to/ 2>/dev/null || true
+mv laravel-localization-complete.md wiki/how-to/ 2>/dev/null || true
+mv localizing-dates-and-currencies.md wiki/how-to/ 2>/dev/null || true
+mv pluralization-and-localization.md wiki/how-to/ 2>/dev/null || true
 mv working-with-locales.md wiki/how-to/ 2>/dev/null || true
 
 # 8. Move technical overviews
@@ -297,7 +297,7 @@ mv MCAMARA_IMPLEMENTATION_GUIDE.md wiki/overviews/ 2>/dev/null || true
 mv on-demand-pattern.md wiki/rules/ 2>/dev/null || true
 
 # 10. Merge PHPSTAN files (manual step — see section below)
-# (Requires reading PHPSTAN-FIXES.md + PHPSTAN_STATUS.md into PHPSTAN_L10.md)
+# (Requires reading phpstan-fixes.md + PHPSTAN_STATUS.md into PHPSTAN_L10.md)
 ```
 
 ### Verify Results
@@ -322,13 +322,13 @@ done | sort -rn
 
 ### Merge PHPSTAN Files
 
-1. **Read PHPSTAN-FIXES.md and PHPSTAN_STATUS.md** for key content
+1. **Read phpstan-fixes.md and PHPSTAN_STATUS.md** for key content
 2. **Append key sections to PHPSTAN_L10.md**:
    - Status summary from PHPSTAN_STATUS.md
-   - Fix strategies from PHPSTAN-FIXES.md
+   - Fix strategies from phpstan-fixes.md
 3. **Delete the two source files**:
    ```bash
-   rm PHPSTAN-FIXES.md PHPSTAN_STATUS.md
+   rm phpstan-fixes.md PHPSTAN_STATUS.md
    ```
 
 ### Consolidate Translation Files
@@ -429,3 +429,235 @@ laravel/Modules/Lang/docs/
 - [ ] README.md serves as single entry point
 - [ ] Git history preserved (no force resets)
 - [ ] All changes committed atomically
+
+## Contenuto fuso (origine: CONSOLIDATION-PLAN)
+
+title: "CONSOLIDATION PLAN"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "CONSOLIDATION PLAN"
+issues: []
+discussions: []
+## Quick Stats
+
+# Analysis artifacts (not docs)
+analysis-results.md
+bottlenecks.md
+cyclomatic-complexity.md
+dependency-intelligence.md
+docs-health.md
+coverage.md
+=======
+REDUNDANCY_ANALYSIS.md
+
+=======
+=======
+REDUNDANCY_ANALYSIS.md
+
+=======
+redundancy-analysis.md
+
+# Move strategy/research
+=======
+mv PRODUCT_LAUNCH_PLAN.md wiki/strategies/
+mv TRANSLATION_STRATEGIES.md wiki/strategies/
+mv USER_RESEARCH.md wiki/strategies/
+mv performance-optimization.md wiki/overviews/
+mv SPRINT_PLANNING.md wiki/strategies/
+
+=======
+=======
+mv PRODUCT_LAUNCH_PLAN.md wiki/strategies/
+mv TRANSLATION_STRATEGIES.md wiki/strategies/
+mv USER_RESEARCH.md wiki/strategies/
+mv performance-optimization.md wiki/overviews/
+mv SPRINT_PLANNING.md wiki/strategies/
+
+=======
+mv roadmap/index.md wiki/strategies/
+mv TRANSLATION_STRATEGIES.md wiki/strategies/
+mv prd.md wiki/strategies/
+mv performance-optimization.md wiki/overviews/
+mv roadmap/index.md wiki/strategies/
+
+```
+laravel/Modules/Lang/docs/
+├── README.md                         # Entry point (anchor for all docs)
+├── PHPSTAN_L10.md                   # Technical status & fixes
+├── migrations.md                    # Schema/migrations
+├── PRODUCT_STRATEGY.md              # Product vision (optional: move to wiki/)
+
+### Backup
+```bash
+cd /var/www/_bases/<nome repository>
+git add -A
+git commit -m "backup: Lang docs before consolidation"
+```
+
+# 1. Delete duplicates (snake_case)
+rm -f \
+  advanced-language-switching.md \
+  automatic-translations.md \
+  cms-link.md \
+  docs-naming-convention-fix.md \
+  documentation-link-conventions.md \
+  errori-comuni-traduzione.md \
+  lang-link.md \
+---
+  lang-link.md \
+---
+  lang-link.md \
+  lang-service-helper-text-fix.md \
+  laravel-localization.md \
+  translation_*.md \
+  translating_*.md \
+  validation_*.md \
+  working-with-locales.md
+
+# 2. Delete obsolete Italian/analysis
+rm -f \
+  correzioni-*.md \
+  metodi-duplicati-analisi.md \
+  metodi-duplicati-analisi.md \
+  tradizioni-*.md \
+  traduzioni*.md \
+  translationes.md \
+  translationness.md \
+  struttura*.md \
+  analysis-results.md \
+  bottlenecks.md \
+  cyclomatic-complexity.md \
+  dependency-intelligence.md \
+  docs-health.md \
+  coverage.md \
+  redundancy-analysis.md \
+  REDUNDANCY_ANALYSIS.md \
+
+redundancy-analysis.md \
+  00-index.md \
+  index.md
+---
+  00-index.md \
+  00-index.md \
+  index.md
+---
+  00-index.md \
+  00-INDEX.md \
+  00-index.md \
+  index.md
+
+00-index.md \
+=======
+  00-index.md \
+  00-INDEX.md \
+  00-index.md \
+  index.md
+
+00-index.md \
+=======
+  00-index.md \
+  index.md
+
+# 6. Move strategy/research files
+=======
+mv PRODUCT_LAUNCH_PLAN.md wiki/strategies/ 2>/dev/null || true
+mv TRANSLATION_STRATEGIES.md wiki/strategies/ 2>/dev/null || true
+mv USER_RESEARCH.md wiki/strategies/ 2>/dev/null || true
+mv performance-optimization.md wiki/overviews/ 2>/dev/null || true
+mv SPRINT_PLANNING.md wiki/strategies/ 2>/dev/null || true
+
+=======
+=======
+mv PRODUCT_LAUNCH_PLAN.md wiki/strategies/ 2>/dev/null || true
+mv TRANSLATION_STRATEGIES.md wiki/strategies/ 2>/dev/null || true
+mv USER_RESEARCH.md wiki/strategies/ 2>/dev/null || true
+mv performance-optimization.md wiki/overviews/ 2>/dev/null || true
+mv SPRINT_PLANNING.md wiki/strategies/ 2>/dev/null || true
+
+=======
+mv roadmap/index.md wiki/strategies/ 2>/dev/null || true
+mv TRANSLATION_STRATEGIES.md wiki/strategies/ 2>/dev/null || true
+mv prd.md wiki/strategies/ 2>/dev/null || true
+mv performance-optimization.md wiki/overviews/ 2>/dev/null || true
+mv roadmap/index.md wiki/strategies/ 2>/dev/null || true
+
+```bash
+cd /var/www/_bases/<nome repository>
+git add -A
+git commit -m "chore: Lang docs aggressive consolidation — 579→150 files, 339→24 root
+
+## Contenuto fuso (origine: consolidation_plan)
+
+---
+## Quick Stats
+
+Keep both (complementary):
+- **validation-messages.md**: Structure & standards
+- **translating-validation-messages.md**: Usage with plurals
+
+- **PHPSTAN_L10.md**: Merge phpstan-fixes.md + PHPSTAN_STATUS.md into this
+- Delete: `phpstan-fixes.md`, `PHPSTAN_STATUS.md`
+
+# 2. Delete obsolete Italian/analysis
+rm -f \
+  correzioni-*.md \
+  metodi-duplicati-analisi.md \
+  metodi-duplicati-analisi.md \
+  tradizioni-*.md \
+  traduzioni*.md \
+  translationes.md \
+  translationness.md \
+  struttura*.md \
+  analysis-results.md \
+  bottlenecks.md \
+  cyclomatic-complexity.md \
+  dependency-intelligence.md \
+  docs-health.md \
+  coverage.md \
+  redundancy-analysis.md \
+  00-index.md \
+  index.md
+---
+  00-index.md \
+  00-index.md \
+  index.md
+---
+  00-index.md \
+  00-index.md \
+  index.md
+---
+  00-index.md \
+  00-index.md \
+  index.md
+---
+  00-INDEX.md \
+  00-index.md \
+  index.md
+
+# 10. Merge PHPSTAN files (manual step: see section below)
+# (Requires reading phpstan-fixes.md + PHPSTAN_STATUS.md into PHPSTAN_L10.md)
+```
+
+```bash
+cd /var/www/_bases/<nome repository>
+git add -A
+git commit -m "chore: Lang docs aggressive consolidation: 579→150 files, 339→24 root
+
+### After
+```
+laravel/Modules/Lang/docs/
+├── 24 .md files (root): essential only
+├── ~150 total files
+├── 4 translation-* canonical files
+├── 1 conflict-resolution.md
+├── 0 duplicates
+├── 0 obsolete files
+├── 1 index anchor (README.md)
+├── wiki/strategies/: product/planning
+├── wiki/how-to/: guides
+├── wiki/overviews/: technical reference
+├── wiki/rules/: patterns & rules
+└── Clean: clear separation (root=essential, wiki=research)
+```

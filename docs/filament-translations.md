@@ -33,7 +33,7 @@ related:
   ```
 - Consulta anche:
   - [translation-keys-best-practices.md](../translation-keys-best-practices.md)
-  - [translation_keys_rules.md](../translation_keys_rules.md)
+  - [translation-keys-rules.md](../translation_keys_rules.md)
   - [docs Modulo Generico](../../<nome modulo>/docs/translations.md)
 
 ## Struttura Corretta per le Traduzioni
@@ -155,7 +155,7 @@ Tutte le label, placeholder, messaggi e azioni relativi a disponibilità e appun
   ```
 - Consulta anche:
   - [translation-keys-best-practices.md](../translation-keys-best-practices.md)
-  - [translation_keys_rules.md](../translation_keys_rules.md)
+  - [translation-keys-rules.md](../translation_keys_rules.md)
   - [docs <nome progetto>](../../<nome progetto>/docs/translations.md)
 
 ## Struttura Corretta per le Traduzioni
@@ -259,3 +259,29 @@ Tutte le label, placeholder, messaggi e azioni relativi a disponibilità e appun
 - Refactoring sicuro, massima estendibilità
 - Refactoring sicuro, massima estendibilità
 - Refactoring sicuro, massima estendibilità
+
+## Contenuto fuso (origine: filament_translations)
+
+- Usa sempre la struttura array per navigation:
+  ```php
+  'navigation' => [
+      'label' => 'Gestione Pazienti',
+      'group' => 'Pazienti',
+      'icon' => 'heroicon-o-user-group',
+      'color' => 'primary',
+  ],
+  ```
+- **Esempio ERRATO:**
+  ```php
+  'group' => 'patient.navigation',
+  'label' => 'patient.navigation',
+  ```
+- Consulta anche:
+  - [translation-keys-best-practices.md](../translation_keys_best_practices.md)
+  - [translation-keys-rules.md](../translation_keys_rules.md)
+  - [docs SaluteOra](../../SaluteOra/docs/translations.md)
+
+- Tutte le label sono gestite tramite i file di traduzione del modulo.
+- Consulta anche:
+  - [docs SaluteOra](../../SaluteOra/docs/README.md)
+  - [docs Xot](../../Xot/docs/README.md)

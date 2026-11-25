@@ -385,3 +385,29 @@ related:
 - [README.md](./README.md)
 - [README.md](./README.md)
 - [README.md](./README.md)
+
+## Contenuto fuso (origine: pluralization_and_localization)
+
+### 1.5 Esempio Completo
+- `/var/www/html/saluteora/laravel/lang/en/messages.php`:
+  ```php
+  return [
+      'newMessageIndicator' => '{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages',
+  ];
+  ```
+- `/var/www/html/saluteora/laravel/lang/it/messages.php`:
+  ```php
+  return [
+      'newMessageIndicator' => '{0} Non hai nuovi messaggi|{1} Hai 1 nuovo messaggio|[2,*] Hai :count nuovi messaggi',
+  ];
+  ```
+- In Blade:
+  ```blade
+  @choice('messages.newMessageIndicator', $messagesCount)
+  ```
+
+- [translations-faq.md](./translations-faq.md)
+- [TRANSLATION_KEYS_BEST_PRACTICES.md](translation-keys-best-practices.md)
+- [translations-storage.md](./translations-storage.md)
+- [translation-process.md](./translation-process.md)
+- [README.md](./README.md)

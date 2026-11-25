@@ -21,7 +21,7 @@ related:
   <a href="https://phpstan.org/"><img src="https://img.shields.io/badge/PHPStan-Level%209-blue?style=flat-square&logo=php" alt="PHPStan Level"/></a>
   <a href="https://filamentphp.com/"><img src="https://img.shields.io/badge/Filament-Admin-green?style=flat-square&logo=laravel" alt="Filament"/></a>
   <a href="../README.md"><img src="https://img.shields.io/badge/🇬🇧-Read%20in%20English-blue?style=flat-square" alt="English"/></a>
-  <a href="README.it.md"><img src="https://img.shields.io/badge/🇮🇹-Leggi%20in%20Italiano-green?style=flat-square" alt="Italiano"/></a>
+  <a href="readme.it.md"><img src="https://img.shields.io/badge/🇮🇹-Leggi%20in%20Italiano-green?style=flat-square" alt="Italiano"/></a>
 </div>
 
 ---
@@ -96,4 +96,10 @@ Este proyecto es de código abierto y está disponible bajo la [Licencia MIT](..
 
 <div align="center">
   <sub>Construido con ❤️ por el equipo Base forecast Fila3 Mono</sub>
+</div>
+
+## Contenuto fuso (origine: README.es)
+
+<div align="center">
+  <sub>Construido con ❤️ por el equipo Base Predict Fila3 Mono</sub>
 </div>

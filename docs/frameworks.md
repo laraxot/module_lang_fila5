@@ -47,3 +47,21 @@ Efficiency principles:
 
 ---
 *Generated: 2026-08-04*
+
+## Contenuto fuso (origine: FRAMEWORKS)
+
+Dependency analysis:
+- Module dependencies: [TBD — graphify analysis]
+- Circular deps: [TBD]
+- Cross-theme usage: [TBD]
+
+---
+title: "FRAMEWORKS"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "FRAMEWORKS"
+issues: []
+discussions: []
+*Generated: 2026-08-04*

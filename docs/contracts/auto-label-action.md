@@ -1,7 +1,7 @@
 ---
 title: "Contratto — AutoLabelAction"
 type: contract
-action: "Modules\Lang\Actions\Filament\AutoLabelAction"
+action: 'Modules\Lang\Actions\Filament\AutoLabelAction'
 tags: [contract, action, filament, translations, labels]
 created: 2026-11-24
 updated: 2026-11-24
@@ -13,7 +13,7 @@ related:
 owner: Lang
 status: accepted
 updated: 2026-11-24
-action: "Modules\\Lang\\Actions\\Filament\\AutoLabelAction"
+action: 'Modules\\Lang\\Actions\\Filament\\AutoLabelAction'
 qmd: "AutoLabelAction etichetta automatica Filament componente chiave traduzione chiamante stack debug_backtrace label helperText icon LANG-AUTOLABEL"
 ---
 

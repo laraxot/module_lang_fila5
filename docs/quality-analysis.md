@@ -360,3 +360,13 @@ The module is **production-ready** but would benefit from targeted refactoring t
 **Next Review**: After high-priority refactoring completed
 **Next Review**: After high-priority refactoring completed
 **Next Review**: After high-priority refactoring completed
+
+## Contenuto fuso (origine: quality-analysis-)
+
+# Quality Analysis Report - Lang Module
+**Date**: 2025-11-11
+**Analyst**: Claude Code
+**Tools**: PHPStan Level 10, PHPInsights, PHPMD
+
+Based on `PHPSTAN_JOURNEY.md`, the following modules have achieved Level 10:
+- Activity, Cms, CloudStorage, Gdpr, DbForge, Chart, Geo, Job, <nome progetto>

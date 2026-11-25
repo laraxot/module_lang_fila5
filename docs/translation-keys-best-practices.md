@@ -17,11 +17,11 @@ related:
 - [README modulo Lang](README.md)
 - [Convenzioni Path](./path_conventions.md)
 - [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
-- [Implementazione Header](/laravel/Modules/User/docs/header_language_avatar_implementation.md)
+- [Implementazione Header](/laravel/Modules/User/docs/header-language-avatar-implementation.md)
 - [README modulo Lang](./README.md)
 - [Convenzioni Path](./PATH_CONVENTIONS.md)
 - [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
-- [Implementazione Header](/laravel/Modules/User/docs/header_language_avatar_implementation.md)
+- [Implementazione Header](/laravel/Modules/User/docs/header-language-avatar-implementation.md)
 
 ## Panoramica
 
@@ -330,7 +330,7 @@ Seguire queste best practices per le chiavi di traduzione garantirà un'applicaz
 - [README modulo Lang](./README.md)
 - [Convenzioni Path](./PATH_CONVENTIONS.md)
 - [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
-- [Implementazione Header](/laravel/Modules/User/docs/header_language_avatar_implementation.md)
+- [Implementazione Header](/laravel/Modules/User/docs/header-language-avatar-implementation.md)
 
 ## Panoramica
 
@@ -639,7 +639,7 @@ Seguire queste best practices per le chiavi di traduzione garantirà un'applicaz
 - [README modulo Lang](./README.md)
 - [Convenzioni Path](./PATH_CONVENTIONS.md)
 - [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
-- [Implementazione Header](/laravel/Modules/User/docs/header_language_avatar_implementation.md)
+- [Implementazione Header](/laravel/Modules/User/docs/header-language-avatar-implementation.md)
 
 ## Panoramica
 
@@ -942,3 +942,9 @@ Seguire queste best practices per le chiavi di traduzione garantirà un'applicaz
 - Nei Blade, sostituisci tutte le stringhe hardcoded con chiavi strutturate.
 - Nei file PHP, uniforma la struttura e aggiungi commenti per i traduttori.
 - Versiona i file di traduzione separatamente.
+
+## Contenuto fuso (origine: translation_keys_best_practices)
+
+La traduzione appointment.php del modulo <main module> è stata riscritta secondo le regole di centralizzazione, DRY, KISS, nessun lock-in, e struttura gerarchica inglese. Tutte le chiavi sono ora coerenti con enums, actions, messages, filters, calendar, notifications. La motivazione è filosofica (un solo punto di verità), logica (manutenzione semplice), religiosa (nessuna duplicazione), politica (nessun lock-in tra moduli), zen (serenità del codice).
+
+Vedi esempio e motivazione in [<main module>/docs/appointment-management.md](../../<main module>/docs/appointment-management.md) e [translation-standards.md](./translation-standards.md).

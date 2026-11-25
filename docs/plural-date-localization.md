@@ -645,3 +645,11 @@ if (!function_exists('trans_choice_with_count')) {
 - Assicurati che il server abbia i dati di localizzazione installati
 - Assicurati che il server abbia i dati di localizzazione installati
 - Assicurati che il server abbia i dati di localizzazione installati
+
+## Contenuto fuso (origine: plural_date_localization)
+
+```php
+// Differenza in formato leggibile
+$postDate = Carbon::parse('2023-01-15');
+$diff = $postDate->diffForHumans();
+// Output: "2 mesi fa"

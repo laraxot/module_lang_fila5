@@ -747,3 +747,32 @@ This document tracks the completeness and quality of translation files across th
 *
 *Last updated: 2025-01-06 - PDF template completely internationalized with full multilingual support*
 *Last updated: 2025-01-06 - PDF template completely internationalized with full multilingual support*
+
+## Contenuto fuso (origine: translation_completeness_audit)
+
+## Overview
+This document tracks the completeness and quality of translation files across the <main module> system, ensuring all user-facing text is properly localized in Italian, English, and German.
+
+**Issue**: PDF template `/var/www/html/_bases/<directory progetto>/laravel/Themes/One/resources/views/appointment/report_pdf.blade.php` contained hardcoded Italian text, making it non-multilingual.
+
+**Files Updated**:
+- `laravel/Modules/Notify/lang/en/opening_hours.php`
+- `laravel/Modules/Notify/lang/en/send_email.php` 
+- `laravel/Modules/<main module>/lang/en/find_doctor_widget.php`
+
+### Completed ✅
+- ✅ Notify module Italian translations (modernized and expanded)
+- ✅ Notify module English translations (completed)
+- ✅ <main module> module English translations (completed)
+- ✅ Theme opening hours translations (improved across all languages)
+- ✅ Theme doctor translations (fixed English and German)
+- ✅ Theme appointment translations (enhanced with complete fields)
+- ✅ Theme hardcoded text replacement (widgets and profile)
+- ✅ PDF template comprehensive redesign
+- ✅ Common translations - added 'minutes' and 'page' keys
+- ✅ **PDF template complete internationalization** ⭐
+
+- [Theme Translation Files](../laravel/Themes/One/lang/)
+- [Notify Module Translations](../laravel/Modules/Notify/lang/)
+- [<main module> Module Translations](../laravel/Modules/<main module>/lang/)
+- [PDF Template](../laravel/Themes/One/resources/views/appointment/report_pdf.blade.php)

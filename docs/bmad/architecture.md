@@ -51,3 +51,29 @@ Logica in Spatie Queueable Action (16 + `AutoLabelAction`), nessun Service, este
 ## Decisioni collegate
 
 [decision-log.md](./decision-log.md): D-1 (config morta), D-2 (tracker DB), D-3 (`Post`).
+
+## Contenuto fuso (origine: ARCHITECTURE)
+
+**Models:**
+- `BaseModelLang` —
+- `LanguageLine` —
+- `Translation` —
+
+**Actions:**
+- `SyncTranslationsAction` —
+- `ValidateTranslationsAction` —
+
+**Filament Resources:**
+- `LangResource` — Main admin resource
+
+## Design Decisions
+| Decision | Rationale |
+|----------|-----------|
+| XotBaseModel | Consistent base across all modules |
+| Filament v5 | Standard admin interface |
+| Laravel Queues | Background processing for heavy operations |
+
+## Quality Gates
+- **PHPStan L10**: Pending execution
+- **PHPMD**: Pending analysis
+- **Test Coverage**: Needs Pest test suite

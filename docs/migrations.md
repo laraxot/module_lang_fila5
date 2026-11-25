@@ -358,3 +358,88 @@ php artisan migrate --path=Modules/Lang/database/migrations
 
 ---
 *Last updated: 2026-07-15*
+
+## Contenuto fuso (origine: MIGRATIONS)
+
+Questo documento descrive le migrazioni nel modulo Lang e come mantengono la conformità con il pattern XotBaseMigration.
+
+| Model | Migration | Status |
+|-------|-----------|--------|
+| `LanguageLine` | `2024_03_20_000001_create_language_lines_table.php` | ✅ DB-backed |
+| `Post` | `2026_01_21_211814_create_posts_table.php` | ✅ DB-backed |
+| `Translation` | `2026_01_21_211815_create_translations_table.php` | ✅ DB-backed |
+| `TranslationFile` | *none* (uses Sushi trait) | ✅ In-memory |
+
+**Parity Rule**: `TranslationFile` estende `BaseModel` con il trait `Sushi` (in-memory model), quindi non richiede una migrazione. Le 3 migrazioni coprono interamente i 3 modelli database-backed.
+
+- **Columns**: `id`, `group`, `key`, `text` (JSON), `locale`
+- **Purpose**: Gestione granulare di stringhe traducibili
+- **Unique constraint**: `(group, key, locale)` — una sola traduzione per combo
+
+- **Type**: Sushi (no DB table)
+- **Data source**: File system translations via `GetAllTranslationAction`
+- **Why Sushi**: Riflessione sulle strutture file senza persistenza — perfetto per strumenti admin
+
+Tutte le migrazioni nel modulo Lang seguono il standard:
+
+```
+YYYY_MM_DD_HHMMSS_create_<table>_table.php
+```
+
+**Examples**:
+- `2024_03_20_000001_create_language_lines_table.php` — LanguageLine model
+- `2026_01_21_211814_create_posts_table.php` — Post model  
+- `2026_01_21_211815_create_translations_table.php` — Translation model
+
+**Rules**:
+- ✅ Prefix: `create_` (not `add_`, `update_`, `modify_`)
+- ✅ Format: lowercase snake_case table name
+- ✅ Suffix: `_table.php`
+- ✅ Timestamp: YYYY_MM_DD_HHMMSS ensures chronological ordering
+
+**Columns added**:
+- `created_at` — Timestamp creazione record
+- `updated_at` — Timestamp ultimo aggiornamento
+- `created_by` — User ID creatore
+- `updated_by` — User ID last updater
+- `deleted_at` — (optional, if soft deletes enabled)
+- `deleted_by` — (optional, if soft deletes enabled)
+
+Ogni migrazione estende `XotBaseMigration`. La classe modello è **opzionale** — XotBaseMigration la deriva dal nome file:
+
+```php
+// ❌ VIETATO — Non serve e crea duplicazione
+return new class extends XotBaseMigration {
+    protected ?string $model_class = Project::class;
+    protected string $connection = 'tenant_db'; // RIMOVI QUESTO
+    // ...
+};
+
+// ✅ CORRETTO — La connessione deriva automaticamente dal modello
+return new class extends XotBaseMigration {
+    protected ?string $model_class = Project::class; // Project ha $connection = 'tenant_db'
+    // ...
+};
+```
+
+**Perché**:
+1. **Single source of truth**: La connessione è definita **una sola volta** nel Model (`protected $connection = 'tenant_db';`)
+2. **XotBaseMigration la calcola**: Il metodo `$this->getConn()` legge la proprietà `$connection` dal modello specificato in `$model_class`
+3. **Zero duplicazione**: Evita errori di sincronizzazione se la connessione cambia nel modello
+4. **Fail fast**: Se il modello non ha `$connection` definito, usa la default (`mysql`) — comportamento esplicito e prevedibile
+
+**Date**: 2026-07-15  
+**Status**: ✅ COMPLIANT — 100% parity (3 DB models = 3 migrations)  
+**XotBaseMigration compliance**: ✅ All 3 migrations conform  
+**Naming compliance**: ✅ All follow `create_` prefix convention  
+**Soft deletes**: ❌ None use soft deletes (correct for Lang domain)
+
+title: "MIGRATIONS"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "MIGRATIONS"
+issues: []
+discussions: []
+*Last updated: 2026-07-15*

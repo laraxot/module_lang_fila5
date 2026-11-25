@@ -71,3 +71,8 @@ abstract class BaseModel extends XotBaseModel
 ---
 [DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS.md)
 [DRY/KISS Global](../../docs/DRY_KISS_ANALYSIS.md)
+
+## Contenuto fuso (origine: dry-kiss-analysis-)
+
+---
+[DRY/KISS Global](../../../docs/DRY_KISS_ANALYSIS.md)

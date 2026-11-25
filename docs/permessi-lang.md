@@ -112,3 +112,27 @@ _Questa guida è valida per tutti i moduli Laraxot che prevedono scrittura runti
 
 _Questa guida è valida per tutti i moduli Laraxot che prevedono scrittura runtime di file di lingua._
 _Questa guida è valida per tutti i moduli Laraxot che prevedono scrittura runtime di file di lingua._
+
+## Contenuto fuso (origine: permessi_lang)
+
+```
+file_put_contents(/var/www/html/ptvx/laravel/Modules/Lang/lang/it/lang_service.php): Failed to open stream: Permission denied
+```
+
+1. **Uniformare la proprietà** di tutti i file e cartelle di `Modules/Lang/lang/it/` a `www-data:www-data`:
+   ```bash
+   sudo chown -R www-data:www-data /var/www/html/ptvx/laravel/Modules/Lang/lang/it/
+   ```
+2. **Impostare i permessi corretti**:
+   - File: scrivibili da owner e gruppo
+     ```bash
+     sudo find /var/www/html/ptvx/laravel/Modules/Lang/lang/it/ -type f -exec chmod 664 {} +
+     ```
+   - Cartelle: navigabili e scrivibili da owner e gruppo
+     ```bash
+     sudo find /var/www/html/ptvx/laravel/Modules/Lang/lang/it/ -type d -exec chmod 775 {} +
+     ```
+
+## Collegamenti
+- [Documentazione ufficiale PHP file_put_contents](https://www.php.net/manual/en/function.file-put-contents.php)
+- [Documentazione Laraxot gestione permessi](../../../../docs/links.md)

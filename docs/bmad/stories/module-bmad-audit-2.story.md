@@ -10,6 +10,7 @@ references:
   - ../architecture/module-boundary.md
   - ../brainstorming/module-opportunities.md
   - ../epics/module-roadmap.md
+qmd: "lang baseline bmad analisi completa story acceptance criteria task"
 ---
 # Story — Lang: baseline BMAD
 

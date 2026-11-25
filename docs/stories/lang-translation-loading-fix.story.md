@@ -20,7 +20,7 @@ estimated_effort: "0.5 dev-day"
 blocked_by: []
 related:
   - "../epics/lang-epics-and-stories.md"
-  - "../conflict_resolution_autolabelaction.md"
+  - "../conflict-resolution-autolabelaction.md"
   - "../../../User/lang/it/user/validation.php"
   - "../../../User/lang/lang/it/validation.php"
 owned_scope:

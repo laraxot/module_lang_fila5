@@ -791,3 +791,123 @@ return array(
 
 **Ultimo aggiornamento**: 2025-01-06
 **Status**: In corso
+
+## Contenuto fuso (origine: english_translation_audit)
+
+Questo documento traccia l'audit e la correzione delle traduzioni inglesi nei file di lingua del progetto <main module>. Molti file nelle cartelle `lang/en/` contengono ancora testo in italiano che deve essere tradotto.
+
+1. **Modules/<main module>/lang/en/find_doctor_widget.php** ✅ CORRETTO
+   - Status: Tradotto completamente
+   - Conteneva: Placeholder in italiano
+   - Risolto: 2025-01-06
+
+2. **Modules/UI/lang/en/opening_hours_field.php** ✅ CORRETTO
+   - Status: Aggiornato completamente
+   - Problemi: Mancavano molte voci presenti in italiano + sintassi array() invece di []
+   - Risolto: 2025-01-06
+   - Aggiunte: Tutte le voci mancanti (morning, afternoon, morning_label, afternoon_label, etc.)
+   - Convertito: Sintassi short array []
+
+3. **Modules/<main module>/lang/en/doctor.php** ✅ CORRETTO
+   - Status: Aggiornato completamente
+   - Problemi: Sintassi array() invece di [] + molte voci mancanti dalla versione italiana
+   - Risolto: 2025-01-06
+   - Aggiunte: Tutte le voci mancanti (steps, fields, filters, actions, messages, sections, validation, empty_state, specialties)
+   - Convertito: Sintassi short array []
+   - Struttura: Allineata completamente con la versione italiana
+
+4. **Modules/<main module>/lang/de/doctor.php** ✅ CORRETTO
+   - Status: Aggiornato completamente
+   - Problemi: Era completamente in italiano invece che in tedesco + sintassi array() invece di []
+   - Risolto: 2025-01-06
+   - Tradotto: Tutto il contenuto in tedesco appropriato
+   - Aggiunte: Tutte le voci mancanti dalla versione italiana
+   - Convertito: Sintassi short array []
+
+5. **Modules/<main module>/lang/en/user_type_enum.php** ✅ CORRETTO
+   - Status: Aggiornato completamente
+   - Problemi: Testo in italiano + sintassi array() invece di [] + mancava declare(strict_types=1)
+   - Risolto: 2025-01-06
+   - Traduzioni: Complete in inglese (Doctor, Patient, Administrator)
+   - Convertito: Sintassi short array [] + declare(strict_types=1)
+
+6. **Modules/<main module>/lang/de/user_type_enum.php** ✅ CORRETTO
+   - Status: Aggiornato completamente
+   - Problemi: Testo in italiano + sintassi array() invece di [] + mancava declare(strict_types=1)
+   - Risolto: 2025-01-06
+   - Traduzioni: Complete in tedesco (Arzt, Patient, Administrator)
+   - Convertito: Sintassi short array [] + declare(strict_types=1)
+
+#### Cartella EN (21 file)
+- `Modules/<main module>/lang/en/admin.php`
+- `Modules/<main module>/lang/en/doctor-resource.php`
+- `Modules/<main module>/lang/en/find_doctor_and_appointment_widget.php`
+- `Modules/<main module>/lang/en/studio.php`
+- `Modules/<main module>/lang/en/doctor_availability.php`
+- `Modules/<main module>/lang/en/patient.php`
+- `Modules/<main module>/lang/en/medical_history.php`
+- `Modules/<main module>/lang/en/doctor_calendar.php`
+- `Modules/<main module>/lang/en/user-resource.php`
+- `Modules/<main module>/lang/en/filament.php`
+- `Modules/<main module>/lang/en/relation-managers.php`
+- `Modules/<main module>/lang/en/<nome progetto>.php`
+- `Modules/<main module>/lang/en/doctor_availability_calendar.php`
+- `Modules/<main module>/lang/en/widgets.php`
+- `Modules/<main module>/lang/en/appointment_workflow.php`
+- `Modules/<main module>/lang/en/studio-resource.php`
+- `Modules/<main module>/lang/en/fields.php`
+- `Modules/<main module>/lang/en/patient-resource.php`
+- `Modules/<main module>/lang/en/user.php`
+
+#### Cartella DE (25 file)
+- `Modules/<main module>/lang/de/clinical_stats.php`
+- `Modules/<main module>/lang/de/admin.php`
+- `Modules/<main module>/lang/de/doctor_availabilities.php`
+- `Modules/<main module>/lang/de/actions.php`
+- `Modules/<main module>/lang/de/find_doctor_widget.php`
+- `Modules/<main module>/lang/de/doctor-resource.php`
+- `Modules/<main module>/lang/de/find-doctor-widget.php`
+- `Modules/<main module>/lang/de/find_doctor_and_appointment_widget.php`
+- `Modules/<main module>/lang/de/notifications.php`
+- `Modules/<main module>/lang/de/studio.php`
+- `Modules/<main module>/lang/de/doctor_availability.php`
+- `Modules/<main module>/lang/de/patient.php`
+- `Modules/<main module>/lang/de/doctor_calendar.php`
+- `Modules/<main module>/lang/de/user-resource.php`
+- `Modules/<main module>/lang/de/filament.php`
+- `Modules/<main module>/lang/de/success.php`
+- `Modules/<main module>/lang/de/appointment.php`
+- `Modules/<main module>/lang/de/relation-managers.php`
+- `Modules/<main module>/lang/de/<nome progetto>.php`
+- `Modules/<main module>/lang/de/doctor_availability_manager.php`
+- `Modules/<main module>/lang/de/doctor_availability_calendar.php`
+- `Modules/<main module>/lang/de/opening_hours.php`
+- `Modules/<main module>/lang/de/widgets.php`
+- `Modules/<main module>/lang/de/appointment_workflow.php`
+- `Modules/<main module>/lang/de/studio-resource.php`
+- `Modules/<main module>/lang/de/fields.php`
+- `Modules/<main module>/lang/de/patient-resource.php`
+- `Modules/<main module>/lang/de/user.php`
+
+### Modulo <main module>
+- `Modules/<main module>/lang/en/find_doctor_and_appointment_widget.php`
+- `Modules/<main module>/lang/en/doctor_availability.php`
+- `Modules/<main module>/lang/en/doctor_calendar.php`
+- `Modules/<main module>/lang/en/doctor_availability_calendar.php`
+
+### Altri Moduli
+- `Modules/Geo/lang/en/setting.php`
+- `Modules/Cms/lang/en/calendar.php`
+- `Modules/Cms/lang/en/txt.php`
+- `Modules/SaluteMo/lang/en/patient.php`
+- `Modules/SaluteMo/lang/en/doctor.php`
+- `Modules/Xot/lang/en/panel.php`
+- `Modules/Xot/lang/en/artisan-commands-manager.php`
+- `Modules/Xot/lang/en/extra.php`
+- `Modules/UI/lang/en/user_calendar.php`
+- `Modules/User/lang/en/validation.php`
+- `Modules/User/lang/en/registration.php`
+- `Modules/Activity/lang/en/log.php`
+- `Modules/Job/lang/en/import.php`
+- `Modules/Job/lang/en/schedule.php`
+- `Modules/Job/lang/en/export.php`

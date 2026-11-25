@@ -550,3 +550,7 @@ php artisan config:clear
 ```
 
 Questo documento fornisce una panoramica completa sulla gestione delle lingue in Laravel, con particolare attenzione alle esigenze del progetto <nome progetto>.
+
+## Contenuto fuso (origine: locale_management)
+
+See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep-Modules

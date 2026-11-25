@@ -38,3 +38,18 @@ docs/
 - Frontmatter: title, description, tags, created
 - Cross-ref: `[Link](../concepts/name.md)`
 - NON modificare mai `docs/raw/`
+
+## Contenuto fuso (origine: SCHEMA)
+
+```
+docs/
+├── wiki/
+│   ├── index.md           # Catalogo
+│   ├── log.md             # Registro
+│   ├── schema.md          # Questo file
+│   ├── concepts/          # Pattern, architettura
+│   ├── entities/          # Modelli, azioni
+│   ├── sources/           # Doc esterna
+│   └── comparisons/       # Tabelle comparative
+└── raw/                   # Sorgenti immutable
+```

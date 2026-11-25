@@ -146,7 +146,7 @@ Durante l'audit delle traduzioni del progetto <nome progetto>, sono state identi
 2. **<nome progetto> Module**: `laravel/Modules/<nome progetto>/docs/translation_refactor_summary_2025.md`
 
 ### Collegamenti Bidirezionali Creati
-- [Root Docs: Translation Standards](translation_standards.md)
+- [Root Docs: Translation Standards](translation-standards.md)
 - [Lang Module: Translation Best Practices](../laravel/Modules/Lang/docs/translation_best_practices.md)
 - [<nome progetto> Module: Translation Guidelines](../laravel/Modules/<nome progetto>/docs/translation_guidelines.md)
 
@@ -330,7 +330,7 @@ Durante l'audit delle traduzioni del progetto <nome progetto>, sono state identi
 2. **<nome progetto> Module**: `laravel/Modules/<nome progetto>/docs/translation_refactor_summary_2025.md`
 
 ### Collegamenti Bidirezionali Creati
-- [Root Docs: Translation Standards](translation_standards.md)
+- [Root Docs: Translation Standards](translation-standards.md)
 - [Lang Module: Translation Best Practices](../laravel/Modules/Lang/docs/translation_best_practices.md)
 - [<nome progetto> Module: Translation Guidelines](../laravel/Modules/<nome progetto>/docs/translation_guidelines.md)
 
@@ -379,3 +379,27 @@ Tutte le traduzioni problematiche sono state corrette seguendo i pattern standar
 **Autore**: Sistema di Correzione Automatica
 **Versione**: 1.0
 **Status**: ✅ COMPLETATO
+
+## Contenuto fuso (origine: translation_audit_completion)
+
+### Problema Identificato
+Durante l'audit delle traduzioni del progetto <main module>, sono state identificate numerose traduzioni italiane presenti in file di lingua tedesca e inglese, causando incoerenza nell'interfaccia utente.
+
+#### ✅ Modulo <main module>
+- **File tedeschi**: 4 file corretti
+- **File inglesi**: 4 file corretti
+- **Pattern**: `'required' => 'Dieses Feld ist erforderlich'` (DE) / `'required' => 'This field is required'` (EN)
+
+#### ✅ Modulo SaluteMo
+- **File tedeschi**: 4 file corretti
+- **File inglesi**: 4 file corretti
+- **Pattern**: `'required' => 'Das Feld :attribute ist erforderlich'` (DE) / `'required' => 'The :attribute field is required'` (EN)
+
+### Moduli con Documentazione Aggiornata
+1. **Lang Module**: `laravel/Modules/Lang/docs/translation_errors_correction_2025.md`
+2. **<main module> Module**: `laravel/Modules/<main module>/docs/translation_refactor_summary_2025.md`
+
+### Collegamenti Bidirezionali Creati
+- [Root Docs: Translation Standards](translation-standards.md)
+- [Lang Module: Translation Best Practices](../laravel/Modules/Lang/docs/translation_best_practices.md)
+- [<main module> Module: Translation Guidelines](../laravel/Modules/<main module>/docs/translation_guidelines.md)

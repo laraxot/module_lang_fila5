@@ -29,3 +29,29 @@ For strict coding standards, Filament extension rules, and PHPStan guidelines, p
 
 ## Collegamenti correlati
 - [Composer merge plugin](composer-merge-plugin.md)
+
+## Contenuto fuso (origine: ARCHITECTURE)
+
+**Models:**
+- `BaseModelLang` —
+- `LanguageLine` —
+- `Translation` —
+
+**Actions:**
+- `SyncTranslationsAction` —
+- `ValidateTranslationsAction` —
+
+**Filament Resources:**
+- `LangResource` — Main admin resource
+
+## Design Decisions
+| Decision | Rationale |
+|----------|-----------|
+| XotBaseModel | Consistent base across all modules |
+| Filament v5 | Standard admin interface |
+| Laravel Queues | Background processing for heavy operations |
+
+## Quality Gates
+- **PHPStan L10**: Pending execution
+- **PHPMD**: Pending analysis
+- **Test Coverage**: Needs Pest test suite

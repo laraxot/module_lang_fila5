@@ -1,3 +1,9 @@
+---
+title: "Glossario di dominio Lang"
+module: Lang
+qmd: "glossario dominio lang"
+---
+
 # Glossario di dominio Lang
 
 <!-- Le parole del dominio e dove stanno nel codice. Topology di AGENTS.md punta qui.

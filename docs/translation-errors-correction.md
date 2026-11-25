@@ -515,3 +515,40 @@ Tutte le traduzioni problematiche sono state corrette seguendo i pattern standar
 **Ultimo aggiornamento**: Gennaio 2025
 **Autore**: Sistema di Correzione Automatica
 **Versione**: 1.0
+
+## Contenuto fuso (origine: translation_errors_correction)
+
+#### ✅ Modulo <main module>
+**File Tedeschi (DE):**
+- `doctor_availability_calendar.php`: `'required' => 'Dieses Feld ist erforderlich'`
+- `appointment.php`: `'required' => 'Das Feld :attribute ist erforderlich'`
+- `doctor_calendar.php`: `'required' => 'Das Feld :attribute ist erforderlich'`
+- `validation.php`: `'required' => 'Der Status ist erforderlich'`
+
+#### ✅ Modulo SaluteMo
+**File Tedeschi (DE):**
+- `user.php`: `'required' => 'Das Feld :attribute ist erforderlich'`
+- `doctor.php`: `'required' => 'Das Feld :attribute ist erforderlich'`
+- `common.php`: `'required' => 'Das Feld :attribute ist erforderlich'`
+- `patient.php`: `'required' => 'Das Feld :attribute ist erforderlich'`
+
+### Moduli con Documentazione Aggiornata
+1. **Lang Module**: `laravel/Modules/Lang/docs/translation_errors_correction_2025.md`
+2. **<main module> Module**: `laravel/Modules/<main module>/docs/translation_refactor_summary_2025.md`
+
+### Collegamenti Bidirezionali
+- [Root Docs: Translation Standards](../../docs/translation_standards.md)
+- [Lang Module: Translation Best Practices](translation_best_practices.md)
+- [<main module> Module: Translation Guidelines](../<main module>/docs/translation_guidelines.md)
+
+### Moduli Interessati
+1. Lang Module ✅
+2. DbForge Module ✅
+3. <main module> Module ✅
+4. Notify Module ✅
+5. FormBuilder Module ✅
+6. SaluteMo Module ✅
+7. Cms Module ✅
+8. Xot Module ✅
+9. User Module ✅
+10. Temi (Themes) ✅

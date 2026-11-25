@@ -14,7 +14,7 @@ updated: 2026-08-24
 
 Questo file veniva da `docs/wiki/integrations/modules/lang/docs_naming_convention_fix.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
-- versione del modulo: `laravel/Modules/Lang/docs/docs_naming_convention_fix.md`
+- versione del modulo: `laravel/Modules/Lang/docs/docs-naming-convention-fix.md`
 - versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/docs_naming_convention_fix.md`
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.

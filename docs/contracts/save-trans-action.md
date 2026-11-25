@@ -1,7 +1,7 @@
 ---
 title: "Contratto — SaveTransAction"
 type: contract
-action: "Modules\Lang\Actions\SaveTransAction"
+action: 'Modules\Lang\Actions\SaveTransAction'
 tags: [contract, action, translations, lang-files]
 created: 2026-11-24
 updated: 2026-11-24
@@ -13,7 +13,7 @@ related:
 owner: Lang
 status: accepted
 updated: 2026-11-24
-action: "Modules\\Lang\\Actions\\SaveTransAction"
+action: 'Modules\\Lang\\Actions\\SaveTransAction'
 qmd: "SaveTransAction salva chiave traduzione file lingua save_missing_translations isLocal persist pannello Lang LANG-SAVE"
 ---
 

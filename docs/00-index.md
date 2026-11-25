@@ -59,14 +59,14 @@ related:
 ### Product
 | File | Scopo |
 |------|-------|
-| PRD.md | Product Requirements |
+| prd.md | Product Requirements |
 | PRODUCT_ROADMAP.md | Roadmap |
 | PRODUCT_STRATEGY.md | Strategy |
 | PRODUCT_LAUNCH_PLAN.md | Launch Plan |
 
-| product_roadmap.md | Roadmap |
-| product_strategy.md | Strategy |
-| product_launch_plan.md | Launch Plan |
+| roadmap/index.md | Roadmap |
+| prd.md | Strategy |
+| roadmap/index.md | Launch Plan |
 
 ### Development
 | File | Scopo |
@@ -76,8 +76,8 @@ related:
 | USER_RESEARCH.md | User Research |
 
 | gsd_workflow.md | GSD Workflow |
-| sprint_planning.md | Sprint Planning |
-| user_research.md | User Research |
+| roadmap/index.md | Sprint Planning |
+| prd.md | User Research |
 
 ## 📦 **Pacchetti Composer**
 - [Riferimento composer packages](../../../../bashscripts/ai/wiki/memories/migrations-composer-modules.md#composer-packages-reference)

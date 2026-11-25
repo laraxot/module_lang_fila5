@@ -214,3 +214,9 @@ Il file `Modules/Lang/app/Filament/Resources/TranslationFileResource/Pages/EditT
 - [Modules/Lang/docs/](../../docs/)
 
 *Ultimo aggiornamento: 29 luglio 2025*
+
+## Contenuto fuso (origine: conflict_resolution_edittranslationfile_class)
+
+- [conflict-resolution-autolabelaction.md](conflict-resolution-autolabelaction.md)
+- [conflict-resolution-edit-translation-file.md](conflict-resolution-edit-translation-file.md)
+- [Modules/Lang/docs/](../docs/)

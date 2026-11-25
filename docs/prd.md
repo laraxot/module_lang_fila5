@@ -256,11 +256,11 @@ The Lang module provides a structured framework for managing lang operations wit
 | Module | Self-contained Laravel module following Laraxot conventions |
 
 ### Related Documents
-- [Architecture](ARCHITECTURE.md)
+- [Architecture](architecture.md)
 ---
-- [Architecture](ARCHITECTURE.md)
+- [Architecture](architecture.md)
 ---
-- [Architecture](ARCHITECTURE.md)
+- [Architecture](architecture.md)
 - [Technical Specification](TECH_SPEC.md)
 
 - [Architecture](architecture.md)
@@ -268,5 +268,16 @@ The Lang module provides a structured framework for managing lang operations wit
 - [Architecture](architecture.md)
 ---
 - [Architecture](architecture.md)
-- [Technical Specification](tech_spec.md)
+- [Technical Specification](tech-spec.md)
+- [User Stories](epics/lang-epics-and-stories.md)
+
+## Contenuto fuso (origine: PRD)
+
+### Related Documents
+- [Architecture](architecture.md)
+---
+- [Architecture](architecture.md)
+---
+- [Architecture](architecture.md)
+- [Technical Specification](tech-spec.md)
 - [User Stories](epics/lang-epics-and-stories.md)

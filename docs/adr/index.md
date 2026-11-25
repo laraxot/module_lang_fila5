@@ -1,3 +1,9 @@
+---
+title: "Lang ADR index"
+module: Lang
+qmd: "lang adr decisions authoring"
+---
+
 # Lang ADR index
 
 This is the machine-readable inventory of architecture decisions owned by the **Lang** module.

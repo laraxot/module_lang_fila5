@@ -150,3 +150,37 @@ sudo chmod 664 Modules/Lang/lang/it/lang_service.php
 
 **Nota:**
 **Nota:**
+
+## Contenuto fuso (origine: permessi_errori_filesystem)
+
+```
+file_put_contents(/var/www/html/ptvx/laravel/Modules/Lang/lang/it/lang_service.php): Failed to open stream: Permission denied
+```
+
+1. **Impostare la proprietà corretta:**
+   ```bash
+   sudo chown www-data:www-data /var/www/html/ptvx/laravel/Modules/Lang/lang/it/lang_service.php
+   ```
+2. **Impostare permessi sicuri e scrivibili:**
+   ```bash
+   sudo chmod 664 /var/www/html/ptvx/laravel/Modules/Lang/lang/it/lang_service.php
+   ```
+   - `664` = scrittura per owner e gruppo, lettura per tutti.
+
+3. **Best practice:**
+   - Tutti i file di lingua devono essere di proprietà `www-data:www-data` e con permessi `664`.
+   - Se si lavora in team, impostare anche la cartella `lang/it` con:
+     ```bash
+     sudo chown -R www-data:www-data /var/www/html/ptvx/laravel/Modules/Lang/lang/it
+     sudo find /var/www/html/ptvx/laravel/Modules/Lang/lang/it -type f -exec chmod 664 {} \;
+     ```
+   - Evitare permessi `777` per motivi di sicurezza.
+
+```bash
+sudo chown www-data:www-data /var/www/html/ptvx/laravel/Modules/Lang/lang/it/lang_service.php
+sudo chmod 664 /var/www/html/ptvx/laravel/Modules/Lang/lang/it/lang_service.php
+```
+
+## Collegamenti
+- [Indice e collegamenti root](../../../docs/links.md)
+- [Documentazione MCP e gestione errori](../../../docs/mcp_errors_and_lessons.md)

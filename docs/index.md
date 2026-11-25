@@ -376,3 +376,13 @@ php artisan lang:debug [--log-missing] [--log-performance]
 - [Conflict Resolution](conflict-resolution.md)
 
 - [Conflict Resolution](conflict-resolution.md)
+
+## Contenuto fuso (origine: INDEX)
+
+Modulo: Lang
+
+<!-- auto-generato: elencare i file .md presenti -->
+
+- [BMAD](./bmad/00-index.md)
+- [ECC](./ecc/00-index.md)
+- [Audit](./bmad/audit.md)

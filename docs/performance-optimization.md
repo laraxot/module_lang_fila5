@@ -126,3 +126,24 @@ context-mode ctx-stats
 
 ---
 *Status: Ottimizzato | Token risparmiati: ~48K per session*
+
+## Contenuto fuso (origine: PERFORMANCE-OPTIMIZATION)
+
+\`\`\`diff
+- 150+ rules embeddate in AGENTS.md
++ 0 rules embeddate — tutte on-demand
+\`\`\`
+
+Ogni modulo ha i propri `rules/skills/commands/memories/index.md`:
+- Ricerca più rapida (scope limitato)
+- Context rilevante per il modulo
+- Non mischia contenuti eterogenei
+
+\`\`\`bash
+# ❌ Troppo generico — risultati enormi
+qmd search "form"
+
+1. **Auto-index rebuild** — Dopo 500 file changes, `qmd index rebuild`
+2. **Hooks pre-task** — Auto-memory sync
+3. **Context-mode batch** — Convertire script in batch exec
+4. **Permissions allowlist** — .claude/settings.json

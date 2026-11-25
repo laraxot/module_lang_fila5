@@ -16,8 +16,8 @@ related:
 ## Collegamenti correlati
 - [Documentazione Lang](./README.md)
 - [Collegamenti documentazione](./collegamenti-documentazione.md)
-- [Implementazione Auth Pages](../../User/docs/auth_pages_implementation.md)
-- [Regole Traduzioni User](../../User/docs/translation_keys_rules.md)
+- [Implementazione Auth Pages](../../User/docs/auth-pages-implementation.md)
+- [Regole Traduzioni User](../../User/docs/translation-keys-rules.md)
 
 ## Regole Fondamentali per le Traduzioni
 
@@ -244,13 +244,13 @@ Seguire queste regole per le chiavi di traduzione è fondamentale per garantire 
 - [Implementazione Auth Pages](../../user/docs/auth_pages_implementation.md)
 - [Regole Traduzioni User](../../user/docs/translation_keys_rules.md)
 
-- [Implementazione Auth Pages](../../User/docs/auth_pages_implementation.md)
-- [Regole Traduzioni User](../../User/docs/translation_keys_rules.md)
+- [Implementazione Auth Pages](../../User/docs/auth-pages-implementation.md)
+- [Regole Traduzioni User](../../User/docs/translation-keys-rules.md)
 - [Documentazione Lang](README.md)
 - [Documentazione centrale](./README.md)
 - [Collegamenti documentazione](./collegamenti-documentazione.md)
 - [Implementazione Auth Pages](auth_pages_implementation.md)
-- [Regole Traduzioni User](translation_keys_rules.md)
+- [Regole Traduzioni User](translation-keys-rules.md)
 - [Documentazione Lang](./README.md)
 
 ## Regole Fondamentali per le Traduzioni
@@ -469,13 +469,13 @@ Seguire queste regole per le chiavi di traduzione è fondamentale per garantire 
 - [Implementazione Auth Pages](../../user/docs/auth_pages_implementation.md)
 - [Regole Traduzioni User](../../user/docs/translation_keys_rules.md)
 
-- [Implementazione Auth Pages](../../User/docs/auth_pages_implementation.md)
-- [Regole Traduzioni User](../../User/docs/translation_keys_rules.md)
+- [Implementazione Auth Pages](../../User/docs/auth-pages-implementation.md)
+- [Regole Traduzioni User](../../User/docs/translation-keys-rules.md)
 - [Documentazione Lang](README.md)
 - [Documentazione centrale](./README.md)
 - [Collegamenti documentazione](./collegamenti-documentazione.md)
 - [Implementazione Auth Pages](auth_pages_implementation.md)
-- [Regole Traduzioni User](translation_keys_rules.md)
+- [Regole Traduzioni User](translation-keys-rules.md)
 - [Documentazione Lang](./README.md)
 
 ## Regole Fondamentali per le Traduzioni
@@ -692,7 +692,7 @@ Seguire queste regole per le chiavi di traduzione è fondamentale per garantire 
 - [Documentazione centrale](./README.md)
 - [Collegamenti documentazione](./collegamenti-documentazione.md)
 - [Implementazione Auth Pages](auth_pages_implementation.md)
-- [Regole Traduzioni User](translation_keys_rules.md)
+- [Regole Traduzioni User](translation-keys-rules.md)
 - [Documentazione Lang](./README.md)
 
 ## Regole Fondamentali per le Traduzioni
@@ -913,3 +913,9 @@ Seguire queste regole per le chiavi di traduzione è fondamentale per garantire 
 - Vedi anche: [TRANSLATION_KEYS_RULES.md](../../../Notify/docs/TRANSLATION_KEYS_RULES.md) per dettagli, esempi e best practice specifiche.
 - Ogni nuova regola o convenzione va riportata sia qui che nella documentazione del modulo coinvolto.
 - Ogni nuova regola o convenzione va riportata sia qui che nella documentazione del modulo coinvolto.
+
+## Contenuto fuso (origine: translation_keys_rules)
+
+<main module> include strumenti per l'estrazione automatica delle chiavi di traduzione:
+
+Seguire queste regole per le chiavi di traduzione è fondamentale per garantire la coerenza, la manutenibilità e l'internazionalizzazione dell'applicazione <main module>. L'utilizzo di chiavi standardizzate e strutturate gerarchicamente facilita la gestione delle traduzioni e migliora la qualità complessiva del codice.

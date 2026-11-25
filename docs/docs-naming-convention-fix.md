@@ -36,7 +36,7 @@ Le cartelle `docs` contenevano file e sottocartelle con caratteri maiuscoli, vio
 - ✅ `filament/infinite-loop-getStepByName-fix.md` → `filament/infinite-loop-getstepbyname-fix.md`
 
 ### Modulo Geo
-- ✅ `mcp_server_recommended.md` → `mcp-server-recommended-uppercase.md`
+- ✅ `mcp-server-recommended.md` → `mcp-server-recommended-uppercase.md`
 - ✅ `phpstan_fixes.md` → `phpstan-fixes-uppercase.md`
 
 ### Modulo UI
@@ -116,7 +116,7 @@ Le cartelle `docs` contenevano file e sottocartelle con caratteri maiuscoli, vio
 - ✅ `filament/infinite-loop-getStepByName-fix.md` → `filament/infinite-loop-getstepbyname-fix.md`
 
 ### Modulo Geo
-- ✅ `mcp_server_recommended.md` → `mcp_server_recommended.md`
+- ✅ `mcp-server-recommended.md` → `mcp-server-recommended.md`
 - ✅ `phpstan_fixes.md` → `phpstan-fixes-uppercase.md`
 
 ### Modulo UI
@@ -171,3 +171,12 @@ Tutti i file e le sottocartelle nelle cartelle `docs` ora rispettano la convenzi
 ## Stato Finale
 ✅ **COMPLETATO** - Tutte le cartelle docs ora rispettano la convenzione di naming
 ✅ **VERIFICATO** - Nessuna violazione trovata in nessun modulo
+
+## Contenuto fuso (origine: docs_naming_convention_fix)
+
+### Modulo SaluteOra
+- ✅ `factories/Factory-Ecosystem-Implementation.md` → `factories/factory-ecosystem-implementation.md`
+- ✅ `factories/UserFactory-improvements-analysis.md` → `factories/userfactory-improvements-analysis.md`
+- ✅ `factories/UserFactory-advanced-improvements-analysis.md` → `factories/userfactory-advanced-improvements-analysis.md`
+- ✅ `factories/UserFactory-implementation-guide.md` → `factories/userfactory-implementation-guide.md`
+- ✅ `factories/UserFactory-implementation-final.md` → `factories/userfactory-implementation-final.md`

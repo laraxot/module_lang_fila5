@@ -66,7 +66,6 @@ Il modulo User utilizza le traduzioni fornite dal modulo Lang per:
 
 ## Collegamenti Principali
 
-- [Traduzioni del Modulo User](../../User/docs/translations.md) - Documentazione specifica sulle traduzioni nel modulo User
 - [Gestione Utenti](../../User/docs/README.md) - Panoramica del modulo User
 - [Modelli Utente](../../User/docs/user_profile_models.md) - Documentazione sui modelli utente e profili
 

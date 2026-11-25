@@ -361,3 +361,9 @@ return [
 - Aggiornare la documentazione ogni volta che si modifica una risorsa clinica
 - Non duplicare chiavi tra moduli
 - Seguire sempre la filosofia DRY, KISS, centralizzazione
+
+## Contenuto fuso (origine: translation_standards)
+
+### Collegamenti
+- [SaluteOra/docs/appointment-management.md](../../SaluteOra/docs/appointment-management.md)
+- [Lang/translation_keys_best_practices.md](./translation-keys-best-practices.md)

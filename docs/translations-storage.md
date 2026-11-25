@@ -269,3 +269,30 @@ Uso:
 - Inserire tutte le stringhe plurali in `/lang/{locale}/messages.php`.
 - Nei Blade, sostituire blocchi condizionali con `trans_choice()` o `@choice()`.
 - Evitare l'uso del JSON per le stringhe plurali.
+
+## Contenuto fuso (origine: translations_storage)
+
+## Best Practice per SaluteOra
+- **Usa file PHP** per UI, errori, messaggi brevi, validazione, notifiche.
+- **Usa JSON** solo per frasi lunghe o onboarding, se serve collaborazione con traduttori non-dev.
+- **Non mischiare** chiavi tra PHP e JSON con lo stesso nome.
+- **Fallback:** solo i file PHP supportano il fallback_locale. I JSON mostrano la chiave se manca la traduzione.
+- **Mantieni la coerenza**: scegli uno stile e seguilo in tutto il progetto.
+
+## Raccomandazioni
+- Per SaluteOra, **PHP è la scelta principale**. JSON solo per casi particolari.
+- Documenta sempre la scelta e spiega ai traduttori/dev come aggiungere nuove stringhe.
+- Per fallback, imposta sempre `fallback_locale` in `config/app.php`.
+- Per traduzioni lunghe, valuta se usare chiavi dedicate in PHP o, solo se necessario, JSON.
+
+1. **Preparazione**
+   - Esporta i file PHP/JSON di riferimento da `/var/www/html/saluteora/laravel/lang/en/` o `/lang/en.json`.
+   - Elimina tutte le stringhe non usate prima di inviare ai traduttori.
+2. **Istruzioni per i Traduttori**
+   - Nei file PHP: traduci solo il testo a destra di `=>`, non cambiare chiavi o struttura.
+   - Nei file JSON: traduci solo il valore, non la chiave.
+   - Non aggiungere, rimuovere o spostare chiavi.
+   - Se serve un apostrofo (`'`), anteporre `\`.
+3. **Reintegrazione**
+   - Sostituisci i file tradotti in `/lang/{locale}/` o `/lang/{locale}.json`.
+   - Verifica la sintassi e testa l'applicazione.
