@@ -4,16 +4,11 @@ created: 2026-09-26
 qmd: "security"
 issues: []
 discussions: []
-<<<<<<< HEAD
 title: "html2pdf security — puntatore"
-=======
-title: "html2pdf security: puntatore"
->>>>>>> laraxot/dev
 type: reference
 updated: 2026-05-21
 related:
   - "../../../Media/docs/html2pdf/security.md"
-<<<<<<< HEAD
 ---
 
 # Html2Pdf — security
@@ -21,13 +16,3 @@ related:
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
 → [SECURITY.md](../../../Media/docs/html2pdf/security.md)
-=======
-status: draft
----
-
-# Html2Pdf: security
-
-Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
-
-→ [security.md](../../../Media/docs/html2pdf/security.md)
->>>>>>> laraxot/dev

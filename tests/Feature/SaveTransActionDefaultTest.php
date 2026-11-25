@@ -2,11 +2,7 @@
 
 declare(strict_types=1);
 
-<<<<<<< HEAD
-=======
-use PHPUnit\Framework\Assert;
 
->>>>>>> laraxot/dev
 use Illuminate\Support\Facades\Config;
 use Illuminate\Support\Facades\File;
 use Modules\Lang\Actions\GetTransPathAction;

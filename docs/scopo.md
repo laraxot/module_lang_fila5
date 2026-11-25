@@ -183,7 +183,7 @@ costa tre righe.
 ### `app/Services/` esiste ancora
 
 Un file: `app/Services/TranslatorService.php`. Viola la policy no-services
-(`bashscripts/ai/wiki/rules/no-services-rule.md`) ed è morto in produzione (sopra). Non
+(`bashscripts/ai/wiki/rules/actions-business-logic.md`) ed è morto in produzione (sopra). Non
 va convertito in Action: va cancellato.
 
 ### La documentazione è 32 volte il codice
@@ -328,7 +328,7 @@ find Modules/Lang/docs -name '*.md'  -print0 | xargs -0 cat | wc -l      # 14510
 ## Collegamenti
 
 - [README.md](../README.md) — badge e stato misurato del modulo
-- [no-services-rule](../../../../bashscripts/ai/wiki/rules/no-services-rule.md) — perché `app/Services` non deve esistere
+- [no-services-rule](../../../../bashscripts/ai/wiki/rules/actions-business-logic.md) — perché `app/Services` non deve esistere
 - [sigma-ptv-dependency-direction](../../../../docs/wiki/rules/sigma-ptv-dependency-direction.md) — la direzione delle dipendenze e il `ProfileContract`
 - [data-sacred-no-destructive-db](../../../../docs/wiki/memories/data-sacred-no-destructive-db.md) — i file `lang/` tracciati sono dati, non artefatti
 - [Sigma/docs/scopo.md](../../Sigma/docs/scopo.md) — il modello di questo documento

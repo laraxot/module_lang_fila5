@@ -19,7 +19,7 @@ estimated_effort: "0.25 dev-day"
 blocked_by: []
 related:
   - "../../../Tenant/docs/concepts/tenant-service-to-actions-migration.md"
-  - "../../../../../bashscripts/ai/wiki/rules/no-services-rule.md"
+  - "../../../../../bashscripts/ai/wiki/rules/actions-business-logic.md"
   - "../coverage.md"
 owned_scope:
   - laravel/Modules/Lang/app/Services/
@@ -33,7 +33,7 @@ owned_scope:
 
 ## Story
 
-Come manutentore del pattern QueueableAction (`bashscripts/ai/wiki/rules/no-services-rule.md`,
+Come manutentore del pattern QueueableAction (`bashscripts/ai/wiki/rules/actions-business-logic.md`,
 status "RELIGION"), voglio che nessuna classe di business logic viva sotto `app/Services/` in
 `Modules/Lang`: la cartella conteneva un solo file, `TranslatorService.php`, e va trattato secondo
 il giudizio richiesto dalla regola, non forzato meccanicamente in `Actions/`.

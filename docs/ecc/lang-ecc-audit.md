@@ -15,7 +15,6 @@ related:
 
 ## Contratto PTVX
 
-<<<<<<< HEAD
 =======
 ECC non sostituisce AGENTS.md/BMAD. Ogni finding: story BMAD, lock, fix causa,
 PHPStan + Pest, aggiornamento docs/QMD.
@@ -31,8 +30,6 @@ PHPStan + Pest, aggiornamento docs/QMD.
 - [ ] `context-engineering`: QMD/graphify prima; registrare il perché dopo
 
 ## Input misurato (2026-11-16)
-=======
->>>>>>> laraxot/dev
 ECC non sostituisce `AGENTS.md`/BMAD. Ogni finding: story BMAD, lock, fix alla causa, PHPStan + Pest, aggiornamento docs/QMD. Dettaglio: [audit profondo](../bmad/audits/lang-audit.md).
 
 ## Checklist (stato misurato 2026-11-16)
@@ -51,7 +48,6 @@ ECC non sostituisce `AGENTS.md`/BMAD. Ogni finding: story BMAD, lock, fix alla c
 | Voce | N |
 |---|---:|
 | app PHP | 72 |
-<<<<<<< HEAD
 =======
 | test | 51 |
 | resources | 2 |
@@ -71,8 +67,6 @@ ECC non sostituisce `AGENTS.md`/BMAD. Ogni finding: story BMAD, lock, fix alla c
 - migrate:fresh / RefreshDatabase / --force
 - docs con date nel nome file
 - comportamento o screenshot inventati
-=======
->>>>>>> laraxot/dev
 | test PHP / `*Test.php` | 51 / 29 |
 | Models / Policy / Resource | 7 / 4 / 2 |
 | Pagine Resource / Widget | 9 / 1 |

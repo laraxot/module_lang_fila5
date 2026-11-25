@@ -15,7 +15,6 @@ Questo documento descrive le relazioni e i collegamenti tra il modulo Lang e il 
 
 ## Traduzioni nei Componenti Filament
 
-<<<<<<< HEAD
 Il modulo Lang fornisce il sistema di traduzione utilizzato dal modulo Cms nei suoi componenti Filament. È fondamentale seguire le [regole per le traduzioni in Filament](./filament-translations.md) quando si lavora con i componenti nel modulo Cms.
 
 ## Convenzioni di Namespace e Struttura
@@ -23,15 +22,6 @@ Il modulo Lang fornisce il sistema di traduzione utilizzato dal modulo Cms nei s
 Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzioni Namespace Filament](../../Cms/project_docs/convenzioni-namespace-filament.md) che si integrano con il sistema di traduzioni di questo modulo.
 Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzioni Namespace Filament](../../Cms/project_docs/convenzioni-namespace-filament.md) che si integrano con il sistema di traduzioni di questo modulo.
 Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzioni Namespace Filament](../../Cms/project_docs/convenzioni-namespace-filament.md) che si integrano con il sistema di traduzioni di questo modulo.
-=======
-Il modulo Lang fornisce il sistema di traduzione utilizzato dal modulo Cms nei suoi componenti Filament. È fondamentale seguire le [regole per le traduzioni in Filament](../filament-translations-2.md) quando si lavora con i componenti nel modulo Cms.
-
-## Convenzioni di Namespace e Struttura
-
-Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzioni Namespace Filament](../../../Cms/docs/convenzioni-namespace-filament-2.md) che si integrano con il sistema di traduzioni di questo modulo.
-Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzioni Namespace Filament](../../../Cms/docs/convenzioni-namespace-filament-2.md) che si integrano con il sistema di traduzioni di questo modulo.
-Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzioni Namespace Filament](../../../Cms/docs/convenzioni-namespace-filament-2.md) che si integrano con il sistema di traduzioni di questo modulo.
->>>>>>> laraxot/dev
 
 ## Punti di Integrazione
 
@@ -41,19 +31,11 @@ Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzi
 
 ## Collegamenti Bidirezionali
 
-<<<<<<< HEAD
 - [Convenzioni Namespace Filament](../../Cms/project_docs/convenzioni-namespace-filament.md)
 - [Lang Link nel modulo Cms](../../Cms/project_docs/lang-link.md)
 - [Convenzioni Namespace Filament](../../Cms/project_docs/convenzioni-namespace-filament.md)
 - [Lang Link nel modulo Cms](../../Cms/project_docs/lang-link.md)
 - [Convenzioni Namespace Filament](../../Cms/project_docs/convenzioni-namespace-filament.md)
-=======
-- [Convenzioni Namespace Filament](../../../Cms/docs/convenzioni-namespace-filament-2.md)
-- [Lang Link nel modulo Cms](../../Cms/project_docs/lang-link.md)
-- [Convenzioni Namespace Filament](../../../Cms/docs/convenzioni-namespace-filament-2.md)
-- [Lang Link nel modulo Cms](../../Cms/project_docs/lang-link.md)
-- [Convenzioni Namespace Filament](../../../Cms/docs/convenzioni-namespace-filament-2.md)
->>>>>>> laraxot/dev
 - [Lang Link nel modulo Cms](../../Cms/project_docs/lang-link.md)
 
 ---
@@ -75,7 +57,6 @@ Questo documento descrive le relazioni e i collegamenti tra il modulo Lang e il 
 
 ## Traduzioni nei Componenti Filament
 
-<<<<<<< HEAD
 Il modulo Lang fornisce il sistema di traduzione utilizzato dal modulo Cms nei suoi componenti Filament. È fondamentale seguire le [regole per le traduzioni in Filament](./filament-translations.md) quando si lavora con i componenti nel modulo Cms.
 
 ## Convenzioni di Namespace e Struttura
@@ -83,15 +64,6 @@ Il modulo Lang fornisce il sistema di traduzione utilizzato dal modulo Cms nei s
 Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzioni Namespace Filament](../../Cms/docs/convenzioni-namespace-filament.md) che si integrano con il sistema di traduzioni di questo modulo.
 Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzioni Namespace Filament](../../Cms/docs/convenzioni-namespace-filament.md) che si integrano con il sistema di traduzioni di questo modulo.
 Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzioni Namespace Filament](../../Cms/docs/convenzioni-namespace-filament.md) che si integrano con il sistema di traduzioni di questo modulo.
-=======
-Il modulo Lang fornisce il sistema di traduzione utilizzato dal modulo Cms nei suoi componenti Filament. È fondamentale seguire le [regole per le traduzioni in Filament](../filament-translations-2.md) quando si lavora con i componenti nel modulo Cms.
-
-## Convenzioni di Namespace e Struttura
-
-Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzioni Namespace Filament](../../../Cms/docs/convenzioni-namespace-filament-2.md) che si integrano con il sistema di traduzioni di questo modulo.
-Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzioni Namespace Filament](../../../Cms/docs/convenzioni-namespace-filament-2.md) che si integrano con il sistema di traduzioni di questo modulo.
-Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzioni Namespace Filament](../../../Cms/docs/convenzioni-namespace-filament-2.md) che si integrano con il sistema di traduzioni di questo modulo.
->>>>>>> laraxot/dev
 
 ## Punti di Integrazione
 
@@ -101,21 +73,12 @@ Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzi
 
 ## Collegamenti Bidirezionali
 
-<<<<<<< HEAD
 - [Convenzioni Namespace Filament](../../Cms/docs/convenzioni-namespace-filament.md)
 - [Lang Link nel modulo Cms](../../Cms/docs/lang-link.md)
 - [Convenzioni Namespace Filament](../../Cms/docs/convenzioni-namespace-filament.md)
 - [Lang Link nel modulo Cms](../../Cms/docs/lang-link.md)
 - [Convenzioni Namespace Filament](../../Cms/docs/convenzioni-namespace-filament.md)
 - [Lang Link nel modulo Cms](../../Cms/docs/lang-link.md)
-=======
-- [Convenzioni Namespace Filament](../../../Cms/docs/convenzioni-namespace-filament-2.md)
-- [Lang Link nel modulo Cms](../../../Cms/docs/lang-link-2.md)
-- [Convenzioni Namespace Filament](../../../Cms/docs/convenzioni-namespace-filament-2.md)
-- [Lang Link nel modulo Cms](../../../Cms/docs/lang-link-2.md)
-- [Convenzioni Namespace Filament](../../../Cms/docs/convenzioni-namespace-filament-2.md)
-- [Lang Link nel modulo Cms](../../../Cms/docs/lang-link-2.md)
->>>>>>> laraxot/dev
 
 ---
 

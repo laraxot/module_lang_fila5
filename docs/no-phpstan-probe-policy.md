@@ -31,5 +31,5 @@ in `Modules/Xot/docs/wiki/concepts/phpstan-trait-probes.md`.
 
 Vedi anche:
 
-- `bashscripts/ai/wiki/rules/no-phpstan-probe-models.md`
+- `bashscripts/ai/wiki/rules/phpstan.md`
 - `Modules/Xot/docs/phpstan-modules-fix-log.md`

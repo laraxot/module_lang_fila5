@@ -63,4 +63,4 @@ qmd search "translation"  # Carica archivi
 ## Vedi anche
 
 - User module: `laravel/Modules/User/docs/wiki/concepts/context-mode-user-discipline.md`
-- Root: `docs/wiki/concepts/context-mode-optimal-configuration.md`
+- Root: `bashscripts/ai/wiki/concepts/context-token-optimization.md#context-mode-optimal-configuration`

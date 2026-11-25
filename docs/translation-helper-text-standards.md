@@ -181,11 +181,7 @@ Il file `Modules/<nome progetto>/lang/it/profile_widget.php` conteneva:
 
 ## Collegamenti
 
-<<<<<<< HEAD
 - [Regole Generali Traduzioni](translation_standards_links.md)
-=======
-- [Regole Generali Traduzioni](translation-standards-links-3.md)
->>>>>>> laraxot/dev
 - [Documentazione Modulo Lang](../../laravel/Modules/Lang/docs/)
 - [Best Practices Filament](../../laravel/Modules/Xot/docs/filament/)
 - [Standard di Qualità <nome progetto>](../../laravel/Modules/<nome progetto>/docs/translation_quality_standards.md)

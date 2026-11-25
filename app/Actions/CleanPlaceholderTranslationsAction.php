@@ -21,12 +21,8 @@ use function Safe\unlink;
  * file `.php` senza nome. Riscrive solo i file di soli dati: un file che chiama funzioni o usa variabili
  * resterebbe "congelato" al valore calcolato qui, quindi non si tocca.
  *
-<<<<<<< HEAD
- * @see docs/contracts/clean-placeholder-translations-action.md
-=======
  * @see Modules/Lang/docs/contracts/clean-placeholder-translations-action.md
  *
->>>>>>> laraxot/dev
  * @contract docs/contracts/clean-placeholder-translations-action.md
  */
 class CleanPlaceholderTranslationsAction

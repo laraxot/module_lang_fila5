@@ -104,11 +104,7 @@ status: "da-riconciliare"
 
 - [Quality Improvements](./quality-improvements.md)
 - [Index Documentation](./index.md)
-<<<<<<< HEAD
 - [Best Practices](./best_practices.md)
-=======
-- [Best Practices](../../../../../Activity/docs/best-practices-3.md)
->>>>>>> laraxot/dev
 
 *Ultimo aggiornamento: 2025-01-06*
 

@@ -36,11 +36,7 @@ beforeEach(function (): void {
 it('takes the label from the translation file of the calling class', function (): void {
     app('translator')->addLines(['autolabelcontract.fields.title.label' => 'Titolo'], 'it', 'lang');
 
-<<<<<<< HEAD
-    $field = (new AutoLabelContractCaller())->apply(TextInput::make('title'), 'label');
-=======
     $field = (new AutoLabelContractCaller)->apply(TextInput::make('title'), 'label');
->>>>>>> laraxot/dev
 
     Assert::assertSame('Titolo', $field->getLabel());
 })->group('LANG-AUTOLABEL-INV-1');
@@ -48,11 +44,7 @@ it('takes the label from the translation file of the calling class', function ()
 it('asks to save only the missing label, never the auxiliary texts', function (): void {
     $field = TextInput::make('zz_missing');
     foreach (['label', 'placeholder', 'helperText', 'description'] as $type) {
-<<<<<<< HEAD
-        (new AutoLabelContractCaller())->apply($field, $type);
-=======
         (new AutoLabelContractCaller)->apply($field, $type);
->>>>>>> laraxot/dev
     }
 
     /** @var MockInterface $spy */
@@ -72,13 +64,8 @@ it('does not show an auxiliary text that only repeats the field name', function 
     ], 'it', 'lang');
 
     $field = TextInput::make('route');
-<<<<<<< HEAD
-    (new AutoLabelContractCaller())->apply($field, 'helperText');
-    (new AutoLabelContractCaller())->apply($field, 'placeholder');
-=======
     (new AutoLabelContractCaller)->apply($field, 'helperText');
     (new AutoLabelContractCaller)->apply($field, 'placeholder');
->>>>>>> laraxot/dev
 
     Assert::assertFalse(autoLabelHelperTextIsSet($field));
     Assert::assertNull($field->getPlaceholder());

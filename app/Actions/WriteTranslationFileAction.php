@@ -15,12 +15,8 @@ use function Safe\tempnam;
 use function Safe\unlink;
 
 /**
-<<<<<<< HEAD
- * @see docs/contracts/write-translation-file-action.md
-=======
  * @see Modules/Lang/docs/contracts/write-translation-file-action.md
  *
->>>>>>> laraxot/dev
  * @contract docs/contracts/write-translation-file-action.md
  */
 class WriteTranslationFileAction

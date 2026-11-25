@@ -11,7 +11,7 @@ updated: 2026-11-05
 related:
   - ../../redundancy-audit.md
   - ../../case-sensitivity-rules.md
-  - ../../../../../../docs/wiki/index/llm-wiki.md
+  - ../../../../../../bashscripts/ai/.agents/docs/workflow-methods.md#llm-wiki
   - ../../../Xot/docs/wiki/rules/migration-filename-from-model-name.md
 status: draft
 ---

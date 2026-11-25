@@ -18,11 +18,7 @@ Documentation for `lang` module categorized as **product**.
 
 ## Files
 
-<<<<<<< HEAD
 - [`INDEX.md`](./index.md)
-=======
-- [`index-3.md`](./index.md)
->>>>>>> laraxot/dev
 
 - [`index.md`](./index.md)
 - [`product-strategy.md`](./product-strategy.md)

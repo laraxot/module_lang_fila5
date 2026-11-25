@@ -30,7 +30,7 @@ Eliminate duplicates, apply BMAD structure, zero orphans.
 | `changelog.md` | Root CHANGELOG.md is canonical | Removed both |
 | `wiki/commands/INDEX.md` | Uppercase duplicate | `../../wiki/commands/index-3.md` |
 | `../../wiki/commands/index-3.md` | Uppercase duplicate | `../../wiki/commands/index-3.md` |
-| `../../wiki/commands/index-3.md` | Uppercase duplicate | `wiki/memories/index.md` |
+| `../../wiki/commands/index-3.md` | Uppercase duplicate | `wiki/memories/00-INDEX.md` |
 | `wiki/rules/INDEX.md` | Uppercase duplicate | `wiki/rules/index.md` |
 | `wiki/skills/INDEX.md` | Uppercase duplicate | `wiki/skills/index.md` |
 | `wiki/product/_da-riconciliare/index-2.md` | Uppercase duplicate | lowercase |

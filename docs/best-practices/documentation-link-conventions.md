@@ -22,11 +22,7 @@ I collegamenti nei file di documentazione devono **sempre** utilizzare percorsi 
 ✅ **CORRETTO**:
 ```markdown
 [Regole Generali](../../Xot/docs/translations.md)
-<<<<<<< HEAD
 [Best Practices](translation-keys-best-practices.md)
-=======
-[Best Practices](translation-keys-best-practices-3.md)
->>>>>>> laraxot/dev
 [Regole Generali](../../xot/docs/translations.md)
 [Best Practices](../translation-keys-best-practices.md)
 ```
@@ -34,15 +30,9 @@ I collegamenti nei file di documentazione devono **sempre** utilizzare percorsi 
 ❌ **ERRATO**:
 ```markdown
 [Regole Generali](Modules/Xot/docs/translations.md)
-<<<<<<< HEAD
 [Best Practices](Modules/Lang/docs/TRANSLATION_KEYS_BEST_PRACTICES.md)
 [Regole Generali](modules/xot/docs/translations.md)
 [Best Practices](modules/lang/docs/translation-keys-best-practices.md)
-=======
-[Best Practices](Modules/Lang/docs/translation-keys-best-practices-2.md)
-[Regole Generali](modules/xot/docs/translations.md)
-[Best Practices](../translation-keys-best-practices-2.md)
->>>>>>> laraxot/dev
 ```
 
 ### 2. Navigazione Tra Cartelle
@@ -101,13 +91,8 @@ Prima di fare commit dei documenti:
 
 ### Da Modules/Lang/docs/ a Modules/Notify/docs/
 ```markdown
-<<<<<<< HEAD
 [Convenzioni Notify](../../Notify/docs/TRANSLATION_CONVENTIONS.md)
 [Convenzioni Notify](../../notify/docs/translation_conventions.md)
-=======
-[Convenzioni Notify](../../../Notify/docs/translation-conventions-2.md)
-[Convenzioni Notify](../../notify/docs/translation-conventions-2.md)
->>>>>>> laraxot/dev
 ```
 
 ### Da Modules/Lang/docs/ a docs/ nella root
@@ -118,13 +103,8 @@ Prima di fare commit dei documenti:
 
 ### Da Modules/Lang/docs/ a un altro file nella stessa cartella
 ```markdown
-<<<<<<< HEAD
 [Best Practices](TRANSLATION_KEYS_BEST_PRACTICES.md)
 [Best Practices](translation-keys-best-practices.md)
-=======
-[Best Practices](translation-keys-best-practices-3.md)
-[Best Practices](translation-keys-best-practices-2.md)
->>>>>>> laraxot/dev
 ```
 
 ## Vantaggi dei Percorsi Relativi

@@ -10,15 +10,11 @@ use Spatie\QueueableAction\QueueableAction;
 use function Safe\glob;
 
 /**
-<<<<<<< HEAD
- * @see docs/contracts/get-all-translation-action.md
-=======
  * Elenca i file di traduzione di tutti i moduli (`Modules/<Modulo>/lang/<locale>/*.php`) per la lingua corrente,
  * ciascuno con chiave `modulo::file`. Corpo identico a GetAllModuleTranslationAction: il contratto spiega perche'.
  *
  * @see Modules/Lang/docs/contracts/get-all-translation-action.md
  *
->>>>>>> laraxot/dev
  * @contract docs/contracts/get-all-translation-action.md
  */
 class GetAllTranslationAction

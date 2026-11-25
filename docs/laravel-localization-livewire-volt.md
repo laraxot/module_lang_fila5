@@ -144,7 +144,7 @@ Se usi Folio, assicurati che anche le pagine Volt siano registrate nel gruppo lo
 
 ## 7. Best Practices operative (.mdc)
 
-Vedi file `.cursor/rules/laravel-localization-livewire-volt.mdc` e `.windsurf/rules/laravel-localization-livewire-volt.mdc` per checklist e regole operative.
+Vedi file `.cursor/rules/laravel-localization-livewire-volt.mdc` e `.windsurf/rules/translations.md` per checklist e regole operative.
 # Integrazione di mcamara/laravel-localization con Livewire Volt
 
 ## Obiettivo
@@ -278,4 +278,4 @@ Se usi Folio, assicurati che anche le pagine Volt siano registrate nel gruppo lo
 
 ## 7. Best Practices operative (.mdc)
 
-Vedi file `.cursor/rules/laravel-localization-livewire-volt.mdc` e `.windsurf/rules/laravel-localization-livewire-volt.mdc` per checklist e regole operative.
+Vedi file `.cursor/rules/laravel-localization-livewire-volt.mdc` e `.windsurf/rules/translations.md` per checklist e regole operative.

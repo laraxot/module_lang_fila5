@@ -102,11 +102,7 @@ discussions: []
 
 - [Quality Improvements](./quality-improvements-2025-01-06.md)
 - [Index Documentation](./index.md)
-<<<<<<< HEAD
 - [Best Practices](./BEST_PRACTICES.md)
-=======
-- [Best Practices](./best-practices-2.md)
->>>>>>> laraxot/dev
 
 *Ultimo aggiornamento: 2025-01-06*
 

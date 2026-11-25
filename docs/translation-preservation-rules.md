@@ -156,11 +156,7 @@ Ogni correzione terminologica deve essere documentata:
 
 ## Collegamenti
 
-<<<<<<< HEAD
 - [Best Practice Traduzioni](translation-best-practices.md)
-=======
-- [Best Practice Traduzioni](translation-best-practices-2.md)
->>>>>>> laraxot/dev
 - [Terminologia Medica](medical-terminology.md)
 - [Standard Localizzazione](localization-standards.md)
 

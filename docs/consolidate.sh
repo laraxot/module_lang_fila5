@@ -29,7 +29,6 @@ echo
 # 1. Delete duplicates (snake_case versions)
 echo "[2/9] Deleting duplicates (snake_case variants)..."
 for file in \
-<<<<<<< HEAD
   advanced_language_switching.md \
   automatic_translations.md \
   cms_link.md \
@@ -40,18 +39,6 @@ for file in \
   lang_service_helper_text_fix.md \
   laravel_localization.md \
   working_with_locales.md; do
-=======
-  advanced-language-switching-3.md \
-  automatic-translations-3.md \
-  cms-link-3.md \
-  docs-naming-convention-fix-3.md \
-  documentation-link-conventions-3.md \
-  errori-comuni-traduzione-3.md \
-  lang-link-3.md \
-  lang-service-helper-text-fix-3.md \
-  laravel-localization-3.md \
-  working-with-locales-3.md; do
->>>>>>> laraxot/dev
   [ -f "$file" ] && rm -v "$file"
 done
 
@@ -73,17 +60,10 @@ echo
 # 2. Delete obsolete files (Italian corrections, analysis)
 echo "[3/9] Deleting obsolete files..."
 for file in \
-<<<<<<< HEAD
   correzioni-errori-sintassi-.md \
   correzioni-errori-sintassi.md \
   correzioni-navigation.md \
   correzioni_errori_sintassi.md \
-=======
-  correzioni-errori-sintassi-4.md \
-  correzioni-errori-sintassi.md \
-  correzioni-navigation.md \
-  correzioni-errori-sintassi-5.md \
->>>>>>> laraxot/dev
   correzionii-sintassi.md \
   metodi-duplicati-analisi.md \
   metodi_duplicati_analisi.md \
@@ -91,7 +71,6 @@ for file in \
   tradizioni-navigation-.md \
   tradizioni-navigation.md \
   traduzioni.md \
-<<<<<<< HEAD
   traduzioni-navigation-.md \
   traduzioni-navigation.md \
   traduzioni_navigation.md \
@@ -102,18 +81,6 @@ for file in \
   translationes.md \
   translationness.md \
   correzioni_errori_sintassi.md \
-=======
-  traduzioni-navigation-4.md \
-  traduzioni-navigation.md \
-  traduzioni-navigation-5.md \
-  traduzioni_navugation.md \
-  struttura-traduzioni.md \
-  struttura-translations.md \
-  struttura-traduzioni-3.md \
-  translationes.md \
-  translationness.md \
-  correzioni-errori-sintassi-5.md \
->>>>>>> laraxot/dev
   analysis-results.md \
   bottlenecks.md \
   cyclomatic-complexity.md \
@@ -129,11 +96,7 @@ echo
 
 # 3. Delete index duplicates
 echo "[4/9] Consolidating index files..."
-<<<<<<< HEAD
 for file in 00-INDEX.md 00-index.md INDEX.md; do
-=======
-for file in 00-INDEX.md 00-index.md index-3.md; do
->>>>>>> laraxot/dev
   [ -f "$file" ] && rm -v "$file"
 done
 echo "✓ Index duplicates removed (README.md is canonical)"
@@ -148,7 +111,6 @@ echo
 # 5. Move strategy/research files
 echo "[6/9] Moving strategy/research files to wiki/..."
 for file in \
-<<<<<<< HEAD
   PRODUCT_LAUNCH_PLAN.md \
   TRANSLATION_STRATEGIES.md \
   USER_RESEARCH.md \
@@ -157,16 +119,6 @@ for file in \
 done
 
 [ -f PERFORMANCE-OPTIMIZATION.md ] && mv -v PERFORMANCE-OPTIMIZATION.md wiki/overviews/ || true
-=======
-  product-launch-plan-2.md \
-  TRANSLATION_STRATEGIES.md \
-  user-research-2.md \
-  sprint-planning-2.md; do
-  [ -f "$file" ] && mv -v "$file" wiki/strategies/ || true
-done
-
-[ -f performance-optimization-3.md ] && mv -v performance-optimization-3.md wiki/overviews/ || true
->>>>>>> laraxot/dev
 
 echo "✓ Strategy files moved"
 echo
@@ -174,7 +126,6 @@ echo
 # 6. Move how-to guides
 echo "[7/9] Moving how-to guides to wiki/how-to/..."
 for file in \
-<<<<<<< HEAD
   QMD-SETUP.md \
   QUICK_REFERENCE.md \
   best-practices.md \
@@ -182,15 +133,6 @@ for file in \
   laravel_localization_complete.md \
   localizing_dates_and_currencies.md \
   pluralization_and_localization.md; do
-=======
-  qmd-setup-3.md \
-  QUICK_REFERENCE.md \
-  best-practices.md \
-  laravel-localization-reference.md \
-  laravel-localization-complete-3.md \
-  localizing-dates-and-currencies-3.md \
-  pluralization-and-localization-3.md; do
->>>>>>> laraxot/dev
   [ -f "$file" ] && mv -v "$file" wiki/how-to/ || true
 done
 echo "✓ How-to guides moved"
@@ -212,11 +154,7 @@ echo
 # 8. Move rules/patterns
 echo "[9/9] Moving rules to wiki/rules/..."
 for file in \
-<<<<<<< HEAD
   ON-DEMAND-PATTERN.md \
-=======
-  on-demand-pattern-3.md \
->>>>>>> laraxot/dev
   MCAMARA_IMPLEMENTATION_GUIDE.md; do
   [ -f "$file" ] && mv -v "$file" wiki/overviews/ || true
 done
@@ -241,11 +179,7 @@ find wiki -type f | sort
 
 echo
 echo "Next steps:"
-<<<<<<< HEAD
 echo "1. Manually consolidate PHPSTAN files (PHPSTAN-FIXES.md → PHPSTAN_L10.md)"
-=======
-echo "1. Manually consolidate PHPSTAN files (phpstan-fixes-2.md → phpstan-l10-2.md)"
->>>>>>> laraxot/dev
 echo "2. Consolidate translation files (manual merge of 65 → 4 canonical)"
 echo "3. Verify with: find . -type f | wc -l"
 echo "4. Commit: git commit -m 'chore: Lang docs consolidation phase 2d complete'"

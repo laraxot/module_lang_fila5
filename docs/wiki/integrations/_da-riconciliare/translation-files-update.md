@@ -131,11 +131,7 @@ return [
 ## Collegamenti
 
 - [Translation Rules](../Xot/docs/translation_rules.md)
-<<<<<<< HEAD
 - [Translation Standards](./translation-standards.md)
-=======
-- [Translation Standards](../../../translation-standards-3.md)
->>>>>>> laraxot/dev
 - [Best Practices](../Xot/docs/translations-best-practices.md)
 
 ## Prossimi Passi

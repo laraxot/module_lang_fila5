@@ -45,7 +45,6 @@ discussions: []
 
 ### 1. DELETE DUPLICATES (Kebab vs Snake Case) — ~30 files
 
-<<<<<<< HEAD
 Keep kebab-case (e.g., `translation-system.md`); delete snake_case (`translation_system.md`).
 
 **Delete:**
@@ -66,28 +65,6 @@ translation_*.md (all snake_case)
 translating_*.md (all snake_case)
 validation_*.md (all snake_case)
 working_with_locales.md
-=======
-Keep kebab-case (e.g., `translation-system.md`); delete snake_case (`translation-system-3.md`).
-
-**Delete:**
-```
-advanced-language-switching-3.md
-automatic-translations-3.md
-cms-link-3.md
-conflict_resolution_*.md (all snake_case variants)
-docs-naming-convention-fix-3.md
-documentation-link-conventions-3.md
-errori-comuni-traduzione-3.md
-lang-link-3.md
-lang-service-helper-text-fix-3.md
-lang-service-provider-3.md (if duplicate)
-lang-service-provider-improvements-3.md
-laravel-localization-3.md
-translation_*.md (all snake_case)
-translating_*.md (all snake_case)
-validation_*.md (all snake_case)
-working-with-locales-3.md
->>>>>>> laraxot/dev
 ```
 
 ### 2. DELETE OBSOLETE FILES — ~20 files
@@ -153,13 +130,8 @@ Merge: `translating-plural-singular-forms.md`
 
 ### 6. CONSOLIDATE PHPSTAN (3 → 2)
 
-<<<<<<< HEAD
 - **PHPSTAN_L10.md** — Merge PHPSTAN-FIXES.md + PHPSTAN_STATUS.md into this
 - Delete: `PHPSTAN-FIXES.md`, `PHPSTAN_STATUS.md`
-=======
-- **phpstan-l10-2.md** — Merge phpstan-fixes-2.md + phpstan-status-2.md into this
-- Delete: `phpstan-fixes-2.md`, `phpstan-status-2.md`
->>>>>>> laraxot/dev
 
 ### 7. MOVE TO WIKI/ SUBDIRECTORIES — ~40 files
 
@@ -180,15 +152,9 @@ mv qmd-setup.md wiki/how-to/
 mv QUICK_REFERENCE.md wiki/how-to/
 mv best-practices.md wiki/how-to/
 mv laravel-localization-reference.md wiki/how-to/
-<<<<<<< HEAD
 mv laravel_localization_complete.md wiki/how-to/
 mv localizing_dates_and_currencies.md wiki/how-to/
 mv pluralization_and_localization.md wiki/how-to/
-=======
-mv laravel-localization-complete-3.md wiki/how-to/
-mv localizing-dates-and-currencies-3.md wiki/how-to/
-mv pluralization-and-localization-3.md wiki/how-to/
->>>>>>> laraxot/dev
 mv working-with-locales.md wiki/how-to/
 
 # Move technical overviews
@@ -210,13 +176,8 @@ mv MCAMARA_IMPLEMENTATION_GUIDE.md wiki/overviews/
 ```
 laravel/Modules/Lang/docs/
 ├── README.md                         # Entry point (anchor for all docs)
-<<<<<<< HEAD
 ├── PHPSTAN_L10.md                   # Technical status & fixes
 ├── MIGRATIONS.md                    # Schema/migrations
-=======
-├── phpstan-l10-2.md                   # Technical status & fixes
-├── migrations-3.md                    # Schema/migrations
->>>>>>> laraxot/dev
 ├── product_strategy.md              # Product vision (optional: move to wiki/)
 ├── LOCALE_MANAGEMENT.md             # Locale management basics
 │
@@ -263,7 +224,6 @@ cd laravel/Modules/Lang/docs
 
 # 1. Delete duplicates (snake_case)
 rm -f \
-<<<<<<< HEAD
   advanced_language_switching.md \
   automatic_translations.md \
   cms_link.md \
@@ -277,21 +237,6 @@ rm -f \
   translating_*.md \
   validation_*.md \
   working_with_locales.md
-=======
-  advanced-language-switching-3.md \
-  automatic-translations-3.md \
-  cms-link-3.md \
-  docs-naming-convention-fix-3.md \
-  documentation-link-conventions-3.md \
-  errori-comuni-traduzione-3.md \
-  lang-link.md \
-  lang-service-helper-text-fix-3.md \
-  laravel-localization-3.md \
-  translation_*.md \
-  translating_*.md \
-  validation_*.md \
-  working-with-locales-3.md
->>>>>>> laraxot/dev
 
 # 2. Delete obsolete Italian/analysis
 rm -f \
@@ -318,11 +263,7 @@ rm -f \
 rm -f conflict_resolution_*.md
 
 # 4. Delete lang_service_provider variants (keep lang-service-provider.md)
-<<<<<<< HEAD
 rm -f lang_service_provider.md lang_service_provider_improvements.md
-=======
-rm -f lang-service-provider-3.md lang-service-provider-improvements-3.md
->>>>>>> laraxot/dev
 
 # 5. Create wiki subdirectories
 mkdir -p wiki/strategies wiki/how-to wiki/overviews wiki/rules
@@ -339,15 +280,9 @@ mv qmd-setup.md wiki/how-to/ 2>/dev/null || true
 mv QUICK_REFERENCE.md wiki/how-to/ 2>/dev/null || true
 mv best-practices.md wiki/how-to/ 2>/dev/null || true
 mv laravel-localization-reference.md wiki/how-to/ 2>/dev/null || true
-<<<<<<< HEAD
 mv laravel_localization_complete.md wiki/how-to/ 2>/dev/null || true
 mv localizing_dates_and_currencies.md wiki/how-to/ 2>/dev/null || true
 mv pluralization_and_localization.md wiki/how-to/ 2>/dev/null || true
-=======
-mv laravel-localization-complete-3.md wiki/how-to/ 2>/dev/null || true
-mv localizing-dates-and-currencies-3.md wiki/how-to/ 2>/dev/null || true
-mv pluralization-and-localization-3.md wiki/how-to/ 2>/dev/null || true
->>>>>>> laraxot/dev
 mv working-with-locales.md wiki/how-to/ 2>/dev/null || true
 
 # 8. Move technical overviews
@@ -362,11 +297,7 @@ mv MCAMARA_IMPLEMENTATION_GUIDE.md wiki/overviews/ 2>/dev/null || true
 mv on-demand-pattern.md wiki/rules/ 2>/dev/null || true
 
 # 10. Merge PHPSTAN files (manual step — see section below)
-<<<<<<< HEAD
 # (Requires reading PHPSTAN-FIXES.md + PHPSTAN_STATUS.md into PHPSTAN_L10.md)
-=======
-# (Requires reading phpstan-fixes-2.md + phpstan-status-2.md into phpstan-l10-2.md)
->>>>>>> laraxot/dev
 ```
 
 ### Verify Results
@@ -391,7 +322,6 @@ done | sort -rn
 
 ### Merge PHPSTAN Files
 
-<<<<<<< HEAD
 1. **Read PHPSTAN-FIXES.md and PHPSTAN_STATUS.md** for key content
 2. **Append key sections to PHPSTAN_L10.md**:
    - Status summary from PHPSTAN_STATUS.md
@@ -399,15 +329,6 @@ done | sort -rn
 3. **Delete the two source files**:
    ```bash
    rm PHPSTAN-FIXES.md PHPSTAN_STATUS.md
-=======
-1. **Read phpstan-fixes-2.md and phpstan-status-2.md** for key content
-2. **Append key sections to phpstan-l10-2.md**:
-   - Status summary from phpstan-status-2.md
-   - Fix strategies from phpstan-fixes-2.md
-3. **Delete the two source files**:
-   ```bash
-   rm phpstan-fixes-2.md phpstan-status-2.md
->>>>>>> laraxot/dev
    ```
 
 ### Consolidate Translation Files

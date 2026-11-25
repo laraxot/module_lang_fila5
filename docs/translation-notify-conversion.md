@@ -36,7 +36,6 @@ Durante l'analisi del codice è emerso che numerosi file di traduzione nel modul
 ## Standardizzazione Implementata
 
 ### Documenti di Riferimento
-<<<<<<< HEAD
 - [Regole di Naming per i File di Traduzione](translation-file-naming-rules.md)
 - [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide.md)
 - [Progresso della Standardizzazione](translation_standards_progress.md)
@@ -46,17 +45,6 @@ Durante l'analisi del codice è emerso che numerosi file di traduzione nel modul
 - [Regole di Naming per i File di Traduzione](translation-file-naming-rules.md)
 - [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide.md)
 - [Progresso della Standardizzazione](translation_standards_progress.md)
-=======
-- [Regole di Naming per i File di Traduzione](translation-file-naming-rules-2.md)
-- [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide-2.md)
-- [Progresso della Standardizzazione](translation-standards-progress-2.md)
-- [Regole di Naming per i File di Traduzione](translation-file-naming-rules-2.md)
-- [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide-2.md)
-- [Progresso della Standardizzazione](translation-standards-progress-2.md)
-- [Regole di Naming per i File di Traduzione](translation-file-naming-rules-2.md)
-- [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide-2.md)
-- [Progresso della Standardizzazione](translation-standards-progress-2.md)
->>>>>>> laraxot/dev
 
 ### Struttura Standard Richiesta
 
@@ -131,7 +119,6 @@ La corretta implementazione degli standard di traduzione garantisce:
 
 ## Collegamenti alla Documentazione
 
-<<<<<<< HEAD
 - [Regole Generali per le Traduzioni](translation_keys_rules.md)
 - [Best Practices per le Traduzioni](translation-keys-best-practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
@@ -141,17 +128,6 @@ La corretta implementazione degli standard di traduzione garantisce:
 - [Regole Generali per le Traduzioni](translation_keys_rules.md)
 - [Best Practices per le Traduzioni](translation-keys-best-practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
-=======
-- [Regole Generali per le Traduzioni](translation-keys-rules-3.md)
-- [Best Practices per le Traduzioni](translation-keys-best-practices.md)
-- [Convenzioni di Traduzione nel Modulo Notify](translation-conventions-2.md)
-- [Regole Generali per le Traduzioni](translation-keys-rules-3.md)
-- [Best Practices per le Traduzioni](translation-keys-best-practices.md)
-- [Convenzioni di Traduzione nel Modulo Notify](translation-conventions-2.md)
-- [Regole Generali per le Traduzioni](translation-keys-rules-3.md)
-- [Best Practices per le Traduzioni](translation-keys-best-practices.md)
-- [Convenzioni di Traduzione nel Modulo Notify](translation-conventions-2.md)
->>>>>>> laraxot/dev
 # Standardizzazione Traduzioni Modulo Notify
 
 ## Panoramica delle Problematiche
@@ -177,7 +153,6 @@ Durante l'analisi del codice è emerso che numerosi file di traduzione nel modul
 ## Standardizzazione Implementata
 
 ### Documenti di Riferimento
-<<<<<<< HEAD
 - [Regole di Naming per i File di Traduzione](translation-file-naming-rules.md)
 - [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide.md)
 - [Progresso della Standardizzazione](translation_standards_progress.md)
@@ -187,17 +162,6 @@ Durante l'analisi del codice è emerso che numerosi file di traduzione nel modul
 - [Regole di Naming per i File di Traduzione](translation-file-naming-rules.md)
 - [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide.md)
 - [Progresso della Standardizzazione](translation_standards_progress.md)
-=======
-- [Regole di Naming per i File di Traduzione](translation-file-naming-rules-2.md)
-- [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide-2.md)
-- [Progresso della Standardizzazione](translation-standards-progress-2.md)
-- [Regole di Naming per i File di Traduzione](translation-file-naming-rules-2.md)
-- [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide-2.md)
-- [Progresso della Standardizzazione](translation-standards-progress-2.md)
-- [Regole di Naming per i File di Traduzione](translation-file-naming-rules-2.md)
-- [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide-2.md)
-- [Progresso della Standardizzazione](translation-standards-progress-2.md)
->>>>>>> laraxot/dev
 
 ### Struttura Standard Richiesta
 
@@ -272,7 +236,6 @@ La corretta implementazione degli standard di traduzione garantisce:
 
 ## Collegamenti alla Documentazione
 
-<<<<<<< HEAD
 - [Regole Generali per le Traduzioni](translation_keys_rules.md)
 - [Best Practices per le Traduzioni](translation-keys-best-practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
@@ -282,14 +245,3 @@ La corretta implementazione degli standard di traduzione garantisce:
 - [Regole Generali per le Traduzioni](translation_keys_rules.md)
 - [Best Practices per le Traduzioni](translation-keys-best-practices.md)
 - [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
-=======
-- [Regole Generali per le Traduzioni](translation-keys-rules-3.md)
-- [Best Practices per le Traduzioni](translation-keys-best-practices.md)
-- [Convenzioni di Traduzione nel Modulo Notify](translation-conventions-2.md)
-- [Regole Generali per le Traduzioni](translation-keys-rules-3.md)
-- [Best Practices per le Traduzioni](translation-keys-best-practices.md)
-- [Convenzioni di Traduzione nel Modulo Notify](translation-conventions-2.md)
-- [Regole Generali per le Traduzioni](translation-keys-rules-3.md)
-- [Best Practices per le Traduzioni](translation-keys-best-practices.md)
-- [Convenzioni di Traduzione nel Modulo Notify](translation-conventions-2.md)
->>>>>>> laraxot/dev

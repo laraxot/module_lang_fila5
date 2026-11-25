@@ -29,8 +29,8 @@ Eliminate duplicates, apply BMAD structure, zero orphans.
 | `cms_link.md` | Underscore variant | `cms-link.md` |
 | `changelog.md` | Root CHANGELOG.md is canonical | Removed both |
 | `wiki/commands/INDEX.md` | Uppercase duplicate | `wiki/commands/index.md` |
-| `wiki/concepts/INDEX.md` | Uppercase duplicate | `wiki/concepts/index.md` |
-| `wiki/memories/INDEX.md` | Uppercase duplicate | `wiki/memories/index.md` |
+| `wiki/concepts/00-INDEX.md` | Uppercase duplicate | `wiki/concepts/index.md` |
+| `wiki/memories/00-INDEX.md` | Uppercase duplicate | `wiki/memories/00-INDEX.md` |
 | `wiki/rules/INDEX.md` | Uppercase duplicate | `wiki/rules/index.md` |
 | `wiki/skills/INDEX.md` | Uppercase duplicate | `wiki/skills/index.md` |
 | `wiki/product/_da-riconciliare/INDEX.md` | Uppercase duplicate | lowercase |

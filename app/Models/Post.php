@@ -5,24 +5,12 @@ declare(strict_types=1);
 namespace Modules\Lang\Models;
 
 use Illuminate\Database\Eloquent\Model;
-<<<<<<< HEAD
-use Illuminate\Database\Eloquent\Relations\MorphTo;
-use Illuminate\Support\Carbon;
-// --- traits ---
-// use Laravel\Scout\Searchable;
-use Illuminate\Support\Str;
-use Modules\Lang\Models\Traits\PostMutators;
-use Modules\Lang\Models\Traits\PostRelations;
-use Modules\Xot\Contracts\ProfileContract;
-use Modules\Xot\Models\Traits\HasXotFactory;
-=======
 use Illuminate\Support\Carbon;
 // --- traits ---
 // use Laravel\Scout\Searchable;
 use Modules\Lang\Models\Traits\PostMutators;
 use Modules\Lang\Models\Traits\PostRelations;
 use Modules\Xot\Contracts\ProfileContract;
->>>>>>> laraxot/dev
 use Modules\Xot\Traits\Updater;
 use Spatie\Sluggable\HasSlug;
 use Spatie\Sluggable\SlugOptions;
@@ -116,11 +104,8 @@ use Spatie\Sluggable\SlugOptions;
  * @method static \Illuminate\Database\Eloquent\Builder<static>|Post whereViewsCount($value)
  *
  * @mixin Model
-<<<<<<< HEAD
-=======
  *
  * @see Modules/Lang/docs/conflict-resolution.md
->>>>>>> laraxot/dev
  */
 class Post extends BaseModel
 {

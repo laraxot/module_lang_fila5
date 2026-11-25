@@ -291,6 +291,6 @@ Di seguito elenco i file che modificherei e le modifiche specifiche che apporter
      - Aggiungere traduzioni per nomi dei campi e messaggi nei file di lingua (es. `lang/it/general.php`).
      - Seguire le convenzioni di localizzazione esistenti con `mcamara/laravel-localization`.
      ```
-   - File: `/var/www/html/saluteora/.windsurf/rules/translating-validation-messages.mdc`
+   - File: `/var/www/html/saluteora/.windsurf/rules/translations.md`
    - Contenuto: Identico al file per Cursor.
    - **Ragionamento**: Creare file di metadati `.mdc` per Cursor e Windsurf nelle directory specificate garantisce che le regole di personalizzazione dei messaggi di validazione siano documentate e accessibili per future reference, rispettando le regole di organizzazione del progetto.

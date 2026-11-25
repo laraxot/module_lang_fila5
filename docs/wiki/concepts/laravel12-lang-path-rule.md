@@ -25,4 +25,4 @@ Per il modulo `Lang`, il riferimento valido e sempre `lang/` e non `resources/la
 
 ## Backlink
 
-- [Regola globale Laravel 13 lang root](../../../../../docs/wiki/concepts/laravel12-lang-root-rule.md)
+- [Regola globale Laravel 13 lang root](../../../../../../bashscripts/ai/wiki/concepts/modules-structure-rules.md#laravel12-lang-root-rule)

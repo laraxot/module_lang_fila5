@@ -47,7 +47,7 @@ Migliorare la qualità del codice del modulo Lang utilizzando PHPStan livello 10
 
 Rilevato con `laravel/tools/phpmd.sh` e il ruleset di progetto (`laravel/phpmd-ruleset.xml`), rimisurato il 2026-08-05:
 
-- ~~**CouplingBetweenObjects**: 16, soglia 13~~ → **non è un finding**: il ruleset di progetto porta la soglia a **20** (default PHPMD 13). Misurato con il ruleset sbagliato. Soglie reali: [phpmd-laraxot-conventions](../../../../../bashscripts/ai/wiki/concepts/phpmd-laraxot-conventions.md)
+- ~~**CouplingBetweenObjects**: 16, soglia 13~~ → **non è un finding**: il ruleset di progetto porta la soglia a **20** (default PHPMD 13). Misurato con il ruleset sbagliato. Soglie reali: [phpmd-laraxot-conventions](../../../../../../../bashscripts/ai/wiki/concepts/quality-testing-verification.md#phpmd-laraxot-conventions)
 - **CyclomaticComplexity**: `execute()` a 34, soglia 10 (era 35)
 - **NPathComplexity**: `execute()` a 25.878.528, soglia 200 (era 51.757.056)
 - **ExcessiveMethodLength**: `execute()` 133 righe, soglia 100 (era 178)
@@ -77,11 +77,7 @@ Rilevato con `laravel/tools/phpmd.sh` e il ruleset di progetto (`laravel/phpmd-r
 ## Collegamenti
 
 - [Index Documentation](./index.md)
-<<<<<<< HEAD
 - [Best Practices](./best_practices.md)
-=======
-- [Best Practices](../../../../../Activity/docs/best-practices-3.md)
->>>>>>> laraxot/dev
 - [Troubleshooting](troubleshooting.md)
 
 *Ultimo aggiornamento: 2025-01-06*

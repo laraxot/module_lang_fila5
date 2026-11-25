@@ -322,7 +322,7 @@ php artisan migrate --path=Modules/Lang/database/migrations
 - **XotBaseMigration source**: `Modules/Xot/app/Database/Migrations/XotBaseMigration.php`
 - **XotBaseMigration docs**: `Modules/Xot/docs/migrations.md`
 - **Migration naming standard**: `docs/wiki/rules/migration-naming-standard.md`
-- **Migration parity pattern**: `docs/wiki/patterns/migration-naming-and-parity-convention.md`
+- **Migration parity pattern**: `bashscripts/ai/wiki/patterns/patterns.md#migration-naming-and-parity-convention`
 - **BaseModel traits**: `Modules/Lang/app/Models/BaseModel.php`
 
 ## Audit Status
