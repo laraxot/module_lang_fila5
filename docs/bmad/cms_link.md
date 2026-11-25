@@ -40,9 +40,9 @@ Quando aggiungi nuovi componenti Filament nel modulo Cms, ricorda di:
 2. Aggiungere le traduzioni appropriate nei file di lingua
 3. Mantenere aggiornata la documentazione in entrambi i moduli
 
-## Collegamenti tra versioni di cms-link.md
-* [cms-link.md](../../../Xot/docs/cms-link.md)
-* [cms-link.md](../../../User/docs/cms-link.md)
-* [cms-link.md](../../../UI/docs/cms-link.md)
-* [cms-link.md](../../../Lang/docs/cms-link.md)
+## Collegamenti tra versioni di ../wiki/reference/cms-link.md
+* [../wiki/reference/cms-link.md](../../../Xot/docs/cms-link.md)
+* [../wiki/reference/cms-link.md](../../../User/docs/cms-link.md)
+* [../wiki/reference/cms-link.md](../../../UI/docs/cms-link.md)
+* [../wiki/reference/cms-link.md](../../../Lang/docs/cms-link.md)
 

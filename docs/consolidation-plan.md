@@ -91,7 +91,7 @@ cyclomatic-complexity.md
 dependency-intelligence.md
 docs-health.md
 coverage.md
-redundancy_analysis.md
+redundancy-analysis.md
 
 # Index duplicates (consolidate into README.md)
 00-index.md
@@ -254,7 +254,7 @@ rm -f \
   dependency-intelligence.md \
   docs-health.md \
   coverage.md \
-  redundancy_analysis.md \
+  redundancy-analysis.md \
   00-index.md \
   00-index.md \
   index.md
