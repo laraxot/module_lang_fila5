@@ -15,7 +15,7 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * @contract docs/contracts/resolve-translatable-locales-action.md
  */
-class ResolveTranslatableLocalesAction
+class GetTranslatableLocalesAction
 {
     use QueueableAction;
 

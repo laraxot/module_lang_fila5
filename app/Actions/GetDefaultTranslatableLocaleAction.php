@@ -15,7 +15,7 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * @contract docs/contracts/resolve-default-translatable-locale-action.md
  */
-class ResolveDefaultTranslatableLocaleAction
+class GetDefaultTranslatableLocaleAction
 {
     use QueueableAction;
 
@@ -23,7 +23,7 @@ class ResolveDefaultTranslatableLocaleAction
     {
         $saved = LangConfigData::make()->default_locale;
 
-        if ($saved !== null && in_array($saved, app(ResolveTranslatableLocalesAction::class)->execute(), true)) {
+        if ($saved !== null && in_array($saved, app(GetTranslatableLocalesAction::class)->execute(), true)) {
             return $saved;
         }
 

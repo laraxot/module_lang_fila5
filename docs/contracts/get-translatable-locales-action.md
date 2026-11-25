@@ -1,16 +1,16 @@
 ---
-title: "Contratto — ResolveTranslatableLocalesAction"
+title: "Contratto — GetTranslatableLocalesAction"
 type: contract
 owner: Lang
 status: accepted
 updated: 2026-11-24
-action: "Modules\\Lang\\Actions\\ResolveTranslatableLocalesAction"
-qmd: "ResolveTranslatableLocalesAction lingue editor traduzioni lista vuota default LangConfigData supported_locales LANG-TRANSLOC"
+action: "Modules\\Lang\\Actions\\GetTranslatableLocalesAction"
+qmd: "GetTranslatableLocalesAction lingue editor traduzioni lista vuota default LangConfigData supported_locales LANG-TRANSLOC"
 ---
 
-# ResolveTranslatableLocalesAction
+# GetTranslatableLocalesAction
 
-Restituisce le lingue con cui lavora l'editor delle traduzioni. Codice: `app/Actions/ResolveTranslatableLocalesAction.php:14-30`.
+Restituisce le lingue con cui lavora l'editor delle traduzioni. Codice: `app/Actions/GetTranslatableLocalesAction.php:14-30`.
 
 ## Input
 

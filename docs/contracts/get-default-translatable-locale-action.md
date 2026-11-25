@@ -1,16 +1,16 @@
 ---
-title: "Contratto — ResolveDefaultTranslatableLocaleAction"
+title: "Contratto — GetDefaultTranslatableLocaleAction"
 type: contract
 owner: Lang
 status: accepted
 updated: 2026-11-24
-action: "Modules\\Lang\\Actions\\ResolveDefaultTranslatableLocaleAction"
-qmd: "ResolveDefaultTranslatableLocaleAction lingua di apertura editor default_locale fallback LangConfigData LANG-DEFLOC"
+action: "Modules\\Lang\\Actions\\GetDefaultTranslatableLocaleAction"
+qmd: "GetDefaultTranslatableLocaleAction lingua di apertura editor default_locale fallback LangConfigData LANG-DEFLOC"
 ---
 
-# ResolveDefaultTranslatableLocaleAction
+# GetDefaultTranslatableLocaleAction
 
-Sceglie la lingua con cui si apre l'editor delle traduzioni. Codice: `app/Actions/ResolveDefaultTranslatableLocaleAction.php:14-28`.
+Sceglie la lingua con cui si apre l'editor delle traduzioni. Codice: `app/Actions/GetDefaultTranslatableLocaleAction.php:14-28`.
 
 ## Input
 
