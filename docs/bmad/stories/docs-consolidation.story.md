@@ -4,6 +4,7 @@ date: 2026-10-06
 status: completed
 owner: Claude Haiku 4.5
 epic: module-bmad-audit
+qmd: "consolidation story lang organization"
 ---
 
 # Lang Module Docs Consolidation (2026-10-06)

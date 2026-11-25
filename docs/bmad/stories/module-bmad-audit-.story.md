@@ -10,6 +10,7 @@ references:
   - ../architecture/module-boundary.md
   - ../brainstorming/module-opportunities.md
   - ../epics/module-roadmap.md
+qmd: "bmad audit story lang baseline analisi"
 ---
 # Story — Lang: baseline BMAD
 

@@ -90,4 +90,3 @@ function makeReadTranslationFileAction(): ReadTranslationFileAction
 {
     return new ReadTranslationFileAction;
 }
-

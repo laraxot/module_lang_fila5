@@ -4,6 +4,7 @@ type: decision
 status: accepted
 created: 2026-11-23
 updated: 2026-11-23
+qmd: "language switcher standalone view lang vista"
 ---
 
 # ADR: vista language switcher standalone

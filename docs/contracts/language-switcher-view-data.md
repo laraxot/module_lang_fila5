@@ -1,9 +1,9 @@
 ---
 title: "Lang — dati della vista language switcher"
-type: presentation-contract
-contract: Modules\Lang\Filament\Widgets\LanguageSwitcherWidget
+type: contract
 status: active
 updated: 2026-11-23
+qmd: "language switcher view data lang dati"
 ---
 
 # Contratto: dati della vista language switcher

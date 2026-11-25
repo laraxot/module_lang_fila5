@@ -1,24 +1,43 @@
 ---
-title: "Contratti — Lang"
+title: "Contratti"
 type: index
-owner: Lang
-updated: 2026-11-24
-qmd: "Lang contract language switcher presentation-contract localizzazione invarianti LANG-SWITCHER"
+tags: [contracts, actions, interfaces]
+created: 2026-11-18
+updated: 2026-11-18
 ---
 
-# Contratti — Lang
+# Contratti
 
-Un contract descrive una superficie del modulo Lang con comportamento promesso. Oggi sono tutti contract di presentazione del language switcher (nessuna Action di scrittura ha un contract). Standard: [contract-authoring-standard](../../../Xot/docs/contracts/contract-authoring-standard.md); governance: [ADR 0012](../../../Xot/docs/adr/0012-behavioral-contract-governance.md).
+## Metodo Harness
 
-## Formato
+Un contratto descrive una singola operazione pubblica con effetti collaterali, chiamate esterne o invarianti di dominio. Documenta il comportamento osservabile, inclusi errori e non-goals, senza trasformare ogni metodo interno in un contratto.
 
-Contract di Action: frontmatter `type: contract` e `action: "Modules\\Lang\\Actions\\..."`, sezioni `## Input`, `## Output`, `## Invarianti`, `## Effetti collaterali`, `## Errori`, `## Non fa`. Contract non-Action: `type: presentation-contract` e `contract: <FQCN>`, senza obbligo delle sei sezioni. Invarianti con ID stabile e test Pest con `->group('<ID>')`. Registro: [INDEX.md](INDEX.md).
+Ogni invariante ha un ID stabile nel formato `LANG-INV-N`; il test Pest corrispondente usa lo stesso ID come group. La classe implementatrice deve contenere `@contract docs/contracts/<file>.md`; contratto, codice e test cambiano nello stesso commit.
 
-## File presenti
+Cosa promette la superficie pubblica di questo pacchetto: le Action che scrivono dati, chiamano servizi esterni o hanno
+effetti collaterali, e le interfacce (`app/Contracts`). Regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`.
 
-- [language-switcher](language-switcher.md) (presentation-contract; definisce `LANG-SWITCHER-001..003`, in inglese)
-- [language-switcher-component](language-switcher-component.md) (presentation-contract per `Modules\Lang\View\Components\LanguageSwitcher`)
-- [language-switcher-view-data](language-switcher-view-data.md) (`type: contract` ma senza `action` né sei sezioni complete: descrive i dati prodotti da `LanguageSwitcherWidget`)
-- Template: [_template](_template.md)
+## Contratto di comportamento di un'Action
 
-I tre file si sovrappongono parzialmente (stesso componente, stessi ID); consolidarli è lavoro futuro: non sono stati riscritti.
+Un file per Action, nome in kebab-case della classe (`create-ticket-action.md`), frontmatter `type: contract` e
+`action: <FQCN>`, e queste sei sezioni nell'ordine:
+
+```markdown
+## Input
+## Output
+## Invarianti
+## Effetti collaterali
+## Errori
+## Non fa
+```
+
+Il docblock dell'Action rimanda al file con la riga `Contratto di comportamento: docs/contracts/<file>.md`.
+Chi cambia il comportamento aggiorna il contratto nello stesso commit.
+
+## Contratti
+
+- [LanguageSwitcher component](language-switcher-component.md) — view Blade
+  stateless con URL preparati dal widget.
+
+- [Language switcher view data](language-switcher-view-data.md)
+

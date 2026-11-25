@@ -91,6 +91,7 @@ cyclomatic-complexity.md
 dependency-intelligence.md
 docs-health.md
 coverage.md
+=======
 REDUNDANCY_ANALYSIS.md
 
 # Index duplicates (consolidate into README.md)
@@ -98,6 +99,16 @@ REDUNDANCY_ANALYSIS.md
 00-index.md
 INDEX.md
 
+=======
+=======
+REDUNDANCY_ANALYSIS.md
+
+# Index duplicates (consolidate into README.md)
+00-INDEX.md
+00-index.md
+INDEX.md
+
+=======
 redundancy_analysis.md
 
 # Index duplicates (consolidate into README.md)
@@ -148,6 +159,7 @@ Create subdirs and move strategy/research content (not essential to module root)
 mkdir -p wiki/strategies wiki/how-to wiki/overviews wiki/rules
 
 # Move strategy/research
+=======
 mv PRODUCT_LAUNCH_PLAN.md wiki/strategies/
 mv TRANSLATION_STRATEGIES.md wiki/strategies/
 mv USER_RESEARCH.md wiki/strategies/
@@ -157,6 +169,18 @@ mv SPRINT_PLANNING.md wiki/strategies/
 # Move how-to guides
 mv QMD-SETUP.md wiki/how-to/
 
+=======
+=======
+mv PRODUCT_LAUNCH_PLAN.md wiki/strategies/
+mv TRANSLATION_STRATEGIES.md wiki/strategies/
+mv USER_RESEARCH.md wiki/strategies/
+mv PERFORMANCE-OPTIMIZATION.md wiki/overviews/
+mv SPRINT_PLANNING.md wiki/strategies/
+
+# Move how-to guides
+mv QMD-SETUP.md wiki/how-to/
+
+=======
 mv product_launch_plan.md wiki/strategies/
 mv TRANSLATION_STRATEGIES.md wiki/strategies/
 mv user_research.md wiki/strategies/
@@ -278,6 +302,7 @@ rm -f \
   dependency-intelligence.md \
   docs-health.md \
   coverage.md \
+  redundancy_analysis.md \
   REDUNDANCY_ANALYSIS.md \
 
 redundancy_analysis.md \
@@ -288,11 +313,20 @@ redundancy_analysis.md \
   00-index.md \
   index.md
 ---
+  00-index.md \
   00-INDEX.md \
   00-index.md \
   INDEX.md
 
 00-index.md \
+=======
+  00-index.md \
+  00-INDEX.md \
+  00-index.md \
+  INDEX.md
+
+00-index.md \
+=======
   00-index.md \
   index.md
 
@@ -306,6 +340,7 @@ rm -f lang_service_provider.md lang_service_provider_improvements.md
 mkdir -p wiki/strategies wiki/how-to wiki/overviews wiki/rules
 
 # 6. Move strategy/research files
+=======
 mv PRODUCT_LAUNCH_PLAN.md wiki/strategies/ 2>/dev/null || true
 mv TRANSLATION_STRATEGIES.md wiki/strategies/ 2>/dev/null || true
 mv USER_RESEARCH.md wiki/strategies/ 2>/dev/null || true
@@ -315,6 +350,18 @@ mv SPRINT_PLANNING.md wiki/strategies/ 2>/dev/null || true
 # 7. Move how-to guides
 mv QMD-SETUP.md wiki/how-to/ 2>/dev/null || true
 
+=======
+=======
+mv PRODUCT_LAUNCH_PLAN.md wiki/strategies/ 2>/dev/null || true
+mv TRANSLATION_STRATEGIES.md wiki/strategies/ 2>/dev/null || true
+mv USER_RESEARCH.md wiki/strategies/ 2>/dev/null || true
+mv PERFORMANCE-OPTIMIZATION.md wiki/overviews/ 2>/dev/null || true
+mv SPRINT_PLANNING.md wiki/strategies/ 2>/dev/null || true
+
+# 7. Move how-to guides
+mv QMD-SETUP.md wiki/how-to/ 2>/dev/null || true
+
+=======
 mv product_launch_plan.md wiki/strategies/ 2>/dev/null || true
 mv TRANSLATION_STRATEGIES.md wiki/strategies/ 2>/dev/null || true
 mv user_research.md wiki/strategies/ 2>/dev/null || true
