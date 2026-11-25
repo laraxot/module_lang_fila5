@@ -517,6 +517,12 @@ tests/Unit
 
 - Tutti i comandi console sono autoregistrati tramite la struttura di XotBaseServiceProvider.
 - Non aggiungere mai manualmente $this->commands([...]) nei provider.
+<<<<<<< HEAD
 - Perché? Vedi [lang-service-provider.md](./lang-service-provider.md) e [PHILOSOPHY.md](philosophy.md)
 - Perché? Vedi [lang-service-provider.md](./lang-service-provider.md) e [PHILOSOPHY.md](philosophy.md)
 - Perché? Vedi [lang-service-provider.md](./lang-service-provider.md) e [PHILOSOPHY.md](philosophy.md)
+=======
+- Perché? Vedi [lang-service-provider.md](./lang-service-provider.md) e [philosophy-3.md](philosophy.md)
+- Perché? Vedi [lang-service-provider.md](./lang-service-provider.md) e [philosophy-3.md](philosophy.md)
+- Perché? Vedi [lang-service-provider.md](./lang-service-provider.md) e [philosophy-3.md](philosophy.md)
+>>>>>>> laraxot/dev

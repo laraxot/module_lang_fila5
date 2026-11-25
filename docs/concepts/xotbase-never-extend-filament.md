@@ -1,7 +1,11 @@
 ---
 issues: []
 discussions: []
+<<<<<<< HEAD
 title: "Lang — mai Filament\\*, sempre XotBase*"
+=======
+title: "Lang — mai Filament\*, sempre XotBase*"
+>>>>>>> laraxot/dev
 type: concept
 module: Lang
 tags: [lang, filament, xotbase, architecture]

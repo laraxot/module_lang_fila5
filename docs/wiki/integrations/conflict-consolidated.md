@@ -38,7 +38,11 @@ Consolidated from **17** individual files.
 
 ## conflict-resolution-autolabelaction
 
+<<<<<<< HEAD
 *Consolidated from: `conflict-resolution-autolabelaction.md`*
+=======
+*Consolidated from: `conflict-resolution-autolabelaction-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Risoluzione Conflitto AutoLabelAction"
 module: "Lang"
@@ -292,9 +296,15 @@ Il file `Modules/Lang/app/Actions/Filament/AutoLabelAction.php` presenta conflit
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Filament Translations](../filament-translations.md)
 - [Translation Standards](../translation-standards.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Filament Translations](../../filament-translations-2.md)
+- [Translation Standards](../../translation-standards-3.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 - [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
 
 ## Note per Sviluppatori Futuri
@@ -553,9 +563,15 @@ Il file `Modules/Lang/app/Actions/Filament/AutoLabelAction.php` presenta conflit
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Filament Translations](../filament-translations.md)
 - [Translation Standards](../translation-standards.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Filament Translations](../../filament-translations-2.md)
+- [Translation Standards](../../translation-standards-3.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 - [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
 
 ## Note per Sviluppatori Futuri
@@ -577,7 +593,11 @@ Il file `Modules/Lang/app/Actions/Filament/AutoLabelAction.php` presenta conflit
 
 ## conflict-resolution-edit-translation-file
 
+<<<<<<< HEAD
 *Consolidated from: `conflict-resolution-edit-translation-file.md`*
+=======
+*Consolidated from: `conflict-resolution-edit-translation-file-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Risoluzione Conflitto edit_translation_file.php"
 module: "Lang"
@@ -661,10 +681,17 @@ return [
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Translation Standards](../translation-standards.md)
 - [PHP Strict Types](../php-strict-types.md)
 - [Translation File Management](../translation-file-management.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Translation Standards](../../translation-standards-3.md)
+- [PHP Strict Types](../php-strict-types.md)
+- [Translation File Management](../../translation-file-management-2.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -752,10 +779,17 @@ return [
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Translation Standards](../translation-standards.md)
 - [PHP Strict Types](../php-strict-types.md)
 - [Translation File Management](../translation-file-management.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Translation Standards](../../translation-standards-3.md)
+- [PHP Strict Types](../php-strict-types.md)
+- [Translation File Management](../../translation-file-management-2.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -776,7 +810,11 @@ return [
 
 ## conflict-resolution-edittranslationfile-class
 
+<<<<<<< HEAD
 *Consolidated from: `conflict-resolution-edittranslationfile-class.md`*
+=======
+*Consolidated from: `conflict-resolution-edittranslationfile-class-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Risoluzione Conflitto EditTranslationFile.php (Classe)"
 module: "Lang"
@@ -875,8 +913,13 @@ Il file `Modules/Lang/app/Filament/Resources/TranslationFileResource/Pages/EditT
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [conflict-resolution-autolabelaction.md](conflict-resolution-autolabelaction.md)
 - [conflict-resolution-edit-translation-file.md](conflict-resolution-edit-translation-file.md)
+=======
+- [conflict-resolution-autolabelaction-2.md](conflict-resolution-autolabelaction-2.md)
+- [conflict-resolution-edit-translation-file-2.md](conflict-resolution-edit-translation-file-2.md)
+>>>>>>> laraxot/dev
 *Ultimo aggiornamento: 29 luglio 2025*
 - [Modules/Lang/docs/](../../docs/)
 - [Modules/Lang/docs/](../docs/)
@@ -974,8 +1017,13 @@ Il file `Modules/Lang/app/Filament/Resources/TranslationFileResource/Pages/EditT
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [conflict-resolution-autolabelaction.md](conflict-resolution-autolabelaction.md)
 - [conflict-resolution-edit-translation-file.md](conflict-resolution-edit-translation-file.md)
+=======
+- [conflict-resolution-autolabelaction-2.md](conflict-resolution-autolabelaction-2.md)
+- [conflict-resolution-edit-translation-file-2.md](conflict-resolution-edit-translation-file-2.md)
+>>>>>>> laraxot/dev
 *Ultimo aggiornamento: 29 luglio 2025*
 - [Modules/Lang/docs/](../../docs/)
 
@@ -996,7 +1044,11 @@ Il file `Modules/Lang/app/Filament/Resources/TranslationFileResource/Pages/EditT
 
 ## conflict-resolution-langserviceprovider
 
+<<<<<<< HEAD
 *Consolidated from: `conflict-resolution-langserviceprovider.md`*
+=======
+*Consolidated from: `conflict-resolution-langserviceprovider-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Risoluzione Conflitto LangServiceProvider"
 module: "Lang"
@@ -1098,10 +1150,17 @@ Il file `Modules/Lang/app/Providers/LangServiceProvider.php` presenta conflitti 
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Lang Service Provider](../lang-service-provider.md)
 - [Filament Translations](../filament-translations.md)
 - [Translation Standards](../translation-standards.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Lang Service Provider](../../lang-service-provider-2.md)
+- [Filament Translations](../../filament-translations-2.md)
+- [Translation Standards](../../translation-standards-3.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -1206,10 +1265,17 @@ Il file `Modules/Lang/app/Providers/LangServiceProvider.php` presenta conflitti 
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Lang Service Provider](../lang-service-provider.md)
 - [Filament Translations](../filament-translations.md)
 - [Translation Standards](../translation-standards.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Lang Service Provider](../../lang-service-provider-2.md)
+- [Filament Translations](../../filament-translations-2.md)
+- [Translation Standards](../../translation-standards-3.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -1229,7 +1295,11 @@ Il file `Modules/Lang/app/Providers/LangServiceProvider.php` presenta conflitti 
 
 ## conflict-resolution-readtranslationfileaction
 
+<<<<<<< HEAD
 *Consolidated from: `conflict-resolution-readtranslationfileaction.md`*
+=======
+*Consolidated from: `conflict-resolution-readtranslationfileaction-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Risoluzione Conflitto ReadTranslationFileAction"
 module: "Lang"
@@ -1409,10 +1479,17 @@ Il file `Modules/Lang/app/Actions/ReadTranslationFileAction.php` presenta confli
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Translation Standards](../translation-standards.md)
 - [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
 - [Translation File Management](../translation-file-management.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Translation Standards](../../translation-standards-3.md)
+- [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
+- [Translation File Management](../../translation-file-management-2.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -1596,10 +1673,17 @@ Il file `Modules/Lang/app/Actions/ReadTranslationFileAction.php` presenta confli
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Translation Standards](../translation-standards.md)
 - [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
 - [Translation File Management](../translation-file-management.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Translation Standards](../../translation-standards-3.md)
+- [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
+- [Translation File Management](../../translation-file-management-2.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -1620,9 +1704,15 @@ Il file `Modules/Lang/app/Actions/ReadTranslationFileAction.php` presenta confli
 
 ## conflict-resolution-translation-file-syntax
 
+<<<<<<< HEAD
 *Consolidated from: `conflict-resolution-translation-file-syntax.md`*
 
 title: "Risoluzione Conflitto translation-file-syntax.md"
+=======
+*Consolidated from: `conflict-resolution-translation-file-syntax-2.md`*
+
+title: "Risoluzione Conflitto translation-file-syntax-2.md"
+>>>>>>> laraxot/dev
 module: "Lang"
 type: concept
 tags: [migrazione, filament, 4]
@@ -1632,7 +1722,11 @@ qmd: "migrazione filament 4"
 related:
   - "./italian-text-refined-audit-report.md"
 ---
+<<<<<<< HEAD
 # Risoluzione Conflitto translation-file-syntax.md
+=======
+# Risoluzione Conflitto translation-file-syntax-2.md
+>>>>>>> laraxot/dev
 
 ## Problema Identificato
 
@@ -1827,9 +1921,15 @@ Quando si lavora sui file di traduzione, non è mai consentito rimuovere chiavi 
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Translation Standards](../translation-standards.md)
 - [Translation File Management](../translation-file-management.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Translation Standards](../../translation-standards-3.md)
+- [Translation File Management](../../translation-file-management-2.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 - [PHP Array Configuration Best Practices](../../Xot/docs/php_array_configuration_best_practices.md)
 - [PHP Array Configuration Best Practices](../../Xot/docs/php_array_configuration_best_practices.md)
 - [PHP Array Configuration Best Practices](../../Xot/docs/php_array_configuration_best_practices.md)
@@ -1848,7 +1948,11 @@ Quando si lavora sui file di traduzione, non è mai consentito rimuovere chiavi 
 - **File**: `docs/translation-file-syntax.md`
 - **Tipo Conflitto**: Documentazione best practice
 - **Scelta**: Versione HEAD (mantenere best practice 2025)
+<<<<<<< HEAD
 # Risoluzione Conflitto translation-file-syntax.md
+=======
+# Risoluzione Conflitto translation-file-syntax-2.md
+>>>>>>> laraxot/dev
 
 ## Problema Identificato
 
@@ -2043,9 +2147,15 @@ Quando si lavora sui file di traduzione, non è mai consentito rimuovere chiavi 
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Translation Standards](../translation-standards.md)
 - [Translation File Management](../translation-file-management.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Translation Standards](../../translation-standards-3.md)
+- [Translation File Management](../../translation-file-management-2.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 - [PHP Array Configuration Best Practices](../../Xot/docs/php_array_configuration_best_practices.md)
 - [PHP Array Configuration Best Practices](../../Xot/docs/php_array_configuration_best_practices.md)
 - [PHP Array Configuration Best Practices](../../Xot/docs/php_array_configuration_best_practices.md)
@@ -2072,7 +2182,11 @@ Quando si lavora sui file di traduzione, non è mai consentito rimuovere chiavi 
 
 ## conflict-resolution-writetranslationfileaction
 
+<<<<<<< HEAD
 *Consolidated from: `conflict-resolution-writetranslationfileaction.md`*
+=======
+*Consolidated from: `conflict-resolution-writetranslationfileaction-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Risoluzione Conflitto WriteTranslationFileAction"
 module: "Lang"
@@ -2172,10 +2286,17 @@ Il file `Modules/Lang/app/Actions/WriteTranslationFileAction.php` presenta confl
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Translation File Management](../translation-file-management.md)
 - [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
 - [Translation Standards](../translation-standards.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Translation File Management](../../translation-file-management-2.md)
+- [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
+- [Translation Standards](../../translation-standards-3.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -2279,10 +2400,17 @@ Il file `Modules/Lang/app/Actions/WriteTranslationFileAction.php` presenta confl
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Translation File Management](../translation-file-management.md)
 - [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
 - [Translation Standards](../translation-standards.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Translation File Management](../../translation-file-management-2.md)
+- [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
+- [Translation Standards](../../translation-standards-3.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -2303,7 +2431,11 @@ Il file `Modules/Lang/app/Actions/WriteTranslationFileAction.php` presenta confl
 
 ## conflict-resolution
 
+<<<<<<< HEAD
 *Consolidated from: `conflict-resolution.md`*
+=======
+*Consolidated from: `conflict-resolution-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Conflict Resolution — Module Lang"
 module: "Lang"
@@ -2326,6 +2458,7 @@ related:
 - database/Migrations_old/2024_03_20_000001_create_language_lines_table.php
 
 ## Documentation Files
+<<<<<<< HEAD
 - docs/documentation_link_conventions.md
 - docs/english_translation_audit.md
 - docs/integration_mc_laravel_localization.md
@@ -2342,12 +2475,34 @@ related:
 
 ## Backlinks
 - [Root conflict resolution report](../../../../docs/conflict-resolution-report.md)
+=======
+- docs/documentation-link-conventions-2.md
+- docs/english-translation-audit-2.md
+- docs/integration-mc-laravel-localization-2.md
+- docs/laravel-localization-implementation-2.md
+- docs/laravel-localization-usage-2.md
+- docs/nestedset-migration-best-practices.md
+- docs/translation-refactor-complete-summary.md
+- docs/translation-audit-completion-4.md
+- docs/translation-completeness-audit-2.md
+- docs/translation-errors-correction-4.md
+- docs/translation-keys-best-practices.md
+- docs/translation-keys-rules-2.md
+- docs/translation-notify-conversion-2.md
+
+## Backlinks
+- [Root conflict resolution report](../../../../User/docs/conflict-resolution-report-3.md)
+>>>>>>> laraxot/dev
 
 ---
 
 ## conflict_resolution_autolabelaction
 
+<<<<<<< HEAD
 *Consolidated from: `conflict_resolution_autolabelaction.md`*
+=======
+*Consolidated from: `conflict-resolution-autolabelaction-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Risoluzione Conflitto AutoLabelAction"
 module: "Lang"
@@ -2601,9 +2756,15 @@ Il file `Modules/Lang/app/Actions/Filament/AutoLabelAction.php` presenta conflit
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Filament Translations](../filament-translations.md)
 - [Translation Standards](../translation-standards.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Filament Translations](../../filament-translations-2.md)
+- [Translation Standards](../../translation-standards-3.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 - [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
 
 ## Note per Sviluppatori Futuri
@@ -2625,7 +2786,11 @@ Il file `Modules/Lang/app/Actions/Filament/AutoLabelAction.php` presenta conflit
 
 ## conflict_resolution_edit_translation_file
 
+<<<<<<< HEAD
 *Consolidated from: `conflict_resolution_edit_translation_file.md`*
+=======
+*Consolidated from: `conflict-resolution-edit-translation-file-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Risoluzione Conflitto edit_translation_file.php"
 module: "Lang"
@@ -2709,10 +2874,17 @@ return [
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Translation Standards](../translation-standards.md)
 - [PHP Strict Types](../php-strict-types.md)
 - [Translation File Management](../translation-file-management.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Translation Standards](../../translation-standards-3.md)
+- [PHP Strict Types](../php-strict-types.md)
+- [Translation File Management](../../translation-file-management-2.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -2733,7 +2905,11 @@ return [
 
 ## conflict_resolution_edittranslationfile_class
 
+<<<<<<< HEAD
 *Consolidated from: `conflict_resolution_edittranslationfile_class.md`*
+=======
+*Consolidated from: `conflict-resolution-edittranslationfile-class-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Risoluzione Conflitto EditTranslationFile.php (Classe)"
 module: "Lang"
@@ -2832,8 +3008,13 @@ Il file `Modules/Lang/app/Filament/Resources/TranslationFileResource/Pages/EditT
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [conflict-resolution-autolabelaction.md](conflict-resolution-autolabelaction.md)
 - [conflict-resolution-edit-translation-file.md](conflict-resolution-edit-translation-file.md)
+=======
+- [conflict-resolution-autolabelaction-2.md](conflict-resolution-autolabelaction-2.md)
+- [conflict-resolution-edit-translation-file-2.md](conflict-resolution-edit-translation-file-2.md)
+>>>>>>> laraxot/dev
 - [Modules/Lang/docs/](../docs/)
 
 *Ultimo aggiornamento: 29 luglio 2025*
@@ -2842,7 +3023,11 @@ Il file `Modules/Lang/app/Filament/Resources/TranslationFileResource/Pages/EditT
 
 ## conflict_resolution_langserviceprovider
 
+<<<<<<< HEAD
 *Consolidated from: `conflict_resolution_langserviceprovider.md`*
+=======
+*Consolidated from: `conflict-resolution-langserviceprovider-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Risoluzione Conflitto LangServiceProvider"
 module: "Lang"
@@ -2945,10 +3130,17 @@ Il file `Modules/Lang/app/Providers/LangServiceProvider.php` presenta conflitti 
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Lang Service Provider](../lang-service-provider.md)
 - [Filament Translations](../filament-translations.md)
 - [Translation Standards](../translation-standards.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Lang Service Provider](../../lang-service-provider-2.md)
+- [Filament Translations](../../filament-translations-2.md)
+- [Translation Standards](../../translation-standards-3.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -2968,7 +3160,11 @@ Il file `Modules/Lang/app/Providers/LangServiceProvider.php` presenta conflitti 
 
 ## conflict_resolution_readtranslationfileaction
 
+<<<<<<< HEAD
 *Consolidated from: `conflict_resolution_readtranslationfileaction.md`*
+=======
+*Consolidated from: `conflict-resolution-readtranslationfileaction-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Risoluzione Conflitto ReadTranslationFileAction"
 module: "Lang"
@@ -3148,10 +3344,17 @@ Il file `Modules/Lang/app/Actions/ReadTranslationFileAction.php` presenta confli
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Translation Standards](../translation-standards.md)
 - [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
 - [Translation File Management](../translation-file-management.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Translation Standards](../../translation-standards-3.md)
+- [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
+- [Translation File Management](../../translation-file-management-2.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 
@@ -3172,9 +3375,15 @@ Il file `Modules/Lang/app/Actions/ReadTranslationFileAction.php` presenta confli
 
 ## conflict_resolution_translation_file_syntax
 
+<<<<<<< HEAD
 *Consolidated from: `conflict_resolution_translation_file_syntax.md`*
 
 title: "Risoluzione Conflitto translation-file-syntax.md"
+=======
+*Consolidated from: `conflict-resolution-translation-file-syntax-2.md`*
+
+title: "Risoluzione Conflitto translation-file-syntax-2.md"
+>>>>>>> laraxot/dev
 module: "Lang"
 type: concept
 tags: [migrazione, filament]
@@ -3184,7 +3393,11 @@ qmd: "migrazione filament"
 related:
   - "./italian-text-refined-audit-report.md"
 ---
+<<<<<<< HEAD
 # Risoluzione Conflitto translation-file-syntax.md
+=======
+# Risoluzione Conflitto translation-file-syntax-2.md
+>>>>>>> laraxot/dev
 
 ## Problema Identificato
 
@@ -3379,9 +3592,15 @@ Quando si lavora sui file di traduzione, non è mai consentito rimuovere chiavi 
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Translation Standards](../translation-standards.md)
 - [Translation File Management](../translation-file-management.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Translation Standards](../../translation-standards-3.md)
+- [Translation File Management](../../translation-file-management-2.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 - [PHP Array Configuration Best Practices](../../Xot/docs/php_array_configuration_best_practices.md)
 
 ## Note per Sviluppatori Futuri
@@ -3402,7 +3621,11 @@ Quando si lavora sui file di traduzione, non è mai consentito rimuovere chiavi 
 
 ## conflict_resolution_writetranslationfileaction
 
+<<<<<<< HEAD
 *Consolidated from: `conflict_resolution_writetranslationfileaction.md`*
+=======
+*Consolidated from: `conflict-resolution-writetranslationfileaction-2.md`*
+>>>>>>> laraxot/dev
 
 title: "Risoluzione Conflitto WriteTranslationFileAction"
 module: "Lang"
@@ -3502,10 +3725,17 @@ Il file `Modules/Lang/app/Actions/WriteTranslationFileAction.php` presenta confl
 
 ## Collegamenti Correlati
 
+<<<<<<< HEAD
 - [Translation File Management](../translation-file-management.md)
 - [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
 - [Translation Standards](../translation-standards.md)
 - [Best Practices](../translation-keys-best-practices.md)
+=======
+- [Translation File Management](../../translation-file-management-2.md)
+- [PHPStan Level 10 Fixes](../phpstan-level10-fixes.md)
+- [Translation Standards](../../translation-standards-3.md)
+- [Best Practices](../../translation-keys-best-practices-3.md)
+>>>>>>> laraxot/dev
 
 ## Note per Sviluppatori Futuri
 

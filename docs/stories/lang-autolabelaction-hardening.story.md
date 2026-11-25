@@ -20,7 +20,11 @@ estimated_effort: "1.25 dev-day"
 blocked_by: []
 related:
   - "lang-translation-loading-fix.story.md"
+<<<<<<< HEAD
   - "../conflict_resolution_autolabelaction.md"
+=======
+  - "../conflict-resolution-autolabelaction-3.md"
+>>>>>>> laraxot/dev
   - "../docs/performance-optimization.md"
 owned_scope:
   - laravel/Modules/Lang/app/Actions/Filament/AutoLabelAction.php
@@ -78,7 +82,11 @@ Field::configureUsing()
 - Architettura: `Modules/Xot/app/Actions/CreateTranslateKeyAction.php` (pattern condiviso)
 - Related to: `lang-translation-loading-fix.story.md`
 - Pattern: `QueueableAction` in `bashscripts/ai/wiki/rules/no-services-rule.md`
+<<<<<<< HEAD
 - Documentazione: `conflict_resolution_autolabelaction.md` (analisi esistente)
+=======
+- Documentazione: `conflict-resolution-autolabelaction-2.md` (analisi esistente)
+>>>>>>> laraxot/dev
 
 ## Creazione (CREATE)
 

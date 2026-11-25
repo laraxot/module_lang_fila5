@@ -16,9 +16,15 @@ related:
 ## Collegamenti Bidirezionali
 - [Modulo <nome progetto> - Regole Consolidate Traduzioni](../../<nome progetto>/docs/translation-rules-consolidated.md)
 - [Modulo <nome progetto> - Implementazione Appointment Report](../../<nome progetto>/docs/appointment_report_translations_implementation.md)
+<<<<<<< HEAD
 - [Modulo User - Translation Best Practices](../../User/docs/translation_best_practices.md)
 - [Modulo User - Translation Best Practices](../../User/docs/translation_best_practices.md)
 - [Modulo User - Translation Best Practices](../../User/docs/translation_best_practices.md)
+=======
+- [Modulo User - Translation Best Practices](../../User/docs/translation-best-practices-2.md)
+- [Modulo User - Translation Best Practices](../../User/docs/translation-best-practices-2.md)
+- [Modulo User - Translation Best Practices](../../User/docs/translation-best-practices-2.md)
+>>>>>>> laraxot/dev
 
 ## Panoramica
 Il sistema di traduzioni utilizza `LangServiceProvider` per gestire le traduzioni in modo centralizzato e efficiente.

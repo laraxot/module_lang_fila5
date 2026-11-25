@@ -32,7 +32,13 @@ This document provides metadata for Windsurf about the integration of `mcamara/l
   ],
   ```
 - Consulta anche:
+<<<<<<< HEAD
   - [translation_keys_best_practices.md](../translation_keys_best_practices.md)
   - [translation_keys_rules.md](../translation_keys_rules.md)
   - [filament-translations.md](../filament-translations.md)
+=======
+  - [translation-keys-best-practices-3.md](../../translation-keys-best-practices-3.md)
+  - [translation-keys-rules-3.md](../../translation-keys-rules-3.md)
+  - [filament-translations-2.md](../../filament-translations-2.md)
+>>>>>>> laraxot/dev
   - [docs <nome progetto>](../../../<nome progetto>/docs/translations.md)

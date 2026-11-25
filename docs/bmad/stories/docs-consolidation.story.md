@@ -28,9 +28,15 @@ Eliminate duplicates, apply BMAD structure, zero orphans.
 | `automatic_translations.md` | Underscore variant | `automatic-translations.md` |
 | `cms_link.md` | Underscore variant | `cms-link.md` |
 | `changelog.md` | Root CHANGELOG.md is canonical | Removed both |
+<<<<<<< HEAD
 | `wiki/commands/INDEX.md` | Uppercase duplicate | `wiki/commands/index.md` |
 | `wiki/concepts/INDEX.md` | Uppercase duplicate | `wiki/concepts/index.md` |
 | `wiki/memories/INDEX.md` | Uppercase duplicate | `wiki/memories/index.md` |
+=======
+| `wiki/commands/INDEX.md` | Uppercase duplicate | `../../wiki/commands/index-3.md` |
+| `../../wiki/commands/index-3.md` | Uppercase duplicate | `../../wiki/commands/index-3.md` |
+| `../../wiki/commands/index-3.md` | Uppercase duplicate | `wiki/memories/index.md` |
+>>>>>>> laraxot/dev
 | `wiki/rules/INDEX.md` | Uppercase duplicate | `wiki/rules/index.md` |
 | `wiki/skills/INDEX.md` | Uppercase duplicate | `wiki/skills/index.md` |
 | `wiki/product/_da-riconciliare/INDEX.md` | Uppercase duplicate | lowercase |
@@ -51,7 +57,11 @@ Eliminate duplicates, apply BMAD structure, zero orphans.
 - **Language Patterns & How-To Guides** (8 files) → `wiki/how-to/`
   - advanced-language-switching.md
   - automatic-translations.md
+<<<<<<< HEAD
   - best-practices.md
+=======
+  - best-practices-3.md
+>>>>>>> laraxot/dev
   - composer-merge-plugin.md
   - autoregistration-commands.md
   - build-publish.yml.md
@@ -87,7 +97,11 @@ Eliminate duplicates, apply BMAD structure, zero orphans.
   - business-logic-overview.md → `wiki/overviews/`
 
 ### Rules Applied
+<<<<<<< HEAD
 1. **Lowercase filenames**: Standardized all index files to lowercase `index.md`
+=======
+1. **Lowercase filenames**: Standardized all index files to lowercase `index-3.md`
+>>>>>>> laraxot/dev
 2. **Dash convention**: Unified spacing in filenames (no underscores vs dashes)
 3. **BMAD structure**:
    - Architecture → `bmad/architecture/`

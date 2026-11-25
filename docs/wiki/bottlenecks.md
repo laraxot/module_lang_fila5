@@ -138,9 +138,15 @@ related:
 
 ### Collegamenti Interni
 - [Roadmap](roadmap.md)
+<<<<<<< HEAD
 - [Best Practices](best-practices.md)
 - [Best Practices](best-practices.md)
 - [Best Practices](best-practices.md)
+=======
+- [Best Practices](best-practices-3.md)
+- [Best Practices](best-practices-3.md)
+- [Best Practices](best-practices-3.md)
+>>>>>>> laraxot/dev
 - [Testing](testing.md)
 - [Testing](testing.md)
 ## Collegamenti tra versioni di bottlenecks.md

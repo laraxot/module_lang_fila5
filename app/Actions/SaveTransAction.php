@@ -15,7 +15,12 @@ use Spatie\QueueableAction\QueueableAction;
  * Scrive una chiave nel file di lingua del modulo: `execute()` per le chiavi mancanti (solo dove l'interruttore lo
  * permette), `persist()` per il salvataggio voluto dal pannello di traduzione.
  *
+<<<<<<< HEAD
  * @see docs/contracts/save-trans-action.md
+=======
+ * @see Modules/Lang/docs/contracts/save-trans-action.md
+ *
+>>>>>>> laraxot/dev
  * @contract docs/contracts/save-trans-action.md
  */
 class SaveTransAction

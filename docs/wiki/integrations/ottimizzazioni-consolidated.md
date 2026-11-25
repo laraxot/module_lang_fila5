@@ -325,12 +325,20 @@ php artisan test --testsuite=Lang
 
 - [**Documentazione Core Sistema**](../../../docs/core/)
 - [**PHPStan Guide**](../../../docs/core/phpstan-guide.md)
+<<<<<<< HEAD
 - [**Filament Best Practices**](../../../docs/core/filament-best-practices.md)
+=======
+- [**Filament Best Practices**](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
+>>>>>>> laraxot/dev
 - [**Convenzioni Sistema**](../../../docs/core/conventions.md)
 - [**Template Moduli**](../../../docs/templates/)
 - [**Documentazione Core Sistema**](../../docs/core/)
 - [**PHPStan Guide**](../../docs/core/phpstan-guide.md)
+<<<<<<< HEAD
 - [**Filament Best Practices**](../../docs/core/filament-best-practices.md)
+=======
+- [**Filament Best Practices**](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
+>>>>>>> laraxot/dev
 - [**Convenzioni Sistema**](../../docs/core/conventions.md)
 - [**Template Moduli**](../../docs/templates/)
 
@@ -418,7 +426,11 @@ docs/
 ├── configuration.md (configurazione completa)
 ├── usage-guide.md (utilizzo base)
 ├── translation-management.md (gestione traduzioni)
+<<<<<<< HEAD
 ├── best-practices.md (best practices)
+=======
+├── best-practices-3.md (best practices)
+>>>>>>> laraxot/dev
 ├── advanced-features.md (features avanzate)
 ├── api-reference.md (documentazione API)
 └── troubleshooting.md (risoluzione problemi)
@@ -456,7 +468,11 @@ php artisan lang:install
 - [Configuration](configuration.md)
 - [Usage Guide](usage-guide.md)
 - [Translation Management](translation-management.md)
+<<<<<<< HEAD
 - [Best Practices](best-practices.md)
+=======
+- [Best Practices](best-practices-3.md)
+>>>>>>> laraxot/dev
 - [API Reference](api-reference.md)
 
 ## Support
@@ -778,8 +794,13 @@ app/
 **Regola:** Tutti i file in lowercase con hyphens
 **Esempi:**
 - ✅ `language-management.md`
+<<<<<<< HEAD
 - ✅ `filament-resources.md`
 - ✅ `translation-system.md`
+=======
+- ✅ `filament-resources-3.md`
+- ✅ `translation-system-2.md`
+>>>>>>> laraxot/dev
 - ❌ `Language_Management.md`
 - ❌ `FilamentResources.md`
 
@@ -945,11 +966,19 @@ class Language extends Model
 ## 🔗 Collegamenti
 
 - [Documentazione Core](../../../../docs/core/)
+<<<<<<< HEAD
 - [Best Practices Filament](../../../../docs/core/filament-best-practices.md)
 - [Convenzioni Sistema](../../../../docs/core/conventions.md)
 - [Template Modulo](../../../../docs/templates/module-template.md)
 - [Documentazione Core](../../../docs/core/)
 - [Best Practices Filament](../../../docs/core/filament-best-practices.md)
+=======
+- [Best Practices Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
+- [Convenzioni Sistema](../../../../docs/core/conventions.md)
+- [Template Modulo](../../../../docs/templates/module-template.md)
+- [Documentazione Core](../../../docs/core/)
+- [Best Practices Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
+>>>>>>> laraxot/dev
 - [Convenzioni Sistema](../../../docs/core/conventions.md)
 - [Template Modulo](../../../docs/templates/module-template.md)
 
@@ -1122,8 +1151,13 @@ app/
 **Regola:** Tutti i file in lowercase con hyphens
 **Esempi:**
 - ✅ `language-management.md`
+<<<<<<< HEAD
 - ✅ `filament-resources.md`
 - ✅ `translation-system.md`
+=======
+- ✅ `filament-resources-3.md`
+- ✅ `translation-system-2.md`
+>>>>>>> laraxot/dev
 - ❌ `Language_Management.md`
 - ❌ `FilamentResources.md`
 
@@ -1289,7 +1323,11 @@ class Language extends Model
 ## 🔗 Collegamenti
 
 - [Documentazione Core](../../../../docs/core/)
+<<<<<<< HEAD
 - [Best Practices Filament](../../../../docs/core/filament-best-practices.md)
+=======
+- [Best Practices Filament](../../../../Xot/docs/consolidated/filament-best-practices-2.md)
+>>>>>>> laraxot/dev
 - [Convenzioni Sistema](../../../../docs/core/conventions.md)
 - [Template Modulo](../../../../docs/templates/module-template.md)
 
