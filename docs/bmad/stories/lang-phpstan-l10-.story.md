@@ -10,7 +10,7 @@ priority: P1
 related:
   - cluster3-phpstan-swarm.story.md
 
-- cluster3-phpstan-swarm-20261006.story.md
+  - cluster3-phpstan-swarm-20261006.story.md
 qmd: "lang phpstan l10 story level fixes"
 ---
 

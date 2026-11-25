@@ -38,68 +38,16 @@ Dei restanti 8 file: 6 a struttura piatta (un blocco per conflitto), 2
 ## Azione
 - 2 blocchi risolti automaticamente (un lato vuoto).
 - 6 blocchi divergenti risolti a mano, caso per caso: `00-index.md` → link
-<<<<<<< HEAD
-<<<<<<< .merge_file_owQgkl
-<<<<<<< .merge_file_otkgfY
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_3chEcP
-=======
->>>>>>> .merge_file_k0Q5jS
-  verificato al file reale (`AGENTS.md` maiuscolo esiste in root, `AGENTS.md`
-=======
-<<<<<<< HEAD
   verificato al file reale (`AGENTS.md` maiuscolo esiste in root, `agents.md`
 
 verificato al file reale (`AGENTS.md` maiuscolo esiste in root, `AGENTS.md`
-=======
-  verificato al file reale (`AGENTS.md` maiuscolo esiste in root, `AGENTS.md`
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_owQgkl
-<<<<<<< .merge_file_otkgfY
-=======
-  verificato al file reale (`AGENTS.md` maiuscolo esiste in root, `agents.md`
-
-verificato al file reale (`AGENTS.md` maiuscolo esiste in root, `AGENTS.md`
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_3chEcP
-=======
->>>>>>> .merge_file_k0Q5jS
   no); `README.md` → tenuto il contenuto reale HEAD, scartato lo stub
   generico DEV; `docs-archive-policy.md` → fusa la versione DEV (piu'
   aggiornata) con la frase aggiuntiva di HEAD, corretti 2 link rotti verso
   `bashscripts/ai/wiki/` (verificati via `find`, puntavano a `docs/wiki/`
-<<<<<<< HEAD
-<<<<<<< .merge_file_owQgkl
-<<<<<<< .merge_file_otkgfY
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_3chEcP
-=======
->>>>>>> .merge_file_k0Q5jS
-  inesistente); `wiki/index.md` (2 blocchi) → tenuta denominazione generica
-=======
-<<<<<<< HEAD
   inesistente); `wiki/INDEX.md` (2 blocchi) → tenuta denominazione generica
 
 inesistente); `wiki/index.md` (2 blocchi) → tenuta denominazione generica
-=======
-  inesistente); `wiki/index.md` (2 blocchi) → tenuta denominazione generica
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_owQgkl
-<<<<<<< .merge_file_otkgfY
-=======
-  inesistente); `wiki/INDEX.md` (2 blocchi) → tenuta denominazione generica
-
-inesistente); `wiki/index.md` (2 blocchi) → tenuta denominazione generica
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_3chEcP
-=======
->>>>>>> .merge_file_k0Q5jS
   "laraxot" invece del nome di progetto ospite hardcoded "base_fixcity_fila5"
   (Lang e' condiviso fra piu' progetti, `git remote -v`: `laraxot` +
   `provtv`), corretto lo slug rotto "progetto corrente" (spazio letterale)
@@ -109,35 +57,9 @@ inesistente); `wiki/index.md` (2 blocchi) → tenuta denominazione generica
   risolti a mano leggendo il contenuto reale, non con il parser piatto.
   `PRD.md`: "Laravel 12+ required" preferito a "13+" per coerenza con la
   tabella requisiti 6 righe sopra nello stesso file; "architecture.md"
-<<<<<<< HEAD
-<<<<<<< .merge_file_owQgkl
-<<<<<<< .merge_file_otkgfY
-<<<<<<< HEAD
-=======
->>>>>>> .merge_file_3chEcP
-=======
->>>>>>> .merge_file_k0Q5jS
-  preferito a "architecture.md" perche' 2 delle 3 generazioni impilate lo
-=======
-<<<<<<< HEAD
   preferito a "ARCHITECTURE.md" perche' 2 delle 3 generazioni impilate lo
 
 preferito a "architecture.md" perche' 2 delle 3 generazioni impilate lo
-=======
-  preferito a "architecture.md" perche' 2 delle 3 generazioni impilate lo
->>>>>>> laraxot/dev
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_owQgkl
-<<<<<<< .merge_file_otkgfY
-=======
-  preferito a "ARCHITECTURE.md" perche' 2 delle 3 generazioni impilate lo
-
-preferito a "architecture.md" perche' 2 delle 3 generazioni impilate lo
->>>>>>> laraxot/dev
-=======
->>>>>>> .merge_file_3chEcP
-=======
->>>>>>> .merge_file_k0Q5jS
   sceglievano.
 
 `docs/README.md`, `docs/index.md`, `docs/purpose.md` verificati coerenti ed
@@ -152,31 +74,8 @@ grep -rl '^<<<<<<< \|^=======$\|^>>>>>>> ' docs/ --include='*.md'
 ```
 
 Commit: `7402d521`.
-<<<<<<< HEAD
-<<<<<<< .merge_file_owQgkl
-<<<<<<< .merge_file_otkgfY
-<<<<<<< HEAD
-=======
-=======
->>>>>>> laraxot/dev
-=======
-=======
->>>>>>> .merge_file_3chEcP
-=======
-=======
->>>>>>> .merge_file_k0Q5jS
 
 ## Wave docs 2026-11-23
 
 Vedi canonica [lang-docs-conflict-marker-cleanup.story.md](./lang-docs-conflict-marker-cleanup.story.md):
 45 file docs Lang a 0 marker (`/bin/grep` line-start).
-<<<<<<< .merge_file_owQgkl
-<<<<<<< .merge_file_otkgfY
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-=======
-=======
->>>>>>> .merge_file_3chEcP
-=======
->>>>>>> .merge_file_k0Q5jS
->>>>>>> laraxot/dev

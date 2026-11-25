@@ -13,14 +13,7 @@ related:
 
 # Piano di miglioramento — Lang
 
-<<<<<<< .merge_file_aPe5Nk
-<<<<<<< .merge_file_MFwMYE
 =======
-=======
->>>>>>> .merge_file_K7vHhm
-<<<<<<< HEAD
-=======
-<<<<<<< .merge_file_oSXWcx
 Derivato dall'[audit](./audits/lang-audit.md).
 
 ## P0
@@ -55,13 +48,6 @@ Derivato dall'[audit](./audits/lang-audit.md).
 - [ ] PHPStan `Modules/Lang` = 0
 - [ ] Pest osservabile o skip motivato
 - [ ] ECC `00-index` aggiornato con esiti
-=======
->>>>>>> .merge_file_36WNOd
->>>>>>> laraxot/dev
-<<<<<<< .merge_file_aPe5Nk
->>>>>>> .merge_file_cBhwTv
-=======
->>>>>>> .merge_file_K7vHhm
 Derivato dall'[audit profondo](./audits/lang-audit.md). Epic e AC: [epics.md](./epics.md). Nessun P0.
 
 ## P1
