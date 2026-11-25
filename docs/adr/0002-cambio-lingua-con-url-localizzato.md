@@ -1,12 +1,14 @@
----
-title: "ADR — Cambio lingua con URL localizzato"
+---title: "ADR — Cambio lingua con URL localizzato"
 type: decision
-status: accepted
+status: superseded by 0001-cambio-lingua-con-url-localizzato.md
 created: 2026-11-23
 updated: 2026-11-24
 module: Lang
 qmd: "cambio lingua url localizzato"
 ---
+
+Superseded da [0001-cambio-lingua-con-url-localizzato.md](0001-cambio-lingua-con-url-localizzato.md).
+
 
 # ADR: cambio lingua con URL localizzato
 

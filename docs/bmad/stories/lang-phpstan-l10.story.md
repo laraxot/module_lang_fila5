@@ -11,8 +11,25 @@ related:
   - cluster3-phpstan-swarm.story.md
 qmd: "lang phpstan l10 story level fixes"
 ---
-
 # Lang — PHPStan Level 10 fixes (2026-10-06)
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Scopo funzionale
 
@@ -152,3 +169,22 @@ Verifica: `phpstan analyse` mirato su `View/`, `Models/Translation.php`, i 3 chi
 Problema NON risolto, trovato leggendo lo scopo: `resources/views/components/flag.blade.php` ignora `$name` e punta sempre a `Theme::asset('lang::svg/it.svg')`; quel file non esiste (le bandiere stanno in `resources/svg/flag/{codice}.svg`). Il componente mostra sempre una bandiera italiana rotta. Serve decidere la mappa locale -> codice paese (`en` -> `gb`/`us`) prima di correggerlo.
 
 Lezione: un `@var string` messo per "calmare" PHPStan su una view e' un sintomo di tipo allargato a monte; togliere l'annotazione e lasciar fluire il letterale fa verificare a PHPStan che la view esista davvero.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Tutti i file modificati passano `php -l`:
+```bash
+php -l Modules/Lang/app/Models/Translation.php ✓
+php -l Modules/Lang/app/Models/LanguageLine.php ✓
+php -l Modules/Lang/app/Models/Post.php ✓
+php -l Modules/Lang/app/Models/TranslationFile.php ✓
+php -l Modules/Lang/app/View/Components/Flag.php ✓
+php -l Modules/Lang/app/View/Components/LanguageSwitcher.php ✓
+php -l Modules/Lang/app/Actions/WriteTranslationFileAction.php ✓
+```

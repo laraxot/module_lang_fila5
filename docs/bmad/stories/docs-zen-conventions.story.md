@@ -9,8 +9,26 @@ updated: 2026-11-25
 parent: ../../../../Xot/docs/bmad/stories/docs-zen-conventions-swarm.story.md
 qmd: "lang docs bonifica kebab-case duplicati md5 frontmatter qmd template fabbricati da-riconciliare divergenza fusione"
 ---
-
 # Lang — bonifica docs `.md`
+
+## Context and Problem Statement
+
+Rumore nei docs (copie esatte, nomi UPPERCASE/underscore, template generici) degrada QMD e confonde gli agenti.
+Story ombrello: `laravel/Modules/Xot/docs/bmad/stories/docs-zen-conventions-swarm.story.md` (lane C).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Perche'
 
@@ -48,3 +66,13 @@ Story ombrello: `laravel/Modules/Xot/docs/bmad/stories/docs-zen-conventions-swar
 ## Gate
 
 Solo `.md` modificati: PHPStan/Pint/Pest non applicabili (skip documentato; PHPStan gia' 0). Verifica: misura md5/kebab/frontmatter ripetuta, YAML frontmatter parse (residui solo template), 0 riferimenti a path rimossi in `laravel/Modules/*/docs`, `laravel/Themes/*/docs`, `docs/`, `bashscripts/ai/wiki`.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

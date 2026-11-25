@@ -16,6 +16,24 @@ related:
 ---
 # Migrazioni UUID user_id e convenzione filename
 
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
+
 ## Scopo
 
 `posts.user_id` e `translations.user_id` devono poter contenere le chiavi UUID
@@ -126,6 +144,24 @@ In Lang esistono quattro file `create_*_table.php`: due coppie storiche per
 l'eventuale uso da consumer esterni prima di spostare o rimuovere la variante.
 
 ## Verifica eseguita
+
+- `php -l` sulla migrazione Translation: OK.
+- Pint `--test` sulla migrazione Translation: passed.
+- PHPStan `analyse Modules/Lang`: `[OK] No errors`.
+- Pest `Modules/Lang/tests/Unit/Models/TranslationTest.php`: 6 passed,
+  14 assertions.
+- `php artisan migrate --pretend --path=...update_translations_table.php`:
+  solo query di introspezione e nessun `CREATE TABLE`.
+- Blueprint Filament Lang: registra che il naming schema appartiene alle
+  migrazioni Xot/Lang; nessun componente UI era richiesto.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
 
 - `php -l` sulla migrazione Translation: OK.
 - Pint `--test` sulla migrazione Translation: passed.

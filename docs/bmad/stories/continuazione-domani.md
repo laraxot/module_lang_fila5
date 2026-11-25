@@ -18,8 +18,25 @@ related:
   - ../livewire-widget-decision-log.md
   - ../livewire-widget-epics.md
 ---
-
 # Lang — Continuazione Domani
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Stato verificato ora (sessione 2026-09-22, verifica su codice, non sulla doc)
 
@@ -83,3 +100,13 @@ related:
 
 `qmd query "Lang LanguageSwitcherWidget Change Switcher retire 12.1"` prima di
 riprendere; `qmd update` dopo la chiusura del punto 1 (correzione doc stale).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

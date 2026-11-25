@@ -21,6 +21,6 @@ Frontmatter (`title`, `type: decision`, `status`, `created`, `updated`, `decisio
 
 ## ADR presenti
 
-Elenco con stato: [index.md](index.md). Ultimo aggiunto: [filament-labels-are-autoconfigured-by-lang-provider](filament-labels-are-autoconfigured-by-lang-provider.md).
+Elenco con stato: [index.md](index.md). Ultimo aggiunto: [filament-labels-are-autoconfigured-by-lang-provider](0003-filament-labels-are-autoconfigured-by-lang-provider.md).
 
 Policy trasversale su dati sacri e test isolati: [0013-dati-sacri-migrazioni-e-test](../../../Xot/docs/adr/0013-dati-sacri-migrazioni-e-test.md).

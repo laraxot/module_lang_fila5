@@ -8,8 +8,25 @@ qmd: "lang docs conflict marker cleanup 2026 09 22.story"
 issues: []
 discussions: []
 ---
-
 # Story: Lang — pulizia marker di conflitto residui in docs/
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Status
 Done.
@@ -78,3 +95,20 @@ come vincolo di dominio Lang). Dedup chirurgica su
 
 Verifica: `/bin/grep -rIln '^<<<<<<< \|^>>>>>>> \|^=\{7\}$' laravel/Modules/Lang/docs` → vuoto.
 Status: done.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+```bash
+cd laravel/Modules/Lang
+grep -rl '^<<<<<<< \|^=======$\|^>>>>>>> ' docs/ --include='*.md'
+# atteso: solo docs/stories/changelog-case-duplicate-and-merge-conflict.story.md
+# (citazione intenzionale, non un conflitto reale)
+```
+
+Commit: `7402d521`.

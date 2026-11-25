@@ -30,8 +30,25 @@ owned_scope:
   - laravel/Modules/User/lang/lang/it/validation.php
   - laravel/Modules/Lang/tests/
 ---
-
 # Lang — Fix array_replace_recursive TypeError in FileLoader
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Story
 
@@ -128,3 +145,13 @@ it('loads user::validation as array', function () {
 
 - File di override `vendor/user/{locale}/validation.php` non presenti nel repo (controllare su produzione)
 - Possibile collasso di cache traduzioni (`php artisan config:clear`)
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

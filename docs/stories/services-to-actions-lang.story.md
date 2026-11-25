@@ -13,8 +13,25 @@ related:
   - ../../../../bmad-output/epic-code-standards-services-mixed-const.md
   - ../../../../bashscripts/ai/wiki/rules/actions-business-logic.md
 ---
-
 # Services -> Actions nel modulo Lang
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Richiesta
 
@@ -57,3 +74,16 @@ copre `TranslatorAdapter`.
   codice, nominata "Action"). Fuori perimetro: da confrontare con `TranslatorAdapter` e consolidare.
 - `tests/Unit/Services/TranslatorServiceTest.php` andrebbe rinominato in `TranslatorAdapterTest` (non fatto per
   non toccare file fuori perimetro).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+- `rg TranslatorService` / `Modules\Lang\Services` su `laravel/Modules`, `Themes`, `app`, `config`, `routes`,
+  `resources`, `tests` (esclusi docs/vendor): resta solo l'etichetta del `describe()` nel test e una riga di
+  CHANGELOG storico.
+- PHPStan (`phpstan.neon`, da `laravel/`) su `Modules/Lang/app/Adapters`: `[OK] No errors` (esecuzione unica per i cinque moduli, dettaglio nella story Media).

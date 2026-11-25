@@ -15,8 +15,25 @@ swarm:
   story: laravel/Modules/Xot/docs/bmad/stories/phpstan-modules-swarm-random-20261006.story.md
 qmd: "cluster3 phpstan swarm story lang 20261006"
 ---
-
 # Lang — swarm cluster3 PHPStan 2026-10-06
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Scopo modulo
 
@@ -55,3 +72,13 @@ Lang = traduzioni e auto-label: `Translation`/`LanguageLine`,
 - `php -l`: verde.
 - PHPStan modulo: residuo (load), nessuna evidenza di errori.
 - Pest: skip (modulo sotto editing concorrente).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

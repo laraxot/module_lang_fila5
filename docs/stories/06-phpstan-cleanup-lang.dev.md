@@ -10,8 +10,25 @@ related:
   - ./2026-10-06-phpstan-cleanup-lang.story.md
 qmd: "06 phpstan cleanup lang dev"
 ---
-
 # [DEV] PHPStan cleanup modulo Lang
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Technical Plan
 
@@ -84,3 +101,22 @@ Prima: 108 errori in 11 file (lista del gruppo) -> dopo: 0 errori reali di codic
   garantisce. Verificare l'intento (qui: escludere falsi positivi) prima di toglierla.
 - **Pitfall di tooling**: in uno script Python con stringhe non raw, `Safe\file_get_contents` diventa form-feed (`\f`);
   usare sempre `r'''...'''` quando si scrivono namespace PHP.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+```bash
+cd laravel
+./vendor/bin/phpstan analyse Modules/Lang --memory-limit=-1 --no-progress
+# risultato: 3 errori classConstant.nativeTypeNotSupported (Post.php:121, LanguageLineSeeder.php:17, TranslationSeeder.php:16)
+php -l Modules/Lang/app/Enums/TranslationStatusEnum.php
+grep -rnE "STATUS_(SAVED|CHANGED)" Modules Themes --include='*.php'   # nessun risultato
+```
+
+Prima: 108 errori in 11 file (lista del gruppo) -> dopo: 0 errori reali di codice; 3 errori di configurazione
+(`^8.2` vs costanti tipizzate), vedi Analysis nella story.

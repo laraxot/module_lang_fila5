@@ -32,8 +32,25 @@ owned_scope:
   - laravel/Modules/Lang/lang/en/lang_service.php
   - laravel/Modules/Lang/docs/stories/lang-duplicate-array-keys.story.md
 ---
-
 # LANG-7.3 — chiavi duplicate in `lang_service.php`
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Story
 
@@ -234,3 +251,13 @@ regolare, e fallisce in silenzio appena qualcosa è annidato diversamente. Il to
 ha questo limite: `php /tmp/dupkeys.php` è tre volte più corto del parser a livelli e trova
 i duplicati a **qualunque** profondità. Vale la pena portarlo in
 `bashscripts/quality-gates/`.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

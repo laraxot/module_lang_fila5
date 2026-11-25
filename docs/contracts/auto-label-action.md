@@ -6,7 +6,7 @@ tags: [contract, action, filament, translations, labels]
 created: 2026-11-24
 updated: 2026-11-24
 related:
-  - ../adr/filament-labels-from-module-translation-files.md
+  - ../adr/0004-filament-labels-from-module-translation-files.md
   - ../../app/Actions/Filament/AutoLabelAction.php
   - ../../app/Providers/LangServiceProvider.php
   - ../../tests/Feature/AutoLabelActionContractTest.php
@@ -21,7 +21,7 @@ qmd: "AutoLabelAction etichetta automatica Filament componente chiave traduzione
 
 Dà a ogni componente Filament (campo, colonna, filtro, entry, step, sezione, azione) l'etichetta e i testi presi dal
 file di lingua del modulo che lo usa. È applicata a **tutti** i componenti da `LangServiceProvider::registerFilamentLabel()`
-con `configureUsing()`. Perché: [ADR etichette dai file di lingua](../adr/filament-labels-from-module-translation-files.md).
+con `configureUsing()`. Perché: [ADR etichette dai file di lingua](../adr/0004-filament-labels-from-module-translation-files.md).
 Sorgente: `app/Actions/Filament/AutoLabelAction.php`.
 
 Test: `cd laravel && vendor/bin/pest Modules/Lang/tests/Feature/AutoLabelActionContractTest.php`.

@@ -14,8 +14,25 @@ tags:
   - index
   - audit
 ---
-
 # Lang: audit e ricostruzione indice docs/index.md
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 **Contesto**: `Modules/Lang/docs/` contiene 1235 file `.md` (540 solo al primo livello), con moltissime varianti quasi-duplicate dello stesso argomento (`-1`, `_underscore`, `MAIUSCOLO`, `-sumy`) accumulate nel tempo. Non esisteva un indice reale, solo uno stub auto-generato vuoto.
 
@@ -24,3 +41,13 @@ tags:
 **Cosa NON e' stato fatto**: nessun file `.md` esistente e' stato cancellato, rinominato o spostato. Le varianti duplicate restano al loro posto, elencate nella sezione "Storico / da consolidare" di `docs/index.md` in attesa di un intervento di consolidamento dedicato (fuori scope di questa story).
 
 **Follow-up suggeriti**: consolidare `docs/integration/` e `docs/_integration/` (contenuto sovrapposto ma non identico); dare un sotto-indice a `docs/wiki/integrations/` (158 file piatti); ripulire i doppioni interni di `docs/roadmap/` (numerazione vs nomi bare).
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).

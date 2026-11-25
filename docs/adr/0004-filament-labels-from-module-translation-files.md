@@ -50,7 +50,7 @@ Domanda: dove vive il testo che l'utente vede su campi, colonne, azioni e sezion
 ## Conseguenze
 
 - Pro: un campo nuovo ha l'etichetta nelle lingue del modulo senza codice; in locale la chiave mancante viene creata
-  (vedi [ADR chiavi mancanti solo in locale](missing-translations-written-only-in-local.md)).
+  (vedi [ADR chiavi mancanti solo in locale](0007-missing-translations-written-only-in-local.md)).
 - Contro: `debug_backtrace()` a ogni componente creato; la chiave dipende da quale classe chiama (spostare un form in
   un'altra classe cambia la chiave); un'etichetta mancante in produzione mostra il nome del campo.
 - Debito: esistono due `AutoLabelAction` (Lang, registrata; Xot, con file `.to_lang` accanto) e 546 `->label(` nel

@@ -28,8 +28,25 @@ owned_scope:
   - laravel/Modules/Lang/tests/Unit/LangHundredPercentCoverageTest.php
   - laravel/Modules/Lang/docs/stories/lang-services-to-actions.story.md
 ---
-
 # Lang — app/Services retired, no-services-rule compliance
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Story
 
@@ -102,6 +119,23 @@ modulo (mai committato). `lang/it/txt.php` era già modificato prima dell'inizio
 continuato a cambiare durante il lavoro: lasciato intatto ed escluso dal commit.
 
 ## Verifica
+
+- PHPStan: baseline vera (`clear-result-cache` + `analyse Modules/Lang`) 0 errori → finale 0 errori.
+- Pest: run completo bloccato da un `dddx()` pre-esistente in `SaveTransAction.php` (uccide il
+  processo PHP, non introdotto da questa story). Verifica mirata con `--filter` sui tre test
+  toccati: 6 passed (15 assertions).
+- PHPMD: crash pre-esistente sull'intero modulo (`visitAnonymousClass`); scoped ai due file di test
+  modificati, solo debito pre-esistente fuori dalle righe toccate.
+
+Dettagli completi: `../coverage.md` (sezione "2026-09-04 — app/Services retired").
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
 
 - PHPStan: baseline vera (`clear-result-cache` + `analyse Modules/Lang`) 0 errori → finale 0 errori.
 - Pest: run completo bloccato da un `dddx()` pre-esistente in `SaveTransAction.php` (uccide il

@@ -6,7 +6,7 @@ tags: [contract, action, translations, lang-files]
 created: 2026-11-24
 updated: 2026-11-24
 related:
-  - ../adr/missing-translations-written-only-in-local.md
+  - ../adr/0007-missing-translations-written-only-in-local.md
   - ../../app/Actions/SaveTransAction.php
   - ../../tests/Feature/SaveTransActionDefaultTest.php
   - ../../tests/Feature/SaveTransActionRespectsSwitchTest.php
@@ -25,7 +25,7 @@ Scrive una chiave di traduzione nel file PHP di lingua del modulo. Due ingressi 
 - `persist()`: la chiama il pannello di traduzione (`TranslationFileResource/Pages/EditTranslationFile.php`) quando il
   traduttore preme «Salva»; scrive sempre.
 
-Perché l'interruttore: [ADR chiavi mancanti scritte solo in locale](../adr/missing-translations-written-only-in-local.md).
+Perché l'interruttore: [ADR chiavi mancanti scritte solo in locale](../adr/0007-missing-translations-written-only-in-local.md).
 Sorgente: `app/Actions/SaveTransAction.php`.
 
 Test: `cd laravel && vendor/bin/pest Modules/Lang/tests/Feature/SaveTransActionDefaultTest.php Modules/Lang/tests/Feature/SaveTransActionRespectsSwitchTest.php`.

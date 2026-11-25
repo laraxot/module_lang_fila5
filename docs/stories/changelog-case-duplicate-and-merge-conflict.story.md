@@ -8,8 +8,25 @@ qmd: "changelog case duplicate and merge conflict.story"
 issues: []
 discussions: []
 ---
-
 # Story: Lang — CHANGELOG.MD duplicato + conflitto di merge non risolto in CHANGELOG.md
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Status
 Done.
@@ -47,6 +64,21 @@ voci gia' presenti sotto (dev.12, dev.11, ...), invece di scartarne una.
   dal changelog vero).
 
 ## Verifica
+```bash
+grep -n '^<<<<<<<\|^=======\|^>>>>>>>' laravel/Modules/Lang/CHANGELOG.md
+# atteso: nessun output
+find laravel/Modules/Lang -maxdepth 1 -iname 'CHANGELOG.md' | wc -l
+# atteso: 1
+```
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
 ```bash
 grep -n '^<<<<<<<\|^=======\|^>>>>>>>' laravel/Modules/Lang/CHANGELOG.md
 # atteso: nessun output

@@ -8,8 +8,25 @@ qmd: "consolidation story lang organization"
 related:
   - ../../../../Xot/docs/bmad/stories/docs-consolidate-redundant-md.story.md
 ---
-
 # Lang Module Docs Consolidation (2026-10-06)
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Objective
 Consolidate and organize 43 orphaned .md files across Lang module docs directory.
@@ -184,3 +201,18 @@ Stub ≤14 righe, `status: superseded`, `superseded_by`, frontmatter+qmd. Nessun
 - `module-bmad-audit.story.md` — audit profondo distinto dalla baseline (canone separato).
 - `continuazione-domani.md` vs `.story.md` — non exact (backlog vs note).
 - Exact-dup actionable restanti in `Lang/docs`: **0**.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+✓ No duplicate files (all case variants consolidated)
+✓ All files categorized per BMAD rules
+✓ No orphaned files in docs/ root (except index & README)
+✓ Structure follows BMAD architecture pattern
+✓ Legacy directories cleaned up
+✓ README.md created for navigation

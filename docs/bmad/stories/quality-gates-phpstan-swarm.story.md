@@ -11,8 +11,25 @@ scope: module:Lang
 created: 2026-09-23
 updated: 2026-09-23
 ---
-
 # PHPStan quality gate swarm — modulo Lang
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Contesto
 
@@ -92,3 +109,15 @@ story/doc precedente che attesta lo stesso stato (qui
 `PHPSTAN_L10.md`, 2026-08-02) prima di aprire una nuova storia da zero:
 in questo caso la nuova story serve solo a marcare la data di
 riconferma e il contesto (run di swarm), non a documentare un fix.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Comando e output riportati sopra (sezione "Comando PHPStan eseguito" /
+"Esito"), rieseguito una sola volta essendo il risultato già "No errors"
+al primo lancio — nessun fix da riverificare.

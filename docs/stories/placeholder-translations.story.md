@@ -8,8 +8,25 @@ owner: Lang
 created: 2026-11-10
 updated: 2026-11-10
 ---
-
 # Niente traduzioni segnaposto, niente titoli di sezione doppi
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Problema
 
@@ -26,3 +43,13 @@ updated: 2026-11-10
 - **Pulizia dei file di lingua** con `bashscripts/tools/lang/clean-placeholder-translations.php` (repo base):
   - rimuove i valori uguali alla chiave del campo e i file `.php` senza nome;
   - non tocca i file che chiamano funzioni o usano variabili.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).
