@@ -14,6 +14,25 @@ qmd: "Lang ADR architecture decision record MADR formato localizzazione etichett
 
 Un ADR del modulo Lang registra una scelta difficile da invertire, sorprendente o frutto di un trade-off reale su localizzazione, traduzioni e cambio lingua. Ogni affermazione ha un file di prova. Template condiviso: [0000-template](../../../Xot/docs/adr/0000-template.md); standard: [Xot ADR](../../../Xot/docs/adr/README.md).
 
+## Regola delle chiavi
+
+Le chiavi nuove seguono la forma canonica:
+
+```text
+<namespace>::<file>.<collection>.<key>.<type>
+```
+
+Il segmento `<file>` è il nome del file PHP in `lang/<locale>`; `<type>` è
+sempre esplicito (`label`, `title`, `description`, `message`, ecc.). Perciò
+`trade::widgets.signal.none_value` è incompleta: non dichiara il tipo della
+foglia e può risolvere un gruppo invece di una stringa. Un esempio completo è
+`trade::widgets.signal.empty.value`.
+
+Quando una chiave viene corretta, codice chiamante e cataloghi delle lingue
+supportate devono essere aggiornati nello stesso cambiamento, mantenendo i
+placeholder. Il riferimento operativo condiviso è
+[Xot — protocollo delle chiavi di traduzione](../../Xot/docs/adr/translation-key-protocol.md).
+
 ## Formato MADR
 
 Frontmatter (`title`, `type: decision`, `status`, `created`, `updated`, `module`, `decision-makers`, `qmd`) e sezioni nell'ordine: `## Contesto`, `## Driver della decisione`, `## Alternative scartate`, `## Decisione`, `## Conseguenze`, `## Conferma`. La Conferma è un test esistente, un comando eseguibile da `laravel/` o una regola di revisione; se non c'è, lo dice («Nessuna conferma automatica oggi; proposta: …»). Se il codice contraddice l'ADR si aggiunge `## Stato attuale` (caso di 0004). Nome file `NNNN-kebab-case.md`, senza date.
