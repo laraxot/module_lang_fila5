@@ -13,7 +13,12 @@ use Modules\Lang\Filament\Widgets\LanguageSwitcherWidget;
  *
  * Wrappa il LanguageSwitcherWidget per l'uso nei temi tramite sintassi Blade.
  *
- * @see Modules/Lang/docs/contracts/language-switcher-component.md
+ * @see Modules/Lang/docs/language-switcher-and-flags.md
+ * @see docs/contracts/language-switcher.md
+ * @see docs/contracts/language-switcher-component.md
+ *
+ * @contract docs/contracts/language-switcher.md
+ * @contract docs/contracts/language-switcher-component.md
  */
 class LanguageSwitcher extends Component
 {
@@ -33,7 +38,7 @@ class LanguageSwitcher extends Component
     /**
      * Renderizza il componente con URL già risolti dal widget.
      *
-     * @see Modules/Lang/docs/contracts/language-switcher-component.md
+     * @see Modules/Lang/docs/language-switcher-and-flags.md
      */
     public function render(): View
     {

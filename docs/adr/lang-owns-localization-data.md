@@ -1,53 +1,46 @@
 ---
-status: accepted
+title: "Stub — Lang possiede i dati di localizzazione (superseded)"
+type: decision
+status: superseded
+created: 2026-11-23
+updated: 2026-11-26
 module: Lang
+decision-makers: [Lang module owner]
+superseded_by: ./0005-lang-owns-localization-data.md
+qmd: "stub superseded ADR Lang lang-owns-localization-data → 0005-lang-owns-localization-data"
 ---
 
-# Lang possiede i dati di localizzazione
+# Stub — Lang possiede i dati di localizzazione (superseded)
+
+STUB → [0005-lang-owns-localization-data.md](0005-lang-owns-localization-data.md)
 
 ## Contesto
 
-Le lingue supportate attraversano routing, contenuti CMS, notifiche e interfacce.
-
-## Decisione
-
-Lang governa selezione e dati di traduzione; i moduli owner forniscono le chiavi e il tema non duplica traduzioni di dominio.
-
-La forma delle chiavi è un contratto condiviso, non una convenzione locale del
-modulo che la consuma:
-
-```text
-<namespace>::<file>.<collection>.<key>.<type>
-```
-
-Il namespace resta quello dell’owner del testo, il file è il catalogo PHP e
-la foglia termina con un tipo esplicito. Di conseguenza,
-`__('trade::widgets.signal.none_value')` è errata: manca il tipo finale e non
-consente di distinguere una foglia stringa da un gruppo di traduzioni. La
-forma corretta deve riflettere la struttura del catalogo, per esempio
-`__('trade::widgets.signal.empty.value')`.
-
-Questa regola vale per Blade, PHP e componenti Filament. La migrazione di una
-chiave aggiorna insieme tutti i chiamanti e i cataloghi `it`/`en` (e le altre
-lingue supportate), senza fallback o testo hardcoded per nascondere una
-struttura errata.
+Esisteva un path kebab non numerato per la decisione «Lang possiede i dati di
+localizzazione». Il canone del modulo usa basename `NNNN-slug.md`.
 
 ## Driver della decisione
 
-- Mantenere fallback e routing coerenti.
+- Un solo ADR vivo per la stessa decisione (DRY).
+- Path legacy non devono rimanere due ADR completi sullo stesso tema.
+- I link storici al kebab devono puntare al canone numerato.
+
+## Decisione
+
+Questo file è **superseded**. Canonico:
+[0005-lang-owns-localization-data.md](0005-lang-owns-localization-data.md).
 
 ## Alternative scartate
 
-- Hardcodare le stringhe nelle view.
-- Gestire una configurazione lingua indipendente per ogni tema.
+- Tenere due ADR vivi sulla stessa decisione: doppia fonte di verità.
+- Cancellare il file senza nota: rompe i link legacy al path kebab.
 
 ## Conseguenze
 
-Le lingue restano coerenti tra superfici; una nuova chiave deve avere una sorgente owner e fallback verificabile.
+- Pro: un solo ADR da aggiornare (`0005-…`); il kebab resta un puntatore.
+- Contro: chi apre il kebab deve seguire il link al canone.
 
 ## Conferma
 
-Verificare risoluzione locale, fallback e cataloghi del modulo Lang.
-Verificare inoltre che ogni chiave nuova abbia quattro segmenti dopo `::`, che
-la foglia sia una stringa in ogni catalogo e che i placeholder coincidano tra
-le lingue.
+- Contenuto decisionale solo in `0005-lang-owns-localization-data.md`.
+- Frontmatter `status: superseded` e link relativo al canone presenti.
