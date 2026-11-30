@@ -9,14 +9,11 @@ use Modules\Lang\Datas\TranslationData;
 use Modules\Xot\Actions\Arr\SaveArrayAction;
 use Spatie\QueueableAction\QueueableAction;
 
-<<<<<<< HEAD
-=======
 /**
  * @see docs/contracts/publish-translation-action.md
  *
  * @contract docs/contracts/publish-translation-action.md
  */
->>>>>>> laraxot/dev
 class PublishTranslationAction
 {
     use QueueableAction;

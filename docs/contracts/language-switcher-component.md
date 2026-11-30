@@ -1,61 +1,5 @@
 ---
-<<<<<<< HEAD
-title: "Contratto del componente language switcher"
-type: presentation-contract
-owner: Lang
-status: accepted
-updated: 2026-11-23
-contract: Modules\\Lang\\View\\Components\\LanguageSwitcher
----
 
-# Contratto del componente language switcher
-
-## Input
-
-- locale corrente fornito dall'applicazione;
-- lingue supportate da `LaravelLocalization` tramite il widget Lang.
-
-## Output
-
-La view Blade riceve una collection di lingue con codice, nomi, bandiera e URL
-localizzato già calcolato dal widget.
-
-## Invarianti
-
-- la view non usa `$this`: è un componente Blade, non una view Livewire;
-- la view non genera URL né contiene fallback di localizzazione;
-- ogni link usa l'URL prodotto da `LanguageSwitcherWidget::getLanguageUrl()`;
-- il cambio lingua è una navigazione HTML ordinaria.
-
-## Effetti collaterali
-
-Nessuno nella view. La navigazione successiva è gestita dal browser e dalle
-route localizzate.
-
-## Errori
-
-Il widget applica il fallback previsto per locale non supportato o URL non
-stringa; la view non deve duplicarlo.
-
-## Non fa
-
-- non invoca metodi sul contesto Blade;
-- non definisce funzioni globali PHP;
-- non persiste preferenze nel browser;
-- non implementa un secondo language switcher Livewire.
-
-## Verifica
-
-- `Modules/Lang/tests/Unit/Filament/LanguageSwitcherWidgetTest.php` verifica la
-  generazione degli URL;
-- la pagina localizzata verifica che la view sia renderizzabile senza contesto
-  Livewire.
-
-La view Blade riceve lingue con URL già calcolati da
-`LanguageSwitcherWidget::getLanguageUrl()`. Non usa `$this`, non definisce
-funzioni globali e non invoca metodi Livewire: il cambio lingua è una
-navigazione HTML ordinaria.
-=======
 title: "Contratto — LanguageSwitcher (markup della vista)"
 type: contract
 action: "Modules\\Lang\\View\\Components\\LanguageSwitcher"
@@ -109,4 +53,3 @@ Test: `cd laravel && vendor/bin/pest Modules/Lang/tests/Unit/LangCoverageBoostTe
 
 - Il test di INV-1 e INV-2 (`tests/Unit/LangCoverageBoostTest.php:195-221`) asserisce solo `href=` e l'assenza della stringa `$this` nell'HTML renderizzato: non verifica che l'URL sia quello del widget né l'assenza di `wire:`.
 - La vista ha l'etichetta `aria-label` presa da `lang::widgets.language_switcher.select_language`: la chiave non è verificata da un test in questa passata.
->>>>>>> laraxot/dev

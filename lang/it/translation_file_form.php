@@ -16,8 +16,6 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
-<<<<<<< HEAD
-=======
         'content' => [
             'navigation' => [
                 'label' => [
@@ -108,7 +106,6 @@ return [
                 ],
             ],
         ],
->>>>>>> laraxot/dev
     ],
     'sections' => [
         'empty' => [

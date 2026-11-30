@@ -12,7 +12,11 @@ class AdminPanelProvider extends XotBasePanelProvider
 {
     protected string $module = 'Lang';
 
-<<<<<<< HEAD
+    /**
+     * Aggiunge SpatieTranslatable al pannello admin Lang.
+     *
+     * @see Modules/Lang/docs/filament-auto-labels.md
+     */
     #[\Override]
     public function panel(Panel $panel): Panel
     {
@@ -31,18 +35,5 @@ class AdminPanelProvider extends XotBasePanelProvider
         ]);
 
         return $panel;
-=======
-    /**
-     * Aggiunge SpatieTranslatable al pannello admin Lang.
-     *
-     * @see Modules/Lang/docs/filament-auto-labels.md
-     */
-    #[\Override]
-    public function panel(Panel $panel): Panel
-    {
-        return parent::panel($panel)->plugins([
-            SpatieTranslatablePlugin::make()->defaultLocales(['en', 'it']),
-        ]);
->>>>>>> laraxot/dev
     }
 }

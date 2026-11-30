@@ -78,11 +78,7 @@ Tutti i campi di traduzione ora includono la struttura completa a 7 elementi:
 
 ### Documentazione Centrale
 - `/docs/translation-field-structure-complete.md` - Standard completi per tutti i campi
-<<<<<<< HEAD
-- `/docs/translation-refactor-complete-summary-2025-08-08.md` - Questo documento
-=======
 - `/docs/translation-refactor-complete-summary.md` - Questo documento
->>>>>>> laraxot/dev
 
 ### Documentazione Moduli
 - `/Modules/User/docs/translation-city-field-refactor-2025-08-08.md` - Dettagli refactor modulo User
@@ -169,8 +165,6 @@ Tutti i campi di traduzione ora includono la struttura completa a 7 elementi:
 **Stato**: ✅ COMPLETATO  
 **Validazione**: ✅ SUPERATA  
 **Qualità**: ✅ CONFORME AGLI STANDARD
-<<<<<<< HEAD
-=======
 
 
 ## Storico unito da `translation-refactor-complete-summary.md`
@@ -337,4 +331,3 @@ discussions: []
 **Stato**: ✅ COMPLETATO  
 **Validazione**: ✅ SUPERATA  
 **Qualità**: ✅ CONFORME AGLI STANDARD
->>>>>>> laraxot/dev

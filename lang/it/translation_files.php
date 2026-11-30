@@ -38,11 +38,6 @@ return [
         ],
         'lang' => [
             'icon' => 'lang',
-<<<<<<< HEAD
-        ],
-        'layout' => [
-            'icon' => 'layout',
-=======
             'label' => 'lang',
         ],
         'layout' => [
@@ -51,7 +46,6 @@ return [
         ],
         'create' => [
             'label' => 'create',
->>>>>>> laraxot/dev
         ],
     ],
 ];

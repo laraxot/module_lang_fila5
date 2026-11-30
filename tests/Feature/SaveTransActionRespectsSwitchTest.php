@@ -6,10 +6,7 @@ use Modules\Lang\Actions\SaveTransAction;
 use Modules\Lang\Tests\TestCase;
 
 use function Safe\file_get_contents;
-<<<<<<< HEAD
-=======
 use function Safe\unlink;
->>>>>>> laraxot/dev
 
 uses(TestCase::class);
 
@@ -46,8 +43,6 @@ it('sotto test non scrive nemmeno senza configurazione esplicita', function (): 
 
     expect(is_file($target) ? file_get_contents($target) : null)->toBe($before);
 })->group('LANG-SAVETRANS-INV-1');
-<<<<<<< HEAD
-=======
 
 it('rifiuta una chiave senza nome file invece di creare lang/it/.php', function (): void {
     // Caso reale: le azioni del menu utente risalivano alla pagina Dashboard e la chiave
@@ -64,4 +59,3 @@ it('rifiuta una chiave senza nome file invece di creare lang/it/.php', function 
 
     expect($created)->toBeFalse();
 })->group('LANG-SAVETRANS-INV-6');
->>>>>>> laraxot/dev

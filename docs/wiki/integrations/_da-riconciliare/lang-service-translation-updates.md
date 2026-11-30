@@ -164,8 +164,6 @@ La gestione delle traduzioni deve essere:
 **Autore**: Sistema di gestione traduzioni Laraxot  
 **Versione**: 1.0  
 **Stato**: Implementato e testato
-<<<<<<< HEAD
-=======
 
 
 ## Storico unito da `lang-service-translation-updates.md`
@@ -331,4 +329,3 @@ discussions: []
 **Autore**: Sistema di gestione traduzioni Laraxot  
 **Versione**: 1.0  
 **Stato**: Implementato e testato
->>>>>>> laraxot/dev

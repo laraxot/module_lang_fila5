@@ -86,8 +86,6 @@ Rilevato con `laravel/tools/phpmd.sh` e il ruleset di progetto (`laravel/phpmd-r
 *Ultimo aggiornamento: [DATE]*
 *Ultimo aggiornamento: [DATE]*
 *Ultimo aggiornamento: 2025-01-06*
-<<<<<<< HEAD
-=======
 
 
 ## Storico unito da `quality-improvements.md`
@@ -155,4 +153,3 @@ Migliorare la qualità del codice del modulo Lang utilizzando PHPStan livello 10
 - [Troubleshooting](./TROUBLESHOOTING.md)
 
 *Ultimo aggiornamento: 2025-01-06*
->>>>>>> laraxot/dev

@@ -1,27 +1,4 @@
-<<<<<<< HEAD
-# Language switcher presentation contract
 
-```yaml
-type: presentation-contract
-owner: Modules\Lang\View\Components\LanguageSwitcher
-input: current application locale and configured supported locales
-output: accessible locale dropdown with localized href values
-```
-
-## Invariants
-
-- `LANG-SWITCHER-001`: each supported locale is rendered as a normal anchor.
-- `LANG-SWITCHER-002`: links use the widget's localized URL and do not require a Livewire component context.
-- `LANG-SWITCHER-003`: the current locale is marked with `aria-current="page"`.
-
-## Errors and fallbacks
-
-The widget falls back to `/{locale}` when localization cannot create a URL. The view must remain renderable as a normal Blade component; `$this` and `wire:click` are not presentation dependencies.
-
-## Non-goals
-
-This component does not persist locale preferences or implement locale selection business logic.
-=======
 ---
 title: "Contratto — LanguageSwitcher (componente Blade: dati alla vista)"
 type: contract
@@ -84,4 +61,3 @@ Test: `cd laravel && vendor/bin/pest Modules/Lang/tests/Unit/LangCoverageBoostTe
   INV-2 descrive un comportamento che oggi non può accadere. La chiave `lang.language_switcher.enabled` è letta solo da `tests/Unit/LangHundredPercentCoverageTest.php:146` e `:650`,
   in nessun file di `app/` né di `config/`: un test che si aspetta la vista vuota con quella chiave a `false` non ha un'implementazione che lo soddisfi (difetto da decidere: far leggere la chiave a `canView()`, oppure togliere il ramo e i test).
 - I vecchi ID `LANG-SWITCHER-001..003` di questo file sono sostituiti da `LANG-SWITCHER-INV-N` (dati), `LANG-SWITCHVIEW-INV-N` (markup) e `LANG-SWITCHWIDGET-INV-N` (widget).
->>>>>>> laraxot/dev

@@ -9,11 +9,8 @@ use Throwable;
 
 /**
  * PHPStan-safe assertion chain for Pest tests (avoids Pest\Mixins\Expectation @internal).
-<<<<<<< HEAD
-=======
  *
  * @see Modules/Lang/docs/testing.md
->>>>>>> laraxot/dev
  */
 final class Ensure
 {
@@ -76,13 +73,9 @@ final class Ensure
     }
 
     /**
-<<<<<<< HEAD
-     * @param list<int|string> $keys
-=======
      * @see Modules/Lang/docs/testing.md
      *
      * @param  list<int|string>  $keys
->>>>>>> laraxot/dev
      */
     public function toHaveKeys(array $keys): self
     {
@@ -108,15 +101,10 @@ final class Ensure
     }
 
     /**
-<<<<<<< HEAD
-     * @param callable(): mixed $callback
-     * @param class-string<Throwable> $exception
-=======
      * @see Modules/Lang/docs/testing.md
      *
      * @param  callable(): mixed  $callback
      * @param  class-string<Throwable>  $exception
->>>>>>> laraxot/dev
      */
     public static function throws(callable $callback, string $exception, ?string $message = null): void
     {

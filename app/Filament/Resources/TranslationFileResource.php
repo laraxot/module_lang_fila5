@@ -5,13 +5,8 @@ declare(strict_types=1);
 namespace Modules\Lang\Filament\Resources;
 
 use Illuminate\Support\Facades\Config;
-<<<<<<< HEAD
 use Modules\Lang\Actions\ResolveDefaultTranslatableLocaleAction;
 use Modules\Lang\Actions\ResolveTranslatableLocalesAction;
-=======
-use Modules\Lang\Actions\GetDefaultTranslatableLocaleAction;
-use Modules\Lang\Actions\GetTranslatableLocalesAction;
->>>>>>> laraxot/dev
 use Modules\Lang\Filament\Resources\TranslationFileResource\Pages\CreateTranslationFile;
 use Modules\Lang\Filament\Resources\TranslationFileResource\Pages\EditTranslationFile;
 use Modules\Lang\Filament\Resources\TranslationFileResource\Pages\ListTranslationFiles;
@@ -24,11 +19,7 @@ class TranslationFileResource extends XotBaseResource
 
     public static function getDefaultTranslatableLocale(): string
     {
-<<<<<<< HEAD
         return app(ResolveDefaultTranslatableLocaleAction::class)->execute(Config::string('app.locale', 'it'));
-=======
-        return app(GetDefaultTranslatableLocaleAction::class)->execute(Config::string('app.locale', 'it'));
->>>>>>> laraxot/dev
     }
 
     /**
@@ -36,11 +27,7 @@ class TranslationFileResource extends XotBaseResource
      */
     public static function getTranslatableLocales(): array
     {
-<<<<<<< HEAD
         return app(ResolveTranslatableLocalesAction::class)->execute();
-=======
-        return app(GetTranslatableLocalesAction::class)->execute();
->>>>>>> laraxot/dev
     }
 
     #[\Override]

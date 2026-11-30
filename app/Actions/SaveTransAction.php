@@ -8,10 +8,7 @@ use Illuminate\Contracts\Support\Htmlable;
 use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\Config;
 use Illuminate\Support\Facades\File;
-<<<<<<< HEAD
-=======
 use Illuminate\Support\Str;
->>>>>>> laraxot/dev
 use Modules\Xot\Actions\Arr\SaveArrayAction;
 use Spatie\QueueableAction\QueueableAction;
 
@@ -19,11 +16,8 @@ use Spatie\QueueableAction\QueueableAction;
  * Scrive una chiave nel file di lingua del modulo: `execute()` per le chiavi mancanti (solo dove l'interruttore lo
  * permette), `persist()` per il salvataggio voluto dal pannello di traduzione.
  *
-<<<<<<< HEAD
-=======
  * @see Modules/Lang/docs/translation-files.md
  * @see docs/contracts/save-trans-action.md
->>>>>>> laraxot/dev
  * @contract docs/contracts/save-trans-action.md
  */
 class SaveTransAction
@@ -61,8 +55,6 @@ class SaveTransAction
      */
     public function persist(string $key, int|string|array|Htmlable|null $data): void
     {
-<<<<<<< HEAD
-=======
         // Chiave senza nome file (`modulo::` o `modulo::.x`): GetTransPathAction darebbe `lang/it/.php`,
         // un file che nessun `trans()` legge. Segnalarlo e non scrivere (era successo in 14 moduli).
         if (Str::of($key)->after('::')->before('.')->toString() === '') {
@@ -71,7 +63,6 @@ class SaveTransAction
             return;
         }
 
->>>>>>> laraxot/dev
         $cont = [];
 
         $filename = app(GetTransPathAction::class)->execute($key);

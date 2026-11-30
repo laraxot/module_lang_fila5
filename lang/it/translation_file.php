@@ -68,11 +68,6 @@ return [
         'cancel' => [
             'tooltip' => '',
             'icon' => 'cancel',
-<<<<<<< HEAD
-        ],
-        'save' => [
-            'icon' => 'save',
-=======
             'label' => 'cancel',
         ],
         'save' => [
@@ -84,7 +79,6 @@ return [
         ],
         'delete' => [
             'label' => 'delete',
->>>>>>> laraxot/dev
         ],
     ],
     'fields' => [
@@ -179,11 +173,6 @@ return [
         'placeholder' => 'Seleziona file traduzione',
         'helper_text' => 'File di traduzione per la gestione delle lingue',
     ],
-<<<<<<< HEAD
     'label' => 'Translation File',
     'plural_label' => 'Translation File (Plurale)',
-=======
-    'label' => 'File di traduzione',
-    'plural_label' => 'File di traduzione',
->>>>>>> laraxot/dev
 ];

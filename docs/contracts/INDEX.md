@@ -1,27 +1,13 @@
-<<<<<<< HEAD
 ---
 title: "INDEX — Lang"
 type: index
 status: active
+module: Lang
 created: 2026-11-23
-updated: 2026-11-23
+updated: 2026-11-26
 decision-makers: []
 ---
 
-<!-- File: docs/contracts/INDEX.md · formato MADR breve. -->
-
-# <!-- Titolo: indice operativo Lang -->
-
-Elenco operativo dei contract comportamentali del modulo Lang.
-
-| Operazione | Contract | Classe | Invarianti |
-|---|---|---|---|
-| Presentazione language switcher | [language-switcher](language-switcher.md) | `Modules\Lang\View\Components\LanguageSwitcher` | LANG-SWITCHER-001, LANG-SWITCHER-002, LANG-SWITCHER-003 |
-| Dati vista language switcher | [language-switcher-view-data](language-switcher-view-data.md) | `LanguageSwitcherWidget` | LANG-SWITCHER-001, LANG-SWITCHER-002 |
-| Componente language switcher | [language-switcher-component](language-switcher-component.md) | `Modules\Lang\View\Components\LanguageSwitcher` | LANG-SWITCHER-001, LANG-SWITCHER-002, LANG-SWITCHER-003 |
-
-(End of file - total 18 lines)
-=======
 # Lang behavioral contract index
 
 This is the machine-readable inventory of behavioral contracts owned by the **Lang** module.
@@ -54,4 +40,3 @@ A contract describes an existing public operation or boundary. It names the owne
 ## Authoring
 
 Use [Xot contract authoring standard](../../../Xot/docs/contracts/contract-authoring-standard.md) and the shared template. Legacy behavior is documented as-is and is not a model for new code.
->>>>>>> laraxot/dev

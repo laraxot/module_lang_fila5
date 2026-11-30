@@ -8,11 +8,8 @@ use Modules\Xot\Providers\XotBaseRouteServiceProvider;
 
 /**
  * Provider per la registrazione delle rotte del modulo Lang.
-<<<<<<< HEAD
-=======
  *
  * @see Modules/Lang/docs/README.md
->>>>>>> laraxot/dev
  */
 class RouteServiceProvider extends XotBaseRouteServiceProvider
 {
@@ -42,11 +39,8 @@ class RouteServiceProvider extends XotBaseRouteServiceProvider
 
     /**
      * Registra le impostazioni di lingua basate sulla configurazione.
-<<<<<<< HEAD
-=======
      *
      * @see Modules/Lang/docs/README.md
->>>>>>> laraxot/dev
      */
     public function registerLang(): void
     {
@@ -92,10 +86,7 @@ class RouteServiceProvider extends XotBaseRouteServiceProvider
         // produzione e fa smettere al codice di dire una cosa falsa
         // (base_quaeris_fila5#234).
         $segment = request()->segment(1);
-<<<<<<< HEAD
 
-=======
->>>>>>> laraxot/dev
         if (\is_string($segment) && \in_array($segment, $langs, true)) {
             app()->setLocale($segment);
         }

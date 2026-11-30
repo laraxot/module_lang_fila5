@@ -1,57 +1,30 @@
 ---
 title: "Contratti del modulo Lang"
 type: index
-<<<<<<< HEAD
 tags: [contracts, actions, interfaces, lang, translations]
-created: 2026-11-18
-updated: 2026-11-24
-=======
-tags: [contracts, actions, lang, translations]
+module: Lang
 created: 2026-11-18
 updated: 2026-11-26
-module: Lang
 qmd: "contratti lang metodo harness contratto comportamento action input output invarianti effetti collaterali stato copertura backlog"
->>>>>>> laraxot/dev
 ---
 
 # Contratti del modulo Lang
 
 ## Metodo Harness
 
-<<<<<<< HEAD
-Un contratto descrive una singola operazione pubblica con effetti collaterali, chiamate esterne o invarianti di dominio. Documenta il comportamento osservabile, inclusi errori e non-goals, senza trasformare ogni metodo interno in un contratto.
-
-Ogni invariante ha un ID stabile, nel formato `LANG-INV-N` o, per operazione, `LANG-<OPERAZIONE>-INV-<N>` (il language
-switcher usa `LANG-SWITCHER-NNN`); il test Pest corrispondente usa lo stesso ID come group. La classe implementatrice deve
-contenere `@contract docs/contracts/<file>.md`; contratto, codice e test cambiano nello stesso commit.
-
-Cosa promettono le Action di Lang che **scrivono file di lingua** o decidono il testo di ogni componente Filament: sono
-le uniche del modulo che possono rompere la produzione (un file di lingua con errore di sintassi = 500 su ogni pagina che
-lo carica) o sporcare l'albero dei sorgenti. La superficie pubblica include anche il language switcher, che è un
-contratto di presentazione e non di Action.
-=======
 Un contratto descrive una singola operazione pubblica con effetti collaterali, chiamate esterne o invarianti di dominio. Documenta il comportamento osservabile, inclusi errori e non-goals, senza trasformare ogni metodo interno in un contratto. Documenta il comportamento di oggi, anche dove è discutibile: i difetti stanno in «Limiti noti», non nascosti.
 
-Ogni invariante ha un ID stabile nel formato `LANG-<AREA>-INV-N` (es. `LANG-SAVETRANS-INV-4`); il test Pest corrispondente usa lo stesso ID come group (`vendor/bin/pest --group=LANG-SAVETRANS-INV-4`). Dove nessun test lo prova, la colonna «Group Pest» dice «— (non dimostrato)». La classe implementatrice contiene `@see docs/contracts/<file>.md` e `@contract docs/contracts/<file>.md`; contratto, codice e test cambiano nello stesso commit.
+Ogni invariante ha un ID stabile nel formato `LANG-<AREA>-INV-N` (es. `LANG-SAVETRANS-INV-4`, e `LANG-SWITCHER-NNN` per il language switcher); il test Pest corrispondente usa lo stesso ID come group (`vendor/bin/pest --group=LANG-SAVETRANS-INV-4`). Dove nessun test lo prova, la colonna «Group Pest» dice «— (non dimostrato)». La classe implementatrice contiene `@see docs/contracts/<file>.md` e `@contract docs/contracts/<file>.md`; contratto, codice e test cambiano nello stesso commit. Il docblock dell'Action rimanda al file con il marker `@contract docs/contracts/<file>.md`, quello verificato dai test; la riga legacy `Contratto di comportamento: docs/contracts/<file>.md` può restare.
 
 Cosa promette la superficie pubblica di questo pacchetto: le Action che scrivono dati, chiamano servizi esterni o hanno
-effetti collaterali, e le interfacce (`app/Contracts`). Regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`.
->>>>>>> laraxot/dev
+effetti collaterali — in particolare quelle che **scrivono file di lingua** o decidono il testo di ogni componente Filament, le uniche del modulo che possono rompere la produzione (un file di lingua con errore di sintassi = 500 su ogni pagina che lo carica) o sporcare l'albero dei sorgenti — e le interfacce (`app/Contracts`). La superficie include anche il language switcher, che è un contratto di presentazione e non di Action. Regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`.
 
 Leggili prima di chiamare o modificare una di queste Action. Le invarianti con group si verificano con
 `cd laravel && vendor/bin/pest Modules/Lang/tests --group=<ID>`; `—` è debito dichiarato.
 
-<<<<<<< HEAD
-Formato (sei sezioni, tabella invarianti con ID, `@contract` nel docblock):
-[action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md).
+## Formato del contratto
 
-## Contratto di comportamento di un'Action
-
-Un file per Action, nome in kebab-case della classe (`create-ticket-action.md`), frontmatter `type: contract` e
-`action: <FQCN>`, e queste sei sezioni nell'ordine:
-=======
 Un file per Action, nome in kebab-case della classe (`save-trans-action.md`), frontmatter `type: contract`, `action: <FQCN>`, `module`, `status`, `updated`, e queste sei sezioni nell'ordine:
->>>>>>> laraxot/dev
 
 ```markdown
 ## Input
@@ -62,10 +35,10 @@ Un file per Action, nome in kebab-case della classe (`save-trans-action.md`), fr
 ## Non fa
 ```
 
-<<<<<<< HEAD
-Il docblock dell'Action rimanda al file con il marker `@contract docs/contracts/<file>.md`, quello verificato dai test; la
-riga legacy `Contratto di comportamento: docs/contracts/<file>.md` può restare. Chi cambia il comportamento aggiorna il
-contratto nello stesso commit.
+Più, dove serve, `## Limiti noti`. La tabella delle invarianti ha le colonne `| ID | Regola | Group Pest |`.
+Formato (sei sezioni, tabella invarianti con ID, `@contract` nel docblock):
+[action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md).
+Nome delle Action: `Get*`, mai `Resolve*` ([Xot ADR 0016](../../../Xot/docs/adr/0016-action-names-get-not-resolve.md)).
 
 ## Contratti delle Action
 
@@ -75,19 +48,13 @@ contratto nello stesso commit.
 
 ## Language switcher
 
-Tre documenti sullo stesso componente (`LanguageSwitcher` e `LanguageSwitcherWidget`), con invarianti `LANG-SWITCHER-001..003`:
+Tre documenti sullo stesso componente (`LanguageSwitcher` e `LanguageSwitcherWidget`), tre livelli sulla stessa superficie:
 
 - [LanguageSwitcher component](language-switcher-component.md) — view Blade stateless con URL preparati dal widget.
 - [Language switcher view data](language-switcher-view-data.md) — cosa restituisce `LanguageSwitcherWidget::getAvailableLocales()` (codice, nomi, bandiera, URL già localizzato) e che la vista non dipende da Livewire.
 - [Language switcher presentation contract](language-switcher.md) — in inglese: ogni lingua è un'ancora normale, link dall'URL localizzato del widget, lingua corrente con `aria-current="page"`.
 
-## Indice e template
-
-- [INDEX](INDEX.md) — tabella operativa operazione, contratto, classe, invarianti; censisce solo i tre documenti del language switcher.
-- [Template di contratto](_template.md) — scheletro con le sei sezioni e la tabella degli invarianti, da copiare per una nuova Action.
-=======
-Più, dove serve, `## Limiti noti`. La tabella delle invarianti ha le colonne `| ID | Regola | Group Pest |`.
-Nome delle Action: `Get*`, mai `Resolve*` ([Xot ADR 0016](../../../Xot/docs/adr/0016-action-names-get-not-resolve.md)).
+I vecchi ID `LANG-SWITCHER-001..003` di `language-switcher.md` non esistono più: sono `LANG-SWITCHER-INV-N`, `LANG-SWITCHVIEW-INV-N` e `LANG-SWITCHWIDGET-INV-N`.
 
 ## Indice
 
@@ -118,8 +85,6 @@ Contratti di presentazione (non Action), tre livelli sulla stessa superficie:
 | [language-switcher](language-switcher.md) | `View\Components\LanguageSwitcher` (dati alla vista) | 1 / 2 |
 | [language-switcher-component](language-switcher-component.md) | `View\Components\LanguageSwitcher` (markup della vista) | 2 / 4 |
 | [language-switcher-view-data](language-switcher-view-data.md) | `Filament\Widgets\LanguageSwitcherWidget` | 5 / 7 |
-
-I vecchi ID `LANG-SWITCHER-001..003` di `language-switcher.md` non esistono più: sono `LANG-SWITCHER-INV-N`, `LANG-SWITCHVIEW-INV-N` e `LANG-SWITCHWIDGET-INV-N`.
 
 Origine dei numeri: conteggio delle righe `| LANG-…-INV-N |` di ogni file; «con group» = la colonna Group Pest non dice «non dimostrato». Il conteggio si rifà da `laravel/Modules/Lang` con `grep -c "^| LANG-" docs/contracts/*.md` (invarianti) e `grep -rho "group('LANG-[A-Z]*-INV-[0-9]*" tests | sort -u | wc -l` (group distinti nei test).
 
@@ -186,4 +151,3 @@ I contratti di **module_lang_fila5** restano accanto alle Action, interfacce o s
 - [Standard Xot](https://github.com/laraxot/module_xot_fila5/blob/dev/docs/contracts/contract-authoring-standard.md) · [ownership root](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/adr/0001-harness-minimo-e-ownership.md) · [runbook ECC/Second Brain](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/harness/README.md).
 - **BMAD**: prima di cambiare una promessa, fissa nella story owner scope, esclusioni, evidenza e approvazioni richieste.
 - **ECC**: i marker di merge rendono invalido l'indice; citare una suite non significa averla eseguita. Distingui `pass`, `fail`, `non eseguito` e registra il debito in [rollout #15](https://github.com/laraxot/base_ptvx_fila5/issues/15).
->>>>>>> laraxot/dev

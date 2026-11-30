@@ -10,13 +10,10 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Action per la traduzione di elementi di una collezione.
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/trans-collection-action.md
  *
  * @contract docs/contracts/trans-collection-action.md
->>>>>>> laraxot/dev
  */
 class TransCollectionAction
 {

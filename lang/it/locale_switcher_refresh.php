@@ -6,10 +6,7 @@ return [
     'fields' => [
         'locale' => [
             'tooltip' => '',
-<<<<<<< HEAD
-=======
             'label' => 'locale',
->>>>>>> laraxot/dev
         ],
     ],
     'label' => 'Locale Switcher Refresh',

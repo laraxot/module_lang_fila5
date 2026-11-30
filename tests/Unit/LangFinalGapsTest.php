@@ -216,11 +216,7 @@ test('LanguageSwitcherWidget falls back when getLocalizedURL returns non-string 
 
     $widget = new LanguageSwitcherWidget;
     Assert::assertSame('/en', $widget->getLanguageUrl('en'));
-<<<<<<< HEAD
-});
-=======
 })->group('LANG-SWITCHWIDGET-INV-2');
->>>>>>> laraxot/dev
 
 test('Post linkable and accessor edge branches', function (): void {
     $post = new Post;
@@ -268,11 +264,7 @@ test('WriteTranslationFileAction throws when put fails', function (): void {
     $action = new WriteTranslationFileActionFailStub;
     expect(fn () => $action->execute($path, ['a' => '2']))->toThrow(\Exception::class);
     unlink($path);
-<<<<<<< HEAD
-});
-=======
 })->group('LANG-WRITE-INV-3');
->>>>>>> laraxot/dev
 
 test('Post guid null title uses random fallback', function (): void {
     $post = new Post;
@@ -594,8 +586,4 @@ test('WriteTranslationFileAction putTranslationFile edge paths', function (): vo
     if (is_dir($missingDir)) {
         rmdir($missingDir);
     }
-<<<<<<< HEAD
-});
-=======
 })->group('LANG-WRITE-INV-3');
->>>>>>> laraxot/dev
