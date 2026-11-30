@@ -8,6 +8,14 @@ use Illuminate\Support\Str;
 use Modules\Xot\Actions\Module\GetModulePathByGeneratorAction;
 use Spatie\QueueableAction\QueueableAction;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/get-trans-path-action.md
+ *
+ * @contract docs/contracts/get-trans-path-action.md
+ */
+>>>>>>> laraxot/dev
 class GetTransPathAction
 {
     use QueueableAction;

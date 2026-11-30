@@ -21,7 +21,11 @@ I collegamenti nei file di documentazione devono **sempre** utilizzare percorsi 
 
 ✅ **CORRETTO**:
 ```markdown
+<<<<<<< HEAD
 [Regole Generali](../../Xot/docs/translations.md)
+=======
+[Regole Generali](../../../../../Xot/docs/translations/translations.md)
+>>>>>>> laraxot/dev
 [Best Practices](../TRANSLATION_KEYS_BEST_PRACTICES.md)
 ```
 

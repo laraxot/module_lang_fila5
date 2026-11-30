@@ -6,9 +6,15 @@ namespace Modules\Lang\Filament\Actions;
 
 use Filament\Forms\Components\Select;
 use Illuminate\Support\Facades\App;
+<<<<<<< HEAD
 use Modules\Lang\Actions\ListLocaleOptionsAction;
 use Modules\Lang\Actions\ResolveDefaultTranslatableLocaleAction;
 use Modules\Lang\Actions\ResolveTranslatableLocalesAction;
+=======
+use Modules\Lang\Actions\GetDefaultTranslatableLocaleAction;
+use Modules\Lang\Actions\GetTranslatableLocalesAction;
+use Modules\Lang\Actions\ListLocaleOptionsAction;
+>>>>>>> laraxot/dev
 use Modules\Xot\Filament\Actions\XotBaseAction;
 
 class LocaleSwitcherRefresh extends XotBaseAction
@@ -20,10 +26,17 @@ class LocaleSwitcherRefresh extends XotBaseAction
     protected function setUp(): void
     {
         parent::setUp();
+<<<<<<< HEAD
         $languageOptions = app(ListLocaleOptionsAction::class)->execute(app(ResolveTranslatableLocalesAction::class)->execute());
         $lang = session()->get('locale');
         if (! is_string($lang)) {
             $lang = app(ResolveDefaultTranslatableLocaleAction::class)->execute('it');
+=======
+        $languageOptions = app(ListLocaleOptionsAction::class)->execute(app(GetTranslatableLocalesAction::class)->execute());
+        $lang = session()->get('locale');
+        if (! is_string($lang)) {
+            $lang = app(GetDefaultTranslatableLocaleAction::class)->execute('it');
+>>>>>>> laraxot/dev
         }
         app()->setLocale($lang);
         $this->lang = app()->getLocale();

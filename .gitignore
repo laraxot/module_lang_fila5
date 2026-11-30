@@ -1,6 +1,12 @@
+<<<<<<< HEAD
 
 ._*
 # ==============================================
+=======
+# Deduplicated .gitignore - generated from original
+
+._*
+>>>>>>> laraxot/dev
 *~BASE
 *~HEAD
 *~headagentdb.rvf
@@ -15,13 +21,17 @@ audit-coverage/
 *.backup_*
 *.backup-*
 *.backup.*
+<<<<<<< HEAD
 # BACKUP FILES
+=======
+>>>>>>> laraxot/dev
 *.bak
 *.bakcup
 /bashscripts
 /_bmad
 bootstrap/compiled.php
 build/
+<<<<<<< HEAD
 # BUILD & COMPILED FILES
 *.cache
 cache/
@@ -32,6 +42,16 @@ composer.lock
 config/development.php
 config/local.php
 # Copie residue da merge/rebase o editor (mai committare — es. `.agent~HEAD`, `*.md~head`)
+=======
+*.cache
+cache/
+.claude/
+.claude-audit
+.claude-audit/
+composer.lock
+config/development.php
+config/local.php
+>>>>>>> laraxot/dev
 .cursor/
 /.cursor
 /.cursor/
@@ -42,14 +62,19 @@ database/migrations/Migrations/
 database/Migrations_old/
 database_old/
 database/Seeders_old/
+<<<<<<< HEAD
 # DEPENDENCIES & PACKAGES
 .devcontainer/
 # DEVELOPMENT TOOLS
+=======
+.devcontainer/
+>>>>>>> laraxot/dev
 dist/
 _docs
 _docs/
 /_docs
 docs/**/*-[0-9].md
+<<<<<<< HEAD
 /docs/archive
 docs/_archive
 docs/_archive/
@@ -78,15 +103,62 @@ error_log
 .git-blame-ignore-revs
 .git-rewrite/
 # GIT SPECIFIC
+=======
+.docs-archive/
+/docs/archive
+docs/_archive
+docs/_archive/
+docs/**/_archive/
+docs/**/archive/
+docs/archive
+docs/archive/
+docs/archive/**
+docs/**/archived/
+docs/archived/
+docs/**/archivio/
+docs/archivio/
+docs/**/*backup*/
+docs/**/backup/
+docs/backup/
+docs/**/backups/
+docs/backups/
+docs/cache/
+docs/graphify
+docs/**/historical/
+docs/historical/
+/docs/legacy
+docs/legacy
+docs/phpstan/
+docs/project/visual-comparison/
+docs/visual-comparison/
+docs/**/wiki-archive/
+.DS_Store
+.DS_Store?
+ehthumbs.db
+.env
+.env.*
+!.env.example
+error_log
+*.fila2
+.git-blame-ignore-revs
+/.github/skills/
+.git-rewrite/
+graphify-out/
+>>>>>>> laraxot/dev
 Homestead.json
 Homestead.yaml
 .idea/
 *.jar
+<<<<<<< HEAD
+=======
+lang.code-workspace
+>>>>>>> laraxot/dev
 lang/drafts/
 lang/exports/
 lang/lang/
 lang/temp/
 lang_test_data.json
+<<<<<<< HEAD
 laravel
 # LARAVEL SPECIFIC
 # Laraxot — forbidden at module/theme root (rector.php, phpinsights.php, .cursor, .windsurf, .vscode)
@@ -103,13 +175,26 @@ lerna-debug.log*
 # MODULE SPECIFIC - LANG
 # Modulo Lang Laraxot - Template standardizzato
 *.new
+=======
+/laravel/
+laravel
+legacy/
+lerna-debug.log*
+*.lock
+*.log
+*.new
+/node_modules/
+>>>>>>> laraxot/dev
 node_modules/
 npm-debug.log
 npm-debug.log*
 *.old
 *.old1
 *.old2
+<<<<<<< HEAD
 # OLD DIRECTORIES (LEGACY CLEANUP)
+=======
+>>>>>>> laraxot/dev
 *.orig
 package-lock.json
 packages/lara-zeus/
@@ -132,8 +217,13 @@ public/storage
 /rector.php
 rector.php
 *.rej
+<<<<<<< HEAD
 resources/views/Components_old/
 # Root quality tool configs forbidden in module root
+=======
+resources/lang
+resources/views/Components_old/
+>>>>>>> laraxot/dev
 ruvector.db
 .Spotlight-V100
 *.stackdump
@@ -142,13 +232,26 @@ storage/lang/
 storage/translations/
 *.swo
 *.swp
+<<<<<<< HEAD
 # SYSTEM FILES
 tests/AuditCoverage/
+=======
+test-results/
+tests/AuditCoverage/
+/tests/coverage/
+tests/coverage-*.*
+/tests/*coverage*.xml
+/tests/coverage.xml/
+tests/graphify-out/
+>>>>>>> laraxot/dev
 test_translations.sql
 Thumbs.db
 *.tmp
 .Trashes
+<<<<<<< HEAD
 # Ultimo aggiornamento: 2025-01-31
+=======
+>>>>>>> laraxot/dev
 v8-compile-cache-*
 .vagrant/
 vendor/
@@ -165,22 +268,33 @@ yarn-error.log*
 yarn.lock
 *:Zone.Identifier
 # graphify-out: generated AST/knowledge graph — never commit (no git-lfs; rebuild with graphify update)
+<<<<<<< HEAD
 graphify-out/
 .claude/
 .claude-audit/
 test-results/
 lang.code-workspace
+=======
+>>>>>>> laraxot/dev
 
 # module-root-hygiene (story module-root-hygiene)
 /.github/skills/
 docs/graphify
 resources/lang
+<<<<<<< HEAD
 tests/coverage-*.*
 docs/screenshots/
 
 # graphify lanciato su tests/ scrive tests/graphify-out/: output rigenerabile, mai committare
 tests/graphify-out/
+=======
+>>>>>>> laraxot/dev
 
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/
 docs/visual-comparison/
+<<<<<<< HEAD
+=======
+tests/coverage-*.*
+docs/screenshots/
+>>>>>>> laraxot/dev

@@ -2,13 +2,20 @@
 
 declare(strict_types=1);
 
+<<<<<<< HEAD
 use PHPUnit\Framework\Assert;
 
+=======
+>>>>>>> laraxot/dev
 use Illuminate\Support\Facades\Config;
 use Illuminate\Support\Facades\File;
 use Modules\Lang\Actions\GetTransPathAction;
 use Modules\Lang\Actions\SaveTransAction;
 use Modules\Lang\Tests\TestCase;
+<<<<<<< HEAD
+=======
+use PHPUnit\Framework\Assert;
+>>>>>>> laraxot/dev
 
 uses(TestCase::class);
 

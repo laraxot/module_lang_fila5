@@ -10,6 +10,13 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Action per la traduzione di elementi di una collezione.
+<<<<<<< HEAD
+=======
+ *
+ * @see docs/contracts/trans-array-action.md
+ *
+ * @contract docs/contracts/trans-array-action.md
+>>>>>>> laraxot/dev
  */
 class TransArrayAction
 {
@@ -18,13 +25,18 @@ class TransArrayAction
     public ?string $transKey;
 
     /**
+<<<<<<< HEAD
      * Esegue la traduzione di una collezione.
+=======
+     * Traduce ogni elemento di un array, conservandone le chiavi.
+>>>>>>> laraxot/dev
      *
      * @param  array<int|string, mixed>  $array
      * @return array<int|string, string>
      */
     public function execute(array $array, ?string $transKey): array
     {
+<<<<<<< HEAD
         if ($transKey === null) {
             $result = Arr::map($array, SafeStringCastAction::cast(...));
             if (is_array($result)) {
@@ -37,10 +49,17 @@ class TransArrayAction
             }
 
             return [];
+=======
+        // Arr::map conserva le chiavi e sia cast() sia trans() restituiscono gia' string:
+        // nessun filtro a valle serve.
+        if ($transKey === null) {
+            return Arr::map($array, SafeStringCastAction::cast(...));
+>>>>>>> laraxot/dev
         }
 
         $this->transKey = $transKey;
 
+<<<<<<< HEAD
         $result = Arr::map($array, $this->trans(...));
         if (is_array($result)) {
             $stringResult = [];
@@ -52,6 +71,9 @@ class TransArrayAction
         }
 
         return [];
+=======
+        return Arr::map($array, $this->trans(...));
+>>>>>>> laraxot/dev
     }
 
     /**

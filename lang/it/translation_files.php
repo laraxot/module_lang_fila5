@@ -38,9 +38,20 @@ return [
         ],
         'lang' => [
             'icon' => 'lang',
+<<<<<<< HEAD
         ],
         'layout' => [
             'icon' => 'layout',
+=======
+            'label' => 'lang',
+        ],
+        'layout' => [
+            'icon' => 'layout',
+            'label' => 'layout',
+        ],
+        'create' => [
+            'label' => 'create',
+>>>>>>> laraxot/dev
         ],
     ],
 ];

@@ -3122,7 +3122,11 @@ return [
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Translation Rules](../Xot/docs/translation_rules.md)
+=======
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
+>>>>>>> laraxot/dev
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
 
@@ -3252,7 +3256,11 @@ return [
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Translation Rules](../Xot/docs/translation_rules.md)
+=======
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
+>>>>>>> laraxot/dev
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
 
@@ -3547,7 +3555,11 @@ return [
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Translation Rules](../Xot/docs/translation_rules.md)
+=======
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
+>>>>>>> laraxot/dev
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
 - [Translation Rules](../xot/docs/translation_rules.md)
@@ -3706,6 +3718,7 @@ return [
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Translation Rules](../Xot/docs/translation_rules.md)
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
@@ -3713,6 +3726,15 @@ return [
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
 - [Translation Rules](../Xot/docs/translation_rules.md)
+=======
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
+- [Translation Standards](./translation-standards.md)
+- [Best Practices](../Xot/docs/translations-best-practices.md)
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
+- [Translation Standards](./translation-standards.md)
+- [Best Practices](../Xot/docs/translations-best-practices.md)
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
+>>>>>>> laraxot/dev
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
 
@@ -7576,7 +7598,11 @@ Ogni correzione terminologica deve essere documentata:
 
 ## translation-refactor-complete-summary-
 
+<<<<<<< HEAD
 *Consolidated from: `translation-refactor-complete-summary-.md`*
+=======
+*Consolidated from: `translation-refactor-complete-summary.md`*
+>>>>>>> laraxot/dev
 
 title: "Refactor Completo File di Traduzione - Riepilogo Finale"
 module: "Lang"
@@ -7655,7 +7681,11 @@ Tutti i campi di traduzione ora includono la struttura completa a 7 elementi:
 
 ### Documentazione Centrale
 - `/docs/translation-field-structure-complete.md` - Standard completi per tutti i campi
+<<<<<<< HEAD
 - `/docs/translation-refactor-complete-summary-2025-08-08.md` - Questo documento
+=======
+- `/docs/translation-refactor-complete-summary.md` - Questo documento
+>>>>>>> laraxot/dev
 
 ### Documentazione Moduli
 - `/Modules/User/docs/translation-city-field-refactor-2025-08-08.md` - Dettagli refactor modulo User
@@ -7826,7 +7856,11 @@ Tutti i campi di traduzione ora includono la struttura completa a 7 elementi:
 
 ### Documentazione Centrale
 - `/docs/translation-field-structure-complete.md` - Standard completi per tutti i campi
+<<<<<<< HEAD
 - `/docs/translation-refactor-complete-summary-2025-08-08.md` - Questo documento
+=======
+- `/docs/translation-refactor-complete-summary.md` - Questo documento
+>>>>>>> laraxot/dev
 
 ### Documentazione Moduli
 - `/Modules/User/docs/translation-city-field-refactor-2025-08-08.md` - Dettagli refactor modulo User
@@ -8283,7 +8317,11 @@ related:
 - [Modulo User - Traduzioni](laravel/Modules/User/docs/translations.md)
 - [Modulo Performance - Traduzioni](laravel/Modules/Performance/docs/translation_guidelines.md)
 - [Modulo UI - Componenti](laravel/Modules/UI/docs/components.md)
+<<<<<<< HEAD
 - [Modulo Xot - Regole Base](laravel/Modules/Xot/docs/translation_rules.md)
+=======
+- [Modulo Xot - Regole Base](../../../../Xot/docs/translations/translation-rules.md)
+>>>>>>> laraxot/dev
 
 ## Esempi e Fix
 - [Fix Traduzioni Performance](laravel/Modules/Performance/docs/organizzativa-migration-errors.md)
@@ -11884,7 +11922,11 @@ return [
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Translation Rules](../Xot/docs/translation_rules.md)
+=======
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
+>>>>>>> laraxot/dev
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
 

@@ -394,7 +394,10 @@ describe('LangServiceProvider Maintenance', function () {
         $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
         $provider->boot();
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
     });
 
     it('maintains state consistency', function () {

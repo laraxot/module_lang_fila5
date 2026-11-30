@@ -69,6 +69,7 @@ Migliorare la qualità del codice del modulo Lang utilizzando PHPStan livello 10
 
 - [Index Documentation](./index.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 - [Best Practices](./BEST_PRACTICES.md)
 
@@ -78,3 +79,9 @@ Migliorare la qualità del codice del modulo Lang utilizzando PHPStan livello 10
 
 *Ultimo aggiornamento: 2025-01-06*
 
+=======
+- [Best Practices](./BEST_PRACTICES.md)
+- [Troubleshooting](./TROUBLESHOOTING.md)
+
+*Ultimo aggiornamento: 2025-01-06*
+>>>>>>> laraxot/dev

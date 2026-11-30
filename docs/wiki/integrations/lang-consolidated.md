@@ -1161,7 +1161,11 @@ Il `
 
 ## lang-service-translation-updates-
 
+<<<<<<< HEAD
 *Consolidated from: `lang-service-translation-updates-.md`*
+=======
+*Consolidated from: `lang-service-translation-updates.md`*
+>>>>>>> laraxot/dev
 
 title: "Aggiornamento File di Traduzione Lang Service - 2025-01-06"
 module: "Lang"

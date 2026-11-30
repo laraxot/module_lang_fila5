@@ -29,7 +29,11 @@ describe('TransArrayAction Business Logic', function () {
 
         Assert::assertSame('value1', $result['a']);
         Assert::assertSame('value2', $result['b']);
+<<<<<<< HEAD
     });
+=======
+    })->group('LANG-TRANSARR-INV-3');
+>>>>>>> laraxot/dev
 
     test('handles empty array', function () {
         $input = [];

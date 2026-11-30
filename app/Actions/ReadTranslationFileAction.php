@@ -8,6 +8,14 @@ use Modules\Xot\Actions\Cast\SafeStringCastAction;
 use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
 
+<<<<<<< HEAD
+=======
+/**
+ * @see docs/contracts/read-translation-file-action.md
+ *
+ * @contract docs/contracts/read-translation-file-action.md
+ */
+>>>>>>> laraxot/dev
 class ReadTranslationFileAction
 {
     use QueueableAction;

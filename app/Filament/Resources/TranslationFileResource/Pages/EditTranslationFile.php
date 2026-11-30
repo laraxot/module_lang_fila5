@@ -7,7 +7,11 @@ namespace Modules\Lang\Filament\Resources\TranslationFileResource\Pages;
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Components\Section;
 use Illuminate\Contracts\Support\Htmlable;
+<<<<<<< HEAD
 use Modules\Lang\Actions\ResolveTranslatableLocalesAction;
+=======
+use Modules\Lang\Actions\GetTranslatableLocalesAction;
+>>>>>>> laraxot/dev
 use Modules\Lang\Actions\SaveTransAction;
 use Modules\Lang\Filament\Actions\LocaleSwitcherRefresh;
 use Modules\Lang\Filament\Resources\TranslationFileResource;
@@ -22,7 +26,11 @@ class EditTranslationFile extends XotBaseEditRecord
      */
     public function getTranslatableLocales(): array
     {
+<<<<<<< HEAD
         return app(ResolveTranslatableLocalesAction::class)->execute();
+=======
+        return app(GetTranslatableLocalesAction::class)->execute();
+>>>>>>> laraxot/dev
     }
 
     /**

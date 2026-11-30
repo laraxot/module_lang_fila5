@@ -13,7 +13,10 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Facades\Schema;
+<<<<<<< HEAD
 use function Safe\file_get_contents;
+=======
+>>>>>>> laraxot/dev
 use Illuminate\Support\Str;
 use Illuminate\Translation\ArrayLoader;
 use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
@@ -46,6 +49,10 @@ use Modules\Xot\Actions\GetTransKeyAction;
 use PHPUnit\Framework\Assert;
 use ReflectionMethod;
 
+<<<<<<< HEAD
+=======
+use function Safe\file_get_contents;
+>>>>>>> laraxot/dev
 use function Safe\file_put_contents;
 use function Safe\getmypid;
 use function Safe\mkdir;
@@ -129,7 +136,11 @@ describe('Lang coverage gaps closeout', function (): void {
         Assert::assertTrue(
             Translation::query()->where('namespace', 'mod')->where('group', 'onlygroup')->whereNull('item')->exists(),
         );
+<<<<<<< HEAD
     });
+=======
+    })->group('LANG-MISS-INV-2');
+>>>>>>> laraxot/dev
 
     test('SaveTransAction catch and non-array require paths', function (): void {
         TestCase::bindRealSaveTransAction();
@@ -153,7 +164,11 @@ describe('Lang coverage gaps closeout', function (): void {
         Assert::assertSame('v', $loaded['y']);
         unlink($file);
         TestCase::forgetSaveTransActionOverride();
+<<<<<<< HEAD
     });
+=======
+    })->group('LANG-SAVETRANS-INV-7');
+>>>>>>> laraxot/dev
 
     test('WriteTranslationFileAction backs up existing file', function (): void {
         $path = sys_get_temp_dir().'/write_cov_'.uniqid().'.php';
@@ -251,7 +266,11 @@ describe('Lang coverage gaps closeout', function (): void {
 
         $widget = new LanguageSwitcherWidget;
         Assert::assertSame('/en', $widget->getLanguageUrl('en'));
+<<<<<<< HEAD
     });
+=======
+    })->group('LANG-SWITCHWIDGET-INV-2');
+>>>>>>> laraxot/dev
 
     test('Post accessors persist when model has key', function (): void {
         langGapsSqlite();

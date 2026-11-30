@@ -36,11 +36,15 @@ Le cartelle `docs` contenevano file e sottocartelle con caratteri maiuscoli, vio
 
 ### Modulo Geo
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 - ✅ `MCP_SERVER_RECOMMENDED.md` → `mcp_server_recommended.md`
 
 >>>>>>> laraxot/dev
 - ✅ `mcp_server_recommended.md` → `mcp_server_recommended.md`
+=======
+- ✅ `MCP_SERVER_RECOMMENDED.md` → `mcp_server_recommended.md`
+>>>>>>> laraxot/dev
 - ✅ `phpstan_fixes.md` → `phpstan-fixes-uppercase.md`
 
 ### Modulo UI

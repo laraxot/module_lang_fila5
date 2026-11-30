@@ -8,11 +8,15 @@ updated: 2026-10-06
 phase: quality-gates
 priority: P1
 related:
+<<<<<<< HEAD
   - cluster3-phpstan-swarm.story.md
 <<<<<<< HEAD
 =======
 
 - cluster3-phpstan-swarm-20261006.story.md
+>>>>>>> laraxot/dev
+=======
+  - cluster3-phpstan-swarm-20261006.story.md
 >>>>>>> laraxot/dev
 ---
 
@@ -140,7 +144,10 @@ Questo fix segue il pattern di altre correzioni PHPStan Level 10:
 - Incentivi module: auth type narrowing
 - Ptv module: query builder type assertions
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> laraxot/dev
 ## Swarm swarm-lang-tenant (run 4 PHPStan, 2026-10-06): correzione
 
 Claim: agente swarm-lang-tenant. Errori in elenco Lang: 5, risolti 5.
