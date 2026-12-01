@@ -18,7 +18,11 @@ Documentation for `lang` module categorized as **product**.
 
 ## Files
 
-- [`INDEX.md`](./index.md)
+<<<<<<< .merge_file_2iea6O
+- [`index-3.md`](./index.md)
+=======
+- [`index-2.divergenza.md`](./index.md)
+>>>>>>> .merge_file_7Bffpn
 
 - [`index.md`](./index.md)
 - [`product-strategy.md`](./product-strategy.md)

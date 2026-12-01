@@ -15,7 +15,17 @@ use function Safe\tempnam;
 use function Safe\unlink;
 
 /**
+<<<<<<< .merge_file_yLtdBw
+<<<<<<< .merge_file_sjcfy7
  * @see docs/contracts/write-translation-file-action.md
+=======
+ * @see Modules/Lang/docs/contracts/write-translation-file-action.md
+ *
+>>>>>>> .merge_file_36Mu6J
+=======
+ * @see Modules/Lang/docs/contracts/write-translation-file-action.md
+ *
+>>>>>>> .merge_file_oiW6Mw
  * @contract docs/contracts/write-translation-file-action.md
  */
 class WriteTranslationFileAction
