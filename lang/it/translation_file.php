@@ -173,6 +173,6 @@ return [
         'placeholder' => 'Seleziona file traduzione',
         'helper_text' => 'File di traduzione per la gestione delle lingue',
     ],
-    'label' => 'File di traduzione',
-    'plural_label' => 'File di traduzione',
+    'label' => 'Translation File',
+    'plural_label' => 'Translation File (Plurale)',
 ];

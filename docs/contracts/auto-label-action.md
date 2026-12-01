@@ -4,8 +4,17 @@ type: contract
 action: "Modules\\Lang\\Actions\\Filament\\AutoLabelAction"
 module: Lang
 status: accepted
+tags: [contract, action, filament, translations, labels]
+created: 2026-11-24
 updated: 2026-11-26
 qmd: "AutoLabelAction etichetta automatica Filament componente chiave traduzione chiamante stack debug_backtrace label helperText icon LANG-AUTOLABEL"
+related:
+  - ../adr/filament-labels-from-module-translation-files.md
+  - ../adr/0003-filament-labels-are-autoconfigured-by-lang-provider.md
+  - ../adr/0004-filament-labels-from-module-translation-files.md
+  - ../../app/Actions/Filament/AutoLabelAction.php
+  - ../../app/Providers/LangServiceProvider.php
+  - ../../tests/Feature/AutoLabelActionContractTest.php
 ---
 
 # AutoLabelAction

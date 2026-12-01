@@ -1,4 +1,5 @@
 ---
+id: module-lang-readme
 title: "Lang — Localizzazione e Traduzioni"
 type: module-readme
 module: Lang
@@ -6,6 +7,14 @@ status: active
 created: 2026-09-14
 updated: 2026-11-26
 tags: [lang, i18n, localization, translations]
+qmd: "lang localization translations editor synchronization fallback module documentation"
+issues:
+  - "https://github.com/laraxot/module_lang_fila5/issues/54"
+discussions:
+  - "https://github.com/laraxot/module_lang_fila5/discussions/55"
+related:
+  - "./docs/"
+sources: []
 ---
 
 <p align="center">
@@ -50,6 +59,10 @@ decide lingue abilitate, contenuti, branding e configurazione.
   ospitante (`vendor/bin/pest Modules/Lang`, `phpstan analyse Modules/Lang`).
 - La documentazione resta sotto `docs/` (massimo 100 file `.md`); le decisioni
   vanno in `docs/adr/` e i contratti in `docs/contracts/`.
+
+## Qualità e manutenzione
+
+Keep `declare(strict_types=1);` in PHP, respect project PHPStan config, and update docs when contracts evolve.
 
 ## Contribuire
 

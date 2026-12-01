@@ -4,13 +4,21 @@ type: index
 status: active
 owner: Lang
 module: Lang
-tags: [adr, decisioni]
+tags: [adr, decisioni, lang, translations]
 created: 2026-11-18
 updated: 2026-11-26
 qmd: "Lang ADR architecture decision record MADR formato localizzazione etichette traduzioni stato copertura"
 ---
 
 # ADR — Lang
+
+Il **perché** di come Lang porta i testi nel pannello Filament: le etichette nascono dai file di lingua del modulo che
+usa il componente (non da `->label()` nel codice), e le chiavi mancanti diventano scritture su file solo in ambiente
+locale, perché un file di lingua riscritto a runtime può mandare in 500 la produzione e sporcare l'albero sotto test.
+
+Leggili prima di: scrivere etichette in una Resource, toccare `AutoLabelAction`, `SaveTransAction` o
+`LangServiceProvider::registerFilamentLabel()`, cambiare la configurazione `lang.save_missing_translations`, o
+modificare il selettore di lingua.
 
 Un ADR del modulo Lang registra una scelta difficile da invertire, sorprendente o frutto di un trade-off reale su localizzazione, traduzioni e cambio lingua. Ogni affermazione ha un file di prova. Template condiviso: [0000-template](../../../Xot/docs/adr/0000-template.md); standard: [Xot ADR](../../../Xot/docs/adr/README.md).
 
@@ -35,7 +43,12 @@ placeholder. Il riferimento operativo condiviso è
 
 ## Formato MADR
 
-Frontmatter (`title`, `type: decision`, `status`, `created`, `updated`, `module`, `decision-makers`, `qmd`) e sezioni nell'ordine: `## Contesto`, `## Driver della decisione`, `## Alternative scartate`, `## Decisione`, `## Conseguenze`, `## Conferma`. La Conferma è un test esistente, un comando eseguibile da `laravel/` o una regola di revisione; se non c'è, lo dice («Nessuna conferma automatica oggi; proposta: …»). Se il codice contraddice l'ADR si aggiunge `## Stato attuale` (caso di 0004). Nome file `NNNN-kebab-case.md`, senza date.
+Frontmatter (`title`, `type: decision`, `status`, `created`, `updated`, `module`, `decision-makers`, `qmd`) e sezioni nell'ordine: `## Contesto`, `## Driver della decisione`, `## Alternative scartate`, `## Decisione`, `## Conseguenze`, `## Conferma`. La Conferma è un test esistente, un comando eseguibile da `laravel/` o una regola di revisione; se non c'è, lo dice («Nessuna conferma automatica oggi; proposta: …»). Se il codice contraddice l'ADR si aggiunge `## Stato attuale` (caso di 0004). Nome file `NNNN-kebab-case.md`, senza date. Regole: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md), controllate da `laravel/Modules/Xot/tests/Unit/Docs/PackagesHaveContractsAndAdrTest.php`.
+
+Questo README è l'unico indice della cartella: ogni ADR vi compare come `[titolo](file.md)`.
+Un ADR registra una scelta difficile da invertire o sorprendente, con un trade-off reale; una decisione nuova ne
+supera una vecchia (`status: superseded` con link alla nuova), non ne riscrive la storia. Non si scrive un ADR per un
+dettaglio locale o un'ipotesi non verificata.
 
 ## ADR presenti
 

@@ -1,6 +1,5 @@
-# Deduplicated .gitignore - generated from original
-
 ._*
+=======
 *~BASE
 *~HEAD
 *~headagentdb.rvf
@@ -15,6 +14,7 @@ audit-coverage/
 *.backup_*
 *.backup-*
 *.backup.*
+
 *.bak
 *.bakcup
 /bashscripts
@@ -23,12 +23,12 @@ bootstrap/compiled.php
 build/
 *.cache
 cache/
-.claude/
 .claude-audit
-.claude-audit/
 composer.lock
 config/development.php
 config/local.php
+.claude/
+.claude-audit/
 .cursor/
 /.cursor
 /.cursor/
@@ -45,34 +45,16 @@ _docs
 _docs/
 /_docs
 docs/**/*-[0-9].md
-.docs-archive/
 /docs/archive
 docs/_archive
 docs/_archive/
-docs/**/_archive/
-docs/**/archive/
 docs/archive
 docs/archive/
 docs/archive/**
-docs/**/archived/
-docs/archived/
-docs/**/archivio/
-docs/archivio/
-docs/**/*backup*/
-docs/**/backup/
-docs/backup/
-docs/**/backups/
-docs/backups/
 docs/cache/
-docs/graphify
-docs/**/historical/
-docs/historical/
 /docs/legacy
 docs/legacy
 docs/phpstan/
-docs/project/visual-comparison/
-docs/visual-comparison/
-docs/**/wiki-archive/
 .DS_Store
 .DS_Store?
 ehthumbs.db
@@ -82,8 +64,26 @@ ehthumbs.db
 error_log
 *.fila2
 .git-blame-ignore-revs
-/.github/skills/
 .git-rewrite/
+.docs-archive/
+docs/**/_archive/
+docs/**/archive/
+docs/**/archived/
+docs/archived/
+docs/**/archivio/
+docs/archivio/
+docs/**/*backup*/
+docs/**/backup/
+docs/backup/
+docs/**/backups/
+docs/backups/
+docs/graphify
+docs/**/historical/
+docs/historical/
+docs/project/visual-comparison/
+docs/visual-comparison/
+docs/**/wiki-archive/
+/.github/skills/
 graphify-out/
 Homestead.json
 Homestead.yaml
@@ -95,13 +95,13 @@ lang/exports/
 lang/lang/
 lang/temp/
 lang_test_data.json
-/laravel/
 laravel
 legacy/
 lerna-debug.log*
 *.lock
 *.log
 *.new
+/laravel/
 /node_modules/
 node_modules/
 npm-debug.log
@@ -109,6 +109,7 @@ npm-debug.log*
 *.old
 *.old1
 *.old2
+
 *.orig
 package-lock.json
 packages/lara-zeus/
@@ -131,8 +132,8 @@ public/storage
 /rector.php
 rector.php
 *.rej
-resources/lang
 resources/views/Components_old/
+resources/lang
 ruvector.db
 .Spotlight-V100
 *.stackdump
@@ -141,8 +142,8 @@ storage/lang/
 storage/translations/
 *.swo
 *.swp
-test-results/
 tests/AuditCoverage/
+test-results/
 /tests/coverage/
 tests/coverage-*.*
 /tests/*coverage*.xml
@@ -152,6 +153,7 @@ test_translations.sql
 Thumbs.db
 *.tmp
 .Trashes
+
 v8-compile-cache-*
 .vagrant/
 vendor/
@@ -168,11 +170,19 @@ yarn-error.log*
 yarn.lock
 *:Zone.Identifier
 # graphify-out: generated AST/knowledge graph — never commit (no git-lfs; rebuild with graphify update)
+graphify-out/
+.claude/
+.claude-audit/
+test-results/
+lang.code-workspace
 
 # module-root-hygiene (story module-root-hygiene)
 /.github/skills/
 docs/graphify
 resources/lang
+tests/coverage-*.*
+docs/screenshots/
+tests/graphify-out/
 
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/
