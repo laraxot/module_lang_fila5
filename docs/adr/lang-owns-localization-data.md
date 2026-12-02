@@ -16,7 +16,7 @@ Le lingue supportate attraversano routing, contenuti CMS, notifiche e interfacce
 Lang governa selezione e dati di traduzione; i moduli owner forniscono le chiavi e il tema non duplica traduzioni di dominio.
 
 La forma delle chiavi segue il protocollo architetturale di Xot in
-[`translation-key-protocol`](../../../Xot/docs/adr/translation-key-protocol.md):
+[`translation-key-protocol`](../../../Xot/docs/adr/0037-translation-key-protocol.md):
 `<namespace>::<file>.<collection>.<key>.<type>`. Perciò una forma come
 `trade::widgets.signal.none_value` è incompleta; il tipo finale va scelto dopo
 aver letto il catalogo owner, ad esempio
