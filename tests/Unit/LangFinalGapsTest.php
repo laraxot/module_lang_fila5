@@ -60,7 +60,7 @@ uses(TestCase::class);
  * Locale dell'app dopo normalizeLocale()+applyLocale(), partendo ogni volta da 'it':
  * un 'en' letto dopo la chiamata prova il fallback, non un locale rimasto da prima.
  *
- * @param  array<string, mixed>  $data
+ * @param  array{locale?: string|int}  $data
  */
 function langLocaleAfterApplying(LocaleSwitcherRefresh $action, array $data): string
 {

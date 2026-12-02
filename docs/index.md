@@ -10,7 +10,17 @@ updated: 2026-07-14
 qmd: "filament4 migration"
 related:
   - "./italian-text-refined-audit-report.md"
+status: draft
 ---
+updated: 2026-10-14
+qmd: "filament4 migration"
+related:
+  - "./italian-text-refined-audit-report.md"
+status: superseded
+superseded_by: 00-INDEX.md
+---
+
+> Superseded dal 2026-10-20: l'indice canonico e' [00-INDEX.md](./00-INDEX.md). Contenuto conservato per storia.
 # 📚 **Indice Documentazione Modulo Lang - Laraxot**
 
 ## 🎯 **Panoramica**
@@ -77,8 +87,10 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 ## 📖 **Documentazione per Argomento**
 
 ### **🏗️ Architettura e Design**
-- **Principi Fondamentali**: [best_practices.md](best_practices.md#principi-architetturali)
+- **Principi Fondamentali**: [best-practices-3.md](best-practices-3.md#principi-architetturali)
 - **Struttura Modulo**: [README.md](README.md#architettura)
+- **Principi Fondamentali**: [best-practices-3.md](best-practices.md)
+- **Struttura Modulo**: [README.md](README.md)
 - **Configurazione**: [config/lang.php](../config/lang.php)
 
 ### **🔧 Implementazione e Sviluppo**
@@ -93,13 +105,13 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 - **Componenti Automatici**: [EXAMPLES.md](examples.md#integrazione-filament)
 - **Actions Personalizzate**: [EXAMPLES.md](examples.md#actions-personalizzate)
 - **Resources**: [EXAMPLES.md](examples.md#resource-base)
-- **Best Practices**: [best_practices.md](best_practices.md#integrazione-filament)
+- **Best Practices**: [best-practices-3.md](best-practices-3.md#integrazione-filament)
 
 ### **📁 Struttura File Traduzioni**
-- **Organizzazione**: [best_practices.md](best_practices.md#struttura-file-traduzioni)
-- **Convenzioni**: [best_practices.md](best_practices.md#convenzioni-naming)
+- **Organizzazione**: [best-practices-3.md](best-practices-3.md#struttura-file-traduzioni)
+- **Convenzioni**: [best-practices-3.md](best-practices-3.md#convenzioni-naming)
 - **Esempi Completi**: [EXAMPLES.md](examples.md#struttura-file-traduzioni)
-- **Validazione**: [best_practices.md](best_practices.md#validazione-e-controlli)
+- **Validazione**: [best-practices-3.md](best-practices-3.md#validazione-e-controlli)
 
 ### **🔒 Sicurezza e Validazione**
 - **Validazione File**: [BEST_PRACTICES.md](BEST_PRACTICES.md#sicurezza-e-validazione)
@@ -121,18 +133,30 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 ### **🧪 Testing e Qualità**
 - **Test Unitari**: [EXAMPLES.md](examples.md#testing)
 - **Test Feature**: [EXAMPLES.md](examples.md#test-feature)
-- **PHPStan Compliance**: [best_practices.md](best_practices.md#testing-e-qualità)
-- **Validazione Automatica**: [best_practices.md](best_practices.md#validazione-automatica)
+- **PHPStan Compliance**: [best-practices-3.md](best-practices-3.md#testing-e-qualità)
+- **Validazione Automatica**: [best-practices-3.md](best-practices-3.md#validazione-automatica)
 
 ### **🔄 Manutenzione e Aggiornamenti**
-- **Versioning**: [best_practices.md](best_practices.md#versioning-traduzioni)
-- **Migrazione**: [best_practices.md](best_practices.md#migrazione-versioni)
-- **Rollback**: [best_practices.md](best_practices.md#rollback-e-recovery)
+- **Versioning**: [best-practices-3.md](best-practices-3.md#versioning-traduzioni)
+- **Migrazione**: [best-practices-3.md](best-practices-3.md#migrazione-versioni)
+- **Rollback**: [best-practices-3.md](best-practices-3.md#rollback-e-recovery)
 - **Backup**: [TROUBLESHOOTING.md](troubleshooting.md#emergenze-e-rollback)
 - **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md)
 - **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md)
 - **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md)
 - **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md)
+- **PHPStan Compliance**: [best-practices-3.md](best-practices.md)
+- **Validazione Automatica**: [best-practices-3.md](best-practices.md)
+
+### **🔄 Manutenzione e Aggiornamenti**
+- **Versioning**: [best-practices-3.md](best-practices.md)
+- **Migrazione**: [best-practices-3.md](best-practices.md)
+- **Rollback**: [best-practices-3.md](best-practices.md)
+- **Backup**: [TROUBLESHOOTING.md](troubleshooting.md#emergenze-e-rollback)
+- **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md) _(target mancante, verificato 2026-10-14)_
+- **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md) _(target mancante, verificato 2026-10-14)_
+- **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md) _(target mancante, verificato 2026-10-14)_
+- **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md) _(target mancante, verificato 2026-10-14)_
 
 ---
 
@@ -165,7 +189,7 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 - Validazione e controllo qualità
 
 **Documenti da Leggere**
-1. [best_practices.md](best_practices.md) - Tutte le sezioni
+1. [best-practices-3.md](best-practices-3.md) - Tutte le sezioni
 2. [EXAMPLES.md](examples.md) - Integrazione Filament e Testing
 3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi comuni
 1. [BEST_PRACTICES.md](best_practices.md) - Tutte le sezioni
@@ -173,7 +197,14 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 1. [best_practices.md](best_practices.md) - Tutte le sezioni
 2. [EXAMPLES.md](examples.md) - Integrazione Filament e Testing
 3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi comuni
-1. [best_practices.md](best_practices.md) - Tutte le sezioni
+1. [best-practices-3.md](best-practices-3.md) - Tutte le sezioni
+1. [best-practices-3.md](best-practices.md) - Tutte le sezioni
+2. [EXAMPLES.md](examples.md) - Integrazione Filament e Testing
+3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi comuni
+1. [best-practices-3.md](best-practices.md) - Tutte le sezioni
+2. [EXAMPLES.md](examples.md) - Integrazione Filament e Testing
+3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi comuni
+1. [best-practices-3.md](best-practices.md) - Tutte le sezioni
 2. [EXAMPLES.md](examples.md) - Integrazione Filament e Testing
 3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi comuni
 
@@ -190,10 +221,10 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 
 **Documenti da Leggere**
 1. [API_REFERENCE.md](API_REFERENCE.md) - Tutte le sezioni
-2. [best_practices.md](best_practices.md) - Pattern avanzati
+2. [best-practices-3.md](best-practices-3.md) - Pattern avanzati
 3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi complessi
 1. [API_REFERENCE.md](api_reference.md) - Tutte le sezioni
-2. [best_practices.md](best_practices.md) - Pattern avanzati
+2. [best-practices-3.md](best-practices-3.md) - Pattern avanzati
 3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi complessi
 1. [API_REFERENCE.md](api_reference.md) - Tutte le sezioni
 2. [BEST_PRACTICES.md](best_practices.md) - Pattern avanzati
@@ -225,9 +256,9 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 - **Integrazione**: [BEST_PRACTICES.md](BEST_PRACTICES.md#integrazione-filament)
 
 ### **Performance**
-- **Cache**: [BEST_PRACTICES.md](BEST_PRACTICES.md#cache-strategy)
-- **Lazy Loading**: [BEST_PRACTICES.md](BEST_PRACTICES.md#lazy-loading)
-- **Memory**: [BEST_PRACTICES.md](BEST_PRACTICES.md#memory-management)
+- **Cache**: [best-practices-3.md](best-practices-3.md#cache-strategy)
+- **Lazy Loading**: [best-practices-3.md](best-practices-3.md#lazy-loading)
+- **Memory**: [best-practices-3.md](best-practices-3.md#memory-management)
 - **Benchmark**: [TROUBLESHOOTING.md](troubleshooting.md#benchmark-completo)
 
 ### **Validazione**
@@ -237,14 +268,14 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 - **Integrazione**: [best_practices.md](best_practices.md#integrazione-filament)
 
 ### **Performance**
-- **Cache**: [best_practices.md](best_practices.md#cache-strategy)
-- **Lazy Loading**: [best_practices.md](best_practices.md#lazy-loading)
-- **Memory**: [best_practices.md](best_practices.md#memory-management)
+- **Cache**: [best-practices-3.md](best-practices.md)
+- **Lazy Loading**: [best-practices-3.md](best-practices.md)
+- **Memory**: [best-practices-3.md](best-practices.md)
 - **Benchmark**: [TROUBLESHOOTING.md](troubleshooting.md#benchmark-completo)
 
 ### **Validazione**
-- **Sintassi**: [best_practices.md](best_practices.md#sintassi-valida)
-- **Struttura**: [best_practices.md](best_practices.md#struttura-gerarchica)
+- **Sintassi**: [best-practices-3.md](best-practices.md)
+- **Struttura**: [best-practices-3.md](best-practices.md)
 - **Auto-fix**: [TROUBLESHOOTING.md](troubleshooting.md#fix-automatici)
 - **Report**: [TROUBLESHOOTING.md](troubleshooting.md#report-qualità)
 
@@ -346,7 +377,8 @@ php artisan lang:debug [--log-missing] [--log-performance]
 ### **Strumenti e Risorse**
 - [Laravel IDE Helper](https://github.com/barryvdh/laravel-ide-helper) - Autocompletamento IDE
 - [ide-helper-sushi-pattern](./ide-helper-sushi-pattern.md) - TranslationFile + analisi statica (wave 2026-07-15)
-- [Xot — ide-helper-philosophy](../Xot/docs/ide-helper-philosophy.md) - Filosofia globale PHPDoc model
+- [Xot: ide-helper-philosophy](../Xot/docs/ide-helper-philosophy.md) - Filosofia globale PHPDoc model
+- [Xot: ide-helper-philosophy](../Xot/docs/ide-helper-philosophy.md) _(target mancante, verificato 2026-10-14)_ - Filosofia globale PHPDoc model
 - [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar) - Debug e profiling
 - [Laravel Telescope](https://laravel.com/project_docs/telescope) - Monitoring applicazione
 

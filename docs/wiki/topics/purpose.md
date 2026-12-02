@@ -75,7 +75,7 @@ Non e' pedanteria. Tre conseguenze concrete:
 
 ## Lang — perche' esiste
 
-_Fonte: `wiki/product/purpose.md`_
+_Fonte: `wiki/purpose.md`_
 
 # Lang — perche' esiste
 

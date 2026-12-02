@@ -7,7 +7,7 @@ qmd: "digest ceiling 100 docs-naming"
 
 # Topic docs-naming
 
-Sintesi automatica di 6 documenti (chiave `docs-naming`).
+Sintesi automatica di 5 documenti (chiave `docs-naming`).
 
 ## Correzione Convenzione Naming Cartelle Docs - Gennaio 2025
 
@@ -69,12 +69,12 @@ Le cartelle `docs` contenevano file e sottocartelle con caratteri maiuscoli, vio
 - ✅ `naming-conventions.md` → `naming-conventions-uppercase.md`
 - ✅ `php-strict-types.md` → `php-strict-types.md`
 - ✅ `testing_best_practices.md` → `testing-best-practices-uppercase.md`
-- ✅ `filament-best-practices.md` → `filament-best-practices-uppercase.md`
-- ✅ `filament/infinite-loop-getStepByName-fix.md` → `filament/infinite-loop-getstepbyname-fix.md`
+- ✅ `filament-best-practices-2.md` → `filament-best-practices-uppercase.md`
+- ✅ `../../Xot/docs/consolidated/filament/infinite-loop-getstepbyname-fix-2.md` → `../../Xot/docs/consolidated/filament/infinite-loop-getstepbyname-fix-2.md`
 
 ### Modulo Geo
-- ✅ `mcp-server-recommended.md` → `mcp-server-recommended-uppercase.md`
-- ✅ `phpstan_fixes.md` → `phpstan-fixes-uppercase.md`
+- ✅ `mcp-server-recommended-3.md` → `mcp-server-recommended-uppercase-2.md`
+- ✅ `phpstan-fixes.md` → `phpstan-fixes-uppercase.md`
 
 ### Modulo UI
 - ✅ `INLINE_DATE_PICKER.md` → `inline-date-picker.md`
@@ -116,7 +116,7 @@ Tutti i file e le cartelle all'interno delle directory `docs/` DEVONO utilizzare
 
 ## Divergenza: `docs-naming-convention-fix-2.md`
 
-_Fonte: `wiki/integrations/_da-riconciliare/docs-naming-convention-fix-3.divergenza.md`_
+_Fonte: `wiki/integrations/_da-riconciliare/docs-naming-convention-fix.divergenza.md`_
 
 # Divergenza: `docs-naming-convention-fix-2.md`
 
@@ -124,21 +124,6 @@ Questo file veniva da `../../../docs-naming-convention-fix-2.md`, cancellato dal
 
 - versione del modulo: `laravel/Modules/Lang/docs/docs-naming-convention-fix-2.md`
 - versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/docs-naming-convention-fix-2.md`
-
-Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
-
-Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
-
-## Divergenza: `docs_naming_convention_fix.md`
-
-_Fonte: `wiki/integrations/_da-riconciliare/docs-naming-convention-fix.divergenza.md`_
-
-# Divergenza: `docs_naming_convention_fix.md`
-
-Questo file veniva da `docs/wiki/integrations/modules/lang/docs_naming_convention_fix.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
-
-- versione del modulo: `laravel/Modules/Lang/docs/docs-naming-convention-fix.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/docs_naming_convention_fix.md`
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
@@ -168,13 +153,13 @@ Le cartelle `docs` contenevano file e sottocartelle con caratteri maiuscoli, vio
 - ✅ `naming-conventions.md` → `naming-conventions-uppercase.md`
 - ✅ `php-strict-types.md` → `php-strict-types.md`
 - ✅ `testing_best_practices.md` → `testing-best-practices-uppercase.md`
-- ✅ `filament-best-practices.md` → `filament-best-practices-uppercase.md`
-- ✅ `filament/infinite-loop-getStepByName-fix.md` → `filament/infinite-loop-getstepbyname-fix.md`
+- ✅ `filament-best-practices-2.md` → `filament-best-practices-uppercase.md`
+- ✅ `../../../../../Xot/docs/consolidated/filament/infinite-loop-getstepbyname-fix-2.md` → `../../../../../Xot/docs/consolidated/filament/infinite-loop-getstepbyname-fix-2.md`
 
 ### Modulo Geo
 - ✅ `MCP_SERVER_RECOMMENDED.md` → `mcp_server_recommended.md`
 
 - ✅ `mcp_server_recommended.md` → `mcp_server_recommended.md`
-- ✅ `phpstan_fixes.md` → `phpstan-fixes-uppercase.md`
+- ✅ `phpstan-fixes.md` → `phpstan-fixes-uppercase.md`
 
 ### Modulo UI
