@@ -7,7 +7,6 @@ qmd: "digest ceiling 100 overflow-history"
 
 # Overflow history (ceiling 100)
 
-<<<<<<< .merge_file_UpWhfi
 Overflow force-cap: 428 file oltre target 100.
 
 ### `CONSOLIDATION-PLAN.md` — Lang Module Docs Consolidation Plan
@@ -32,8 +31,6 @@ issues: []
 discussions: []
 ## Quick Stats
 
-=======
-Overflow force-cap: 420 file oltre target 100.
 
 ### `architecture/autolabel-flow-complete.md` — AutoLabel Flow - Analisi Completa del Flusso
 
@@ -97,7 +94,6 @@ For strict coding standards, Filament extension rules, and PHPStan guidelines, p
 -   [Filament Extension Rules](../../Xot/docs/filament_extension_rules.md)
 -   [Super Cow Methodology](../../Xot/docs/super_cow_methodology.md)
 -   [PHP Quality Guide](../../Xot/docs/php_quality_guide
->>>>>>> .merge_file_tmVfiF
 
 ### `binary-assets.md` — Asset binari
 
@@ -113,7 +109,6 @@ Regole:
 - se un asset manca, recuperare il binario originale e committarlo direttamente;
 - prima del push verificare che immagini, font, archivi e PDF siano contenuti reali.
 
-<<<<<<< .merge_file_UpWhfi
 ### `bmad/architecture/api-reference.md` — 📚 **API Reference Modulo Lang - Laraxot**
 
 # 📚 **API Reference Modulo Lang - Laraxot**
@@ -137,8 +132,6 @@ Lang Module API
 │   ├── ValidateCommand
 │   ├── CacheCommand
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `bmad/architecture/core-architecture.md` — Architectural Rules & Guidelines
 
 # Architectural Rules & Guidelines
@@ -149,11 +142,7 @@ For strict coding standards, Filament extension rules, and PHPStan guidelines, p
 
 -   [Super Cow Methodology](../../xot/docs/super_cow_methodology.md)
 -   [PHP Quality Guide](../../xot/docs/php_quality_guide.md)
-<<<<<<< .merge_file_UpWhfi
 -   [Filament Extension Rules](../../xot/docs/filament-extension-rules-2.md)
-=======
--   [Filament Extension Rules](../../xot/docs/filament_extension_rules.md)
->>>>>>> .merge_file_tmVfiF
 
 **Key Principles:**
 1.  **DRY & KISS**: Don't repeat yourself, keep it simple.
@@ -161,11 +150,7 @@ For strict coding standards, Filament extension rules, and PHPStan guidelines, p
 3.  **XotBase**: Always extend `XotBase` classes, never Filament classes directly.
 4.  **Translations**: Use `LangServiceProvider` for automatic label resolution.
 
-<<<<<<< .merge_file_UpWhfi
 ## Collegamenti corre
-=======
-## Collegamenti correla
->>>>>>> .merge_file_tmVfiF
 
 ### `bmad/architecture/module-architecture-legacy.md` — Lang Module — Architecture
 
@@ -234,8 +219,6 @@ SSoT dettagliata (inventario, evidenze `path:line`, non-finding): [audits/lang-a
 
 ## Metodo
 
-<<<<<<< .merge_file_UpWhfi
-<<<<<<< .merge_file_BlIilK
 Source-first (2026-11-16): inventario filesystem, `rg` su policy/marker/label,
 lettura purpose esistente, PHPStan globale Modules già a 0 errori. Nessuna UI
 inventata. Pest dichiarato solo se eseguito.
@@ -250,13 +233,6 @@ inventata. Pest dichiarato solo se eseguito.
 | Policy files (approx) | 8 |
 | Resource Filament | 2 |
 | Actions | 17 |
-=======
-Source-first, 2026-11-16: inventario filesystem, `rg -n` con `path:line`, lettura di `LangServiceProvider`, `AutoLabelAction`, `SaveTransAction`, `WriteTranslationFileAction`, `TranslationFile`, `LocaleSwitcherRefresh`, `config/`; `php artisan tinker` (sola lettura di config); PHPStan sul modulo; Pest sullo scratch DB del repo. La documentazione è stata trattata come ipotesi: **dove codice e docs divergono vince il codice.** Nessuna UI o screenshot inventati; nessun comportamento a runtime del pannello è stato provato in un browser.
-
-## Scopo (perché esiste)
-
-Lang tiene fuori dal codice ogni parola che un utente legge ([purpose.md](../purpose.md)). Criteri usati: (1) ogni etichetta si risolve per convenzione da un file di lingua; (2) chi cura i test
->>>>>>> .merge_file_tmVfiF
 
 ### `bmad/bmad-dossier.md` — Lang — BMAD dossier
 
@@ -316,27 +292,6 @@ Gestione localizzazione e traduzioni. L'inventario corrente misura 64 file appli
 | `LangServiceProvider` estende `XotBaseServiceProvider` | approvata | `app/Providers/LangServiceProvider.php:25` |
 | `TranslationFile` carica con `Safe\json_encode` | approvata | `app/Models/TranslationFile.php:20` |
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `bmad/cms-link.md` — Collegamento al Modulo Cms
-
-# Collegamento al Modulo Cms
-
-Questo documento descrive le relazioni e i collegamenti tra il modulo Lang e il modulo Cms per quanto riguarda le traduzioni e l'internazionalizzazione.
-
-## Traduzioni nei Componenti Filament
-
-Il modulo Lang fornisce il sistema di traduzione utilizzato dal modulo Cms nei suoi componenti Filament. È fondamentale seguire le [regole per le traduzioni in Filament](./filament-translations.md) quando si lavora con i componenti nel modulo Cms.
-
-## Convenzioni di Namespace e Struttura
-
-Il modulo Cms segue specifiche convenzioni di namespace documentate in [Convenzioni Namespace Filament](../../Cms/docs/convenzioni-namespace-filament.md) che si integrano con il sistema di traduzioni di questo modulo.
-
-## Punti di Integrazione
-
-- **LangServiceProvider**: Gestisce automa
-
->>>>>>> .merge_file_tmVfiF
 ### `bmad/decision-log.md` — Decision log — Lang
 
 
@@ -421,11 +376,7 @@ Sostituisce il template con segnaposto. Ogni epic nasce da un finding dell'[audi
 
 SSoT del modulo Lang per la campagna Livewire → Filament widget; formato e metodo come [Modules/Cms/docs/bmad/livewire-inventory.md](../../Cms/docs/bmad/livewire-inventory.md).
 
-<<<<<<< .merge_file_UpWhfi
 > **Stato 2026-09-21 (post 12.1):** HTTP `Switcher`/`Change` ritirati. Header FO monta `LanguageSwitcherWidget` via FQCN. `View\Components\LanguageSwitcher` resta inerte. Story [12.1](../stories/12.1.retire-lang-http-switchers.story.md) `done`.
-=======
-> **Stato 2026-09-21 (post 12.1):** HTTP `Switcher`/`Change` ritirati. Header FO monta `LanguageSwitcherWidget` via FQCN. `View\Components\LanguageSwitcher` resta inerte. Story [12.1](../stories/0006-retire-lang-http-switchers.story.md) `done`.
->>>>>>> .merge_file_tmVfiF
 
 ## Metodo (comandi eseguiti, non assunti)
 
@@ -435,42 +386,11 @@ cat Modules/Lang/app/Http/Livewire/_components.json
 git status --short -- Modules/Lang                              # → M Change.php, D Switcher.php
 grep -rn "livewire:lan
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `bmad/phpstan-l10-test-fixes-analysis.md` — PHPStan L10 Test Fixes Analysis
-
-
-# PHPStan L10 Test Fixes Analysis
-
-## Summary
-Analysis of PHPStan L10 errors in Lang module tests. Due to full-tree analysis timeout issues, identified errors through code inspection and applied targeted fixes to test fixtures.
-
-## Identified Error Patterns
-
-### Pattern 1: `app()` calls returning mixed type
-**Problem**: `app(ActionClass::class)->execute()` returns mixed, breaking L10 type inference.
-
-**Files Affected**:
-- `tests/Fixtures/AutoLabelStaticCaller.php` - ✅ FIXED
-- `tests/Fixtures/AutoLabelExecuteNestedCaller.php` - ✅ FIXED
-- `tests/Unit/LangHundredPercentCoverageTest.php` - Lines 172-173, 197, 227, 242
-- `tests/Unit/LangFinalGapsTest.php` - Multiple instances
-- `tests/Unit/Models/*.php` - Various app() calls
-
-**Fix Applied**:
-```php
-
->>>>>>> .merge_file_tmVfiF
 ### `bmad/piano-miglioramento.md` — Piano di miglioramento — Lang
 
 
 # Piano di miglioramento — Lang
 
-<<<<<<< .merge_file_UpWhfi
-<<<<<<< .merge_file_fOql1K
-=======
->>>>>>> .merge_file_tmVfiF
-=======
 Derivato dall'[audit](./audits/lang-audit.md).
 
 ## P0
@@ -486,10 +406,6 @@ Derivato dall'[audit](./audits/lang-audit.md).
 3. Allineare Filament (resources=2) a XotBase* e traduzioni Lang.
 4. Spezzare dipendenze inverse verso verticali peer se rilevate con `rg`.
 
-<<<<<<< .merge_file_UpWhfi
-=======
-## P2
->>>>>>> .merge_file_tmVfiF
 
 ### `bmad/setup-guide.md` — Lang — setup guide
 
@@ -532,7 +448,6 @@ Internazionalizzazione: traduzioni, locale, selettori lingua. Provider con `$nam
 - `docs/wiki/lang-purpose.md` (nuovo)
 - `docs/bmad/status.md` (nuovo)
 
-<<<<<<< .merge_file_UpWhfi
 ### `bmad/stories/cluster3-phpstan-swarm.story.md` — Lang — swarm cluster3 PHPStan 2026-10-06
 
 
@@ -719,7 +634,6 @@ Come manutentore del modulo Lang, voglio una baseline BMAD verificabile, così d
 
 ## Acceptance criteria
 
-<<<<<<< .merge_file_CdBEEs
 - [x] Inventario misurato e finding con `path:line` ([audit profondo](../audits/lang-audit.md)).
 - [x] Sintesi + gate ([audit](../audit.md)), checklist ([ECC](../../ecc/lang-ecc-audit.md)).
 - [x] Gap-fill: [purpose](../purpose.md), [architecture](../architecture.md) (riscritta), [decision-log](../decision-log.md), [epics](../epics.md), [brainstorming](../brainstorming.md).
@@ -833,276 +747,6 @@ Report locale (2026-07-17). Metodo: `phpstan analyse` livello max, `phpmd` (rule
 - Modules/Lang/app/Actions/SaveTransAction.php
 - Modules/Lang/app/Actions/SyncTranslationsAction.php
 - Modules/Lang/app/Acti
-=======
-### `bmad/stories/0004-cluster3-phpstan-swarm-4.story.md` — Lang — swarm cluster3 PHPStan 2026-10-06
-
-# Lang — swarm cluster3 PHPStan 2026-10-06
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0005-continuazione-domani.story.md` — Continuazione domani
-
-# Continuazione domani
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0010-docs-consolidation-4.story.md` — Lang Module Docs Consolidation (2026-10-06)
-
-# Lang Module Docs Consolidation (2026-10-06)
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0011-docs-reorg-core.story.md` — Story — riorganizzazione docs core: Lang
-
-# Story — riorganizzazione docs core: Lang
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0012-docs-zen-conventions.story.md` — Lang — bonifica docs `.md`
-
-# Lang — bonifica docs `.md`
-
-## Context and Problem Statement
-
-Rumore nei docs (copie esatte, nomi UPPERCASE/underscore, template generici) degrada QMD e confonde gli agenti.
-Story ombrello: `laravel/Modules/Xot/docs/bmad/stories/docs-zen-conventions-swarm.story.md` (lane C).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-### `bmad/stories/0013-git-status-fleet-merge-markers-lang.story.md` — git-status-fleet-merge-markers-lang
-
-# git-status-fleet-merge-markers-lang
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0018-lang-phpstan-l10-4.story.md` — Lang — PHPStan Level 10 fixes (2026-10-06)
-
-# Lang — PHPStan Level 10 fixes (2026-10-06)
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0022-module-bmad-audit-lang-baseline-analisi-completa.story.md` — Story — Lang: baseline BMAD
-
-# Story — Lang: baseline BMAD
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0024-phpstan-modules-zero.story.md` — Story: PHPStan zero — Lang
-
-# Story: PHPStan zero — Lang
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/0029-quality-gates-phpstan-swarm-4.story.md` — PHPStan quality gate swarm — modulo Lang
-
-# PHPStan quality gate swarm — modulo Lang
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `bmad/stories/continuazione-domani.md` — Lang — Continuazione Domani
-
-# Lang — Continuazione Domani
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `case-conflicts.md` — Case-Insensitive File Conflicts
-
-# Case-Insensitive File Conflicts
-
-Nel modulo `Lang` sono presenti i seguenti duplicati con differenze solo di maiuscole/minuscole:
-
-- `Modules/Lang/docs`: `LOCALE_MANAGEMENT.md`, `locale-management.md`
-- `Modules/Lang/docs`: `QUICK_REFERENCE.md`, `quick-reference.md`
-- `Modules/Lang/docs`: `TRANSLATION_STRATEGIES.md`, `translation-strategies.md`
-- `Modules/Lang/docs`: `TRANSLATION_PROCESS.md`, `translation-process.md`
-- `Modules/Lang/docs`: `MCAMARA_IMPLEMENTATION_GUIDE.md`, `mcamara-implementation-guide.md`
-- `Modules/Lang/docs/translations`: `README.it.md`, `readme.it.md`
-- `Modules/Lang/docs/translations`: `README.es.md`, `readme.es.md`
-
-È necessario mantenere una sola variante per ogni file (ad esempio quella con il prefisso maiuscolo già utilizzato per altri documenti globali) e rimu
->>>>>>> .merge_file_tmVfiF
 
 ### `code-redundancy-audit.md` — Code redundancy audit — Lang
 
@@ -1144,7 +788,6 @@ mirror, va creato in Xot prima di usarlo qui, mai come scorciatoia nel modulo.
 
 Non pre-caricare questo file: leggi la fonte canonica solo quando il task lo richiede.
 
-<<<<<<< .merge_file_UpWhfi
 ### `confidence-guidelines.md` — Massimizzare il livello di confidenza
 
 # Massimizzare il livello di confidenza
@@ -1157,8 +800,6 @@ Non pre-caricare questo file: leggi la fonte canonica solo quando il task lo ric
 6. **Documentazione**: mantieni aggiornati doc e changelog.
 7. **Rollback rapido**: feature flags e versioni per tornare indietro.
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `conflicts/php-cs-fixer-dist-resolution.md` — Risoluzione Conflitto in .php-cs-fixer.dist.php
 
 # Risoluzione Conflitto in .php-cs-fixer.dist.php
@@ -1317,11 +958,7 @@ discussions: []
 
 Dà a ogni componente Filament (campo, colonna, filtro, entry, step, sezione, azione) l'etichetta e i testi presi dal
 file di lingua del modulo che lo usa. È applicata a **tutti** i componenti da `LangServiceProvider::registerFilamentLabel()`
-<<<<<<< .merge_file_UpWhfi
 con `configureUsing()`. Perché: [ADR etichette dai file di lingua](../adr/filament-labels-from-module-translation-files.md).
-=======
-con `configureUsing()`. Perché: [ADR etichette dai file di lingua](../adr/0004-filament-labels-from-module-translation-files.md).
->>>>>>> .merge_file_tmVfiF
 Sorgente: `app/Actions/Filament/AutoLabelAction.php`.
 
 Test: `cd laravel && vendor/bin/pest Modules/Lang/tests/Feature/AutoLabelActionContractTest.php`.
@@ -1331,11 +968,7 @@ Test: `cd laravel && vendor/bin/pest Modules/Lang/tests/Feature/AutoLabelActionC
 | Parametro | Tipo | Note |
 |---|---|---|
 | `$component` | `Field\|Entry\|BaseFilter\|Column\|Step\|Action\|Section` | il componente appena creato |
-<<<<<<< .merge_file_UpWhfi
 | `$type` | `string` | `label` (default), `placeholder`, `helperText`, `description`, `heading`, `ic
-=======
-| `$type` | `string` | `label` (default), `placeholder`, `helperText`, `description`, `heading`
->>>>>>> .merge_file_tmVfiF
 
 ### `contracts/clean-placeholder-translations-action.md` — CleanPlaceholderTranslationsAction
 
@@ -1402,31 +1035,6 @@ Elenca i file di traduzione di tutti i moduli per la lingua corrente. Codice: `a
 |---|---|---|
 | `LANG-ALLTRANS-INV-1` | Un elemento per file `Modules/*/lang/<locale>/*.php`. | `tests/Unit/Actions/GetAllTranslationActionTest.php:19-50` (ritorna lista, chiavi e percorsi, sessione valida/non valida, nessun f
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `contracts/get-default-translatable-locale-action.md` — GetDefaultTranslatableLocaleAction
-
-
-# GetDefaultTranslatableLocaleAction
-
-Sceglie la lingua con cui si apre l'editor delle traduzioni. Codice: `app/Actions/GetDefaultTranslatableLocaleAction.php:14-28`.
-
-## Input
-
-- `string $fallback`: lingua di ripiego del chiamante (es. `app.locale` per le Resource, `it` per il selettore).
-
-## Output
-
-- `string`: il `default_locale` salvato se e' tra le lingue scelte, altrimenti `$fallback`.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
-| `LANG-DEFLOC-INV-1` | Un default salvato fuori dalle lingue scelte viene ignorato e si usa `$fallback`. | `tests/Unit/Datas/LangConfigDataTest.php:66` («a default language outside the chosen ones is ignored»). |
-| `LANG-DEFLOC-INV-2` | Senza default salvato (`null`) si usa `$fallback`. | `tests/Unit/Datas/LangConfigDataTest.php:26` («without a sav
-
->>>>>>> .merge_file_tmVfiF
 ### `contracts/get-trans-path-action.md` — GetTransPathAction
 
 
@@ -1449,32 +1057,6 @@ Dalla chiave di traduzione ricava il percorso del file PHP di lingua. Codice: `a
 | `LANG-PATH-INV-1` | Il file e' quello della locale corrente (`app()->getLocale()`) e del primo segmento del gruppo (`explode('.')[0]`). | `tests/Unit/Actions/GetTransPathActionTest.php:19-48` (percorso per chiave valida, namespace e file, chiave con piu' punti, locale da app). |
 | `LANG-PATH-INV-2` | Se il generatore non risolve il modulo, usa `base_path('Modules/<modulo>/lang')` senza errore. | Test: nessuno esplicito (riferim
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `contracts/get-translatable-locales-action.md` — GetTranslatableLocalesAction
-
-
-# GetTranslatableLocalesAction
-
-Restituisce le lingue con cui lavora l'editor delle traduzioni. Codice: `app/Actions/GetTranslatableLocalesAction.php:14-30`.
-
-## Input
-
-- Nessun argomento. Legge `LangConfigData::make()->supported_locales`.
-
-## Output
-
-- `list<string>`: solo stringhe non vuote, riindicizzate.
-
-## Invarianti
-
-| ID | Regola | Test |
-|---|---|---|
-| `LANG-TRANSLOC-INV-1` | Mai lista vuota: se non resta nulla, torna il default della Data (`['it', 'en']`, `LangConfigData.php:40`). | `tests/Unit/Datas/LangConfigDataTest.php:75` («an empty list of languages never reaches the editors»). |
-| `LANG-TRANSLOC-INV-2` | Valori non stringa o stringhe vuote vengono scartati. | Test: nessuno. |
-
-
->>>>>>> .merge_file_tmVfiF
 ### `contracts/list-locale-options-action.md` — ListLocaleOptionsAction
 
 
@@ -1588,7 +1170,6 @@ Registra nel database una chiave di traduzione mancante. Codice: `app/Actions/Tr
 | `LANG-MISS-INV-1` | Una riga per combinazione `(lang, namespace, group, item)`: `firstOrCreate` (righe 25-30). | Riferimenti in `LangCoverageBoostTest.php`, `LangCoverageGapsTest.php`, `LangHundredPercentCoverageTest.php`, `LangFinalGapsTest.php` (contenuto non letto). |
 | `LANG-MISS-INV-2` | Senza `::` il namespace e' `*`; senza `.` l'`item` e' `null`. | Test: nessuno. |
 
-<<<<<<< .merge_file_UpWhfi
 ### `contracts/resolve-default-translatable-locale-action.md` — ResolveDefaultTranslatableLocaleAction
 
 
@@ -1634,8 +1215,6 @@ Restituisce le lingue con cui lavora l'editor delle traduzioni. Codice: `app/Act
 | `LANG-TRANSLOC-INV-2` | Valori non stringa o stringhe vuote vengono scartati. | Test: nessuno. |
 
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `contracts/save-trans-action.md` — SaveTransAction
 
 
@@ -1647,11 +1226,7 @@ Scrive una chiave di traduzione nel file PHP di lingua del modulo. Due ingressi 
 - `persist()`: la chiama il pannello di traduzione (`TranslationFileResource/Pages/EditTranslationFile.php`) quando il
   traduttore preme «Salva»; scrive sempre.
 
-<<<<<<< .merge_file_UpWhfi
 Perché l'interruttore: [ADR chiavi mancanti scritte solo in locale](../adr/missing-translations-written-only-in-local.md).
-=======
-Perché l'interruttore: [ADR chiavi mancanti scritte solo in locale](../adr/0007-missing-translations-written-only-in-local.md).
->>>>>>> .merge_file_tmVfiF
 Sorgente: `app/Actions/SaveTransAction.php`.
 
 Test: `cd laravel && vendor/bin/pest Modules/Lang/tests/Feature/SaveTransActionDefaultTest.php Modules/Lang/tests/Feature/SaveTransActionRespectsSwitchTest.php`.
@@ -1660,11 +1235,7 @@ Test: `cd laravel && vendor/bin/pest Modules/Lang/tests/Feature/SaveTransActionD
 
 | Parametro | Tipo | Note |
 |---|---|---|
-<<<<<<< .merge_file_UpWhfi
 | `$key` | `strin
-=======
-| `$key` | `
->>>>>>> .merge_file_tmVfiF
 
 ### `contracts/sync-translations-action.md` — SyncTranslationsAction
 
@@ -2008,15 +1579,9 @@ Stato: colmato il gap su `LanguageLine` (mancavano factory e seeder). Documentat
 `LangDatabaseSeeder` ora orchestra i seeder via `$this->call([...])`:
 `LanguageLineSeeder`, `TranslationS
 
-<<<<<<< .merge_file_UpWhfi
 ### `decision-log.md` — Decision Log: Lang
 
 # Decision Log: Lang
-=======
-### `decision-log.md` — Decision Log — Lang
-
-# Decision Log — Lang
->>>>>>> .merge_file_tmVfiF
 
 ## Decisions
 
@@ -2025,11 +1590,7 @@ Stato: colmato il gap su `LanguageLine` (mancavano factory e seeder). Documentat
 - **Over**: Fermarsi ai 15 file della voce sotto, scelti con un confronto basato sul monorepo.
 - **Because**: Ogni contenuto sovrascritto o eliminato e' stato verificato come gia' esistente prima del 07/10 (645 su 645).
   - 408 toccati solo dagli eventi del 07/10: contenuto da `acc43fc4`. Molti differivano solo nel permesso registrato nel commit.
-<<<<<<< .merge_file_UpWhfi
   - 237 aggiunti solo dalle copie vecchie: eliminati. 218 sono `*.svg_Zone.Identifier` in `resources/svg/flag` (scarti Windows: l
-=======
-  - 237 aggiunti solo dalle copie vecchie: eliminati. 218 sono `*.svg_Zone.Identifier` in `resources/svg/flag` (scarti Windows: 
->>>>>>> .merge_file_tmVfiF
 
 ### `dependencies.md` — Dependencies (Module Lang)
 
@@ -2162,55 +1723,6 @@ DRY: 7/10 🟢 | KISS: 6/10 🟡 | **Overall: 6.5/10 🟡**
 3. **11 Actions**: Verificare sovrapposizioni
 
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `duplicate-methods-analysis.md` — Analisi Metodi Duplicati - Modulo Lang
-
-# Analisi Metodi Duplicati - Modulo Lang
-
-**Data Generazione**: 2025-10-15 06:41:17
-**Data Generazione**: 2025-10-15 06:41:17
-**Data Generazione**: 2025-10-15 06:41:17
-**Data Generazione**: 2025-10-15 06:41:17
-**Totale Gruppi di Duplicati**:
-
-## Sommario Esecutivo
-
-Questo documento identifica i metodi duplicati nel modulo **Lang** che potrebbero beneficiare di refactoring.
-
-### Statistiche
-
-| Tipo Refactoring | Conteggio |
-|------------------|----------:|
-| **Trait** | 0 |
-| **Base Class** | 0 |
-| **Interface** | 6 |
-| **Altro** | 1 |
-
-### `duplicate-methods.md` — Analisi Metodi Duplicati - Modulo Lang
-
-# Analisi Metodi Duplicati - Modulo Lang
-
-**Totale Gruppi di Duplicati**:
-
-## Sommario Esecutivo
-
-Questo documento identifica i metodi duplicati nel modulo **Lang** che potrebbero beneficiare di refactoring.
-
-### Statistiche
-
-| Tipo Refactoring | Conteggio |
-|------------------|----------:|
-| **Trait** | 0 |
-| **Base Class** | 0 |
-| **Interface** | 6 |
-| **Altro** | 1 |
-
-## Dettaglio Metodi Duplicati
-
-### 1. Metodo: `linkable`
-
->>>>>>> .merge_file_tmVfiF
 ### `english-translation-audit.md` — Audit Traduzioni Inglesi - <nome progetto>
 
 # Audit Traduzioni Inglesi - <nome progetto>
@@ -2547,7 +2059,6 @@ https://filamentphp.com/plugins/34ml-translatable-field
 ### `filament4-migration.md` — filament4-migration
 
 
-
 ### `filament5-migration.md` — Filament 5 Migration Guide for Lang Module
 
 # Filament 5 Migration Guide for Lang Module
@@ -2714,18 +2225,11 @@ Risoluzione deterministica per singolo blocco: lato non vuoto, superset, metadat
 ### `git-conflicts-resolution-summary.md` — git-conflicts-resolution-summary
 
 
-
 ### `git-conflicts-resolution-sumy.md` — git-conflicts-resolution-sumy
-
 
 
 ### `glossary.md` — Glossario di dominio Lang
 
-<<<<<<< .merge_file_UpWhfi
-<<<<<<< .merge_file_sgy4eb
-=======
-
->>>>>>> .merge_file_tmVfiF
 # Glossario di dominio Lang
 
 <!-- Le parole del dominio e dove stanno nel codice. Topology di AGENTS.md punta qui.
@@ -2734,23 +2238,8 @@ Risoluzione deterministica per singolo blocco: lato non vuoto, superset, metadat
 | Termine | Significato | Nel codice |
 |---|---|---|
 | <!-- termine --> | <!-- cosa vuol dire per il business, con unità e stati se servono --> | <!-- classe, colonna, rotta --> |
-<<<<<<< .merge_file_UpWhfi
-=======
----
-title: "Glossario di dominio Lang"
-type: glossary
-owner: Lang
-updated: 2026-11-24
-qmd: "glossario Lang traduzione chiave locale file di lingua language switcher AutoLabel segnaposto"
----
-
-# Glossario di dominio Lang
-
-=======
->>>>>>> .merge_file_tmVfiF
 
 ### `guida-migrazione-step-by-step.md` — guida-migrazione-step-by-step
-
 
 
 ### `helper-text-audit-report.md` — Helper Text Audit Report
@@ -2789,7 +2278,6 @@ Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https:/
 
 → [laravel.md](../../../Media/docs/html2pdf/laravel.md)
 
-<<<<<<< .merge_file_UpWhfi
 ### `html2pdf/security.md` — Html2Pdf: security
 
 
@@ -2798,16 +2286,6 @@ Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https:/
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
 → [security.md](../../../Media/docs/html2pdf/security.md)
-=======
-### `html2pdf/security.md` — Html2Pdf — security
-
-
-# Html2Pdf — security
-
-Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
-
-→ [SECURITY.md](../../../Media/docs/html2pdf/security.md)
->>>>>>> .merge_file_tmVfiF
 
 ### `html2pdf/styling.md` — Html2Pdf — styling
 
@@ -3000,7 +2478,6 @@ L'upgrade a Laravel 13 per il modulo **Lang** non è un mero aggiornamento tecni
 - [x] **PHP ^8.4**: Allineamento ai requisiti di Laravel 13.
 - [x] **composer.json**: Aggiornato con `laravel/framework: ^13.0` e `nwid
 
-<<<<<<< .merge_file_UpWhfi
 ### `launch-plan.md` — Product Launch Plan: Lang Module v1.0
 
 # Product Launch Plan: Lang Module v1.0
@@ -3028,16 +2505,6 @@ Monitor for missing translation keys in production logs.
 ## L'errore che si è ripetuto (su scala)
 
 In 410 file `lang/it/*.php` di 18 moduli diversi, questo pattern:
-=======
-### `lessons-learned/helper-text-empty-when-redundant.md` — `helper_text` vuoto quando coincide con la chiave del campo
-
-
-# `helper_text` vuoto quando coincide con la chiave del campo
-
-## L'errore che si è ripetuto (su scala)
-
-In 410 file `lang/it/*.php` di 18 moduli diversi, questo pattern:
->>>>>>> .merge_file_tmVfiF
 
 ```php
 'dal' => [
@@ -3436,7 +2903,6 @@ return new class extends XotBaseMigration {
 ### `migration-filament.md` — migration-filament
 
 
-
 ### `migration-patterns.md` — Migration Patterns for Lang Module
 
 # Migration Patterns for Lang Module
@@ -3481,7 +2947,6 @@ Nel modulo Lang, ogni modello database-backed ha esattamente una migrazione corr
 | `Translation` | `2026_01_21_211815_create_translations_table.php` + `2026_11_05_100001_create_translations_table.ph
 
 ### `migrazione-filament.md` — migrazione-filament
-
 
 
 ### `model-factory-seeder-audit.md` — Model/Factory/Seeder Audit
@@ -3530,7 +2995,6 @@ Seeder: `database/seeders/LangDatabaseSeeder.php`
 - Traits/contracts are infra; exclude from factories/seeders.
 
 
-<<<<<<< .merge_file_UpWhfi
 ### `model-translations.md` — Model Translations in `<nome progetto>`
 
 # Model Translations in `<nome progetto>`
@@ -3548,8 +3012,6 @@ This approach involves creating separate tables for translatable content, ensuri
 
 Exam
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `models-factory-seeder-analysis.md` — Analisi Modelli, Factory e Seeder - Modulo Lang
 
 # Analisi Modelli, Factory e Seeder - Modulo Lang
@@ -3639,13 +3101,8 @@ The Lang module provides comprehensive localization and translation management:
 
 ### Moduli con Traduzioni
 - [Modulo Patient](../../Patient/docs/translations.md) - Traduzioni per il modulo paziente
-<<<<<<< .merge_file_UpWhfi
 - [Modulo User](../../User/docs/translations.md) - Traduzioni per la gestione utenti
 - [Modulo UI](../../UI/docs/translations.md) - Traduzioni per i componenti UI
-=======
-- [Modulo UI](../../UI/docs/translations.md) - Traduzioni per i componenti UI
-- [Modulo Cms](../../Cms/docs/translations.md) - Traduzioni per il CMS
->>>>>>> .merge_file_tmVfiF
 
 ### `module.md` — Lang Module - Comprehensive Analysis
 
@@ -3921,7 +3378,6 @@ Questo documento identifica e propone ottimizzazioni approfondite per il modulo 
 ### `ottimizzazioni-correzioni.md` — ottimizzazioni-correzioni
 
 
-
 ### `ottimizzazioni-lang.md` — Ottimizzazioni Modulo Lang
 
 # Ottimizzazioni Modulo Lang
@@ -4167,32 +3623,6 @@ use Modules\Lang\Services\PdfTranslationService;
 $pdf = app(PdfTranslationService::class)->generatePdf([
     'template' => 'invoice',
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `performance/bottlenecks.md` — Lang Module Performance Bottlenecks
-
-# Lang Module Performance Bottlenecks
-
-## Translation Management
-
-### 1. AutoLabelAction
-File: `app/Actions/Filament/AutoLabelAction.php`
-
-**Bottlenecks:**
-- Generazione ripetitiva di chiavi di traduzione
-- Lookup inefficiente nei file di traduzione
-- Cache non utilizzato per chiavi frequenti
-
-**Soluzioni:**
-```php
-// 1. Cache per chiavi frequenti
-public function execute($object_class) {
-    $cacheKey = "translation_key_".md5($object_class);
-    return Cache::tags(['translations'])
-        ->remember($cacheKey, now()->addDay(),
-            fn() => $this->generateTransKey($object_class)
-
->>>>>>> .merge_file_tmVfiF
 ### `performance/lang-optimizations.md` — Ottimizzazioni Performance Modulo Lang
 
 # Ottimizzazioni Performance Modulo Lang
@@ -4351,32 +3781,6 @@ Translations live in **native PHP arrays**, not databases, not JSON. Why?
 - **Performance**: No database round-trips. Artisan can validate file syntax before deploy.
 - **Simplicity**: A translator receives `/lang/en/patient.php`, edits values, returns it. N
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `phpstan-fixes.md` — PHPStan Compliance Documentation
-
-
-# PHPStan Compliance Documentation
-
-## Overview
-
-Documenta tutti i fix di compliance PHPStan implementati per raggiungere 0 errori a livello max.
-
-## Errori Corretti
-
-### 1. TranslationFileResource - Lang Module
-
-**File**: `app/Filament/Resources/TranslationFileResource/Pages/EditTranslationFile.php`
-
-**Errori Originali**:
-- `parameter.type` su `$data['content']`
-- `return.type` per `makeFromArray()`
-- `identifier: missingType.iterableValue`
-
-**Soluzioni Implementate**:
-```php
-
->>>>>>> .merge_file_tmVfiF
 ### `plural-date-localization.md` — Gestione di Forme Plurali e Localizzazione di Date/Valute in Laravel
 
 # Gestione di Forme Plurali e Localizzazione di Date/Valute in Laravel
@@ -4432,7 +3836,6 @@ Eventuali voci storiche (ActivityLogger, contratti Geo) sono in [docs/audit/pony
 
 ## Col
 
-<<<<<<< .merge_file_UpWhfi
 ### `product-launch-plan.md` — Lang Module - Product Launch Plan
 
 # Lang Module - Product Launch Plan
@@ -4456,8 +3859,6 @@ Eventuali voci storiche (ActivityLogger, contratti Geo) sono in [docs/audit/pony
 ## Pre-Launch Checklist
 
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `product-requirements.md` — Product Requirements Document (PRD)
 
 # Product Requirements Document (PRD)
@@ -4481,7 +3882,6 @@ Eventuali voci storiche (ActivityLogger, contratti Geo) sono in [docs/audit/pony
 Il modulo Lang gestisce **internazionalizzazione (i18n)** e **localizzazione (l10n)** per l'ecosistema Laraxot. Fornisce traduzioni database-driven, gestione lingue e localizzazione URL.
 
 
-<<<<<<< .merge_file_UpWhfi
 ### `product-roadmap.md` — Lang Module - Product Roadmap
 
 # Lang Module - Product Roadmap
@@ -4528,8 +3928,6 @@ The Lang module enables global accessibility through comprehensive international
 
 | Segment | TAM | SAM | SOM (2028) |
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `prompt-link.md` — Regola prompt condivisi
 
 # Regola prompt condivisi
@@ -4726,12 +4124,7 @@ The Lang module has been analyzed using three quality assurance tools:
 
 ### `redundancy-analysis.md` — redundancy-analysis
 
-<<<<<<< .merge_file_UpWhfi
 Redundancy analysis available: ../../Notify/docs/bugs/summary-2.md
-=======
-Redundancy analysis available: docs/analysis/redundancies/summary.md
-
-### `redundancy-audit-21.md` — Lang redundancy audit 2026-05-21
 
 
 # Lang redundancy audit 2026-05-21
@@ -4764,7 +4157,6 @@ Findings:
 - Migration directory case-only duplicate: `database/Migrations` vs `database/migrations` — **risolto 2026-07-01**; vedi [wiki/concepts/migration-path-canonical.md](wiki/concepts/migration-path-canonical.md).
 - Anti-pattern annidato `database/migrations/Migrations/` — reintrodotto per errore in `f840e0cc0`, rimosso; guard in `audit-database-folder-lowercase.sh`.
 - Docs index variants include `index.md`/`index.md` an
->>>>>>> .merge_file_tmVfiF
 
 ### `redundancy-report.md` — Redundancy Report — Modulo Lang
 
@@ -4856,7 +4248,6 @@ abstract class BaseMorphPivot extends MorphPivot
 3. **Motivazione**
    - Garantisce che Apache/PHP (utente www-data) possa sempre leggere/scrivere file lingua.
 
-<<<<<<< .merge_file_UpWhfi
 ### `roadmap/00-overview.md` — Roadmap overview (Module Lang)
 
 # Roadmap overview (Module Lang)
@@ -4899,8 +4290,6 @@ abstract class BaseMorphPivot extends MorphPivot
 
 ## Dependencies
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `roadmap/05-risks.md` — Risks - Lang
 
 # Risks - Lang
@@ -5207,7 +4596,6 @@ Stub **puntatore**: disciplina e link esterni curati stanno nella wiki di proget
 
 ## Link operativi (relativi al repo)
 
-<<<<<<< .merge_file_UpWhfi
 - Modello: [../../../../docs/wiki/concepts/second-brain-operating-model.md](../../../../docs/wiki/concepts/second-brain-operating-model.md)
 - Guida wiki modulo: [../../../../docs/wiki/how-to/module-wiki-documentation.md](../../../../docs/wiki/how-to/module-wiki-documentation.md)
 - Benchmark lettura esterna (Karpathy, Obsidian, PARA, …): [../../../../docs/wiki/sources/second-brain-external-benchmarks.md](../../..
@@ -5395,7 +4783,6 @@ un'altra sessione attiva in parallelo che
 1. **app() mixed type chains**: 40+ instances
    - Affects: AutoLabelAction, PublishTranslationAction, SaveTransAction, RecordMissingTranslationAction
    - Files: LangHundredPercentCoverageTest, LangFinalGapsTest, Models/* tests
-
 
 
 ### `stories/changelog-case-duplicate-and-merge-conflict.story.md` — Story: Lang — CHANGELOG.MD duplicato + conflitto di merge non risolto in CHANGELOG.md
@@ -5609,448 +4996,6 @@ Lo scopo e' gia' coperto da due pezzi:
 **Trovato**: il file aveva gia' `protected static string $model = TranslationFile::class;` con `use` corretto, coerente con `protected static ?string $model = TranslationFile::class;` nella Resource sorella `app/Filament/Resources/TranslationFileResource.php` — nessuna correzione necessaria.
 
 `TranslationFile` e' un model Sushi (righe generate a runtime da `GetAllTranslationAction` + logica di `loadTranslationDataWithErrorHandling()`), docblock `@property` dichiara `key, path, id, name, content`. Le 3 chiavi di `getTableColumns()` (`nam
-=======
-- Modello: [../../../../bashscripts/ai/wiki/concepts/second-brain-llm-wiki.md#second-brain-operating-model](../../../../bashscripts/ai/wiki/concepts/second-brain-llm-wiki.md#second-brain-operating-model)
-- Guida wiki modulo: [../../../../bashscripts/ai/wiki/how-to/wiki-qmd-search.md#module-wiki-documentation](../../../../bashscripts/ai/wiki/how-to/wiki-qmd-search.md#module-wiki-documentation)
-- Benchmark lettura
-
-### `stories/0003-larastan-isforwardedquerybuildermethod-bug-2.story.md` — BMAD Story - Larastan isForwardedQueryBuilderMethod Bug
-
-# BMAD Story - Larastan isForwardedQueryBuilderMethod Bug
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0004-phpstan-cleanup-lang.story.md` — [STORY] PHPStan cleanup modulo Lang
-
-# [STORY] PHPStan cleanup modulo Lang
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0006-retire-lang-http-switchers.story.md` — 12.1: Ritiro Lang HTTP Switcher/Change su widget cablato nel tema
-
-# 12.1: Ritiro Lang HTTP Switcher/Change su widget cablato nel tema
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0010-phpstan-test-harness-contracts.story.md` — Story 7.2-LANG — Contratti PHPStan test harness
-
-# Story 7.2-LANG — Contratti PHPStan test harness
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0011-phpstan-paramtype-coverage.story.md` — LANG-7.3 — Param type mancanti nel modulo Lang
-
-# LANG-7.3 — Param type mancanti nel modulo Lang
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0012-phpstan-canonical-schemas-static-call-fix.story.md` — Story 7.4-LANG — Fix PHPStan method.staticCall dopo migrazione canonical Schemas
-
-# Story 7.4-LANG — Fix PHPStan method.staticCall dopo migrazione canonical Schemas
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0018-phpstan-l10-test-types-fix.story.md` — PHPStan L10 Test Fixtures & Files Type Fixes
-
-# PHPStan L10 Test Fixtures & Files Type Fixes
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0019-changelog-case-duplicate-and-merge-conflict.story.md` — Story: Lang — CHANGELOG.MD duplicato + conflitto di merge non risolto in CHANGELOG.md
-
-# Story: Lang — CHANGELOG.MD duplicato + conflitto di merge non risolto in CHANGELOG.md
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0024-continuation-4.story.md` — Lang Module — Continuation Task
-
-# Lang Module — Continuation Task
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0025-docs-index-audit.story.md` — Lang: audit e ricostruzione indice docs/index.md
-
-# Lang: audit e ricostruzione indice docs/index.md
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0026-lang-autolabelaction-hardening.story.md` — Lang — AutoLabelAction hardening and type safety
-
-# Lang — AutoLabelAction hardening and type safety
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0033-lang-mixed-type-reduction.story.md` — LANG — riduzione uso di `mixed`
-
-# LANG — riduzione uso di `mixed`
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0034-lang-services-to-actions.story.md` — Lang — app/Services retired, no-services-rule compliance
-
-# Lang — app/Services retired, no-services-rule compliance
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0035-lang-translation-loading-fix.story.md` — Lang — Fix array_replace_recursive TypeError in FileLoader
-
-# Lang — Fix array_replace_recursive TypeError in FileLoader
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0037-placeholder-translations.story.md` — Niente traduzioni segnaposto, niente titoli di sezione doppi
-
-# Niente traduzioni segnaposto, niente titoli di sezione doppi
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0038-services-to-actions-lang-2.story.md` — Services -> Actions nel modulo Lang
-
-# Services -> Actions nel modulo Lang
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/0039-xotbaseresourcetable-model-audit-batch-tenant-limesurvey-lang-ai.story.md` — XotBaseResourceTable model audit - Lang/TranslationFilesTable
-
-# XotBaseResourceTable model audit - Lang/TranslationFilesTable
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/06-phpstan-cleanup-lang.dev.md` — [DEV] PHPStan cleanup modulo Lang
-
-# [DEV] PHPStan cleanup modulo Lang
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
-
-### `stories/phpstan-cleanup-lang.dev.md` — [DEV] PHPStan cleanup modulo Lang
-
-# [DEV] PHPStan cleanup modulo Lang
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
-## Considered Options
-
-- Status quo (non fare)
-- Implementare come descritto nel Decision Outcome
-
-## Decision Outcome
-
-Scelta: **implementare**, perché i driver sopra.
-
->>>>>>> .merge_file_tmVfiF
 
 ### `strategy.md` — Product Strategy: Lang Module
 
@@ -6463,11 +5408,7 @@ use Illuminate\Support\ServiceProvider;
 use Spatie\Translatable\Facades\Translatable;
 use Illuminate\Support\Facades\Log;
 
-<<<<<<< .merge_file_UpWhfi
 ### `translatable/implementation-nel-progetto.md` — Implementazione di Spatie Laravel Translatable nel Progetto
-=======
-### `translatable/implementazione-nel-progetto.md` — Implementazione di Spatie Laravel Translatable nel Progetto
->>>>>>> .merge_file_tmVfiF
 
 # Implementazione di Spatie Laravel Translatable nel Progetto
 
@@ -6806,19 +5747,12 @@ $pdf = app(GenerateTranslationCoverageReportAction::class)->execute([
 # Collegamenti agli Standard di Traduzione
 
 ## Documentazione Principale
-<<<<<<< .merge_file_UpWhfi
 - [Regole Generali Traduzioni](translation-standards-3.md)
-=======
-- [Regole Generali Traduzioni](translation-standards.md)
->>>>>>> .merge_file_tmVfiF
 - [Best Practices Filament](filament_translation_best_practices.md)
 - [Struttura File Traduzione](translation_file_structure.md)
 
 ## Moduli Specifici
-<<<<<<< .merge_file_UpWhfi
 - [Modulo User - Traduzioni](laravel/Modules/User/docs/translations.md)
-=======
->>>>>>> .merge_file_tmVfiF
 - [Modulo Performance - Traduzioni](laravel/Modules/Performance/docs/translation_guidelines.md)
 - [Modulo UI - Componenti](laravel/Modules/UI/docs/components.md)
 - [Modulo Xot - Regole Base](laravel/Modules/Xot/docs/translation_rules.md)
@@ -6826,11 +5760,7 @@ $pdf = app(GenerateTranslationCoverageReportAction::class)->execute([
 ## Esempi e Fix
 - [Fix Traduzioni Performance](laravel/Modules/Performance/docs/organizzativa-migration-errors.md)
 - [Fix Traduzioni Xot Base](laravel/Modules/Xot/docs/xot_base_translation_fix.md)
-<<<<<<< .merge_file_UpWhfi
 - [Fix Tra
-=======
-- [Fix Traduzioni Notify Send Email](laravel/Modules/Notify/docs/send-email-translat
->>>>>>> .merge_file_tmVfiF
 
 ### `translation-standards.md` — Standard per le Traduzioni nel Progetto
 
@@ -7056,11 +5986,7 @@ This document tracks the completeness and quality of translation files across th
 - `laravel/Themes/One/lang/en/appointment.php` (added PDF-specific translations)
 - `laravel/Themes/One/lang/de/appointment.php` (added 
 
-<<<<<<< .merge_file_UpWhfi
 ### `translations/README.it.md` — 🚀 Benvenuto in Laraxot PTVX
-=======
-### `translations/readme-2.it.md` — 🚀 Benvenuto in Laraxot PTVX
->>>>>>> .merge_file_tmVfiF
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup.png" alt="Laraxot PTVX" width="350"/>
@@ -7073,11 +5999,7 @@ This document tracks the completeness and quality of translation files across th
   <a href="https://filamentphp.com/"><img src="https://img.shields.io/badge/Filament-Admin-green?style=flat-square&logo=laravel" alt="Filament"/></a>
   <a href="../README.md"><img src="https://img.shields.io/badge/🇬🇧-Read%20in%20English-blue?style=flat-square" alt="
 
-<<<<<<< .merge_file_UpWhfi
 ### `translations/readme-2.es.md` — 🚀 Bienvenido a Laraxot PTVX
-=======
-### `translations/readme-3.es.md` — 🚀 Bienvenido a Laraxot PTVX
->>>>>>> .merge_file_tmVfiF
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup.png" alt="Laraxot PTVX" width="350"/>
@@ -7090,7 +6012,6 @@ This document tracks the completeness and quality of translation files across th
   <a href="https://filamentphp.com/"><img src="https://img.shields.io/badge/Filament-Admin-green?style=flat-square&logo=laravel" alt="Filament"/></a>
   <a href="../README.md"><img src="https://img.shields.io/badge/🇬🇧-Read%20in%20English-blue?style=flat-square" alt="En
 
-<<<<<<< .merge_file_UpWhfi
 ### `translations/readme-2.it.md` — 🚀 Benvenuto in Laraxot PTVX
 
 <div align="center">
@@ -7104,8 +6025,6 @@ This document tracks the completeness and quality of translation files across th
   <a href="https://filamentphp.com/"><img src="https://img.shields.io/badge/Filament-Admin-green?style=flat-square&logo=laravel" alt="Filament"/></a>
   <a href="../README.md"><img src="https://img.shields.io/badge/🇬🇧-Read%20in%20English-blue?style=flat-square" alt="
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `translations/readme.es.md` — 🚀 Bienvenido a Laraxot PTVX
 
 <div align="center">
@@ -7198,15 +6117,9 @@ In Laravel puoi salvare le traduzioni in file PHP strutturati o in file JSON fla
 ## Collegamenti Bidirezionali
 - [Modulo <nome progetto> - Regole Consolidate Traduzioni](../../<nome progetto>/docs/translation-rules-consolidated.md)
 - [Modulo <nome progetto> - Implementazione Appointment Report](../../<nome progetto>/docs/appointment_report_translations_implementation.md)
-<<<<<<< .merge_file_UpWhfi
 - [Modulo User - Translation Best Practices](../../User/docs/translation-best-practices-2.md)
 - [Modulo User - Translation Best Practices](../../User/docs/translation-best-practices-2.md)
 - [Modulo User - Translation Best Practices](../../User/docs/translation-best-practices-2.md)
-=======
-- [Modulo User - Translation Best Practices](../../User/docs/translation-best-practices.md)
-- [Modulo User - Translation Best Practices](../../User/docs/translation-best-practices.md)
-- [Modulo User - Translation Best Practices](../../User/docs/translation-best-practices.md)
->>>>>>> .merge_file_tmVfiF
 
 ## Panoramica
 Il sistema di traduzioni utilizza `LangServiceProvider` per gestire le traduzioni in modo centralizzato e efficiente.
@@ -7215,11 +6128,7 @@ Il sistema di traduzioni utilizza `LangServiceProvider` per gestire le traduzion
 
 ### Struttura Base
 ```php
-<<<<<<< .merge_file_UpWhfi
 namespace Module
-=======
-namespace Modules\Lang
->>>>>>> .merge_file_tmVfiF
 
 ### `translations.md` — Traduzioni nel Progetto
 
@@ -7312,7 +6221,6 @@ Il modulo User utilizza le traduzioni fornite dal modulo Lang per:
 - [Modelli Utente](../../User/project_docs/user_profile_models.md) - Documentazione sui modelli utente e profili
 - [Traduzioni del Modulo User](../../User/project_docs/translations.md) - Documentazione specifica s
 
-<<<<<<< .merge_file_UpWhfi
 ### `user-research.md` — Lang Module - User Research
 
 # Lang Module - User Research
@@ -7336,8 +6244,6 @@ Il modulo User utilizza le traduzioni fornite dal modulo Lang per:
 ## Research Questions
 
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `validation-translations.md` — Traduzione dei Messaggi di Validazione
 
 # Traduzione dei Messaggi di Validazione
@@ -7464,7 +6370,6 @@ Stub DRY. Regola canonica: [../../../../docs/wiki/rules/agent-confidence-protoco
 
 Checklist locale: issue GitHub, wiki owner, file letti a chunk, gate eseguiti, log aggiornato, limiti dichiarati.
 
-<<<<<<< .merge_file_UpWhfi
 ### `wiki/architecture/autolabel-flow-complete.md` — AutoLabel Flow - Analisi Completa del Flusso
 
 # AutoLabel Flow - Analisi Completa del Flusso
@@ -7514,11 +6419,6 @@ Definizione della struttura standard espansa per tutti i file di traduzione del 
 ### `wiki/bugfix/duplicate-widget-instantiation.md` — Bug Fix: Duplicate Widget Instantiation in LanguageSwitcher
 
 # Bug Fix: Duplicate Widget Instantiation in LanguageSwitcher
-=======
-### `wiki/bugfix/duplicate-widget-instantiation.md` — Bug Fix: Duplicate Widget Instantiation in LanguageSwitcher
-
-# Bug Fix: Duplicate Widget Instantiation in LanguageSwitcher
->>>>>>> .merge_file_tmVfiF
 
 **File**: `app/View/Components/LanguageSwitcher.php`
 **Metodo**: `__construct()` (linee 26-30)
@@ -7539,7 +6439,6 @@ Definizione della struttura standard espansa per tutti i file di traduzione del 
 ```php
 public function __construct()
 
-<<<<<<< .merge_file_UpWhfi
 ### `wiki/case-sensitivity-rules.md` — Case Sensitivity Rules - Lang Module
 
 # Case Sensitivity Rules - Lang Module
@@ -7609,8 +6508,6 @@ Evitare degrado funzionale quando Chaos Monkey altera file traduzione, chiavi o 
 ## Smoke Test
 - Form Filament con etichette auto-generate.
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `wiki/concepts/claude-audit-static.md` — claude-audit static (Lang)
 
 
@@ -7642,8 +6539,6 @@ cd laravel && npx claude-audit --static Modules/Lang/ --output json --output-dir
 ## Regola
 
 Dipendenze del dominio **Lang** in `Modules/Lang/composer.json`. Il root `laravel/composer.json` resta skeleton come [base_project_fila5](https://github.com/laraxot/platform/blob/dev/laravel/composer.json).
-
-
 
 
 ## Merge root — solo moduli
@@ -7684,11 +6579,7 @@ laravel/Modules/Lang/docs/wiki/
 
 # context overflow prevention
 
-<<<<<<< .merge_file_UpWhfi
 Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../../../../docs/wiki/how-to/module-docs-deduplication.md).
-=======
-Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../../../../bashscripts/ai/wiki/how-to/modules-ops.md#module-docs-deduplication).
->>>>>>> .merge_file_tmVfiF
 
 → [context-overflow-prevention.md](../../../../Xot/docs/wiki/concepts/context-overflow-prevention.md)
 
@@ -7752,11 +6643,7 @@ Per il modulo `Lang`, il riferimento valido e sempre `lang/` e non `resources/la
 
 ## Backlink
 
-<<<<<<< .merge_file_UpWhfi
 - [Regola globale Laravel 13 lang root](../../../../../docs/wiki/concepts/laravel12-lang-root-rule.md)
-=======
-- [Regola globale Laravel 13 lang root](../../../../../../bashscripts/ai/wiki/concepts/modules-structure-rules.md#laravel12-lang-root-rule)
->>>>>>> .merge_file_tmVfiF
 
 ### `wiki/concepts/method-name-homonyms.md` — Censimento omonimi metodi — Lang
 
@@ -7848,11 +6735,7 @@ Vedi [lang-services-to-actions.md](lang-services-to-actions.md) e [translator-ad
 
 # organizzativa money
 
-<<<<<<< .merge_file_UpWhfi
 Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../../../../docs/wiki/how-to/module-docs-deduplication.md).
-=======
-Stub **DRY** verso wiki modulo **Xot**. Policy: [docs-deduplication](../../../../../../bashscripts/ai/wiki/how-to/modules-ops.md#module-docs-deduplication).
->>>>>>> .merge_file_tmVfiF
 
 → [organizzativa-money.md](../../../../Xot/docs/wiki/concepts/organizzativa-money.md)
 
@@ -7904,11 +6787,7 @@ Solo decisioni specifiche di **Lang** in `docs/wiki/`; contratto generico in Xot
 
 Il testing visivo (visual regression testing) permette di rilevare cambiamenti UI non intenzionali confrontando screenshot di riferimento con screenshot attuali.
 
-<<<<<<< .merge_file_UpWhfi
 Per la policy di collocazione dei test: vedi [Playwright Testing Policy](../../../../docs/wiki/concepts/playwright-testing-policy.md).
-=======
-Per la policy di collocazione dei test: vedi [Playwright Testing Policy](../../../../../../bashscripts/ai/wiki/concepts/visual-browser-tooling.md#playwright-testing-policy).
->>>>>>> .merge_file_tmVfiF
 
 ## Collocazione Test
 
@@ -7933,7 +6812,6 @@ Resources: TranslationFile
 
 - **TranslationFilesTable**: id, name, path, content (Sushi model — columns from `getRows()` or `$fillable`)
 
-<<<<<<< .merge_file_UpWhfi
 ### `wiki/how-to/automatic-translations.md` — Traduzioni Automatiche con LangServiceProvider
 
 # Traduzioni Automatiche con LangServiceProvider
@@ -7957,8 +6835,6 @@ Field::configureUsing(function (Field $component) {
 ### 2. Generazione delle Chiavi di Traduzione
 Le chiavi di traduzione vengono generate automatic
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `wiki/how-to/autoregistration-commands.md` — Autoregistrazione dei Comandi da Console
 
 # Autoregistrazione dei Comandi da Console
@@ -7982,32 +6858,6 @@ Oppure con:
 
 ```php
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `wiki/how-to/build-publish.yml.md` — build-publish.yml
-
-name: Build & Publish
-
-on:
-  push:
-    branches:
-      - develop
-  schedule:
-    - cron: "0 2 * * 1-5"
-
-jobs:
-  build-site:
-    runs-on: ubuntu-latest
-    steps:
-    - uses: actions/checkout@v3
-    - name: Install Composer Dependencies
-      run: composer install --no-ansi --no-interaction --no-scripts --no-suggest --no-progress --prefer-dist
-    - name: Install NPM Dependencies
-      run: npm install
-    - name: Build assets
-      run: npm run production
-
->>>>>>> .merge_file_tmVfiF
 ### `wiki/how-to/composer-merge-plugin.md` — Composer Merge Plugin nel Modulo Lang
 
 # Composer Merge Plugin nel Modulo Lang
@@ -8039,13 +6889,8 @@ Sessione orchestrata dal prompt `bashscripts/tools/prompts/02-gitmodules-sync.md
 ## Canon
 
 - Story: [../../../../../../docs/stories/STORY-003-gitmodules-sync-conflict-sweep.md](../../../../../../docs/stories/STORY-003-gitmodules-sync-conflict-sweep.md)
-<<<<<<< .merge_file_UpWhfi
 - Report: [../../../../../../docs/chat/gitmodules-sync.md](../../../../../../docs/chat/gitmodules-sync.md)
 - Issue base: https://github.com/provtv/base_ptv_fila5/issues/201
-=======
-- Report: [../../../../../../bashscripts/ai/wiki/memories/git-sync-fleet-remotes.md#gitmodules-sync](../../../../../../bashscripts/ai/wiki/memories/git-sync-fleet-remotes.md#gitmodules-sync)
-
->>>>>>> .merge_file_tmVfiF
 
 ### `wiki/integrations/_da-riconciliare/00-index.divergenza.md` — Divergenza: `00-index.md`
 
@@ -8172,46 +7017,6 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `wiki/integrations/_da-riconciliare/index-3.divergenza.md` — Divergenza: `index-4.divergenza.md`
-
-
-# Divergenza: `index-4.divergenza.md`
-
-Questo file veniva da `docs/wiki/integrations/modules/lang/INDEX.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
-
-- versione del modulo: `laravel/Modules/Lang/docs/index.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/index-4.divergenza.md`
-
-Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
-
-Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
-
-### `wiki/integrations/_da-riconciliare/index-4.divergenza.md` — lang — integrations
-
-
-# lang — integrations
-
-Documentation for `lang` module categorized as **integrations**.
-
-## Files
-
-- [`00-INDEX.md`](./00-index.md)
-- [`00-index.md`](./00-index.md)
-- [`index-4.divergenza.md`](./index.md)
-- [`LOCALE_MANAGEMENT.md`](./LOCALE_MANAGEMENT.md)
-- [`MCAMARA_IMPLEMENTATION_GUIDE.md`](./MCAMARA_IMPLEMENTATION_GUIDE.md)
-- [`METODI_DUPLICATI_ANALISI.md`](./METODI_DUPLICATI_ANALISI.md)
-- [`MIGRATIONS.md`](./MIGRATIONS.md)
-- [`on-demand-pattern-4.divergenza.md`](./on-demand-pattern-4.divergenza.md)
-- [`performance-optimization-4.divergenza.md`](./performance-optimization-4.divergenza.md)
-- [`phpstan-fixes.md`](./phpstan-fixes.md)
-- [`PHPSTAN_L10.md`](./PHPSTAN_L10.md)
-- [`PHPSTAN_STATUS.md`](./PHPSTAN_STATUS.md)
-- [`PRODUCT_LAUNCH_PLAN.md`](./PRODUCT_LAUNCH_PLAN.md)
-
->>>>>>> .merge_file_tmVfiF
 ### `wiki/integrations/_da-riconciliare/index.divergenza.md` — Divergenza: `index.md`
 
 
@@ -8309,7 +7114,6 @@ Analisi **REALE e APPROFONDITA** di **18 moduli** + **2 temi** del framework Lar
 | **BaseModel Totali** | 10 | File count |
 | **LOC BaseModel** | 578 linee | wc -l |
 
-<<<<<<< .merge_file_UpWhfi
 ### `wiki/integrations/_da-riconciliare/model-translations.divergenza.md` — Divergenza: `model-translations-2.md`
 
 
@@ -8319,23 +7123,11 @@ Questo file veniva da `../../../model-translations-2.md`, cancellato dal working
 
 - versione del modulo: `laravel/Modules/Lang/docs/model-translations-2.md`
 - versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/model-translations-2.md`
-=======
-### `wiki/integrations/_da-riconciliare/model-translations.divergenza.md` — Divergenza: `model_translations.md`
-
-
-# Divergenza: `model_translations.md`
-
-Questo file veniva da `docs/wiki/integrations/modules/lang/model_translations.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
-
-- versione del modulo: `laravel/Modules/Lang/docs/model-translations.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/model_translations.md`
->>>>>>> .merge_file_tmVfiF
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
-<<<<<<< .merge_file_UpWhfi
 ### `wiki/integrations/_da-riconciliare/model-translations.md` — Model Translations in `<nome progetto>corrente`
 
 # Model Translations in `<nome progetto>corrente`
@@ -8351,8 +7143,6 @@ This approach involves creating separate tables for translatable content, ensuri
 - **Base Table**: Stores non-translatable data (e.g., IDs, dates).
 - **Translation Table**: Stores translatable fields linked to the base table by ID a
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `wiki/integrations/_da-riconciliare/module-analysis.divergenza.md` — Divergenza: `module-analysis.md`
 
 
@@ -8390,7 +7180,6 @@ The Lang module provides comprehensive localization and translation management:
 - Automatic translation tools integration
 - Content localization for different regions
 
-<<<<<<< .merge_file_UpWhfi
 ### `wiki/integrations/_da-riconciliare/performance-optimization-2.divergenza.md` — Divergenza: `performance-optimization-3.md`
 
 
@@ -8400,7 +7189,11 @@ Questo file veniva da `performance-optimization-3.md`, cancellato dal working tr
 
 - versione del modulo: `laravel/Modules/Lang/docs/performance-optimization-2.md`
 - versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/performance-optimization-2.md`
-=======
+
+Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
+
+Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+
 ### `wiki/integrations/_da-riconciliare/performance-optimization.divergenza.md` — Divergenza: `performance-optimization.md`
 
 
@@ -8410,39 +7203,11 @@ Questo file veniva da `docs/wiki/integrations/modules/lang/performance-optimizat
 
 - versione del modulo: `laravel/Modules/Lang/docs/performance-optimization.md`
 - versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/performance-optimization.md`
->>>>>>> .merge_file_tmVfiF
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
-<<<<<<< .merge_file_UpWhfi
-### `wiki/integrations/_da-riconciliare/performance-optimization.divergenza.md` — Divergenza: `performance-optimization.md`
-
-
-# Divergenza: `performance-optimization.md`
-
-Questo file veniva da `docs/wiki/integrations/modules/lang/performance-optimization.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
-
-- versione del modulo: `laravel/Modules/Lang/docs/performance-optimization.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/performance-optimization.md`
-=======
-### `wiki/integrations/_da-riconciliare/phpstan-fixes.divergenza.md` — Divergenza: `phpstan-fixes.md`
-
-
-# Divergenza: `phpstan-fixes.md`
-
-Questo file veniva da `docs/wiki/integrations/modules/lang/PHPSTAN-FIXES.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
-
-- versione del modulo: `laravel/Modules/Lang/docs/phpstan-fixes.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/phpstan-fixes.md`
->>>>>>> .merge_file_tmVfiF
-
-Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
-
-Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
-
-<<<<<<< .merge_file_UpWhfi
 ### `wiki/integrations/_da-riconciliare/performance-optimization.md` — Performance Optimization — Module **Lang**
 
 
@@ -8465,30 +7230,6 @@ Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 ### 2. Cache Esterna al Repo
 
 \`\`\`diff
-=======
-### `wiki/integrations/_da-riconciliare/phpstan-fixes.md` — PHPStan Compliance Documentation
-
-
-# PHPStan Compliance Documentation
-
-## Overview
-
-Documenta tutti i fix di compliance PHPStan implementati per raggiungere 0 errori a livello max.
-
-## Errori Corretti
-
-### 1. TranslationFileResource - Lang Module
-
-**File**: `app/Filament/Resources/TranslationFileResource/Pages/EditTranslationFile.php`
-
-**Errori Originali**:
-- `parameter.type` su `$data['content']`
-- `return.type` per `makeFromArray()`
-- `identifier: missingType.iterableValue`
-
-**Soluzioni Implementate**:
-```php
->>>>>>> .merge_file_tmVfiF
 
 ### `wiki/integrations/_da-riconciliare/prd.divergenza.md` — Divergenza: `prd.md`
 
@@ -8527,26 +7268,15 @@ Managing translations across 30+ modules leads to missing keys, hardcoded string
 
 ## 🛠️ Function
 
-<<<<<<< .merge_file_UpWhfi
 ### `wiki/integrations/_da-riconciliare/project-structure.divergenza.md` — Divergenza: `project-structure.md`
 
 
 # Divergenza: `project-structure.md`
-=======
-### `wiki/integrations/_da-riconciliare/project-structure.divergenza.md` — Divergenza: `../../../project-structure.md`
-
-
-# Divergenza: `../../../project-structure.md`
->>>>>>> .merge_file_tmVfiF
 
 Questo file veniva da `docs/wiki/integrations/modules/lang/project-structure.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
 - versione del modulo: `laravel/Modules/Lang/docs/project-structure.md`
-<<<<<<< .merge_file_UpWhfi
 - versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/project-structure.md`
-=======
-- versione recuperata: `laravel/Modules/Lang/docs/project-structure.md`
->>>>>>> .merge_file_tmVfiF
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
@@ -8608,43 +7338,6 @@ Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 [![Laraxot Modules](https://img.shields.io/badge/Architecture-Modular-purple.svg)](#)
 [![<nome progetto> Platform](https://img.shiel
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `wiki/integrations/_da-riconciliare/release-marketing-standard.divergenza.md` — Divergenza: `release-marketing-standard.md`
-
-
-# Divergenza: `release-marketing-standard.md`
-
-Questo file veniva da `docs/wiki/integrations/modules/lang/release-marketing-standard.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
-
-- versione del modulo: `laravel/Modules/Lang/docs/release-marketing-standard.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/release-marketing-standard.md`
-
-Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
-
-Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
-
-### `wiki/integrations/_da-riconciliare/release-marketing-standard.md` — Release e README marketing — Lang
-
-
-# Release e README marketing — Lang
-
-## Scopo
-
-Ogni modulo/tema deve essere pubblicabile, comprensibile e desiderabile: workflow release, changelog automatico e README vetrina.
-
-## File canonici locali
-
-- `../README.md`
-- `../.github/workflows/semantic-release.yml`
-- `../.releaserc.json`
-- `../CHANGELOG.md`
-
-## Confidenza
-
-La configurazione usa semantic-release con Conventional Commits, changelog, GitHub release e commit automatico del changelog.
-
->>>>>>> .merge_file_tmVfiF
 ### `wiki/integrations/_da-riconciliare/riepilogo-correzioni-traduzioni.md` — Riepilogo Correzioni Traduzioni - Gennaio 2025
 
 
@@ -8934,55 +7627,6 @@ Consolidated from **5** individual files.
 
 title: "Ottimizzazioni Approfondite Modulo Lang - DRY + KISS"
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `wiki/integrations/phpstan-l10.md` — PHPStan Level 10 Compliance — Lang Module
-
-
-# PHPStan Level 10 Compliance — Lang Module
-
-## Summary
-
-| Aspect | Value |
-|--------|-------|
-| **PHPStan L10** | ✅ 0 errors |
-| **Status** | Complete |
-| **Last verified** | 2026-08-02 |
-
-## Patterns Applied
-
-### 1. Language Line Types
-```php
-/**
- * @return Collection<LanguageLine>
- */
-public function getLanguageLines(): Collection { }
-
-
-### `wiki/integrations/phpstan-status.md` — PHPStan Status — Lang Module
-
-
-# PHPStan Status — Lang Module
-
-## Latest Analysis
-
-- **Updated:** 2026-08-02
-- **Status:** See `build/phpstan-final-2026-08-02.txt` for full results
-- **Strategy:** See `build/PHPSTAN_102_ERRORS_CONSOLIDATED.md` for remediation plan
-
-## Progress
-
-- Fixed errors in this module are tracked in `docs/chat/`
-- Lock coordination: Check `docs/chat/multi-agent-standing-coordination.md`
-
-## Next Steps
-
-Use BMAD orchestration per `build/PHPSTAN_102_ERRORS_CONSOLIDATED.md` Phase 1-3.
-
----
-*This file is auto-generated. Do not edit manually.*
-
->>>>>>> .merge_file_tmVfiF
 ### `wiki/integrations/translation-consolidated.md` — translation — Consolidated Documentation
 
 
@@ -9073,64 +7717,6 @@ This module handles Laravel application translations. Translation errors have oc
 4. **Fallback Logic**: Handling missing translations and language fallbacks
 5. **Query Filt
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `wiki/product/_da-riconciliare/index-2.divergenza.md` — lang — product
-
-
-# lang — product
-
-Documentation for `lang` module categorized as **product**.
-
-## Files
-
-- [`index-2.divergenza.md`](./index.md)
-- [`product-strategy.md`](./product-strategy.md)
-- [`strategy.md`](./strategy.md)
-
----
-*Generated by Phase 2e wiki consolidation*
-
-### `wiki/reference/case-conflicts.md` — Case-Insensitive File Conflicts
-
-# Case-Insensitive File Conflicts
-
-Nel modulo `Lang` sono presenti i seguenti duplicati con differenze solo di maiuscole/minuscole:
-
-- `Modules/Lang/docs`: `LOCALE_MANAGEMENT.md`, `locale_management.md`
-- `Modules/Lang/docs`: `QUICK_REFERENCE.md`, `quick_reference.md`
-- `Modules/Lang/docs`: `TRANSLATION_STRATEGIES.md`, `translation_strategies.md`
-- `Modules/Lang/docs`: `TRANSLATION_PROCESS.md`, `translation_process.md`
-- `Modules/Lang/docs`: `MCAMARA_IMPLEMENTATION_GUIDE.md`, `mcamara_implementation_guide.md`
-- `Modules/Lang/docs/translations`: `README.it.md`, `readme.it.md`
-- `Modules/Lang/docs/translations`: `README.es.md`, `readme.es.md`
-
-È necessario mantenere una sola variante per ogni file (ad esempio quella con il prefisso maiuscolo già utilizzato per altri documenti globali) e rimu
-
-### `wiki/reference/case-sensitivity.md` — Case Sensitivity Rules - Lang Module
-
-# Case Sensitivity Rules - Lang Module
-
-## Problema / Problem
-
-**NON possono esistere file con lo stesso nome che differiscono solo per maiuscole/minuscole nella stessa directory.**
-
-Riferimento completo: [Xot Module Case Sensitivity Rules](../../xot/docs/case-sensitivity-rules.md)
-
-## File/Directory Rimossi da Lang Module
-
-I seguenti file/directory sono stati eliminati perché violavano le regole:
-
-```
-✗ Removed: database/Migrations/ (entire directory)
-✓ Kept:    database/migrations/
-```
-
-## Convenzioni
-
-### Directory Structure
-
->>>>>>> .merge_file_tmVfiF
 ### `wiki/reference/common-translations.md` — Errori comuni nei file di traduzione
 
 # Errori comuni nei file di traduzione
@@ -9154,7 +7740,6 @@ array (
 'azione_esempio' =>
 array (
 
-<<<<<<< .merge_file_UpWhfi
 ### `wiki/resource-table-columns.md` — Colonne delle Resource — verifica 2026-09-10
 
 
@@ -9167,53 +7752,6 @@ TranslationFile usa Sushi: getRows produce id, key, name, path, content; nessuna
 ## Contratto e verifica
 
 Ogni getTableColumns restituisce array<string, Column>. Le colonne primarie supportano lettura e ricerca; metadati tecnici restano selezionabili. Nessun campo aggiunto senza evidenza nel modello e nello schema/produttore Sushi. QMD search tentato prima delle modifiche: indisponibile per incompatibilità ABI better-sqlite3 (127/147); consultati direttamente sorgenti e documentazione.
-=======
-### `wiki/reference/translation-fallbacks.md` — Chaos Monkey Translation Fallbacks (Lang)
-
-# Chaos Monkey Translation Fallbacks (Lang)
-
-## Obiettivo
-Evitare degrado funzionale quando Chaos Monkey altera file traduzione, chiavi o namespace.
-
-## Rischi Ricorrenti
-- Chiavi strutturate convertite in flat keys.
-- Nodi obbligatori vuoti (`navigation`, `fields`, `actions`).
-- Namespace tema errato (`meetup::` invece di `pub_theme::`).
-- Override manuale con `->label()` che maschera il problema.
-
-## Contromisure Immediate
-1. Ripristinare struttura multilivello del file lingua.
-2. Garantire nodi obbligatori valorizzati.
-3. Verificare naming file componente (`register.php`, `event.php`, ecc.).
-4. Eliminare label/placeholder/helperText manuali.
-5. Validare fallback locale su lingua primaria (`it` dove previsto).
-
-## Smoke Test
-- Form Filament con etichette auto-generate.
-
-### `wiki/rules/case-sensitivity-rules.md` — Case Sensitivity Rules - Lang Module
-
-# Case Sensitivity Rules - Lang Module
-
-## Problema / Problem
-
-**NON possono esistere file con lo stesso nome che differiscono solo per maiuscole/minuscole nella stessa directory.**
-
-Riferimento completo: [Xot Module Case Sensitivity Rules](../../xot/docs/case-sensitivity-rules.md)
-
-## File/Directory Rimossi da Lang Module
-
-I seguenti file/directory sono stati eliminati perché violavano le regole:
-
-```
-✗ Removed: database/Migrations/ (entire directory)
-✗ Removed: database/migrations/Migrations/ (nested anti-pattern — 2026-07-01)
-✓ Kept:    database/migrations/ (flat, solo file .php)
-```
-
-Dettaglio incidente e verifica: [wiki/concepts/migration-path-canonical.md](wiki/concepts/migration-path-canonical.md).
-
->>>>>>> .merge_file_tmVfiF
 
 ### `wiki/rules/translation-factory-auto-increment-id.md` — Translation factory: auto-increment id
 
@@ -9288,19 +7826,11 @@ Portare il modulo Lang dal Livello 9 al Livello 10 di PHPStan, eliminando ogni i
 
 # Topic advanced-language
 
-<<<<<<< .merge_file_UpWhfi
 Sintesi automatica di 3 documenti (chiave `advanced-language`).
 
 ## Advanced Language Switching Strategies
 
 _Fonte: `wiki/how-to/advanced-language-switching.md`_
-=======
-Sintesi automatica di 6 documenti (chiave `advanced-language`).
-
-## Advanced Language Switching Strategies
-
-_Fonte: `advanced-language-switching.md`_
->>>>>>> .merge_file_tmVfiF
 
 # Advanced Language Switching Strategies
 
@@ -9312,45 +7842,14 @@ In a healthcare application like `<nome progetto>`, providing a seamless multi-l
 For optimal user experience and SEO benefits, `<nome progetto>` can implement a hybrid approach combining URL-based language prefixes with session/database storage.
 
 ### Benefits
-<<<<<<< .merge_file_UpWhfi
 - SEO friendly URLs with language prefix (e.g., `/en/ser
-=======
-- SEO friendly URLs with language prefix (e.g., `/en/services`)
-
-### `wiki/topics/ai-methodologies.md` — Topic ai-methodologies
-
-
-# Topic ai-methodologies
-
-Sintesi automatica di 3 documenti (chiave `ai-methodologies`).
-
-## AI Methodologies Handbook
-
-_Fonte: `ai-methodologies.md`_
-
-# AI Methodologies Handbook
-
-This file is a DRY local index for AI workflows in this module or theme.
-
-## Canonical Sources
-
-- [OpenViking Integration Guide](../../../../docs/openviking-integration.md)
-- [AI Methodologies Integration](../../../../bashscripts/ai/wiki/memories/agent-conduct-tooling.md#ai-methodologies-integration)
-- [Root Docs Index](../../../../docs/index.md)
-
-## Local Workflow
->>>>>>> .merge_file_tmVfiF
 
 ### `wiki/topics/analysis-results.md` — Topic analysis-results
 
 
 # Topic analysis-results
 
-<<<<<<< .merge_file_UpWhfi
 Sintesi automatica di 3 documenti (chiave `analysis-results`).
-=======
-Sintesi automatica di 4 documenti (chiave `analysis-results`).
->>>>>>> .merge_file_tmVfiF
 
 ## Risultati Analisi Modulo Lang
 
@@ -9368,32 +7867,6 @@ _Fonte: `wiki/analysis-results.md`_
 
 ## Modulo Summary
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `wiki/topics/automatic-translations.md` — Topic automatic-translations
-
-
-# Topic automatic-translations
-
-Sintesi automatica di 3 documenti (chiave `automatic-translations`).
-
-## Traduzioni Automatiche con LangServiceProvider
-
-_Fonte: `automatic-translations.md`_
-
-# Traduzioni Automatiche con LangServiceProvider
-
-## Regola Fondamentale
-In il progetto, **NON utilizzare mai** il metodo `->label()` nei componenti Filament. Le etichette vengono gestite automaticamente dal `LangServiceProvider` attraverso i file di traduzione.
-
-## Come Funziona
-
-### 1. Registrazione Automatica
-Il `LangServiceProvider` registra automaticamente tutti i componenti Filament (Field, Column, Filter, Step, ecc.) e applica le traduzioni basate su chiavi generate automaticamente.
-
-```php
-
->>>>>>> .merge_file_tmVfiF
 ### `wiki/topics/conflict-resolution.md` — Topic conflict-resolution
 
 
@@ -9422,7 +7895,6 @@ Il file `Modules/Lang/app/Actions/Filament/AutoLabelAction.php` presenta conflit
 
 # Topic documentation-link
 
-<<<<<<< .merge_file_UpWhfi
 Sintesi automatica di 6 documenti (chiave `documentation-link`).
 
 ## Convenzioni per i Link nella Documentazione
@@ -9431,26 +7903,12 @@ _Fonte: `best-practices/documentation-link-conventions.md`_
 
 # Convenzioni per i Link nella Documentazione
 
-=======
-Sintesi automatica di 7 documenti (chiave `documentation-link`).
-
-## Convenzioni per i Link nella Documentazione
-
-_Fonte: `documentation-link-conventions.md`_
-
-# Convenzioni per i Link nella Documentazione
-
-## Collegamenti correlati
-- [Composer merge plugin](composer-merge-plugin.md)
-
->>>>>>> .merge_file_tmVfiF
 ## Regole Fondamentali per i Link Markdown
 
 ### 1. Utilizzare Sempre Percorsi Relativi
 
 I collegamenti nei file di documentazione devono **sempre** utilizzare percorsi relativi, mai percorsi assoluti.
 
-<<<<<<< .merge_file_UpWhfi
 ✅ **CORRETTO**:
 ```markdown
 [Regole Generali](../../Xot/docs/translations.md)
@@ -9477,8 +7935,6 @@ _Fonte: `duplicate-methods-analysis.md`_
 ## Sommario Esecutivo
 
 Questo documento identifica i metodi duplicati nel modulo **Lang** che potrebbero beneficiare di refactoring.
-=======
->>>>>>> .merge_file_tmVfiF
 
 ### `wiki/topics/enum-translation.md` — Topic enum-translation
 
@@ -9595,7 +8051,6 @@ This document provides metadata for Cursor about the integration of `mcamara/lar
 
 ## Key Points
 
-<<<<<<< .merge_file_UpWhfi
 ### `wiki/topics/livewire-widget.md` — Topic livewire-widget
 
 
@@ -9619,18 +8074,12 @@ View\Components\LanguageSwitcher → wrapper inerte (registrazione commentata, L
 
 ADR: non creare `LangChangeWidget`. Dettaglio e citazioni: [livewire-inventory.md](./livewire-inventory.md) — stato volatile, rieseguire i g
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `wiki/topics/localizing-dates.md` — Topic localizing-dates
 
 
 # Topic localizing-dates
 
-<<<<<<< .merge_file_UpWhfi
 Sintesi automatica di 5 documenti (chiave `localizing-dates`).
-=======
-Sintesi automatica di 8 documenti (chiave `localizing-dates`).
->>>>>>> .merge_file_tmVfiF
 
 ## Localizzazione di Date e Valute
 
@@ -9646,7 +8095,6 @@ La localizzazione di date e valute è un aspetto cruciale per un'applicazione mu
 
 Carbon
 
-<<<<<<< .merge_file_UpWhfi
 ### `wiki/topics/merge-conflict.md` — Topic merge-conflict
 
 
@@ -9693,8 +8141,6 @@ Elenco dei file trovati contenenti marker di merge (<<<<<<<, >>>>>>>, .merge_fil
 - docs/wiki/concepts/no-docs-archive-rule.md
 - docs/wiki/index.md
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `wiki/topics/metodi-duplicati.md` — Topic metodi-duplicati
 
 
@@ -9718,7 +8164,6 @@ _Fonte: `metodi-duplicati-analisi.md`_
 
 ---
 
-<<<<<<< .merge_file_UpWhfi
 ### `wiki/topics/modelli-factory.md` — Topic modelli-factory
 
 
@@ -9741,29 +8186,6 @@ Questo documento analizza tutti i modelli del modulo Lang verificando la presenz
 | Modello | Factory | Seeder | Utilizzo Business Logic |
 |---------|---------|---------|------------------------|
 | **Translation** | ✅ TranslationFactory | ✅ LangDatabaseSeeder | Core - Traduzioni dinamiche |
-=======
-### `wiki/topics/model-translations.md` — Topic model-translations
-
-
-# Topic model-translations
-
-Sintesi automatica di 3 documenti (chiave `model-translations`).
-
-## Model Translations in `<nome progetto>`
-
-_Fonte: `model-translations.md`_
-
-# Model Translations in `<nome progetto>`
-
-## Overview
-In a healthcare application like `<nome progetto>`, translating model data such as medical content, patient information, or service descriptions is critical for user accessibility across different languages. This document outlines how to implement model translations without packages and explores package-based solutions for more complex needs.
-
-## Approach 1: Manual Model Translations (Without Packages)
-
-This approach involves creating separate tables for translatable content, ensuring full control over the database structure and translation logic.
-
-### Database Stru
->>>>>>> .merge_file_tmVfiF
 
 ### `wiki/topics/navigation-translations.md` — Topic navigation-translations
 
@@ -9788,41 +8210,12 @@ Questo documento elenca tutte le occorrenze di chiavi di traduzione che contengo
 
 ### Modulo User
 
-<<<<<<< .merge_file_UpWhfi
-=======
-### `wiki/topics/performance-optimization.md` — Topic performance-optimization
-
-
-# Topic performance-optimization
-
-Sintesi automatica di 4 documenti (chiave `performance-optimization`).
-
-## Divergenza: `performance-optimization-3.md`
-
-_Fonte: `wiki/integrations/_da-riconciliare/performance-optimization-2.divergenza.md`_
-
-# Divergenza: `performance-optimization-3.md`
-
-Questo file veniva da `performance-optimization-3.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
-
-- versione del modulo: `laravel/Modules/Lang/docs/performance-optimization-2.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/performance-optimization-2.md`
-
-Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
-
-Vedi [XOT-5.39](../../../stories/5.39.w
-
->>>>>>> .merge_file_tmVfiF
 ### `wiki/topics/pluralization-and.md` — Topic pluralization-and
 
 
 # Topic pluralization-and
 
-<<<<<<< .merge_file_UpWhfi
 Sintesi automatica di 4 documenti (chiave `pluralization-and`).
-=======
-Sintesi automatica di 6 documenti (chiave `pluralization-and`).
->>>>>>> .merge_file_tmVfiF
 
 ## Plurale/Singolare e Localizzazione Date/Valute
 
@@ -9845,11 +8238,7 @@ _Fonte: `pluralization-and-localization.md`_
 
 # Topic project-structure
 
-<<<<<<< .merge_file_UpWhfi
 Sintesi automatica di 3 documenti (chiave `project-structure`).
-=======
-Sintesi automatica di 4 documenti (chiave `project-structure`).
->>>>>>> .merge_file_tmVfiF
 
 ## Project Structure — Module **Lang**
 
@@ -9913,7 +8302,6 @@ _Fonte: `quality-improvements.md`_
 ## Obiettivo
 Migliorare la qualità del codice del modulo Lang utilizzando PHPStan livello 10, PHPMD, PHPInsights e Rector.
 
-<<<<<<< .merge_file_UpWhfi
 ### `wiki/topics/quick-reference.md` — Topic quick-reference
 
 
@@ -9983,18 +8371,12 @@ Ogni modulo/tema deve essere pubblicabile, comprensibile e desiderabile: workflo
 - `../.github/workflows/semantic-release.yml`
 - `../.releaserc.json`
 
-=======
->>>>>>> .merge_file_tmVfiF
 ### `wiki/topics/rinvex-countries.md` — Topic rinvex-countries
 
 
 # Topic rinvex-countries
 
-<<<<<<< .merge_file_UpWhfi
 Sintesi automatica di 3 documenti (chiave `rinvex-countries`).
-=======
-Sintesi automatica di 4 documenti (chiave `rinvex-countries`).
->>>>>>> .merge_file_tmVfiF
 
 ## Rinvex Countries Usage in Lang Module
 
@@ -10017,7 +8399,6 @@ The package is installed via Composer:
 
 # Topic stories:lang-docs-conflict-marke
 
-<<<<<<< .merge_file_UpWhfi
 Sintesi automatica di 3 documenti (chiave `stories:lang-docs-conflict-marke`).
 
 ## Story: Lang — pulizia marker di conflitto residui in docs/
@@ -10035,36 +8416,13 @@ Stesso task ricorrente descritto in
 e `Modules/Activity/docs/stories/activity-docs-conflict-marker-cleanup-2026-09-22.story.md`,
 applicato a Lang. Stessa causa radice (daemon locale di auto-commit, vedi
 `docs/stories/5.122-gitmodules-sync-2026-09-15-safe-subset.story.md` nel repo
-=======
-Sintesi automatica di 4 documenti (chiave `stories:lang-docs-conflict-marke`).
-
-## Story: Lang — pulizia marker di conflitto residui in docs/
-
-_Fonte: `stories/0027-lang-docs-conflict-marker-cleanup.story.md`_
-
-# Story: Lang — pulizia marker di conflitto residui in docs/
-
-## Context and Problem Statement
-
-Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
-
-## Decision Drivers
-
-- Richiesta utente / acceptance criteria della story
-- Vincoli BMAD, second brain, Pest gate e dati sacri
-
->>>>>>> .merge_file_tmVfiF
 
 ### `wiki/topics/translating-plural.md` — Topic translating-plural
 
 
 # Topic translating-plural
 
-<<<<<<< .merge_file_UpWhfi
 Sintesi automatica di 3 documenti (chiave `translating-plural`).
-=======
-Sintesi automatica di 4 documenti (chiave `translating-plural`).
->>>>>>> .merge_file_tmVfiF
 
 ## Traduzione di Forme Plurali e Singolari
 
@@ -10085,11 +8443,7 @@ Laravel fornisce la funzione helper `trans_choice()` che permette di
 
 # Topic translating-validation
 
-<<<<<<< .merge_file_UpWhfi
 Sintesi automatica di 3 documenti (chiave `translating-validation`).
-=======
-Sintesi automatica di 4 documenti (chiave `translating-validation`).
->>>>>>> .merge_file_tmVfiF
 
 ## Traduzione dei Messaggi di Validazione
 
@@ -10131,11 +8485,7 @@ Durante l'audit delle traduzioni, sono state identificate numerose traduzioni ch
 
 # Topic translation-field
 
-<<<<<<< .merge_file_UpWhfi
 Sintesi automatica di 4 documenti (chiave `translation-field`).
-=======
-Sintesi automatica di 3 documenti (chiave `translation-field`).
->>>>>>> .merge_file_tmVfiF
 
 ## Struttura Completa dei Campi di Traduzione - Standard Laraxot <nome progetto>
 
@@ -10216,19 +8566,11 @@ _Fonte: `translation-keys-best-practices.md`_
 - [README modulo Lang](README.md)
 - [Convenzioni Path](./path_conventions.md)
 - [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
-<<<<<<< .merge_file_UpWhfi
 - [Implementazione Header](/laravel/Modules/User/docs/header-language-avatar-implementation-4.md)
 - [README modulo Lang](./README.md)
 - [Convenzioni Path](../../User/docs/path-conventions-2.md)
 - [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
 - [Implementazione Header](/laravel/Modules/User/docs/header-language-avatar-implementation-4.md)
-=======
-- [Implementazione Header](/laravel/Modules/User/docs/header-language-avatar-implementation.md)
-- [README modulo Lang](./README.md)
-- [Convenzioni Path](./PATH_CONVENTIONS.md)
-- [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
-- [Implementazione Header](/laravel/Modules/User/docs/header-language-avatar-implementation.md)
->>>>>>> .merge_file_tmVfiF
 
 ### `wiki/topics/translation-refactor.md` — Topic translation-refactor
 
@@ -10258,11 +8600,7 @@ Tutti i campi di traduzione ora includono la struttura completa a 7 elementi:
 
 # Topic validation-messages
 
-<<<<<<< .merge_file_UpWhfi
 Sintesi automatica di 3 documenti (chiave `validation-messages`).
-=======
-Sintesi automatica di 5 documenti (chiave `validation-messages`).
->>>>>>> .merge_file_tmVfiF
 
 ## Gestione delle Traduzioni dei Messaggi di Validazione
 

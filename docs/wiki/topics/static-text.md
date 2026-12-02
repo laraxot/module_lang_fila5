@@ -7,11 +7,7 @@ qmd: "digest ceiling 100 static-text"
 
 # Topic static-text
 
-<<<<<<< .merge_file_Th30so
 Sintesi automatica di 3 documenti (chiave `static-text`).
-=======
-Sintesi automatica di 4 documenti (chiave `static-text`).
->>>>>>> .merge_file_Sf75Gd
 
 ## Traduzione di Testi Statici in Laravel
 
@@ -46,11 +42,7 @@ In un file Blade come `resources/views/auth/register.blade.php`, potremmo avere:
 
 ## Divergenza: `static-text-translation-2.md`
 
-<<<<<<< .merge_file_Th30so
 _Fonte: `wiki/integrations/_da-riconciliare/static-text-translation.divergenza.md`_
-=======
-_Fonte: `wiki/integrations/_da-riconciliare/static-text-translation-2.divergenza.md`_
->>>>>>> .merge_file_Sf75Gd
 
 # Divergenza: `static-text-translation-2.md`
 
@@ -63,24 +55,6 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
-<<<<<<< .merge_file_Th30so
-=======
-## Divergenza: `static_text_translation.md`
-
-_Fonte: `wiki/integrations/_da-riconciliare/static-text-translation.divergenza.md`_
-
-# Divergenza: `static_text_translation.md`
-
-Questo file veniva da `docs/wiki/integrations/modules/lang/static_text_translation.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
-
-- versione del modulo: `laravel/Modules/Lang/docs/static-text-translation.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/static_text_translation.md`
-
-Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
-
-Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
-
->>>>>>> .merge_file_Sf75Gd
 ## Traduzione di Testi Statici in Laravel
 
 _Fonte: `wiki/integrations/_da-riconciliare/static-text-translation.md`_

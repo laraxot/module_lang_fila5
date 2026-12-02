@@ -21,11 +21,7 @@ For strict coding standards, Filament extension rules, and PHPStan guidelines, p
 
 -   [Super Cow Methodology](../../xot/docs/super_cow_methodology.md)
 -   [PHP Quality Guide](../../xot/docs/php_quality_guide.md)
-<<<<<<< .merge_file_qQvgit
 -   [Filament Extension Rules](../../xot/docs/filament-extension-rules-2.md)
-=======
--   [Filament Extension Rules](../../xot/docs/filament_extension_rules.md)
->>>>>>> .merge_file_aEPNGM
 
 **Key Principles:**
 1.  **DRY & KISS**: Don't repeat yourself, keep it simple.
@@ -36,20 +32,6 @@ For strict coding standards, Filament extension rules, and PHPStan guidelines, p
 ## Collegamenti correlati
 - [Composer merge plugin](composer-merge-plugin.md)
 
-<<<<<<< .merge_file_qQvgit
-=======
-## Contenuto fuso (origine: ARCHITECTURE)
-
-**Models:**
-- `BaseModelLang` —
-- `LanguageLine` —
-- `Translation` —
-
-**Actions:**
-- `SyncTranslationsAction` —
-- `ValidateTranslationsAction` —
-
->>>>>>> .merge_file_aEPNGM
 ## Architettura — Lang
 
 _Fonte: `bmad/architecture.md`_
@@ -66,15 +48,9 @@ Verificata sul codice il 2026-11-16 (72 PHP in `app/`, 0 Services). Sostituisce 
 | Risoluzione etichette | `Actions/Filament/AutoLabelAction` applicata da `configureUsing` a Field, Entry, Section, Column, BaseFilter, Step, Action |
 | Lettura/scrittura file di lingua | `GetTransPathAction`, `SaveTransAction` (`execute` filtrato, `persist` diretto), `SaveArrayAction` (Xot); morte: `WriteTranslationFileAction`, `ReadTranslationFileAction` |
 | Pannello | `TranslationFileResource` (modello Sushi `TranslationFile`), `LocaleSwitcherRefresh`, `LanguageSwitcherWidget`, `View/Components/LanguageSwitcher` |
-<<<<<<< .merge_file_qQvgit
 | Locale | `ResolveTranslatableLocalesAction`, `ResolveDefaultTranslatableLocaleAction`, `ListLocaleOptionsAction`, `Datas/LangConfigData` |
 | DB | `Translation`, `LanguageLine`, `Post` (11 migration, 3 generazioni) — non scritte in produzione dal modulo (vedi P1-1) |
 | Tracker DB (non cablato) | `Adapters/TranslatorAdapter` → `Actions/Translation/RecordM
-=======
-| Locale | `GetTranslatableLocalesAction`, `GetDefaultTranslatableLocaleAction`, `ListLocaleOptionsAction`, `Datas/LangConfigData` |
-| DB | `Translation`, `LanguageLine`, `Post` (11 migration, 3 generazioni) — non scritte in produzione dal modulo (vedi P1-1) |
-| Tracker DB (non cablato) | `Adapters/TranslatorAdapter` → `Actions/Translation/RecordMissingTr
->>>>>>> .merge_file_aEPNGM
 
 ## Architettura Modulo Lang
 

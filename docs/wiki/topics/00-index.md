@@ -7,11 +7,7 @@ qmd: "digest ceiling 100 00-index"
 
 # Topic 00-index
 
-<<<<<<< .merge_file_TInhNz
 Sintesi automatica di 5 documenti (chiave `00-index`).
-=======
-Sintesi automatica di 4 documenti (chiave `00-index`).
->>>>>>> .merge_file_Dz37jR
 
 ## 📚 **Indice Documentazione Modulo Lang**
 
@@ -57,7 +53,6 @@ _Fonte: `bmad/00-index.md`_
 - [Brainstorming](./brainstorming.md)
 - [Piano di miglioramento](./piano-miglioramento.md)
 - [ECC audit](../ecc/lang-ecc-audit.md)
-<<<<<<< .merge_file_TInhNz
 - [Story audit modulo](./stories/module-bmad-audit.story.md)
 - [ECC](../ecc/00-index.md)
 - [Purpose root](../purpose.md)
@@ -87,12 +82,6 @@ _Fonte: `roadmap/00-index.md`_
 
 - [00-index modulo](../00-index.md)
 
-=======
-- [Story audit modulo](stories/0023-module-bmad-audit-4.story.md)
-- [ECC](../ecc/00-index.md)
-- [Purpose root](../purpose.md)
-
->>>>>>> .merge_file_Dz37jR
 ## 📚 **Indice Documentazione Modulo Lang**
 
 _Fonte: `wiki/00-index.md`_
@@ -105,7 +94,6 @@ _Fonte: `wiki/00-index.md`_
 ## 🎯 **Lettura Essenziale**
 1. [README.md](./README.md) - Panoramica del sistema di internazionalizzazione.
 2. [roadmap.md](./roadmap.md) - Evoluzione 2026: Traduzioni AI e centralizzazione.
-<<<<<<< .merge_file_TInhNz
 3. [philosophy-3.md](../philosophy-3.md) - La lingua come infrastruttura: filosofia Laraxot.
 
 ## 🏗️ **Configurazione e Setup**
@@ -116,28 +104,12 @@ _Fonte: `wiki/00-index.md`_
 ## 🏷️ **Naming & Standards**
 - 🚫 **[No Hardcoded Labels](../filament-label-2.md)** - Perché non usiamo mai `->label()` o `->placeholder()`.
 - 🗂️ **[Translation Keys](../translation-keys-best-practices-3.md)** - Convenzioni per la struttura delle chiavi (module::file.key).
-=======
-3. [philosophy.md](./philosophy.md) - La lingua come infrastruttura: filosofia Laraxot.
-
-## 🏗️ **Configurazione e Setup**
-- 🌍 **[Locale Management](./locale-management.md)** - Gestione delle lingue attive e default.
-- 🛣️ **[Route Localization](./laravel-localization-folio-integration.md)** - Integrazione con Folio e Volt per URL localizzati.
-- ⚙️ **[Service Provider](./lang-service-provider-improvements.md)** - Architettura del caricamento dinamico delle traduzioni.
-
-## 🏷️ **Naming & Standards**
-- 🚫 **[No Hardcoded Labels](./filament-label.md)** - Perché non usiamo mai `->label()` o `->placeholder()`.
-- 🗂️ **[Translation Keys](./translation-keys-best-practices.md)** - Convenzioni per la struttura delle chiavi (module::file.key).
->>>>>>> .merge_file_Dz37jR
 - 📜 **[Enum Translation](./enum-translation-pattern-implementation.md)** - Pattern per la traduzione automatica degli Enum.
 
 ## 🚀 **Funzionalità Avanzate**
 - ⚡ **[Auto-Registration](./autoregistration-commands.md)** - Comandi Artisan per scoprire e registrare nuove chiavi.
 - 🤖 **[Automatic Translations](./automatic-translations.md)** - (DAB) Integrazione con motori di traduzione esterna.
-<<<<<<< .merge_file_TInhNz
 - 📝 **[Translation File Editor](../translation-file
-=======
-- 📝 **[Translation File Editor](./translation-file-editor.md)** - UI
->>>>>>> .merge_file_Dz37jR
 
 ## 📚 **Indice Documentazione Modulo Lang**
 
@@ -151,7 +123,6 @@ _Fonte: `wiki/integrations/_da-riconciliare/00-index.md`_
 ## 🎯 **Lettura Essenziale**
 1. [README.md](./README.md) - Panoramica del sistema di internazionalizzazione.
 2. [roadmap.md](./roadmap.md) - Evoluzione 2026: Traduzioni AI e centralizzazione.
-<<<<<<< .merge_file_TInhNz
 3. [philosophy-3.md](../../../philosophy-3.md) - La lingua come infrastruttura: filosofia Laraxot.
 
 ## 🏗️ **Configurazione e Setup**
@@ -162,25 +133,9 @@ _Fonte: `wiki/integrations/_da-riconciliare/00-index.md`_
 ## 🏷️ **Naming & Standards**
 - 🚫 **[No Hardcoded Labels](../../../filament-label-2.md)** - Perché non usiamo mai `->label()` o `->placeholder()`.
 - 🗂️ **[Translation Keys](../../../translation-keys-best-practices-3.md)** - Convenzioni per la struttura delle chiavi (module::file.key).
-=======
-3. [philosophy.md](./philosophy.md) - La lingua come infrastruttura: filosofia Laraxot.
-
-## 🏗️ **Configurazione e Setup**
-- 🌍 **[Locale Management](./locale-management.md)** - Gestione delle lingue attive e default.
-- 🛣️ **[Route Localization](./laravel-localization-folio-integration.md)** - Integrazione con Folio e Volt per URL localizzati.
-- ⚙️ **[Service Provider](./lang-service-provider-improvements.md)** - Architettura del caricamento dinamico delle traduzioni.
-
-## 🏷️ **Naming & Standards**
-- 🚫 **[No Hardcoded Labels](./filament-label.md)** - Perché non usiamo mai `->label()` o `->placeholder()`.
-- 🗂️ **[Translation Keys](./translation-keys-best-practices.md)** - Convenzioni per la struttura delle chiavi (module::file.key).
->>>>>>> .merge_file_Dz37jR
 - 📜 **[Enum Translation](./enum-translation-pattern-implementation.md)** - Pattern per la traduzione automatica degli Enum.
 
 ## 🚀 **Funzionalità Avanzate**
 - ⚡ **[Auto-Registration](./autoregistration-commands.md)** - Comandi Artisan per scoprire e registrare nuove chiavi.
 - 🤖 **[Automatic Translations](./automatic-translations.md)** - (DAB) Integrazione con motori di traduzione esterna.
-<<<<<<< .merge_file_TInhNz
 - 📝 **[Translation Fi
-=======
-- 📝 **[Translation File Editor](./translation-file-editor.md)** - UI
->>>>>>> .merge_file_Dz37jR

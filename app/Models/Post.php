@@ -8,13 +8,6 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Carbon;
 // --- traits ---
 // use Laravel\Scout\Searchable;
-<<<<<<< .merge_file_3gOTT6
-<<<<<<< .merge_file_gmBu8o
-use Illuminate\Support\Str;
-=======
->>>>>>> .merge_file_BNYGTy
-=======
->>>>>>> .merge_file_5TDA5o
 use Modules\Lang\Models\Traits\PostMutators;
 use Modules\Lang\Models\Traits\PostRelations;
 use Modules\Xot\Contracts\ProfileContract;

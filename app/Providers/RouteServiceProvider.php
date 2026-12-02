@@ -86,13 +86,6 @@ class RouteServiceProvider extends XotBaseRouteServiceProvider
         // produzione e fa smettere al codice di dire una cosa falsa
         // (base_quaeris_fila5#234).
         $segment = request()->segment(1);
-<<<<<<< .merge_file_sSjk4Y
-<<<<<<< .merge_file_2jVGe7
-
-=======
->>>>>>> .merge_file_UvGePv
-=======
->>>>>>> .merge_file_EWJdfh
         if (\is_string($segment) && \in_array($segment, $langs, true)) {
             app()->setLocale($segment);
         }

@@ -7,7 +7,6 @@ qmd: "digest ceiling 100 links"
 
 # Topic links
 
-<<<<<<< .merge_file_beYDIC
 Sintesi automatica di 6 documenti (chiave `links`).
 
 ## links
@@ -15,9 +14,6 @@ Sintesi automatica di 6 documenti (chiave `links`).
 _Fonte: `.github/links.md`_
 
 https://gist.github.com/milon/5173255b58564a0e50548cfbe879181e
-=======
-Sintesi automatica di 5 documenti (chiave `links`).
->>>>>>> .merge_file_psc3cV
 
 ## links
 

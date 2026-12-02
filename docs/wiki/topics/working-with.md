@@ -7,19 +7,11 @@ qmd: "digest ceiling 100 working-with"
 
 # Topic working-with
 
-<<<<<<< .merge_file_e5U70B
 Sintesi automatica di 3 documenti (chiave `working-with`).
 
 ## Divergenza: `working-with-locales-2.md`
 
 _Fonte: `wiki/integrations/_da-riconciliare/working-with-locales.divergenza.md`_
-=======
-Sintesi automatica di 4 documenti (chiave `working-with`).
-
-## Divergenza: `working-with-locales-2.md`
-
-_Fonte: `wiki/integrations/_da-riconciliare/working-with-locales-2.divergenza.md`_
->>>>>>> .merge_file_hENdvm
 
 # Divergenza: `working-with-locales-2.md`
 
@@ -32,24 +24,6 @@ Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la no
 
 Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
-<<<<<<< .merge_file_e5U70B
-=======
-## Divergenza: `working_with_locales.md`
-
-_Fonte: `wiki/integrations/_da-riconciliare/working-with-locales.divergenza.md`_
-
-# Divergenza: `working_with_locales.md`
-
-Questo file veniva da `docs/wiki/integrations/modules/lang/working_with_locales.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
-
-- versione del modulo: `laravel/Modules/Lang/docs/working-with-locales.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/working_with_locales.md`
-
-Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
-
-Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
-
->>>>>>> .merge_file_hENdvm
 ## Gestione delle Lingue (Locales) in Laravel
 
 _Fonte: `wiki/integrations/_da-riconciliare/working-with-locales.md`_

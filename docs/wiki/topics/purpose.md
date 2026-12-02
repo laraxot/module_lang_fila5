@@ -75,11 +75,7 @@ Non e' pedanteria. Tre conseguenze concrete:
 
 ## Lang — perche' esiste
 
-<<<<<<< .merge_file_39L4Dr
 _Fonte: `wiki/purpose.md`_
-=======
-_Fonte: `wiki/product/purpose.md`_
->>>>>>> .merge_file_8kG01o
 
 # Lang — perche' esiste
 

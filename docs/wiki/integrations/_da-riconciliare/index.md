@@ -21,13 +21,12 @@ Documentation for `lang` module categorized as **integrations**.
 - [`00-index.md`](./00-index.md)
 - [`00-index.md`](./00-index.md)
 - [`index.md`](./index.md)
-- [`LOCALE_MANAGEMENT.md`](./locale-management-3.divergenza.md)
-- [`MCAMARA_IMPLEMENTATION_GUIDE.md`](./mcamara-implementation-guide-3.divergenza.md)
+- [`LOCALE_MANAGEMENT.md`](./locale_management.md)
+- [`MCAMARA_IMPLEMENTATION_GUIDE.md`](./mcamara_implementation_guide.md)
 - [`metodi_duplicati_analisi.md`](./metodi_duplicati_analisi.md)
 - [`migrations-3.md`](../../../migrations-3.md)
 - [`on-demand-pattern.md`](./on-demand-pattern.md)
 - [`performance-optimization.md`](./performance-optimization.md)
-<<<<<<< .merge_file_zu4Ox8
 - [`phpstan-fixes-2.md`](phpstan-fixes-2.md)
 - [`phpstan-l10-2.md`](../phpstan-l10-2.md)
 - [`phpstan-status-2.md`](../phpstan-status-2.md)
@@ -36,20 +35,10 @@ Documentation for `lang` module categorized as **integrations**.
 - [`project-structure.md`](./project-structure.md)
 - [`qmd-setup-3.md`](../../../qmd-setup-3.md)
 - [`QUICK_REFERENCE.md`](./quick_reference.md)
-=======
-- [`phpstan-fixes.md`](./phpstan-fixes.md)
-- [`PHPSTAN_L10.md`](./PHPSTAN_L10.md)
-- [`PHPSTAN_STATUS.md`](./PHPSTAN_STATUS.md)
-- [`product_launch_plan.md`](./product_launch_plan.md)
-- [`product_strategy.md`](./product_strategy.md)
-- [`../../../project-structure.md`](../../../project-structure.md)
-- [`qmd-setup.md`](./qmd-setup.md)
-- [`QUICK_REFERENCE.md`](./quick-reference-3.divergenza.md)
->>>>>>> .merge_file_p5mO9Q
 - [`redundancy_analysis.md`](./redundancy_analysis.md)
 - [`sprint_planning.md`](./sprint_planning.md)
-- [`TRANSLATION_PROCESS.md`](./translation-process-3.divergenza.md)
-- [`TRANSLATION_STRATEGIES.md`](./translation-strategies-3.divergenza.md)
+- [`TRANSLATION_PROCESS.md`](./translation_process.md)
+- [`TRANSLATION_STRATEGIES.md`](./translation_strategies.md)
 - [`user_research.md`](./user_research.md)
 - [`advanced-language-switching.md`](./advanced-language-switching.md)
 - [`advanced_language_switching.md`](./advanced_language_switching.md)
@@ -111,11 +100,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`docs-naming-convention.md`](./docs-naming-convention.md)
 - [`docs-naming-convention-fix-2.md`](../../../docs-naming-convention-fix-2.md)
 - [`documentation-link-conventions.md`](./documentation-link-conventions.md)
-<<<<<<< .merge_file_zu4Ox8
 - [`documentation-link-conventions-3.md`](documentation-link-conventions-3.md)
-=======
-- [`documentation-link-conventions-7.divergenza.md`](./documentation-link-conventions-7.divergenza.md)
->>>>>>> .merge_file_p5mO9Q
 - [`dry-kiss-analysis-.md`](./dry-kiss-analysis-.md)
 - [`dry-kiss-analysis.md`](./dry-kiss-analysis.md)
 - [`dry-kiss.md`](./dry-kiss.md)
@@ -152,15 +137,9 @@ Documentation for `lang` module categorized as **integrations**.
 - [`lang-service-helper-text-fix.md`](./lang-service-helper-text-fix.md)
 - [`lang-service-helper-text.md`](./lang-service-helper-text.md)
 - [`lang-service-provider-backlink.md`](./lang-service-provider-backlink.md)
-<<<<<<< .merge_file_zu4Ox8
 - [`lang-service-provider-improvements-2.md`](../../../lang-service-provider-improvements-2.md)
 - [`lang-service-provider-2.md`](../../../lang-service-provider-2.md)
 - [`lang-service-translation-updates-3.md`](lang-service-translation-updates-3.md)
-=======
-- [`lang-service-provider-improvements.md`](./lang-service-provider-improvements.md)
-- [`lang-service-provider.md`](./lang-service-provider.md)
-- [`lang-service-translation-updates-06.md`](./lang-service-translation-updates-06.md)
->>>>>>> .merge_file_p5mO9Q
 - [`lang-service-translation-updates.md`](./lang-service-translation-updates.md)
 - [`lang_link.md`](./lang-link.md)
 - [`lang-service-helper-text-fix-2.md`](../../../lang-service-helper-text-fix-2.md)
@@ -196,7 +175,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`livewire-integration-2.md`](../../../livewire-integration-2.md)
 - [`livewire-integration-2.md`](../../../livewire-integration-2.md)
 - [`locale-management.md`](./locale-management.md)
-- [`locale-management-3.divergenza.md`](./locale-management-3.divergenza.md)
+- [`locale_management.md`](./locale_management.md)
 - [`localizing-dates-and-currencies.md`](./localizing-dates-and-currencies.md)
 - [`localizing-dates-currencies.md`](./localizing-dates-currencies.md)
 - [`localizing-dates-and-currencies-2.md`](../../../localizing-dates-and-currencies-2.md)
@@ -208,7 +187,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`mcamara-implementation-guide.md`](./mcamara-implementation-guide.md)
 - [`mcamara-laravel-localization-deep-dive.md`](./mcamara-laravel-localization-deep-dive.md)
 - [`mcamara-laravel-localization-governance.md`](./mcamara-laravel-localization-governance.md)
-- [`mcamara-implementation-guide-3.divergenza.md`](./mcamara-implementation-guide-3.divergenza.md)
+- [`mcamara_implementation_guide.md`](./mcamara_implementation_guide.md)
 - [`mcp-configuration.md`](./mcp-configuration.md)
 - [`mcp-server-recommended.md`](./mcp-server-recommended.md)
 - [`mcp_server_recommended.md`](./mcp-server-recommended.md)
@@ -259,28 +238,20 @@ Documentation for `lang` module categorized as **integrations**.
 - [`plural-date-localization-2.md`](../../../plural-date-localization-2.md)
 - [`pluralate-localization.md`](./pluralate-localization.md)
 - [`pluralization-and-localization.md`](./pluralization-and-localization.md)
-<<<<<<< .merge_file_zu4Ox8
 - [`pluralization-and-localization-3.md`](pluralization-and-localization-3.md)
-=======
-- [`pluralization-and-localization-6.divergenza.md`](./pluralization-and-localization-6.divergenza.md)
->>>>>>> .merge_file_p5mO9Q
 - [`prd.md`](./prd.md)
 - [`product-launch-plan.md`](./product-launch-plan.md)
 - [`product-requirements.md`](./product-requirements.md)
 - [`prompt-link.md`](./prompt-link.md)
 - [`prompt-rules-link.md`](./prompt-rules-link.md)
 - [`publish.yml.md`](./publish.yml.md)
-<<<<<<< .merge_file_zu4Ox8
 - [`quality-analysis-3.md`](quality-analysis-3.md)
-=======
-- [`quality-analysis-11.md`](./quality-analysis-11.md)
->>>>>>> .merge_file_p5mO9Q
 - [`quality-analysis.md`](./quality-analysis.md)
 - [`quality-improvements.md`](./quality-improvements.md)
 - [`quality.md`](./quality.md)
 - [`queueable-actions-2.md`](../../../../../Notify/docs/queueable-actions-2.md)
 - [`quick-reference.md`](./quick-reference.md)
-- [`quick-reference-3.divergenza.md`](./quick-reference-3.divergenza.md)
+- [`quick_reference.md`](./quick_reference.md)
 - [`readme-en.md`](./readme-en.md)
 - [`release-marketing-standard.md`](./release-marketing-standard.md)
 - [`resolution-permessi-lang-service.md`](./resolution-permessi-lang-service.md)
@@ -339,11 +310,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`translation-notify-conversion-2.md`](../../../translation-notify-conversion-2.md)
 - [`translation-preservation-rules.md`](./translation-preservation-rules.md)
 - [`translation-preservation.md`](./translation-preservation.md)
-<<<<<<< .merge_file_zu4Ox8
 - [`translation-refactor-complete-summary-3.md`](translation-refactor-complete-summary-3.md)
-=======
-- [`translation-refactor-complete-summary-08.md`](./translation-refactor-complete-summary-08.md)
->>>>>>> .merge_file_p5mO9Q
 - [`translation-refactor-complete-summary.md`](./translation-refactor-complete-summary.md)
 - [`translation-refactor-complete-sumy.md`](./translation-refactor-complete-sumy.md)
 - [`translation-refactor.md`](./translation-refactor.md)
@@ -360,7 +327,6 @@ Documentation for `lang` module categorized as **integrations**.
 - [`translation-file-editor-2.md`](../../../translation-file-editor-2.md)
 - [`translation-file-management-2.md`](../../../translation-file-management-2.md)
 - [`translation_file_merge_function.md`](./translation_file_merge_function.md)
-<<<<<<< .merge_file_zu4Ox8
 - [`translation-file-syntax-2.md`](../../../translation-file-syntax-2.md)
 - [`translation-files-update-3.md`](../../../translation-files-update-3.md)
 - [`translation-keys-best-practices-3.md`](../../../translation-keys-best-practices-3.md)
@@ -372,19 +338,6 @@ Documentation for `lang` module categorized as **integrations**.
 - [`translation_strategies.md`](./translation_strategies.md)
 - [`translation-syntax-fixes-2.md`](../../../translation-syntax-fixes-2.md)
 - [`translation-system-2.md`](../../../translation-system-2.md)
-=======
-- [`translation_file_syntax.md`](./translation_file_syntax.md)
-- [`translation_files_update.md`](./translation_files_update.md)
-- [`translation_keys_best_practices.md`](./translation-keys-best-practices.md)
-- [`translation_keys_rules.md`](./translation_keys_rules.md)
-- [`translation_management_packages.md`](./translation_management_packages.md)
-- [`translation_notify_conversion.md`](./translation_notify_conversion.md)
-- [`translation_standards.md`](./translation_standards.md)
-- [`translation_standards_links.md`](./translation_standards_links.md)
-- [`translation-strategies-3.divergenza.md`](./translation-strategies-3.divergenza.md)
-- [`translation_syntax_fixes.md`](./translation_syntax_fixes.md)
-- [`translation_system.md`](./translation_system.md)
->>>>>>> .merge_file_p5mO9Q
 - [`translationes.md`](./translationes.md)
 - [`translationness.md`](./translationness.md)
 - [`translations-correction.md`](./translations-correction.md)
@@ -403,15 +356,9 @@ Documentation for `lang` module categorized as **integrations**.
 - [`user-research.md`](./user-research.md)
 - [`user-link-3.md`](../../../user-link-3.md)
 - [`validation-messages.md`](./validation-messages.md)
-<<<<<<< .merge_file_zu4Ox8
 - [`validation-translations-2.md`](../../../validation-translations-2.md)
 - [`validation-messages-3.md`](validation-messages-3.md)
 - [`validation-translations-2.md`](../../../validation-translations-2.md)
-=======
-- [`validation-translations.md`](./validation-translations.md)
-- [`validation-messages-6.divergenza.md`](./validation-messages-6.divergenza.md)
-- [`validation_translations.md`](./validation_translations.md)
->>>>>>> .merge_file_p5mO9Q
 - [`valori.md`](./valori.md)
 - [`volt-integration-2.md`](../../../volt-integration-2.md)
 - [`volt-localization-integration-2.md`](../../../volt-localization-integration-2.md)

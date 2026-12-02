@@ -73,19 +73,9 @@ final class Ensure
     }
 
     /**
-<<<<<<< .merge_file_OZNYbg
-<<<<<<< .merge_file_fPeX6v
-     * @param list<int|string> $keys
-=======
      * @see Modules/Lang/docs/testing.md
      *
      * @param  list<int|string>  $keys
->>>>>>> .merge_file_3UySVv
-=======
-     * @see Modules/Lang/docs/testing.md
-     *
-     * @param  list<int|string>  $keys
->>>>>>> .merge_file_s7wr14
      */
     public function toHaveKeys(array $keys): self
     {
@@ -111,21 +101,10 @@ final class Ensure
     }
 
     /**
-<<<<<<< .merge_file_OZNYbg
-<<<<<<< .merge_file_fPeX6v
-     * @param callable(): mixed $callback
-     * @param class-string<Throwable> $exception
-=======
-=======
->>>>>>> .merge_file_s7wr14
      * @see Modules/Lang/docs/testing.md
      *
      * @param  callable(): mixed  $callback
      * @param  class-string<Throwable>  $exception
-<<<<<<< .merge_file_OZNYbg
->>>>>>> .merge_file_3UySVv
-=======
->>>>>>> .merge_file_s7wr14
      */
     public static function throws(callable $callback, string $exception, ?string $message = null): void
     {
