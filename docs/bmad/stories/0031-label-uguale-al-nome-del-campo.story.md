@@ -1,6 +1,6 @@
 ---
 title: "Etichette: una traduzione uguale al nome del campo non si applica"
-status: in-progress
+status: done
 date: 2026-12-03
 module: Lang
 related:
@@ -42,6 +42,10 @@ Chosen: **non applicarla**, because e' cio' che chiede la issue e vale anche per
 
 Pest sul contratto e sul modulo Lang, PHPStan level max.
 
+**Esito 2026-12-03:** caso nuovo nel contratto (INV-5) rosso prima e verde dopo; PHPStan level max 0 errori sul modulo.
+Pest sul modulo: 270 passati, 7 falliti in `LangHundredPercentCoverageTest`, gli stessi 7 con l'action com'era prima:
+non vengono da qui e restano da sistemare. Con i test rossi Pest non scrive il totale di copertura.
+
 ## Acceptance Criteria
 
-- [ ] #36 Un'etichetta uguale al nome del campo non viene applicata; test su AutoLabelAction.
+- [x] #36 Un'etichetta uguale al nome del campo non viene applicata; test su AutoLabelAction.
