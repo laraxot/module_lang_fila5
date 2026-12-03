@@ -16,6 +16,7 @@ discussions: []
 PHPStan level max: 0 errori sul modulo. Pest: 270 passati, 7 falliti (`LangHundredPercentCoverageTest`, gia' rossi prima
 della modifica), 1 rischioso; totale di copertura non disponibile con test rossi. PHPMD su `AutoLabelAction`:
 segnalazioni di struttura gia' presenti.
+PHPInsights: codice 84.5, complessita' 91.1, architettura 76.4, stile 87.9.
 
 **Date:** 2026-01-17
 **Date:** 2026-01-17
