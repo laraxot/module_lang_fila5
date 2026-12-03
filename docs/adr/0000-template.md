@@ -1,38 +1,40 @@
 ---
 status: proposed            # proposed | accepted | rejected | deprecated | superseded by NNNN
 date: YYYY-MM-DD
-decision-makers:
+decision-makers: []
 qmd: "0000 template adr MADR harness NNNN-slug"
 ---
 
 <!-- File: docs/adr/NNNN-titolo-con-trattini.md · formato MADR breve (harness).
      Il basename DEVE iniziare con NNNN- (es. 0001-...). Eccezioni: README.md, INDEX.md, 0000-template.md.
+     Le intestazioni sono quelle italiane che il test Xot `PackagesHaveContractsAndAdrTest` controlla
+     (`## Contesto`, `## Decisione`, `## Alternative scartate`, `## Conseguenze`): non tradurle in inglese.
      Scrivi un ADR solo se la decisione è difficile da invertire, sorprendente e frutto di un trade-off reale. -->
 
-# <!-- Titolo: il problema risolto e la soluzione scelta -->
+# ADR — <decisione in una riga>
 
-## Context and Problem Statement
+## Contesto
 
-<!-- 2-3 frasi. Chiudi con la domanda a cui la decisione risponde. -->
+Quale fatto verificato rende necessaria la decisione? Chiudi con la domanda a cui risponde.
 
-## Decision Drivers
+## Driver della decisione
 
-- <!-- forza o vincolo che pesa sulla scelta -->
+- <vincolo, rischio o obiettivo>
 
-## Considered Options
+## Alternative scartate
 
-- <!-- opzione 1 -->
-- <!-- opzione 2 -->
+- <opzione e motivo per cui è seria>
+- <opzione e motivo per cui è seria>
 
-## Decision Outcome
+## Decisione
 
-Scelta: **<!-- opzione -->**, perché <!-- driver che la giustifica -->.
+Scelta: **<opzione>**, perché <driver principale>.
 
-### Consequences
+## Conseguenze
 
-- Buono, perché <!-- … -->
-- Cattivo, perché <!-- … -->
+- Positiva: <effetto>
+- Negativa/debito: <effetto>
 
-### Confirmation
+## Conferma
 
-<!-- Come si controlla che il codice rispetti la decisione: un test, un controllo automatico, una voce di revisione. -->
+Indica test, static check o controllo ripetibile che dimostra il rispetto della decisione.

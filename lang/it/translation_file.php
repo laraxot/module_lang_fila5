@@ -68,9 +68,17 @@ return [
         'cancel' => [
             'tooltip' => '',
             'icon' => 'cancel',
+            'label' => 'cancel',
         ],
         'save' => [
             'icon' => 'save',
+            'label' => 'save',
+        ],
+        'createAnother' => [
+            'label' => 'createAnother',
+        ],
+        'delete' => [
+            'label' => 'delete',
         ],
     ],
     'fields' => [

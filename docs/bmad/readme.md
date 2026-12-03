@@ -28,13 +28,13 @@ docs/
 │   ├── brainstorming/          # Brainstorming artifacts
 │   ├── decision-log.md         # Decision history
 │   ├── bugfix/                 # Bug fixes & analysis
-│   ├── ../wiki/analysis-results.md     # Analysis findings
+│   ├── analysis-results.md     # Analysis findings
 │   ├── code-quality-report.md  # Quality gates
-│   ├── code-quality-improvement-report.md
+│   ├── code-quality-improvement.md
 │   ├── code-redundancy-audit.md
-│   ├── ../coverage.md
+│   ├── coverage-report.md
 │   ├── database-model-coverage.md
-│   └── ../wiki/bottlenecks.md
+│   └── bottlenecks.md
 ├── wiki/                        # Knowledge & patterns
 │   ├── how-to/                 # Implementation guides
 │   ├── reference/              # Language patterns & concepts
