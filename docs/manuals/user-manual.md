@@ -3,25 +3,28 @@ title: "Manuale utente Lang"
 type: user-manual
 status: active
 module: Lang
-updated: 2026-11-23
+updated: 2026-11-30
 ---
 
 # Manuale utente Lang
 
-Integra il [manuale actor-oriented](../manuale-uso-attori.md). Lang governa lingue e traduzioni.
+Sintesi rapida. Il dettaglio con le fonti verificabili è nel
+[manuale utente](manuale-utente.md) e nel [manuale actor-oriented](../manuale-uso-attori.md).
+Lang governa lingue e traduzioni.
 
 ## Attori e uso
 
 | Attore | Uso verificato |
 |---|---|
-| Utente normale/gruppo | Seleziona e usa le lingue disponibili. |
-| Traduttore/admin | Modifica cataloghi e contenuti autorizzati. |
-| Super-admin | Governa configurazione e permessi globali. |
+| Ospite/utente autenticato | Seleziona una delle lingue supportate dal selettore del tema. |
+| Gruppo/ruolo | Modifica traduzioni solo con i permessi `translation.*`, `translation_file.*`, `post.*`. |
+| `lang::admin` | Supera le policy Lang. |
+| Super-admin | Supera le policy Lang e sceglie lingua predefinita e lingue supportate. |
 
 Le chiavi di traduzione devono avere una sorgente owner e un fallback.
 
-## Evidenza visuale reale
+## Evidenza visuale
 
-![Superficie reale di integrazione localizzata](../../screenshots/event-detail-page.png)
+![Front office condiviso con il selettore lingua](assets/front-office-home.png)
 
-Screenshot reale presente nella documentazione del modulo.
+Front office condiviso con il selettore lingua.
