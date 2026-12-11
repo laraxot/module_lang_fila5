@@ -12,7 +12,8 @@ qmd: "GetDefaultTranslatableLocaleAction lingua di apertura editor default_local
 
 Sceglie la lingua con cui si apre l'editor delle traduzioni. Sorgente: `app/Actions/GetDefaultTranslatableLocaleAction.php:18-32`.
 Nome: prima `ResolveDefaultTranslatableLocaleAction`; [ADR Xot 0016](../../../Xot/docs/adr/0016-action-names-get-not-resolve.md)
-vieta il prefisso `Resolve`. La vecchia classe era una copia identica senza chiamanti ed e' stata rimossa il 2026-12-11 (issue #320).
+vieta il prefisso `Resolve`. La vecchia classe esiste ancora in `app/Actions/ResolveDefaultTranslatableLocaleAction.php` (corpo identico,
+senza `@contract`): vedi Limiti noti.
 
 Test: `cd laravel && vendor/bin/pest Modules/Lang/tests/Unit/Datas/LangConfigDataTest.php` (oppure `--group=LANG-DEFLOC-INV-1`).
 
@@ -49,4 +50,6 @@ Test: `cd laravel && vendor/bin/pest Modules/Lang/tests/Unit/Datas/LangConfigDat
 
 ## Limiti noti
 
+- `ResolveDefaultTranslatableLocaleAction` è codice morto: `rg "ResolveDefaultTranslatableLocale"` in `laravel/` (esclusi `vendor/`, `node_modules/`)
+  trova solo il file stesso e un cenno in `docs/bmad/architecture.md`. Candidata alla rimozione; la rimozione spetta al proprietario del modulo.
 - INV-2 è provata passando dalla Resource (`TranslationFileResource::getDefaultTranslatableLocale()`), non dall'Action chiamata direttamente.
