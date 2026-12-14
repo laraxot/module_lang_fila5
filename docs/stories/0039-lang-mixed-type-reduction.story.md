@@ -18,7 +18,7 @@ tags:
 estimated_effort: "0.25 dev-day"
 blocked_by: []
 related:
-  - "./lang-duplicate-array-keys.story.md"
+  - "./0036-lang-duplicate-array-keys.story.md"
   - "../coverage.md"
 owned_scope:
   - laravel/Modules/Lang/app/Actions/Filament/AutoLabelAction.php
@@ -26,7 +26,7 @@ owned_scope:
   - laravel/Modules/Lang/app/Models/Traits/HasStrictTranslations.php
   - laravel/Modules/Lang/app/Actions/SyncTranslationsAction.php
   - laravel/Modules/Lang/docs/coverage.md
-  - laravel/Modules/Lang/docs/stories/lang-mixed-type-reduction.story.md
+  - laravel/Modules/Lang/docs/stories/0039-lang-mixed-type-reduction.story.md
 ---
 
 # LANG — riduzione uso di `mixed`

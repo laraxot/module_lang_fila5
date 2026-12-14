@@ -13,7 +13,7 @@ bmad_version: v3.30.1
 updated_at: '2026-09-22'
 status: in-progress
 related:
-  - ../../stories/12.1.retire-lang-http-switchers.story.md
+  - ../../stories/0046-retire-lang-http-switchers.story.md
   - ../livewire-inventory.md
   - ../livewire-widget-decision-log.md
   - ../livewire-widget-epics.md
@@ -72,7 +72,7 @@ related:
    second brain: `trait.unused` puo' essere un artefatto di scope quando il
    trait e' usato solo da un altro modulo).
 5. **Struttura docs**: `docs/bmad/stories/` (nuova) contiene solo questo file;
-   le story reali del modulo (es. `12.1.retire-lang-http-switchers.story.md`)
+   le story reali del modulo (es. `0046-retire-lang-http-switchers.story.md`)
    vivono in `docs/stories/`. Verificare se vanno consolidate sotto
    `docs/bmad/stories/` per coerenza con la standing order del repo
    ("story BMAD sempre in `laravel/Modules/<Mod>/docs/bmad/...`") o se

@@ -26,7 +26,7 @@ owned_scope:
   - laravel/Modules/Lang/tests/Unit/Services/
   - laravel/Modules/Lang/tests/Unit/LangCoverageGapsTest.php
   - laravel/Modules/Lang/tests/Unit/LangHundredPercentCoverageTest.php
-  - laravel/Modules/Lang/docs/stories/lang-services-to-actions.story.md
+  - laravel/Modules/Lang/docs/stories/0040-lang-services-to-actions.story.md
 ---
 
 # Lang — app/Services retired, no-services-rule compliance

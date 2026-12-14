@@ -9,7 +9,7 @@ module: Lang
 tags: [bmad, services, queueable-actions, no-services-rule, translator, adapter, cleanup]
 qmd: "lang TranslatorService residuo TranslatorAdapter RecordMissingTranslationAction translator singleton"
 related:
-  - ./lang-services-to-actions.story.md
+  - ./0040-lang-services-to-actions.story.md
   - ../../../../bmad-output/epic-code-standards-services-mixed-const.md
   - ../../../../bashscripts/ai/wiki/rules/no-services-rule.md
 ---
