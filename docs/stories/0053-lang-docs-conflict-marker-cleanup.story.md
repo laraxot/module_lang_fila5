@@ -63,7 +63,7 @@ esistenti.
 ```bash
 cd laravel/Modules/Lang
 grep -rl '^<<<<<<< \|^=======$\|^>>>>>>> ' docs/ --include='*.md'
-# atteso: solo docs/stories/changelog-case-duplicate-and-merge-conflict.story.md
+# atteso: solo docs/stories/0047-changelog-case-duplicate-and-merge-conflict.story.md
 # (citazione intenzionale, non un conflitto reale)
 ```
 

@@ -19,7 +19,7 @@ tags:
 estimated_effort: "1.25 dev-day"
 blocked_by: []
 related:
-  - "lang-translation-loading-fix.story.md"
+  - "0044-lang-translation-loading-fix.story.md"
   - "../conflict_resolution_autolabelaction.md"
   - "../docs/performance-optimization.md"
 owned_scope:
@@ -76,7 +76,7 @@ Field::configureUsing()
 ## Connessione (CONNECT)
 
 - Architettura: `Modules/Xot/app/Actions/CreateTranslateKeyAction.php` (pattern condiviso)
-- Related to: `lang-translation-loading-fix.story.md`
+- Related to: `0044-lang-translation-loading-fix.story.md`
 - Pattern: `QueueableAction` in `bashscripts/ai/wiki/rules/no-services-rule.md`
 - Documentazione: `conflict_resolution_autolabelaction.md` (analisi esistente)
 
