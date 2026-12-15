@@ -477,15 +477,12 @@ return [
                 ],
             ],
         ],
-<<<<<<< HEAD
         'x' => [
             'label' => 'x',
         ],
         'c' => [
             'label' => 'c',
         ],
-=======
->>>>>>> laraxot/dev
     ],
     'actions' => [
         'authenticate' => [
@@ -608,12 +605,9 @@ return [
         'view' => [
             'icon' => 'view',
         ],
-<<<<<<< HEAD
         'x' => [
             'label' => 'x',
         ],
-=======
->>>>>>> laraxot/dev
     ],
     'sections' => [
         'empty' => [
