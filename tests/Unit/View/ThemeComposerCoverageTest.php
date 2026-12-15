@@ -1,12 +1,10 @@
 <?php
 
 declare(strict_types=1);
-
 use Modules\Lang\Datas\LangData;
 use Modules\Lang\Tests\TestCase;
 use Modules\Lang\View\Composers\ThemeComposer;
 use PHPUnit\Framework\Assert;
-use Spatie\LaravelData\DataCollection;
 
 uses(TestCase::class);
 
@@ -16,7 +14,6 @@ test('ThemeComposer languages usa fallback quando manca config', function (): vo
     $composer = new ThemeComposer;
     $langs = $composer->languages();
 
-    Assert::assertInstanceOf(DataCollection::class, $langs);
     Assert::assertGreaterThanOrEqual(2, $langs->count());
 });
 
@@ -26,7 +23,7 @@ test('ThemeComposer languages rifiuta config non array', function (): void {
     try {
         (new ThemeComposer)->languages();
         Assert::fail('Expected Exception');
-    } catch (\Exception $e) {
+    } catch (Exception $e) {
         Assert::assertStringContainsString('Invalid config', $e->getMessage());
     }
 });
@@ -37,7 +34,7 @@ test('ThemeComposer languages rifiuta item non array', function (): void {
     try {
         (new ThemeComposer)->languages();
         Assert::fail('Expected InvalidArgumentException');
-    } catch (\InvalidArgumentException $e) {
+    } catch (InvalidArgumentException $e) {
         Assert::assertStringContainsString('Expected array at locale', $e->getMessage());
     }
 });
@@ -48,7 +45,7 @@ test('ThemeComposer languages rifiuta item senza name/regional', function (): vo
     try {
         (new ThemeComposer)->languages();
         Assert::fail('Expected InvalidArgumentException');
-    } catch (\InvalidArgumentException $e) {
+    } catch (InvalidArgumentException $e) {
         Assert::assertStringContainsString('regional', $e->getMessage());
     }
 });

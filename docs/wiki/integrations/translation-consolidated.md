@@ -1,4 +1,7 @@
 ---
+qmd: "translation consolidated"
+issues: []
+discussions: []
 title: "translation — Consolidated Documentation"
 module: lang
 type: integration
@@ -2505,7 +2508,7 @@ class TranslationFileResource extends XotBaseResource
 {
     protected static ?string $model = TranslationFile::class;
 
-    public static function getFormSchema(): array
+    public function getFormSchema(): array
     {
         return [
             Components\TextInput::make('key')
@@ -2756,7 +2759,7 @@ class TranslationFileResource extends XotBaseResource
 {
     protected static ?string $model = TranslationFile::class;
 
-    public static function getFormSchema(): array
+    public function getFormSchema(): array
     {
         return [
             Components\TextInput::make('key')
@@ -3119,7 +3122,8 @@ return [
 
 ## Collegamenti
 
-- [Translation Rules](../Xot/docs/translation_rules.md)
+
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
 
@@ -3249,7 +3253,8 @@ return [
 
 ## Collegamenti
 
-- [Translation Rules](../Xot/docs/translation_rules.md)
+
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
 
@@ -3544,7 +3549,8 @@ return [
 
 ## Collegamenti
 
-- [Translation Rules](../Xot/docs/translation_rules.md)
+
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
 - [Translation Rules](../xot/docs/translation_rules.md)
@@ -3703,13 +3709,14 @@ return [
 
 ## Collegamenti
 
-- [Translation Rules](../Xot/docs/translation_rules.md)
+
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
-- [Translation Rules](../Xot/docs/translation_rules.md)
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
-- [Translation Rules](../Xot/docs/translation_rules.md)
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
 
@@ -4237,11 +4244,11 @@ related:
 - [README modulo Lang](README.md)
 - [Convenzioni Path](./path_conventions.md)
 - [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
-- [Implementazione Header](/laravel/modules/user/docs/header_language_avatar_implementation.md)
+- [Implementazione Header](/laravel/Modules/User/docs/header_language_avatar_implementation.md)
 - [README modulo Lang](./README.md)
 - [Convenzioni Path](./PATH_CONVENTIONS.md)
 - [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
-- [Implementazione Header](/laravel/Modules/User/docs/HEADER_LANGUAGE_AVATAR_IMPLEMENTATION.md)
+- [Implementazione Header](/laravel/Modules/User/docs/header_language_avatar_implementation.md)
 
 ## Panoramica
 
@@ -4550,7 +4557,7 @@ Seguire queste best practices per le chiavi di traduzione garantirà un'applicaz
 - [README modulo Lang](./README.md)
 - [Convenzioni Path](./PATH_CONVENTIONS.md)
 - [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
-- [Implementazione Header](/laravel/Modules/User/docs/HEADER_LANGUAGE_AVATAR_IMPLEMENTATION.md)
+- [Implementazione Header](/laravel/Modules/User/docs/header_language_avatar_implementation.md)
 
 ## Panoramica
 
@@ -4859,7 +4866,7 @@ Seguire queste best practices per le chiavi di traduzione garantirà un'applicaz
 - [README modulo Lang](./README.md)
 - [Convenzioni Path](./PATH_CONVENTIONS.md)
 - [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
-- [Implementazione Header](/laravel/Modules/User/docs/HEADER_LANGUAGE_AVATAR_IMPLEMENTATION.md)
+- [Implementazione Header](/laravel/Modules/User/docs/header_language_avatar_implementation.md)
 
 ## Panoramica
 
@@ -7652,7 +7659,8 @@ Tutti i campi di traduzione ora includono la struttura completa a 7 elementi:
 
 ### Documentazione Centrale
 - `/docs/translation-field-structure-complete.md` - Standard completi per tutti i campi
-- `/docs/translation-refactor-complete-summary-2025-08-08.md` - Questo documento
+
+- `/docs/translation-refactor-complete-summary.md` - Questo documento
 
 ### Documentazione Moduli
 - `/Modules/User/docs/translation-city-field-refactor-2025-08-08.md` - Dettagli refactor modulo User
@@ -7823,7 +7831,8 @@ Tutti i campi di traduzione ora includono la struttura completa a 7 elementi:
 
 ### Documentazione Centrale
 - `/docs/translation-field-structure-complete.md` - Standard completi per tutti i campi
-- `/docs/translation-refactor-complete-summary-2025-08-08.md` - Questo documento
+
+- `/docs/translation-refactor-complete-summary.md` - Questo documento
 
 ### Documentazione Moduli
 - `/Modules/User/docs/translation-city-field-refactor-2025-08-08.md` - Dettagli refactor modulo User
@@ -11587,7 +11596,7 @@ class TranslationFileResource extends XotBaseResource
 {
     protected static ?string $model = TranslationFile::class;
 
-    public static function getFormSchema(): array
+    public function getFormSchema(): array
     {
         return [
             Components\TextInput::make('key')
@@ -11881,7 +11890,8 @@ return [
 
 ## Collegamenti
 
-- [Translation Rules](../Xot/docs/translation_rules.md)
+
+- [Translation Rules](../../../../Xot/docs/translations/translation-rules.md)
 - [Translation Standards](./translation-standards.md)
 - [Best Practices](../Xot/docs/translations-best-practices.md)
 
@@ -11913,7 +11923,7 @@ related:
 - [README modulo Lang](./README.md)
 - [Convenzioni Path](./PATH_CONVENTIONS.md)
 - [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
-- [Implementazione Header](/laravel/Modules/User/docs/HEADER_LANGUAGE_AVATAR_IMPLEMENTATION.md)
+- [Implementazione Header](/laravel/Modules/User/docs/header_language_avatar_implementation.md)
 
 ## Panoramica
 
@@ -15551,16 +15561,16 @@ return [
 
 *Ultimo aggiornamento: Gennaio 2025*
 *Versione: 2.0*
-*Compatibilità: Laravel 12.x, Filament 4.x*
+*Compatibilità: Laravel 13.x, Filament 4.x*
 *Versione: 2.0*
-*Compatibilità: Laravel 12.x, Filament 4.x*
+*Compatibilità: Laravel 13.x, Filament 4.x*
 *Versione: 2.0*
-*Compatibilità: Laravel 12.x, Filament 4.x*
+*Compatibilità: Laravel 13.x, Filament 4.x*
 *Versione: 2.0*
-*Compatibilità: Laravel 12.x, Filament 4.x*
+*Compatibilità: Laravel 13.x, Filament 4.x*
 *Ultimo aggiornamento: Gennaio 2025*
 *Versione: 2.0*
-*Compatibilità: Laravel 12.x, Filament 4.x*
+*Compatibilità: Laravel 13.x, Filament 4.x*
 
 ---
 

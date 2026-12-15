@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Modules\Lang\Tests\Unit\Actions;
 
-use Modules\Lang\Actions\ReadTranslationFileAction;
 use Modules\Lang\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
@@ -14,48 +13,19 @@ use function Safe\unlink;
 
 uses(TestCase::class);
 
-/**
- * @return array<string, mixed>
- */
-function defaultReadTranslationTestData(): array
-{
-    return [
-        'auth' => [
-            'failed' => 'These credentials do not match our records.',
-            'password' => 'The provided password is incorrect.',
-        ],
-        'pagination' => [
-            'previous' => '&laquo; Previous',
-            'next' => 'Next &raquo;',
-        ],
-    ];
-}
-
-function readTranslationTestFilePath(): string
-{
-    return sys_get_temp_dir().'/test_translations.php';
-}
-
-function makeReadTranslationFileAction(): ReadTranslationFileAction
-{
-    return new ReadTranslationFileAction();
-}
-
 afterEach(function (): void {
-    $path = readTranslationTestFilePath();
+    $path = TestCase::readTranslationTestFilePath();
     if (file_exists($path)) {
         unlink($path);
     }
 });
-
 describe('Read Translation File Action', function (): void {
     test('can read valid translation file', function (): void {
-        /** @var TestCase $this */
-        $filePath = readTranslationTestFilePath();
-        $translations = defaultReadTranslationTestData();
-        createTranslationFile($filePath, $translations);
+        $filePath = TestCase::readTranslationTestFilePath();
+        $translations = TestCase::defaultReadTranslationTestData();
+        TestCase::createTranslationFile($filePath, $translations);
 
-        $result = makeReadTranslationFileAction()->execute($filePath);
+        $result = TestCase::makeReadTranslationFileAction()->execute($filePath);
 
         Assert::assertArrayHasKey('auth', $result);
         Assert::assertArrayHasKey('pagination', $result);
@@ -64,35 +34,36 @@ describe('Read Translation File Action', function (): void {
     });
 
     test('throws exception for non existent file', function (): void {
-        /* @var TestCase $this */
         $this->expectApplicationException(\Exception::class, 'File di traduzione non trovato:');
 
-        makeReadTranslationFileAction()->execute(storage_path('non_existent.php'));
-    });
+        TestCase::makeReadTranslationFileAction()->execute(storage_path('non_existent.php'));
+    })->group('LANG-READ-INV-1');
 
     test('throws exception for unreadable file', function (): void {
-        /** @var TestCase $this */
-        $filePath = readTranslationTestFilePath();
-        createTranslationFile($filePath, defaultReadTranslationTestData());
+        $filePath = TestCase::readTranslationTestFilePath();
+        TestCase::createTranslationFile($filePath, TestCase::defaultReadTranslationTestData());
         chmod($filePath, 0o000);
 
         $this->expectApplicationException(\Exception::class, 'File di traduzione non leggibile:');
 
-        makeReadTranslationFileAction()->execute($filePath);
-    });
+        TestCase::makeReadTranslationFileAction()->execute($filePath);
+    })->skip(
+        // Non `static`: Pest lega la closure di skip all'istanza del test case.
+        fn (): bool => ! TestCase::permissionBitsEnforced(),
+        'Richiede un utente per cui il filesystem applica i bit di permesso: root li ignora.',
+    )->group('LANG-READ-INV-2');
 
     test('throws exception for invalid file content', function (): void {
-        /** @var TestCase $this */
-        $filePath = readTranslationTestFilePath();
+        $filePath = TestCase::readTranslationTestFilePath();
         file_put_contents($filePath, ' return "invalid content";');
 
         $this->expectApplicationException(\Exception::class, 'File di traduzione non valido:');
 
-        makeReadTranslationFileAction()->execute($filePath);
-    });
+        TestCase::makeReadTranslationFileAction()->execute($filePath);
+    })->group('LANG-READ-INV-3');
 
     test('converts array to php format correctly', function (): void {
-        $action = makeReadTranslationFileAction();
+        $action = TestCase::makeReadTranslationFileAction();
         $translations = [
             'simple_key' => 'Simple value',
             'nested' => [
@@ -101,40 +72,32 @@ describe('Read Translation File Action', function (): void {
             ],
         ];
 
-<<<<<<< HEAD
-       $phpContent = $action->toPhp($translations);
-=======
         $phpContent = $action->toPhp($translations);
->>>>>>> laraxot/dev
 
         Assert::assertStringContainsString("\n\nreturn [", $phpContent);
         Assert::assertStringContainsString("'simple_key' => 'Simple value'", $phpContent);
         Assert::assertStringContainsString("'nested' => [", $phpContent);
         Assert::assertStringContainsString("'key1' => 'Value 1'", $phpContent);
         Assert::assertStringContainsString("];\n", $phpContent);
-    });
+    })->group('LANG-READ-INV-4');
 
     test('handles special characters in translations', function (): void {
-        $action = makeReadTranslationFileAction();
+        $action = TestCase::makeReadTranslationFileAction();
         $translations = [
             'quotes' => "Text with 'single' and \"double\" quotes",
             'backslashes' => 'Text with \\ backslashes',
             'newlines' => "Text with\nnewlines",
         ];
 
-<<<<<<< HEAD
-       $phpContent = $action->toPhp($translations);
-=======
         $phpContent = $action->toPhp($translations);
->>>>>>> laraxot/dev
 
         Assert::assertStringContainsString("Text with \\'single\\' and \\\"double\\\" quotes", $phpContent);
         Assert::assertStringContainsString('Text with \\\\ backslashes', $phpContent);
         Assert::assertStringContainsString("Text with\nnewlines", $phpContent);
-    });
+    })->group('LANG-READ-INV-4');
 
     test('handles deeply nested arrays', function (): void {
-        $action = makeReadTranslationFileAction();
+        $action = TestCase::makeReadTranslationFileAction();
         $translations = [
             'level1' => [
                 'level2' => [
@@ -145,11 +108,7 @@ describe('Read Translation File Action', function (): void {
             ],
         ];
 
-<<<<<<< HEAD
-       $phpContent = $action->toPhp($translations);
-=======
         $phpContent = $action->toPhp($translations);
->>>>>>> laraxot/dev
 
         Assert::assertStringContainsString("'level1' => [", $phpContent);
         Assert::assertStringContainsString("'level2' => [", $phpContent);
@@ -158,46 +117,38 @@ describe('Read Translation File Action', function (): void {
     });
 
     test('generates proper indentation for nested arrays', function (): void {
-        $action = makeReadTranslationFileAction();
+        $action = TestCase::makeReadTranslationFileAction();
         $translations = [
             'parent' => [
                 'child' => 'value',
             ],
         ];
 
-<<<<<<< HEAD
-       $phpContent = $action->toPhp($translations);
-=======
         $phpContent = $action->toPhp($translations);
->>>>>>> laraxot/dev
         $lines = explode("\n", $phpContent);
 
-        $parentLine = array_filter($lines, fn ($line) => str_contains($line, "'parent'"));
-        $childLine = array_filter($lines, fn ($line) => str_contains($line, "'child'"));
+        $parentLine = array_filter($lines, fn (string $line) => str_contains($line, "'parent'"));
+        $childLine = array_filter($lines, fn (string $line) => str_contains($line, "'child'"));
 
         Assert::assertStringStartsWith('    ', (string) current($parentLine));
         Assert::assertStringStartsWith('        ', (string) current($childLine));
     });
 
     test('handles empty arrays', function (): void {
-        $action = makeReadTranslationFileAction();
+        $action = TestCase::makeReadTranslationFileAction();
         $translations = [
             'empty_array' => [],
             'normal_key' => 'normal_value',
         ];
 
-<<<<<<< HEAD
-       $phpContent = $action->toPhp($translations);
-=======
         $phpContent = $action->toPhp($translations);
->>>>>>> laraxot/dev
 
         Assert::assertStringContainsString("'empty_array' => [", $phpContent);
         Assert::assertStringContainsString("'normal_key' => 'normal_value'", $phpContent);
     });
 
     test('handles numeric values in translations', function (): void {
-        $action = makeReadTranslationFileAction();
+        $action = TestCase::makeReadTranslationFileAction();
         $translations = [
             'number' => 123,
             'float' => 45.67,
@@ -205,31 +156,23 @@ describe('Read Translation File Action', function (): void {
             'boolean_false' => false,
         ];
 
-<<<<<<< HEAD
-       $phpContent = $action->toPhp($translations);
-=======
         $phpContent = $action->toPhp($translations);
->>>>>>> laraxot/dev
 
         Assert::assertStringContainsString("'number' => '123'", $phpContent);
         Assert::assertStringContainsString("'float' => '45.67'", $phpContent);
         Assert::assertStringContainsString("'boolean_true' => '1'", $phpContent);
-        Assert::assertStringContainsString("'boolean_false' => ''", $phpContent);
-    });
+        Assert::assertStringContainsString("'boolean_false' => '0'", $phpContent);
+    })->group('LANG-READ-INV-4');
 
     test('preserves key order in output', function (): void {
-        $action = makeReadTranslationFileAction();
+        $action = TestCase::makeReadTranslationFileAction();
         $translations = [
             'z_last' => 'Last value',
             'a_first' => 'First value',
             'm_middle' => 'Middle value',
         ];
 
-<<<<<<< HEAD
-       $phpContent = $action->toPhp($translations);
-=======
         $phpContent = $action->toPhp($translations);
->>>>>>> laraxot/dev
         $lines = explode("\n", $phpContent);
 
         $zPos = -1;
@@ -248,11 +191,7 @@ describe('Read Translation File Action', function (): void {
             }
         }
 
-<<<<<<< HEAD
-       Assert::assertLessThan($aPos, $zPos);
-=======
         Assert::assertLessThan($aPos, $zPos);
->>>>>>> laraxot/dev
         Assert::assertLessThan($mPos, $aPos);
     });
 });

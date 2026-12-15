@@ -5,22 +5,26 @@ declare(strict_types=1);
 namespace Modules\Lang\Actions;
 
 use Illuminate\Support\Str;
+use Spatie\QueueableAction\QueueableAction;
 
 use function Safe\glob;
 
-use Spatie\QueueableAction\QueueableAction;
-
+/**
+ * Elenca i file di traduzione di tutti i moduli (`Modules/<Modulo>/lang/<locale>/*.php`) per la lingua corrente,
+ * ciascuno con chiave `modulo::file`. Corpo identico a GetAllTranslationAction: il contratto spiega perche'.
+ *
+ * @see Modules/Lang/docs/translation-files.md
+ * @see docs/contracts/get-all-module-translation-action.md
+ *
+ * @contract docs/contracts/get-all-module-translation-action.md
+ */
 class GetAllModuleTranslationAction
 {
     use QueueableAction;
 
     /**
      * Restituisce il path completo del file di traduzione dato un key.
-<<<<<<< HEAD
-    *
-=======
      *
->>>>>>> laraxot/dev
      * @return list<array{key: string, path: string}>
      */
     public function execute(): array
@@ -34,11 +38,7 @@ class GetAllModuleTranslationAction
         $path = base_path('Modules/*/lang/'.$lang.'/*.php');
         $files = glob($path);
 
-<<<<<<< HEAD
-       $result = [];
-=======
         $result = [];
->>>>>>> laraxot/dev
         foreach ($files as $file) {
             if (! is_string($file)) {
                 continue;
@@ -49,11 +49,7 @@ class GetAllModuleTranslationAction
                 ->lower()
                 ->toString();
 
-<<<<<<< HEAD
-           $result[] = [
-=======
             $result[] = [
->>>>>>> laraxot/dev
                 'key' => $moduleLower.'::'.basename($file, '.php'),
                 'path' => $file,
             ];

@@ -1,4 +1,6 @@
 ---
+issues: []
+discussions: []
 title: "AutoLabel Flow - Analisi Completa del Flusso"
 module: "Lang"
 type: concept
@@ -479,7 +481,7 @@ class PageResource extends XotBaseResource
 {
     protected static ?string $model = Page::class;
 
-    public static function getFormSchema(): array
+    public function getFormSchema(): array
     {
         return [
             TextInput::make('title')->required(),

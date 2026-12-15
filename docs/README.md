@@ -1,35 +1,47 @@
 ---
-title: "Lang Module Documentation"
-type: documentation
-tags: [module, documentation, localization, translations]
-created: 2026-07-14
-updated: 2026-07-14
+title: "README"
+type: note
+tags: [documentation]
+module: Lang
+created: 2026-09-26
+updated: 2026-11-05
+qmd: "README"
+issues: []
+discussions: []
 ---
 
-# Modulo Lang
+# Documentazione Modulo Lang
 
-## Overview
+Questo modulo gestisce l'internazionalizzazione (i18n) dell'applicazione: file di traduzione PHP/JSON,
+editor Filament, sincronizzazione tra lingue, switcher di lingua e supporto multi-tenant.
 
-Il modulo **Lang** gestisce il sistema di localizzazione e traduzioni multi-lingua per la piattaforma Laraxot. Fornisce gestione file traduzioni, sincronizzazione linguaggi, Filament translation editor, e helper per traduzioni dinamiche.
+## Indice
 
-## Scopo
+Parti da [00-index.md](./00-index.md) per la mappa completa della documentazione mantenuta.
 
-- Gestione file traduzioni Laravel (.php e .json)
-- Editor Filament per traduzioni multi-lingua
-- Sincronizzazione traduzioni tra lingue
-- Helper per traduzioni dinamiche
-- Support per traduzioni modulo-specifiche
-- Caching traduzioni per performance
+Struttura corrente di `docs/` (<=100 file `.md`, consolidamento #63):
+
+- `adr/` — decisioni architetturali
+- `contracts/` — contratti comportamentali delle Action e dei componenti
+- `stories/` — solo story attive
+- `architecture/`, `translatable/`, `best-practices/`, `critical-rules/`, `concepts/`, `lessons-learned/`
+- guide tematiche alla radice (traduzioni, locale, Filament, testing, troubleshooting)
+
+Il materiale storico e le varianti duplicate sono archiviati in
+[`archive/docs-legacy/`](../archive/docs-legacy/README.md).
 
 ## Funzionalità Principali
 
-- **Translation File Management**: Leggi/scrivi file traduzioni PHP e JSON
-- **Translation Editor**: Filament UI per edit traduzioni in real-time
-- **Language Sync**: Sincronizza chiavi nuove tra lingue
-- **Dynamic Translations**: Runtime translation lookup e fallback
-- **Module Translations**: Traduzioni specifiche per ogni modulo
-- **Translation Publishing**: Publish traduzioni da moduli a Laravel lang/
-- **Translator Adapter**: Wrapper attorno translator di Laravel
+- **Translation File Management**: lettura/scrittura file traduzioni PHP e JSON
+- **Translation Editor**: UI Filament per edit traduzioni in real-time
+- **Language Sync**: sincronizzazione chiavi mancanti tra lingue
+- **Dynamic Translations**: lookup a runtime con fallback
+- **Module Translations**: traduzioni namespace `Modulo::file.chiave`
+- **Translation Publishing**: pubblicazione traduzioni da moduli a `lang/`
+- **Translator Adapter**: wrapper attorno translator di Laravel
+- **Helper per traduzioni dinamiche**
+- **Support per traduzioni modulo-specifiche**
+- **Caching traduzioni per performance**
 
 ## Struttura del Modulo
 
@@ -41,7 +53,6 @@ Modules/Lang/
 │   │   ├── WriteTranslationFileAction.php
 │   │   ├── SyncTranslationsAction.php
 │   │   ├── PublishTranslationAction.php
-│   │   ├── TranslatorAction.php
 │   │   └── GetAllTranslationAction.php
 │   ├── Services/
 │   │   └── TranslationService.php
@@ -83,7 +94,6 @@ Modules/Lang/
 | `WriteTranslationFileAction` | Scrivi file traduzioni | Action |
 | `SyncTranslationsAction` | Sincronizza tra lingue | Action |
 | `PublishTranslationAction` | Publish traduzioni | Action |
-| `TranslatorAction` | Translation lookup | Action |
 | `TranslationService` | Logica traduzioni | Service |
 | `TranslatorAdapter` | Wrapper translator Laravel | Adapter |
 
@@ -100,7 +110,7 @@ use Modules\Lang\Traits\HasTranslator;
 class User extends Model
 {
     use HasTranslator;
-    
+
     public function greetingMessage(): string
     {
         return $this->trans('user.greeting', ['name' => $this->name]);
@@ -157,14 +167,7 @@ SyncTranslationsAction::execute([
 ### Scenario 4: Usare Translator Helper
 
 ```php
-use Modules\Lang\Actions\TranslatorAction;
-
-$message = TranslatorAction::execute([
-    'key' => 'user.welcome',
-    'params' => ['name' => 'Mario'],
-    'language' => 'it',
-    'default' => 'Welcome :name', // fallback
-]);
+$message = __('user.welcome', ['name' => 'Mario'], 'it');
 
 // Result: "Benvenuto Mario" (se esiste traduzione it)
 //         "Welcome Mario" (fallback a English)
@@ -188,19 +191,19 @@ Configurare lingue in `laravel/config/local/lang/config.php`:
 ```php
 return [
     'default_language' => 'en',
-    
+
     'supported_languages' => [
         'en' => 'English',
         'it' => 'Italiano',
         'de' => 'Deutsch',
         'fr' => 'Français',
     ],
-    
+
     'paths' => [
         'resources' => resource_path('lang'),
         'modules' => base_path('Modules/*/resources/lang'),
     ],
-    
+
     'cache_translations' => true,
     'cache_ttl' => 3600, // 1 hour
 ];
@@ -331,26 +334,30 @@ php -d memory_limit=-1 ./vendor/bin/phpstan analyse --level=max Modules/Lang
 - Lang module publishes to Laravel lang/
 - No duplication across modules
 
-## Dipendenze / Moduli Correlati
+## Moduli Correlati
 
-- [Xot - Framework Base](../../Xot/docs/README.md) — Always dependency
-- [User - Authentication](../../User/docs/README.md) — For user-facing strings
-- [Cms - Content](../../Cms/docs/README.md) — For content translations
-- [Notify - Notifications](../../Notify/docs/README.md) — For email translations
+- `Modules/Xot` — classi base e convenzioni comuni (always dependency)
+- `Modules/User` — stringhe lato autenticazione/utente
+- `Modules/Cms` — contenuti e pagine
+- `Modules/Notify` — traduzioni email/notifiche
+- `Modules/UI` — componenti Blade/Filament consumatori delle traduzioni
 
 ## Documenti Correlati
 
-- [PHPStan Configuration](../../../phpstan.neon)
+- [PHPStan fixes storici](../archive/docs-legacy/root/PHPSTAN-FIXES.md) (archivio)
+- [Standard rules wiki](../../../../bashscripts/ai/wiki/) — regole trasversali del progetto
 
 ## Regole Critiche
 
-1. **Always extend Xot base classes** — Never extend Laravel/Filament directly
-2. **Use namespace `Modules\Lang`** — Never `app\Lang`
-3. **Strict typing** — `declare(strict_types=1);` in all files
-4. **One source of truth** — Store translations centrally, not scattered
-5. **Cache translations** — Use Laravel cache for performance
-6. **Publish before deploy** — Publish translations to resources/lang/
-7. **No Log statements** — Let Laravel handle exceptions
+1. **Mai estendere classi Filament direttamente** — usare le basi `XotBase*` (vedi `concepts/`)
+2. **Namespace `Modules\Lang`** — mai `App\Lang`
+3. **Strict typing** — `declare(strict_types=1);` in tutti i file
+4. **Una sola fonte di verità** — traduzioni centralizzate, niente duplicati
+5. **Cache traduzioni** — usare la cache Laravel in produzione
+6. **Niente `->label()` hardcoded** — le label Filament sono autoconfigurate dal provider Lang (ADR 0003)
+7. **Campo `fields` obbligatorio** per le risorse translatabili (vedi `critical-rules/`)
+8. **Publish before deploy** — Publish translations to resources/lang/
+9. **No Log statements** — Let Laravel handle exceptions
 
 ## Standard Rules & Workflow
 
@@ -359,12 +366,7 @@ php -d memory_limit=-1 ./vendor/bin/phpstan analyse --level=max Modules/Lang
 - [[LLM Wiki Governance](../../../../docs/wiki/concepts/llm-wiki-governance.md)]
 
 ---
-
 **Status**: ✅ Production  
-**Last Updated**: 2026-07-14  
-**Requirements**: PHP 8.3+, Laravel 12  
-<<<<<<< HEAD
+**Last Updated**: 2026-11-05  
+**Requirements**: PHP 8.3+, Laravel 13  
 **PHPStan Level**: 10 (Compliant)
-=======
-**PHPStan Level**: 10 (Compliant)
->>>>>>> laraxot/dev

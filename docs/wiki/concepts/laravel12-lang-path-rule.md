@@ -1,5 +1,7 @@
 ---
-title: "Laravel 12 lang path rule"
+issues: []
+discussions: []
+title: "Laravel 13 lang path rule"
 module: "Lang"
 type: rule
 tags: [migration, filament]
@@ -9,7 +11,7 @@ qmd: "migration filament"
 related:
   - "./italian-text-refined-audit-report.md"
 ---
-# Laravel 12 lang path rule
+# Laravel 13 lang path rule
 
 ## Sintesi
 
@@ -23,4 +25,4 @@ Per il modulo `Lang`, il riferimento valido e sempre `lang/` e non `resources/la
 
 ## Backlink
 
-- [Regola globale Laravel 12 lang root](../../../../../docs/wiki/concepts/laravel12-lang-root-rule.md)
+- [Regola globale Laravel 13 lang root](../../../../../docs/wiki/concepts/laravel12-lang-root-rule.md)

@@ -5,13 +5,47 @@ declare(strict_types=1);
 return [
     'fields' => [
         'id' => [
-            'label' => 'id',
+            'label' => 'ID',
         ],
         'name' => [
-            'label' => 'name',
+            'label' => 'Nome',
         ],
         'created_at' => [
-            'label' => 'created_at',
+            'label' => 'Creato il',
+        ],
+        'key' => [
+            'label' => 'Chiave',
+        ],
+        'path' => [
+            'label' => 'Percorso',
+        ],
+    ],
+    'actions' => [
+        'delete' => [
+            'tooltip' => '',
+            'icon' => 'delete',
+            'label' => 'Elimina',
+        ],
+        'edit' => [
+            'tooltip' => '',
+            'icon' => 'edit',
+            'label' => 'Modifica',
+        ],
+        'view' => [
+            'tooltip' => '',
+            'icon' => 'view',
+            'label' => 'Vista',
+        ],
+        'lang' => [
+            'icon' => 'lang',
+            'label' => 'lang',
+        ],
+        'layout' => [
+            'icon' => 'layout',
+            'label' => 'layout',
+        ],
+        'create' => [
+            'label' => 'create',
         ],
     ],
 ];

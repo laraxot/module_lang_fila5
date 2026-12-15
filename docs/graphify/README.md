@@ -1,3 +1,15 @@
+---
+title: "README"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "README"
+issues: []
+discussions: []
+status: draft
+---
+
 # Graphify Knowledge Graph
 
 ## Overview
@@ -21,9 +33,9 @@ This directory contains the knowledge graph for the **Lang** module, generated u
 
 ### Key Files
 
-- **graph.json** — Full knowledge graph in JSON format
-- **.graphify_analysis.json** — Analysis metadata and statistics
-- **GRAPH_REPORT.md** — Generated community names and cluster analysis
+- **graph.json**: Full knowledge graph in JSON format
+- **.graphify_analysis.json**: Analysis metadata and statistics
+- **GRAPH_REPORT.md**: Generated community names and cluster analysis
 
 ## Graph Interpretation
 

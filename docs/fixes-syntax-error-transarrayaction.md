@@ -1,4 +1,6 @@
 ---
+issues: []
+discussions: []
 title: "Fix Errore Sintassi TransArrayAction"
 module: "Lang"
 type: concept
@@ -73,6 +75,8 @@ public function execute(
 
 - [TransArrayAction.php](../../app/Actions/TransArrayAction.php)
 - [PHPStan Fixes](./phpstan-fixes.md)
+
+- [PHPStan Fixes](./PHPSTAN-FIXES.md)
 - [Translation Actions](./translation-actions.md)
 
 ## Note per il Futuro

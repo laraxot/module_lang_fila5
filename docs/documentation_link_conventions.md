@@ -1,4 +1,6 @@
 ---
+issues: []
+discussions: []
 title: "Convenzioni per i Link nella Documentazione"
 module: "Lang"
 type: concept
@@ -90,7 +92,7 @@ Prima di fare commit dei documenti:
 
 ### Da Modules/Lang/docs/ a un altro file nella stessa cartella
 ```markdown
-[Best Practices](translation-keys-best-practices.md)
+[Best Practices](translation_keys_best_practices.md)
 ```
 
 ## Vantaggi dei Percorsi Relativi

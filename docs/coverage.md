@@ -1,18 +1,23 @@
 ---
-title: "Code Coverage: Lang"
-module: "Lang"
-type: concept
-tags: [links]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "links"
-related:
-  - "./italian-text-refined-audit-report.md"
+title: "coverage"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "coverage"
+issues: []
+discussions: []
 ---
+
 # Code Coverage: Lang
 
-**Date:** 2026-01-17
-**Date:** 2026-01-17
+## 2026-12-03 — etichette uguali al nome del campo (module_trade_fila5#36)
+
+PHPStan level max: 0 errori sul modulo. Pest: 270 passati, 7 falliti (`LangHundredPercentCoverageTest`, gia' rossi prima
+della modifica), 1 rischioso; totale di copertura non disponibile con test rossi. PHPMD su `AutoLabelAction`:
+segnalazioni di struttura gia' presenti.
+PHPInsights: codice 84.5, complessita' 91.1, architettura 76.4, stile 87.9.
+
 **Date:** 2026-01-17
 **Date:** 2026-01-17
 **Lines Coverage:** N/A (Failed to parse)
@@ -62,16 +67,6 @@ related:
   Failed asserting that exception of type "Error" matches expected exception "Exception". Message was: "Call to undefined method Illuminate\Container\Container::storagePath()" at
 . progetto>_fila5_mono/laravel/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php:933
 . progetto>_fila5_mono/laravel/Modules/Lang/tests/Unit/Actions/ReadTranslationFileActionTest.php:58
-/var/www/_bases/base_modulo questionari_fila4_mono/laravel/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php:933
-/var/www/_bases/base_modulo questionari_fila4_mono/laravel/Modules/Lang/tests/Unit/Actions/ReadTranslationFileActionTest.php:58
-/var/www/_bases/base_modulo questionari_fila4_mono/laravel/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php:933
-/var/www/_bases/base_modulo questionari_fila4_mono/laravel/Modules/Lang/tests/Unit/Actions/ReadTranslationFileActionTest.php:58
-/var/www/_bases/base_modulo questionari_fila4_mono/laravel/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php:933
-/var/www/_bases/base_modulo questionari_fila4_mono/laravel/Modules/Lang/tests/Unit/Actions/ReadTranslationFileActionTest.php:58
-/var/www/_bases/base_modulo questionari_fila4_mono/laravel/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php:933
-/var/www/_bases/base_modulo questionari_fila4_mono/laravel/Modules/Lang/tests/Unit/Actions/ReadTranslationFileActionTest.php:58
-. progetto>_fila5_mono/laravel/vendor/laravel/framework/src/Illuminate/Foundation/helpers.php:933
-. progetto>_fila5_mono/laravel/Modules/Lang/tests/Unit/Actions/ReadTranslationFileActionTest.php:58
 .
 
   ──────────────────────────────────────────────────────────────────────────────────────  
@@ -101,8 +96,4 @@ related:
   Duration: 1.44s
 
 
-```
-```
-```
-```
 ```

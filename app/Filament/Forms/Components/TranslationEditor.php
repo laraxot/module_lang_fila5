@@ -1,7 +1,6 @@
 <?php
 
 declare(strict_types=1);
-
 // app/Filament/Components/TranslationEditor.php
 
 namespace Modules\Lang\Filament\Forms\Components;
@@ -12,13 +11,12 @@ use Modules\Xot\Filament\Forms\Components\XotBaseField;
 
 class TranslationEditor extends XotBaseField
 {
-    protected string $view = 'lang::filament.forms.components.translation-editor';
-
     protected function setUp(): void
     {
         parent::setUp();
 
-        $this->afterStateHydrated(function (TranslationEditor $component, $state): void {
+        // `mixed` per contratto: lo stato di un campo Filament puo' essere un array, null o altro; si normalizza subito.
+        $this->afterStateHydrated(function (TranslationEditor $component, mixed $state): void {
             $component->state($state ?? []);
         });
     }
@@ -27,11 +25,7 @@ class TranslationEditor extends XotBaseField
     {
         $components = [];
         $state = $this->getState() ?? [];
-<<<<<<< HEAD
-       if (! is_array($state)) {
-=======
         if (! is_array($state)) {
->>>>>>> laraxot/dev
             return $components;
         }
 
@@ -42,11 +36,7 @@ class TranslationEditor extends XotBaseField
                     TranslationEditor::make($keyStr)->label('')->state($value),
                 ]);
             } else {
-<<<<<<< HEAD
-               /** @var string|int|float|bool|null $valueNarrowed */
-=======
                 /** @var string|int|float|bool|null $valueNarrowed */
->>>>>>> laraxot/dev
                 $valueNarrowed = $value;
                 $valueStr = is_string($valueNarrowed) ? $valueNarrowed : (string) $valueNarrowed;
                 $label = str_replace('_', ' ', $keyStr);

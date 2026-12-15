@@ -1,7 +1,6 @@
 <?php
 
 declare(strict_types=1);
-
 /**
  * @see https://github.com/barryvdh/laravel-translation-manager/blob/master/src/Models/Translation.php
  */
@@ -9,42 +8,48 @@ declare(strict_types=1);
 namespace Modules\Lang\Models;
 
 use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Support\Arr;
-use Illuminate\Support\Facades\File;
-use Modules\Lang\Actions\GetAllTranslationAction;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Facades\Log;
 use Modules\Lang\Database\Factories\TranslationFileFactory;
+use Modules\Lang\Models\Traits\TranslationFileRowLoader;
 use Modules\Xot\Contracts\ProfileContract;
-
-use function Safe\json_encode;
-
 use Sushi\Sushi;
 
 /**
- * @property string|null                  $key
- * @property string|null                  $path
- * @property string|null                  $id
- * @property string|null                  $name
+ * @property string|null $key
+ * @property string|null $path
+ * @property string|null $id
+ * @property string|null $name
  * @property array<array-key, mixed>|null $content
- * @property ProfileContract|null         $creator
- * @property ProfileContract|null         $updater
+ * @property ProfileContract|null $creator
+ * @property ProfileContract|null $updater
  *
- * @method static TranslationFileFactory          factory($count = null, $state = [])
- * @method static Builder<static>|TranslationFile newModelQuery()
- * @method static Builder<static>|TranslationFile newQuery()
- * @method static Builder<static>|TranslationFile query()
- * @method static Builder<static>|TranslationFile whereContent($value)
- * @method static Builder<static>|TranslationFile whereId($value)
- * @method static Builder<static>|TranslationFile whereKey($value)
- * @method static Builder<static>|TranslationFile whereName($value)
- * @method static Builder<static>|TranslationFile wherePath($value)
+ * @method static TranslationFileFactory factory($count = null, $state = [])
+ * @method static Builder<static> newModelQuery()
+ * @method static Builder<static> newQuery()
+ * @method static Builder<static> query()
+ * @method static Builder<static> whereContent($value)
+ * @method static Builder<static> whereId($value)
+ * @method static Builder<static> whereKey($value)
+ * @method static Builder<static> whereName($value)
+ * @method static Builder<static> wherePath($value)
  *
  * @property ProfileContract|null $deleter
  *
- * @mixin \Eloquent
+ * @mixin Model
  */
 class TranslationFile extends BaseModel
 {
     use Sushi;
+    use TranslationFileRowLoader;
+
+    /**
+     * La chiave è il nome del file (`xot::yes_no_enum`): senza keyType string ogni id
+     * diventava 0, l'elenco ripeteva la stessa riga e "Modifica" apriva `/translation-files/0` (404).
+     */
+    protected $keyType = 'string';
+
+    public $incrementing = false;
 
     protected $fillable = [
         'id',
@@ -53,11 +58,21 @@ class TranslationFile extends BaseModel
         'content',
     ];
 
-<<<<<<< HEAD
-   /** @var array<string, string> */
-=======
+    /**
+     * Colonne della tabella Sushi quando getRows() e' vuoto (nessun file o lettura fallita): senza schema
+     * Sushi crea `create table "translation_files" ()` e l'elenco va in errore SQL invece di mostrarsi vuoto.
+     *
+     * @var array<string, string>
+     */
+    protected $schema = [
+        'id' => 'string',
+        'key' => 'string',
+        'name' => 'string',
+        'path' => 'string',
+        'content' => 'text',
+    ];
+
     /** @var array<string, string> */
->>>>>>> laraxot/dev
     protected array $form = [
         'key' => 'string',
         'path' => 'string',
@@ -66,11 +81,7 @@ class TranslationFile extends BaseModel
         'content' => 'json',
     ];
 
-<<<<<<< HEAD
-   /**
-=======
     /**
->>>>>>> laraxot/dev
      * @return array<int, array<string, mixed>>
      */
     public function getRows(): array
@@ -82,7 +93,7 @@ class TranslationFile extends BaseModel
         try {
             return $this->loadTranslationDataWithErrorHandling();
         } catch (\Throwable $e) {
-            \Illuminate\Support\Facades\Log::warning('TranslationFile::getRows failed', [
+            Log::warning('TranslationFile::getRows failed', [
                 'error' => $e->getMessage(),
                 'file' => $e->getFile(),
                 'line' => $e->getLine(),
@@ -90,90 +101,6 @@ class TranslationFile extends BaseModel
 
             return [];
         }
-    }
-
-    /**
-     * Carica i dati di traduzione con error handling robusto.
-     *
-     * @throws \Throwable
-     *
-     * @return array<int, array<string, mixed>>
-     */
-    private function loadTranslationDataWithErrorHandling(): array
-    {
-        $files = app(GetAllTranslationAction::class)->execute();
-
-        /** @var array<int, array<string, mixed>> $result */
-        $result = Arr::map($files, function ($item) {
-            if (! is_array($item)) {
-                return [];
-            }
-
-<<<<<<< HEAD
-           $key = $item['key'] ?? null;
-=======
-            $key = $item['key'] ?? null;
->>>>>>> laraxot/dev
-            /** @var string|int|float|bool|null $keyNarrowed */
-            $keyNarrowed = $key;
-            $keyStr = is_string($keyNarrowed) ? $keyNarrowed : (string) $keyNarrowed;
-            $item['id'] = isset($item['key']) ? $keyStr : '';
-
-            $pathValue = $item['path'] ?? null;
-            /** @var string|int|float|bool|null $pathValueNarrowed */
-            $pathValueNarrowed = $pathValue;
-            $pathStr = is_string($pathValueNarrowed) ? $pathValueNarrowed : (string) $pathValueNarrowed;
-            $item['name'] = isset($item['path']) ? basename($pathStr, '.php') : '';
-
-            if (isset($item['path'])) {
-                $path = $pathStr;
-                if (File::exists($path)) {
-                    $item['content'] = $this->loadFileContent($path);
-                } else {
-                    $item['content'] = '';
-                }
-            } else {
-                $item['content'] = '';
-            }
-
-<<<<<<< HEAD
-           return $item;
-=======
-            return $item;
->>>>>>> laraxot/dev
-        });
-
-        return $result;
-    }
-
-    /**
-     * Carica il contenuto di un file di traduzione con fallback.
-     */
-    private function loadFileContent(string $path): string
-    {
-        try {
-            $content = File::getRequire($path);
-
-            return json_encode($content) ?: '';
-        } catch (\Throwable $e) {
-            \Illuminate\Support\Facades\Log::debug('Failed to load translation file', [
-                'path' => $path,
-                'error' => $e->getMessage(),
-            ]);
-
-            return '';
-        }
-    }
-
-    private function isRunningIdeHelper(): bool
-    {
-        if (defined('PHPSTAN_RUNNING')) {
-            return true;
-        }
-
-        $argv = $_SERVER['argv'] ?? [];
-
-        return is_array($argv) && in_array('ide-helper:models', $argv, true);
     }
 
     /**

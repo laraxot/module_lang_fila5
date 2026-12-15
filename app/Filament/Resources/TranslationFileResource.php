@@ -5,6 +5,8 @@ declare(strict_types=1);
 namespace Modules\Lang\Filament\Resources;
 
 use Illuminate\Support\Facades\Config;
+use Modules\Lang\Actions\GetDefaultTranslatableLocaleAction;
+use Modules\Lang\Actions\GetTranslatableLocalesAction;
 use Modules\Lang\Filament\Resources\TranslationFileResource\Pages\CreateTranslationFile;
 use Modules\Lang\Filament\Resources\TranslationFileResource\Pages\EditTranslationFile;
 use Modules\Lang\Filament\Resources\TranslationFileResource\Pages\ListTranslationFiles;
@@ -17,64 +19,15 @@ class TranslationFileResource extends XotBaseResource
 
     public static function getDefaultTranslatableLocale(): string
     {
-        return Config::string('app.locale', 'it');
+        return app(GetDefaultTranslatableLocaleAction::class)->execute(Config::string('app.locale', 'it'));
     }
 
-<<<<<<< HEAD
-   /**
-=======
     /**
->>>>>>> laraxot/dev
      * @return array<int, string>
      */
     public static function getTranslatableLocales(): array
     {
-        return ['it', 'en'];
-    }
-
-<<<<<<< HEAD
-   // #[\Override]
-=======
-    // #[\Override]
->>>>>>> laraxot/dev
-    /**
-     * @return array<string, mixed>
-     */
-    public static function getFormSchemaOld(): array
-    {
-        return [];
-
-        /*
-         * return [
-         * Components\TextInput::make('key')
-         * ->required()
-         * ->maxLength(255)
-         * ->disabled()
-         * ->label('Chiave File'),
-         *
-         * Components\TextInput::make('name')
-         * ->required()
-         * ->maxLength(255)
-         * ->disabled()
-         * ->label('Nome File'),
-         *
-         * Components\TextInput::make('path')
-         * ->required()
-         * ->maxLength(255)
-         * ->disabled()
-         * ->label('Percorso File'),
-         *
-         * Components\KeyValue::make('content')
-         * ->label('Traduzioni')
-         * ->keyLabel('Chiave')
-         * ->valueLabel('Valore')
-         * ->addActionLabel('Aggiungi Traduzione')
-         * ->deleteActionLabel('Rimuovi')
-         * ->reorderable()
-         * ->columnSpanFull(),
-         *
-         * ];
-         */
+        return app(GetTranslatableLocalesAction::class)->execute();
     }
 
     #[\Override]

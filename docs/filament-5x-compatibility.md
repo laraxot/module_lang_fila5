@@ -1,14 +1,14 @@
 ---
-title: "Filament 5.x compatibility - modulo Lang"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
+title: "filament 5x compatibility"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "filament 5x compatibility"
+issues: []
+discussions: []
 ---
+
 # Filament 5.x compatibility - modulo Lang
 
 **Versione Filament:** v5.2.1

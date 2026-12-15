@@ -7,6 +7,7 @@ namespace Modules\Lang\Filament\Resources\TranslationFileResource\Pages;
 use Filament\Forms\Components\TextInput;
 use Filament\Schemas\Components\Section;
 use Illuminate\Contracts\Support\Htmlable;
+use Modules\Lang\Actions\GetTranslatableLocalesAction;
 use Modules\Lang\Actions\SaveTransAction;
 use Modules\Lang\Filament\Actions\LocaleSwitcherRefresh;
 use Modules\Lang\Filament\Resources\TranslationFileResource;
@@ -21,14 +22,10 @@ class EditTranslationFile extends XotBaseEditRecord
      */
     public function getTranslatableLocales(): array
     {
-        return ['it', 'en'];
+        return app(GetTranslatableLocalesAction::class)->execute();
     }
 
-<<<<<<< HEAD
-   /**
-=======
     /**
->>>>>>> laraxot/dev
      * Schema della pagina.
      *
      * Niente `#[\Override]`: il metodo del genitore si chiama `getFormSchemaOld()`
@@ -57,7 +54,7 @@ class EditTranslationFile extends XotBaseEditRecord
      */
     public function schemaFromRecord(?object $record): array
     {
-        if (null === $record || ! isset($record->content) || ! \is_array($record->content)) {
+        if ($record === null || ! isset($record->content) || ! \is_array($record->content)) {
             return [];
         }
 
@@ -68,8 +65,7 @@ class EditTranslationFile extends XotBaseEditRecord
     }
 
     /**
-     * @param array<string, mixed> $array
-     *
+     * @param  array<string, mixed>  $array
      * @return array<int, Section|TextInput>
      */
     public function makeFromArray(array $array, string $prefix = ''): array
@@ -77,34 +73,22 @@ class EditTranslationFile extends XotBaseEditRecord
         $fields = [];
 
         foreach ($array as $key => $value) {
-<<<<<<< HEAD
-           $keyStr = (string) $key;
-=======
             $keyStr = (string) $key;
->>>>>>> laraxot/dev
-            $fullKey = '' === $prefix ? $keyStr : ($prefix.'.'.$keyStr);
+            $fullKey = $prefix === '' ? $keyStr : ($prefix.'.'.$keyStr);
 
             if (is_array($value)) {
                 /** @var array<string, mixed> $childArray */
                 $childArray = $value;
                 /** @var array<Htmlable|string> $childSchema */
                 $childSchema = self::makeFromArray($childArray, $fullKey);
-<<<<<<< HEAD
-               $fields[] = Section::make($keyStr)
-=======
                 $fields[] = Section::make($keyStr)
->>>>>>> laraxot/dev
                     ->label($fullKey)
                     ->schema($childSchema)
                     ->columns(2);
             } else {
                 $fields[] = TextInput::make($fullKey)
                     // ->label($fullKey)
-<<<<<<< HEAD
-                   ->label($keyStr)
-=======
                     ->label($keyStr)
->>>>>>> laraxot/dev
                     ->default($value);
             }
         }
@@ -145,16 +129,12 @@ class EditTranslationFile extends XotBaseEditRecord
          */
         $record = $this->record;
         if (is_object($record) && isset($record->key)) {
-<<<<<<< HEAD
-           /** @var string|int|float|bool|null $recordKeyNarrowed */
-=======
             /** @var string|int|float|bool|null $recordKeyNarrowed */
->>>>>>> laraxot/dev
             $recordKeyNarrowed = $record->key;
             $key = is_string($recordKeyNarrowed) ? $recordKeyNarrowed : (string) $recordKeyNarrowed;
             /** @var array<string, mixed>|string|int|Htmlable|null $contentNarrowed */
             $contentNarrowed = $data['content'] ?? null;
-            app(SaveTransAction::class)->execute($key, $contentNarrowed);
+            app(SaveTransAction::class)->persist($key, $contentNarrowed);
         }
 
         // dddx(['record'=>$this->record,'data'=>$data]);

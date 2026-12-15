@@ -5,11 +5,8 @@ declare(strict_types=1);
 return [
     'fields' => [
         'locale' => [
-            'label' => 'locale',
-            'placeholder' => 'locale',
-            'helper_text' => 'locale',
-            'description' => 'locale',
             'tooltip' => '',
+            'label' => 'locale',
         ],
     ],
     'label' => 'Locale Switcher Refresh',
@@ -22,12 +19,8 @@ return [
             'description' => 'General Settings',
         ],
         'label' => 'Locale Switcher Refresh',
-        'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
+        'sort' => '1',
         'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
     ],
     'actions' => [
         'create' => [

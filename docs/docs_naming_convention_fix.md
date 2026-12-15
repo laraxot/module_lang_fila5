@@ -1,4 +1,6 @@
 ---
+issues: []
+discussions: []
 title: "Correzione Convenzione Naming Cartelle Docs - Gennaio 2025"
 module: "Lang"
 type: concept
@@ -33,7 +35,7 @@ Le cartelle `docs` contenevano file e sottocartelle con caratteri maiuscoli, vio
 - ✅ `filament/infinite-loop-getStepByName-fix.md` → `filament/infinite-loop-getstepbyname-fix.md`
 
 ### Modulo Geo
-- ✅ `MCP_SERVER_RECOMMENDED.md` → `mcp_server_recommended.md`
+- ✅ `mcp_server_recommended.md` → `mcp_server_recommended.md`
 - ✅ `phpstan_fixes.md` → `phpstan-fixes-uppercase.md`
 
 ### Modulo UI
@@ -42,7 +44,7 @@ Le cartelle `docs` contenevano file e sottocartelle con caratteri maiuscoli, vio
 ### Modulo User
 - ✅ `phpstan/analisi_phpstan.md` → `phpstan/analisi-phpstan.md`
 
-### Modulo <nome progetto>corrente
+### Modulo SaluteOra
 - ✅ `factories/Factory-Ecosystem-Implementation.md` → `factories/factory-ecosystem-implementation.md`
 - ✅ `factories/UserFactory-improvements-analysis.md` → `factories/userfactory-improvements-analysis.md`
 - ✅ `factories/UserFactory-advanced-improvements-analysis.md` → `factories/userfactory-advanced-improvements-analysis.md`

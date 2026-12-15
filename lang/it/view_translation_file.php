@@ -3,11 +3,6 @@
 declare(strict_types=1);
 
 return [
-    'actions' => [
-        'edit' => [
-            'label' => 'edit',
-        ],
-    ],
     'label' => 'View Translation File',
     'plural_label' => 'View Translation File (Plurale)',
     'navigation' => [
@@ -18,12 +13,8 @@ return [
             'description' => 'General Settings',
         ],
         'label' => 'View Translation File',
-        'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
+        'sort' => '1',
         'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
     ],
     'fields' => [
         'id' => [

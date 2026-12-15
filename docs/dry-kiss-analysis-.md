@@ -1,4 +1,6 @@
 ---
+issues: []
+discussions: []
 title: "DRY & KISS Analysis - Modulo Lang"
 module: "Lang"
 type: concept
@@ -34,4 +36,4 @@ abstract class BaseModel extends XotBaseModel
 - 🔄 RouteServiceProvider: Auto-detect nome
 
 ---
-[DRY/KISS Global](../../../docs/DRY_KISS_ANALYSIS_2025-10-15.md)
+[DRY/KISS Global](../../../docs/DRY_KISS_ANALYSIS.md)

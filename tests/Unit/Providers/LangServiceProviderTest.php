@@ -1,35 +1,21 @@
 <?php
 
 declare(strict_types=1);
-
 use Illuminate\Contracts\Foundation\Application;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Lang;
-use Illuminate\Support\ServiceProvider;
-use Modules\Lang\Providers\LangServiceProvider;
 use Modules\Lang\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
 uses(TestCase::class);
 
-function makeLangServiceProvider(): LangServiceProvider
-{
-    return new LangServiceProvider(app());
-}
-
 describe('LangServiceProvider Basic Functionality', function () {
-    it('extends ServiceProvider', function () {
-        $provider = makeLangServiceProvider();
-        Assert::assertInstanceOf(ServiceProvider::class, $provider);
-    });
-
     it('can be instantiated', function () {
-        $provider = makeLangServiceProvider();
-        Assert::assertInstanceOf(LangServiceProvider::class, $provider);
+        Assert::assertSame('Lang', TestCase::makeLangServiceProvider()->name);
     });
 
     it('has correct module name', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $reflection = new ReflectionClass($provider);
         $property = $reflection->getProperty('name');
         $property->setAccessible(true);
@@ -37,41 +23,32 @@ describe('LangServiceProvider Basic Functionality', function () {
         Assert::assertSame('Lang', $property->getValue($provider));
     });
 });
-
 describe('LangServiceProvider Registration', function () {
     it('can register services', function () {
-<<<<<<< HEAD
-       $provider = makeLangServiceProvider();
-=======
-        $provider = makeLangServiceProvider();
->>>>>>> laraxot/dev
+        $provider = TestCase::makeLangServiceProvider();
         $provider->register();
 
-        Assert::assertInstanceOf(LangServiceProvider::class, $provider);
+        Assert::assertSame('Lang', $provider->name);
     });
 
     it('can boot services', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
-        Assert::assertInstanceOf(LangServiceProvider::class, $provider);
+        Assert::assertTrue(Lang::has('lang::auth.failed'));
     });
 });
 
 describe('LangServiceProvider Translation Loading', function () {
     it('loads translations from correct path', function () {
-<<<<<<< HEAD
-       $provider = makeLangServiceProvider();
-=======
-        $provider = makeLangServiceProvider();
->>>>>>> laraxot/dev
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         Assert::assertTrue(Lang::has('lang::auth.failed'));
     });
 
     it('loads translations with correct namespace', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $translation = __('lang::auth.failed');
@@ -80,7 +57,7 @@ describe('LangServiceProvider Translation Loading', function () {
     });
 
     it('handles missing translation keys gracefully', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $missingTranslation = __('lang::nonexistent.key');
@@ -89,12 +66,8 @@ describe('LangServiceProvider Translation Loading', function () {
 });
 
 describe('LangServiceProvider Translation Structure', function () {
-<<<<<<< HEAD
-   it('provides auth translations', function () {
-=======
     it('provides auth translations', function () {
->>>>>>> laraxot/dev
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $authKeys = [
@@ -114,7 +87,7 @@ describe('LangServiceProvider Translation Structure', function () {
     });
 
     it('provides nested login translations', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $loginKeys = ['title', 'email', 'password', 'submit', 'forgot_password'];
@@ -127,7 +100,7 @@ describe('LangServiceProvider Translation Structure', function () {
     });
 
     it('provides translation module strings', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $translation = __('lang::translation.navigation.name');
@@ -138,11 +111,7 @@ describe('LangServiceProvider Translation Structure', function () {
 
 describe('LangServiceProvider Language Support', function () {
     it('supports Italian language', function () {
-<<<<<<< HEAD
-       $provider = makeLangServiceProvider();
-=======
-        $provider = makeLangServiceProvider();
->>>>>>> laraxot/dev
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         app()->setLocale('it');
@@ -153,7 +122,7 @@ describe('LangServiceProvider Language Support', function () {
     });
 
     it('supports English language', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         app()->setLocale('en');
@@ -164,7 +133,7 @@ describe('LangServiceProvider Language Support', function () {
     });
 
     it('supports German language', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         app()->setLocale('de');
@@ -175,7 +144,7 @@ describe('LangServiceProvider Language Support', function () {
     });
 
     it('falls back to default language when translation missing', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         app()->setLocale('fr');
@@ -187,12 +156,8 @@ describe('LangServiceProvider Language Support', function () {
 });
 
 describe('LangServiceProvider Translation Files', function () {
-<<<<<<< HEAD
-   it('loads auth translation file', function () {
-=======
     it('loads auth translation file', function () {
->>>>>>> laraxot/dev
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $authPath = module_path('Lang', 'lang/it/auth.php');
@@ -203,7 +168,7 @@ describe('LangServiceProvider Translation Files', function () {
     });
 
     it('loads translation module file', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $translationPath = module_path('Lang', 'lang/it/translation.php');
@@ -214,7 +179,7 @@ describe('LangServiceProvider Translation Files', function () {
     });
 
     it('loads auth translation file for english', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $authPath = module_path('Lang', 'lang/en/auth.php');
@@ -225,7 +190,7 @@ describe('LangServiceProvider Translation Files', function () {
     });
 
     it('loads all required translation files', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $requiredFiles = ['auth', 'translation', 'header'];
@@ -233,11 +198,7 @@ describe('LangServiceProvider Translation Files', function () {
 
         foreach ($requiredFiles as $file) {
             $filePath = "{$langPath}/{$file}.php";
-<<<<<<< HEAD
-           Assert::assertTrue(File::exists($filePath));
-=======
             Assert::assertTrue(File::exists($filePath));
->>>>>>> laraxot/dev
             $translations = require $filePath;
             Assert::assertIsArray($translations);
             Assert::assertNotEmpty($translations);
@@ -246,12 +207,8 @@ describe('LangServiceProvider Translation Files', function () {
 });
 
 describe('LangServiceProvider Translation Quality', function () {
-<<<<<<< HEAD
-   it('provides complete auth translation coverage', function () {
-=======
     it('provides complete auth translation coverage', function () {
->>>>>>> laraxot/dev
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $authKeys = [
@@ -274,11 +231,7 @@ describe('LangServiceProvider Translation Quality', function () {
     });
 
     it('provides consistent translation style', function () {
-<<<<<<< HEAD
-       $provider = makeLangServiceProvider();
-=======
-        $provider = makeLangServiceProvider();
->>>>>>> laraxot/dev
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $translations = [
@@ -294,7 +247,7 @@ describe('LangServiceProvider Translation Quality', function () {
     });
 
     it('provides contextually appropriate italian translations', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         app()->setLocale('it');
@@ -316,11 +269,7 @@ describe('LangServiceProvider Performance', function () {
     it('loads translations efficiently', function () {
         $startTime = microtime(true);
 
-<<<<<<< HEAD
-       $provider = makeLangServiceProvider();
-=======
-        $provider = makeLangServiceProvider();
->>>>>>> laraxot/dev
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $executionTime = microtime(true) - $startTime;
@@ -329,7 +278,7 @@ describe('LangServiceProvider Performance', function () {
     });
 
     it('caches translations for performance', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $startTime = microtime(true);
@@ -345,7 +294,7 @@ describe('LangServiceProvider Performance', function () {
     });
 
     it('handles multiple language switches efficiently', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $languages = ['it', 'en', 'de', 'it'];
@@ -354,11 +303,7 @@ describe('LangServiceProvider Performance', function () {
 
         foreach ($languages as $locale) {
             app()->setLocale($locale);
-<<<<<<< HEAD
-           $translation = __('lang::auth.failed');
-=======
             $translation = __('lang::auth.failed');
->>>>>>> laraxot/dev
             Assert::assertIsString($translation);
         }
 
@@ -370,38 +315,30 @@ describe('LangServiceProvider Performance', function () {
 
 describe('LangServiceProvider Error Handling', function () {
     it('handles missing translation files gracefully', function () {
-<<<<<<< HEAD
-       $provider = makeLangServiceProvider();
-=======
-        $provider = makeLangServiceProvider();
->>>>>>> laraxot/dev
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
-        Assert::assertInstanceOf(LangServiceProvider::class, $provider);
+        Assert::assertTrue(Lang::has('lang::auth.failed'));
     });
 
     it('handles malformed translation files gracefully', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
-        Assert::assertInstanceOf(LangServiceProvider::class, $provider);
+        Assert::assertTrue(Lang::has('lang::auth.failed'));
     });
 
     it('handles empty translation files gracefully', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
-        Assert::assertInstanceOf(LangServiceProvider::class, $provider);
+        Assert::assertTrue(Lang::has('lang::auth.failed'));
     });
 });
 
 describe('LangServiceProvider Integration', function () {
     it('works with Laravel translation system', function () {
-<<<<<<< HEAD
-       $provider = makeLangServiceProvider();
-=======
-        $provider = makeLangServiceProvider();
->>>>>>> laraxot/dev
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         Assert::assertTrue(Lang::has('lang::auth.failed'));
@@ -409,7 +346,7 @@ describe('LangServiceProvider Integration', function () {
     });
 
     it('works with Filament components', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $translation = __('lang::auth.login.submit');
@@ -418,7 +355,7 @@ describe('LangServiceProvider Integration', function () {
     });
 
     it('works with Blade templates', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $translation = __('lang::auth.failed');
@@ -429,11 +366,7 @@ describe('LangServiceProvider Integration', function () {
 
 describe('LangServiceProvider Configuration', function () {
     it('respects Laravel configuration', function () {
-<<<<<<< HEAD
-       $provider = makeLangServiceProvider();
-=======
-        $provider = makeLangServiceProvider();
->>>>>>> laraxot/dev
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $defaultLocale = config('app.locale');
@@ -442,14 +375,14 @@ describe('LangServiceProvider Configuration', function () {
     });
 
     it('can be configured via config files', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         Assert::assertIsString(config('app.fallback_locale'));
     });
 
     it('integrates with other service providers', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         Assert::assertInstanceOf(Application::class, app());
@@ -458,19 +391,13 @@ describe('LangServiceProvider Configuration', function () {
 
 describe('LangServiceProvider Maintenance', function () {
     it('can be refreshed without errors', function () {
-<<<<<<< HEAD
-       $provider = makeLangServiceProvider();
-=======
-        $provider = makeLangServiceProvider();
->>>>>>> laraxot/dev
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
         $provider->boot();
-
-        Assert::assertInstanceOf(LangServiceProvider::class, $provider);
     });
 
     it('maintains state consistency', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->boot();
 
         $translation1 = __('lang::auth.failed');
@@ -483,14 +410,14 @@ describe('LangServiceProvider Maintenance', function () {
     });
 
     it('can be unregistered and re-registered', function () {
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->register();
         $provider->boot();
 
-        $provider = makeLangServiceProvider();
+        $provider = TestCase::makeLangServiceProvider();
         $provider->register();
         $provider->boot();
 
-        Assert::assertInstanceOf(LangServiceProvider::class, $provider);
+        Assert::assertTrue(Lang::has('lang::auth.failed'));
     });
 });

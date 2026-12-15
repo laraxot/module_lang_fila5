@@ -1,4 +1,6 @@
 ---
+issues: []
+discussions: []
 title: "LangBase Classes - Requisiti e Pattern"
 module: "Lang"
 type: concept
@@ -201,6 +203,9 @@ LogicException: Plugin [spatie-translatable] is not registered for panel [xxx::a
 **Documentazione**: [Notify - Plugin Not Registered](../../notify/docs/errori/plugin-spatie-translatable-not-registered.md)
 **Documentazione**: [Notify - Plugin Not Registered](../../notify/docs/errori/plugin-spatie-translatable-not-registered.md)
 
+**Documentazione**: [Notify - Plugin Not Registered](../../Notify/docs/errori/plugin-spatie-translatable-not-registered.md)
+**Documentazione**: [Notify - Plugin Not Registered](../../Notify/docs/errori/plugin-spatie-translatable-not-registered.md)
+
 ### Errore: Undefined Method getTranslation()
 
 **Sintomo**:
@@ -338,14 +343,18 @@ $value = $model->field;  // Ritorna traduzione 'en' se esiste, altrimenti fallba
 - [Notify Integration](../../notify/docs/spatie-translatable-integration.md)
 - [Xot Filament Best Practices](../../xot/docs/filament-best-practices.md)
 - [Notify Integration](../../notify/docs/spatie-translatable-integration.md)
+
+- [Notify Integration](../../Notify/docs/spatie-translatable-integration.md)
+- [Xot Filament Best Practices](../../xot/docs/filament-best-practices.md)
+- [Notify Integration](../../Notify/docs/spatie-translatable-integration.md)
 - [Xot Filament Best Practices](../../xot/docs/filament-best-practices.md)
 
 ---
 
 **Ultimo aggiornamento**: 27 Ottobre 2025
 **Versione Plugin**: lara-zeus/spatie-translatable 1.0.4
-**Compatibilità**: Filament 4.x, Laravel 12.x
-**Compatibilità**: Filament 4.x, Laravel 12.x
-**Compatibilità**: Filament 4.x, Laravel 12.x
-**Compatibilità**: Filament 4.x, Laravel 12.x
-**Compatibilità**: Filament 4.x, Laravel 12.x
+**Compatibilità**: Filament 4.x, Laravel 13.x
+**Compatibilità**: Filament 4.x, Laravel 13.x
+**Compatibilità**: Filament 4.x, Laravel 13.x
+**Compatibilità**: Filament 4.x, Laravel 13.x
+**Compatibilità**: Filament 4.x, Laravel 13.x

@@ -20,12 +20,8 @@ return [
             'description' => 'General Settings',
         ],
         'label' => 'Header',
-        'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
+        'sort' => '1',
         'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
     ],
     'fields' => [
         'id' => [

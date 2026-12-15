@@ -1,4 +1,6 @@
 ---
+issues: []
+discussions: []
 title: "Utilizzo di mcamara/laravel-localization "
 module: "Lang"
 type: concept
@@ -13,8 +15,8 @@ related:
 
 ## Collegamenti correlati
 - [README modulo Lang](./README.md)
-- [Best Practices Chiavi di Traduzione](translation-keys-best-practices.md)
-- [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/HEADER_LANGUAGE_SELECTOR_WITH_FLAGS.md)
+- [Best Practices Chiavi di Traduzione](translation_keys_best_practices.md)
+- [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/header_language_selector_with_flags.md)
 - [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
 
 ## Panoramica

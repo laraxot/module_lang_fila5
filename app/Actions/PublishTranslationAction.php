@@ -9,6 +9,11 @@ use Modules\Lang\Datas\TranslationData;
 use Modules\Xot\Actions\Arr\SaveArrayAction;
 use Spatie\QueueableAction\QueueableAction;
 
+/**
+ * @see docs/contracts/publish-translation-action.md
+ *
+ * @contract docs/contracts/publish-translation-action.md
+ */
 class PublishTranslationAction
 {
     use QueueableAction;
@@ -37,11 +42,7 @@ class PublishTranslationAction
         $updatedData = $data;
         Arr::set($updatedData, $translationData->item, $translationData->value);
         if ($data !== $updatedData) {
-<<<<<<< HEAD
-           /** @var array<string, mixed> $saveData */
-=======
             /** @var array<string, mixed> $saveData */
->>>>>>> laraxot/dev
             $saveData = $updatedData;
 
             app(SaveArrayAction::class)->execute(

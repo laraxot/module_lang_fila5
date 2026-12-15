@@ -13,13 +13,9 @@ return [
      * |
      */
 
-<<<<<<< HEAD
-   'default_locale' => 'it',
-=======
-    'default_locale' => 'it',
->>>>>>> laraxot/dev
+    // `default_locale` e `available_locales` non li leggeva nessuno: le lingue dell'editor delle
+    // traduzioni sono in `Modules\Lang\Datas\LangConfigData` (SettingPage), un'unica definizione.
     'fallback_locale' => 'en',
-    'available_locales' => ['it', 'en', 'de'],
     /*
      * |--------------------------------------------------------------------------
      * | Configurazione Cache e Performance
@@ -30,11 +26,7 @@ return [
      */
 
     'cache' => [
-<<<<<<< HEAD
-       'enabled' => true,
-=======
         'enabled' => true,
->>>>>>> laraxot/dev
         'ttl' => 3600, // 1 ora
         'prefix' => 'lang_translations',
         'compression' => true,
@@ -49,11 +41,7 @@ return [
      */
 
     'validation' => [
-<<<<<<< HEAD
-       'enabled' => true,
-=======
         'enabled' => true,
->>>>>>> laraxot/dev
         'strict_mode' => false,
         'auto_fix' => false,
         'report_missing_keys' => true,
@@ -69,11 +57,7 @@ return [
      */
 
     'auto_translate' => [
-<<<<<<< HEAD
-       'enabled' => false,
-=======
         'enabled' => false,
->>>>>>> laraxot/dev
         'provider' => 'google',
         'api_key' => null,
         'fallback_chain' => [
@@ -81,11 +65,7 @@ return [
             'de' => ['en', 'it'],
             'en' => ['it', 'de'],
         ],
-<<<<<<< HEAD
-       'quality_check' => true,
-=======
         'quality_check' => true,
->>>>>>> laraxot/dev
     ],
     /*
      * |--------------------------------------------------------------------------
@@ -97,11 +77,7 @@ return [
      */
 
     'filament' => [
-<<<<<<< HEAD
-       'auto_labels' => true,
-=======
         'auto_labels' => true,
->>>>>>> laraxot/dev
         'auto_placeholders' => true,
         'auto_help_text' => true,
         'component_prefix' => '',
@@ -143,11 +119,7 @@ return [
      */
 
     'debug' => [
-<<<<<<< HEAD
-       'enabled' => false,
-=======
         'enabled' => false,
->>>>>>> laraxot/dev
         'log_missing_keys' => true,
         'log_performance' => false,
         'log_channel' => 'translations',
@@ -163,11 +135,7 @@ return [
      */
 
     'performance' => [
-<<<<<<< HEAD
-       'lazy_loading' => true,
-=======
         'lazy_loading' => true,
->>>>>>> laraxot/dev
         'memory_optimization' => true,
         'batch_loading' => true,
         'preload_common_keys' => true,
@@ -183,11 +151,7 @@ return [
      */
 
     'security' => [
-<<<<<<< HEAD
-       'validate_file_integrity' => true,
-=======
         'validate_file_integrity' => true,
->>>>>>> laraxot/dev
         'max_file_size' => 1024 * 1024, // 1MB
         'allowed_extensions' => ['php'],
         'scan_for_malicious_code' => true,
@@ -225,4 +189,24 @@ return [
         'unified_naming' => true,
         'framework_compliance' => true,
     ],
+
+    /*
+     * |--------------------------------------------------------------------------
+     * | Scrittura delle chiavi mancanti
+     * |--------------------------------------------------------------------------
+     * |
+     * | Quando AutoLabelAction non trova una chiave, SaveTransAction la scrive nel
+     * | file di lingua del modulo. E' comodo mentre si sviluppa e dannoso durante i
+     * | test: la suite tocca migliaia di etichette e riscrive l'albero di lavoro,
+     * | lasciando in `git status` file che nessuno ha modificato a mano.
+     * |
+     * | Solo default: niente env() nei config di modulo (Larastan lo vieta fuori
+     * | dal config/ di root). Lo spegnimento reale sotto test non passa da qui:
+     * | SaveTransAction legge Config::get('lang.save_missing_translations',
+     * | app()->isLocal()), quindi sotto test (APP_ENV=testing) resta spento, e la
+     * | config di modulo non e' comunque caricata nell'app dei test.
+     * |
+     */
+
+    'save_missing_translations' => true,
 ];

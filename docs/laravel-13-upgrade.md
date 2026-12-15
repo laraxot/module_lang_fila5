@@ -1,14 +1,14 @@
 ---
-title: "Upgrade Laravel 13 - Lang 🐄✨"
-module: "Lang"
-type: concept
-tags: [migrazione, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migrazione filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
+title: "laravel 13 upgrade"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "laravel 13 upgrade"
+issues: []
+discussions: []
 ---
+
 # Upgrade Laravel 13 - Lang 🐄✨
 
 ## 🎯 Visione Architetturale
@@ -34,4 +34,12 @@ L'upgrade a Laravel 13 per il modulo **Lang** non è un mero aggiornamento tecni
 L'aggiornamento richiede l'esecuzione di `composer go` dalla root per consolidare le dipendenze merged.
 
 ---
+title: "laravel 13 upgrade"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "laravel 13 upgrade"
+issues: []
+discussions: []
 **Status**: Purificato e Pronto per il Futuro.

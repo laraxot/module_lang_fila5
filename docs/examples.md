@@ -1,4 +1,6 @@
 ---
+issues: []
+discussions: []
 title: "💡 **Esempi Pratici Modulo Lang - Laraxot**"
 module: "Lang"
 type: concept
@@ -569,7 +571,7 @@ class UserResource extends XotBaseResource
     /**
      * @return array<int, \Filament\Forms\Components\Component>
      */
-    public static function getFormSchema(): array
+    public function getFormSchema(): array
     {
         return [
             Forms\Components\Section::make()
@@ -923,11 +925,11 @@ class UserResourceTest extends TestCase
 
 ### **1. Documentazione**
 - [README.md](README.md) - Documentazione principale
-- [BEST_PRACTICES.md](best_practices.md) - Best practices
+- [best_practices.md](best_practices.md) - Best practices
 - [API_REFERENCE.md](api_reference.md) - Riferimento API
 - [TROUBLESHOOTING.md](troubleshooting.md) - Troubleshooting
 - [README.md](README.md) - Documentazione principale
-- [BEST_PRACTICES.md](BEST_PRACTICES.md) - Best practices
+- [best_practices.md](best_practices.md) - Best practices
 - [API_REFERENCE.md](API_REFERENCE.md) - Riferimento API
 - [TROUBLESHOOTING.md](troubleshooting.md) - Troubleshooting
 

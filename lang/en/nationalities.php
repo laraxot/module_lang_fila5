@@ -1,7 +1,5 @@
 <?php
 
-declare(strict_types=1);
-
 return [
     'it' => 'Italian',
     'fr' => 'French',
@@ -173,7 +171,7 @@ return [
     'lr' => 'Liberian',
     'tg' => 'Togolese',
     'bj' => 'Beninese',
-    'bf' => 'Burkinabé',
+    'bf' => 'Burkinabe',
     'ml' => 'Malian',
     'ne' => 'Nigerien',
     'td' => 'Chadian',
@@ -207,7 +205,7 @@ return [
     'xk' => 'Kosovar',
     'va' => 'Vatican',
     'sm' => 'Sammarinese',
-    'mc' => 'Monégasque',
+    'mc' => 'Monegasque',
     'li' => 'Liechtensteiner',
     'ad' => 'Andorran',
     'gi' => 'Gibraltarian',
@@ -259,14 +257,46 @@ return [
     'navigation' => [
         'label' => 'Missing Navigation Label',
         'plural_label' => 'Missing Navigation Plural Label',
-        'group' => 'Missing Group',
+        'group' => [
+            'name' => 'General',
+            'description' => 'General Settings',
+        ],
         'icon' => 'heroicon-o-puzzle-piece',
-        'sort' => 100,
+        'sort' => '100',
+        'name' => 'Nationalities',
+        'plural' => 'Nationalities',
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
     'fields' => [
+        'id' => [
+            'label' => 'Identifier',
+            'tooltip' => 'Unique record identifier',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'created_at' => [
+            'label' => 'Created at',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'updated_at' => [
+            'label' => 'Last modified',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
     ],
     'actions' => [
+        'create' => [
+            'label' => 'Create Nationalities',
+        ],
+        'edit' => [
+            'label' => 'Edit Nationalities',
+        ],
+        'delete' => [
+            'label' => 'Delete Nationalities',
+        ],
     ],
 ];
