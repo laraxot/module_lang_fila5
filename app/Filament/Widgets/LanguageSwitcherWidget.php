@@ -26,6 +26,12 @@ use Modules\Xot\Filament\Widgets\XotBaseSchemaWidget;
  */
 class LanguageSwitcherWidget extends XotBaseSchemaWidget
 {
+<<<<<<< HEAD
+=======
+    /** @var view-string */
+    protected string $view = 'lang::filament.widgets.language-switcher';
+
+>>>>>>> laraxot/dev
     /**
      * Non è una dashboard card: si monta esplicitamente nel tema
      * (`@livewire(\Modules\Lang\Filament\Widgets\LanguageSwitcherWidget::class)`),
