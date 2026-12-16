@@ -88,13 +88,9 @@ describe('Lang coverage boost — Actions', function (): void {
         try {
             app()->instance('cache', new class
             {
-<<<<<<< HEAD
-                public function flush(): void {}
-=======
                 public function flush(): void
                 {
                 }
->>>>>>> laraxot/dev
             });
 
             $result = app(WriteTranslationFileAction::class)->execute($path, [
@@ -270,25 +266,17 @@ describe('Lang coverage boost — UI and data', function (): void {
 
         app()->instance('translator', new class($langDir)
         {
-<<<<<<< HEAD
-            public function __construct(private readonly string $path) {}
-=======
             public function __construct(private readonly string $path)
             {
             }
->>>>>>> laraxot/dev
 
             public function getLoader(): object
             {
                 return new class($this->path)
                 {
-<<<<<<< HEAD
-                    public function __construct(private readonly string $path) {}
-=======
                     public function __construct(private readonly string $path)
                     {
                     }
->>>>>>> laraxot/dev
 
                     /** @return array<string, string> */
                     public function namespaces(): array

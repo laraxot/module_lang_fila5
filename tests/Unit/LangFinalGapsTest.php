@@ -191,13 +191,9 @@ test('WriteTranslationFileAction createBackup makes directory', function (): voi
     TestCase::createTranslationFile($path, ['x' => '1']);
     app()->instance('cache', new class
     {
-<<<<<<< HEAD
-        public function flush(): void {}
-=======
         public function flush(): void
         {
         }
->>>>>>> laraxot/dev
     });
 
     try {
@@ -265,13 +261,9 @@ test('WriteTranslationFileAction throws when put fails', function (): void {
     TestCase::createTranslationFile($path, ['a' => '1']);
     app()->instance('cache', new class
     {
-<<<<<<< HEAD
-        public function flush(): void {}
-=======
         public function flush(): void
         {
         }
->>>>>>> laraxot/dev
     });
     $action = new WriteTranslationFileActionFailStub;
     expect(fn () => $action->execute($path, ['a' => '2']))->toThrow(\Exception::class);
@@ -490,13 +482,9 @@ test('NationalFlagSelect getCountryOptions casts int localized label', function 
     Assert::assertInstanceOf(LaravelTranslator::class, $real);
     app()->instance('translator', new class($real)
     {
-<<<<<<< HEAD
-        public function __construct(private readonly LaravelTranslator $inner) {}
-=======
         public function __construct(private readonly LaravelTranslator $inner)
         {
         }
->>>>>>> laraxot/dev
 
         /**
          * @param  array<string, mixed>  $replace
@@ -538,13 +526,9 @@ test('NationalFlagSelect getCountryOptions array localized label branch', functi
     Assert::assertInstanceOf(LaravelTranslator::class, $real);
     app()->instance('translator', new class($real)
     {
-<<<<<<< HEAD
-        public function __construct(private readonly LaravelTranslator $inner) {}
-=======
         public function __construct(private readonly LaravelTranslator $inner)
         {
         }
->>>>>>> laraxot/dev
 
         /**
          * @param  array<string, mixed>  $replace
@@ -589,13 +573,9 @@ test('WriteTranslationFileAction putTranslationFile returns false when write fai
 test('WriteTranslationFileAction putTranslationFile edge paths', function (): void {
     app()->instance('cache', new class
     {
-<<<<<<< HEAD
-        public function flush(): void {}
-=======
         public function flush(): void
         {
         }
->>>>>>> laraxot/dev
     });
 
     $missingDir = sys_get_temp_dir().'/lang_wfa_dir_'.uniqid();

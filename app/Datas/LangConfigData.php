@@ -24,11 +24,6 @@ use Spatie\LaravelData\Data;
  * @see SettingPage
  * @see GetTranslatableLocalesAction
  * @see GetDefaultTranslatableLocaleAction
-<<<<<<< HEAD
- * @see GetTranslatableLocalesAction
- * @see GetDefaultTranslatableLocaleAction
-=======
->>>>>>> laraxot/dev
  */
 class LangConfigData extends Data
 {
