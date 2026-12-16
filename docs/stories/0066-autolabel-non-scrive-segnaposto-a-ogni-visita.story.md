@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "AutoLabel crea le voci (voluto); la pulizia che le cancella va resa non distruttiva"
 status: backlog
 date: 2026-12-09

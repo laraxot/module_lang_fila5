@@ -1,4 +1,5 @@
 ---
+status: active
 issues: []
 discussions: []
 title: "Gestione automatica delle label in Filament tramite LangServiceProvider"

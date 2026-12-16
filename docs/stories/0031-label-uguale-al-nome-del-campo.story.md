@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "Etichette: una traduzione uguale al nome del campo non si applica"
 status: done
 date: 2026-12-03

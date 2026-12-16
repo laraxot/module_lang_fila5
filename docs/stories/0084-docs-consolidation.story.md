@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "Docs Consolidation: Lang Module Organization"
 date: 2026-10-06
 status: completed

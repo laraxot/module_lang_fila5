@@ -1,4 +1,5 @@
 ---
+document_type: story
 id: Lang/module-bmad-audit-20260928
 title: "Lang — baseline BMAD e analisi completa"
 status: ready-for-dev
@@ -6,6 +7,7 @@ module: Lang
 epic: module-governance
 priority: P1
 created: 2026-09-28
+updated: 2026-12-16
 references:
   - ../bmad/architecture/module-boundary.md
   - ../bmad/brainstorming/module-opportunities.md

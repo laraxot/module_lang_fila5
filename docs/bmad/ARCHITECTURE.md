@@ -1,4 +1,5 @@
 ---
+status: active
 qmd: "lang bmad architecture md"
 title: "Lang Module Architecture"
 type: architecture

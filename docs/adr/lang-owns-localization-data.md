@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-16
 title: "Lang possiede i dati di localizzazione"
 type: decision
 status: accepted

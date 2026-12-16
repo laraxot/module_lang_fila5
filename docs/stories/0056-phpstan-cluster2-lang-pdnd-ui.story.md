@@ -7,6 +7,7 @@ story_id: "8.10"
 slug: phpstan-cluster2-timeout-recovery-2026-10-06
 status: in-progress
 created: 2026-10-06
+updated: 2026-12-16
 author: fork-phpstan-cluster2
 ---
 

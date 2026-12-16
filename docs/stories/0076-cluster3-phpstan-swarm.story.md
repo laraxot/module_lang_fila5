@@ -4,6 +4,7 @@ type: story
 module: Lang
 status: done
 created: 2026-10-06
+updated: 2026-12-16
 scope:
   - laravel/Modules/Lang/
 swarm:

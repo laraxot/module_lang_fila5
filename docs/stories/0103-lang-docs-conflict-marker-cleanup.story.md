@@ -1,4 +1,5 @@
 ---
+status: active
 title: "lang docs conflict marker cleanup 2026 09 22.story"
 type: note
 tags: [documentation]

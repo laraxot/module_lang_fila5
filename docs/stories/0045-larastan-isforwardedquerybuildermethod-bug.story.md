@@ -1,4 +1,5 @@
 ---
+status: active
 title: "01.larastan isForwardedQueryBuilderMethod bug.story"
 type: note
 tags: [documentation]

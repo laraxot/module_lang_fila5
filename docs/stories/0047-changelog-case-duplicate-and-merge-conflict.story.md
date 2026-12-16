@@ -1,4 +1,5 @@
 ---
+status: active
 title: "changelog case duplicate and merge conflict.story"
 type: note
 tags: [documentation]

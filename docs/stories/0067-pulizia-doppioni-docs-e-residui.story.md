@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "Pulizia: doc Lang doppie in snake_case e residui AutoLabelAction.to_lang (e lezione sui file lang)"
 status: done
 date: 2026-12-09

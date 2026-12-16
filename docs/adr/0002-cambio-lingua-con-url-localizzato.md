@@ -1,4 +1,5 @@
----title: "ADR — Cambio lingua con URL localizzato"
+---
+title: "ADR: cambio lingua con URL localizzato"title: "ADR — Cambio lingua con URL localizzato"
 type: decision
 status: superseded by 0001-cambio-lingua-con-url-localizzato.md
 created: 2026-11-23

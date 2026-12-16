@@ -1,4 +1,8 @@
 ---
+title: "Lang Module — Documentation"
+document_type: story
+status: active
+updated: 2026-12-16
 qmd: "lang bmad readme md"
 bmad: true
 module: Lang

@@ -1,4 +1,5 @@
 ---
+status: active
 title: "Lang — epic 5.252: infrastruttura traduzioni e file"
 type: epic
 tags: [lang, epic, translations, i18n, localization, infrastructure]

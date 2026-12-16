@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-16
 title: "ADR — Le voci dei file di traduzione non si cancellano: AutoLabel le crea, si migliorano"
 type: decision
 status: accepted

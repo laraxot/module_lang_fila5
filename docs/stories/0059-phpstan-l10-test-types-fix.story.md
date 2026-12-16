@@ -8,6 +8,7 @@ story_id: "8.11"
 slug: phpstan-l10-lang-test-types-fix-2026-10-06
 status: analysis-complete-partial-fix
 created: 2026-10-06
+updated: 2026-12-16
 author: claude-haiku
 ---
 
