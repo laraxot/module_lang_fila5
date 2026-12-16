@@ -26,7 +26,13 @@ beforeEach(function (): void {
 
     $this->app->instance(GetTransPathAction::class, new class($target) extends GetTransPathAction
     {
+<<<<<<< HEAD
         public function __construct(private readonly string $target) {}
+=======
+        public function __construct(private readonly string $target)
+        {
+        }
+>>>>>>> laraxot/dev
 
         public function execute(string $key): string
         {

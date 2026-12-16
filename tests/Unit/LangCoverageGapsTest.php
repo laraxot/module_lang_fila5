@@ -160,7 +160,13 @@ describe('Lang coverage gaps closeout', function (): void {
         TestCase::createTranslationFile($path, ['a' => '1']);
         app()->instance('cache', new class
         {
+<<<<<<< HEAD
             public function flush(): void {}
+=======
+            public function flush(): void
+            {
+            }
+>>>>>>> laraxot/dev
         });
 
         Assert::assertTrue(app(WriteTranslationFileAction::class)->execute($path, ['a' => '2']));

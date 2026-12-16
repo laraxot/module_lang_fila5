@@ -10,7 +10,11 @@ related:
   - ../architecture/module-boundary.md
   - ../brainstorming.md
   - ./module-roadmap.md
+<<<<<<< HEAD
   - ../stories/0040-module-bmad-audit-lang-baseline-analisi-completa.story.md
+=======
+  - ../stories/0074-module-bmad-audit-lang-baseline-analisi-completa.story.md
+>>>>>>> laraxot/dev
 ---
 
 # Epic 5.252 — infrastruttura traduzioni e file di localizzazione

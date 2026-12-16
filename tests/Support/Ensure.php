@@ -14,7 +14,13 @@ use Throwable;
  */
 final class Ensure
 {
+<<<<<<< HEAD
     public function __construct(private mixed $value) {}
+=======
+    public function __construct(private mixed $value)
+    {
+    }
+>>>>>>> laraxot/dev
 
     public function toBe(mixed $expected): self
     {

@@ -48,4 +48,8 @@ Nessun P0: policy corrette (`LangBasePolicy::before()` con bypass `super-admin`/
 
 ## Riferimenti
 
+<<<<<<< HEAD
 [Piano](./piano-miglioramento.md) · [Epics](./epics.md) · [Decision log](./decision-log.md) · [ECC](../ecc/lang-ecc-audit.md) · [Story](./stories/0053-module-bmad-audit.story.md)
+=======
+[Piano](./piano-miglioramento.md) · [Epics](./epics.md) · [Decision log](./decision-log.md) · [ECC](../ecc/lang-ecc-audit.md) · [Story](./stories/0087-module-bmad-audit.story.md)
+>>>>>>> laraxot/dev

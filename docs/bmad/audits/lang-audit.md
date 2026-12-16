@@ -12,7 +12,11 @@ related:
   - ../architecture.md
   - ../epics.md
   - ../../ecc/lang-ecc-audit.md
+<<<<<<< HEAD
   - ../stories/0053-module-bmad-audit.story.md
+=======
+  - ../stories/0087-module-bmad-audit.story.md
+>>>>>>> laraxot/dev
 ---
 
 # Audit approfondito — Lang
@@ -120,4 +124,8 @@ Una revisione precedente di questo audit (inventario automatico) riportava 8 pol
 
 ## Riferimenti
 
+<<<<<<< HEAD
 [Sintesi](../audit.md) · [ECC](../../ecc/lang-ecc-audit.md) · [Story](../stories/0053-module-bmad-audit.story.md) · [Brainstorming](../brainstorming.md)
+=======
+[Sintesi](../audit.md) · [ECC](../../ecc/lang-ecc-audit.md) · [Story](../stories/0087-module-bmad-audit.story.md) · [Brainstorming](../brainstorming.md)
+>>>>>>> laraxot/dev

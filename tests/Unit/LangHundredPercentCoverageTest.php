@@ -320,7 +320,13 @@ describe('Lang 100% — Actions zero-coverage', function (): void {
 
         app()->instance('cache', new class
         {
+<<<<<<< HEAD
             public function flush(): void {}
+=======
+            public function flush(): void
+            {
+            }
+>>>>>>> laraxot/dev
         });
         $translationLoader = new class
         {
