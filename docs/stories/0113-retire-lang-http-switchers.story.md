@@ -42,7 +42,7 @@ related:
 | [#57](https://github.com/laraxot/module_lang_fila5/discussions/57) | discussion |
 
 ```bash
-gh -R laraxot/module_lang_fila5 issue create --title "12.1 Ritiro Http/Livewire Lang Switcher e Change" --body "Canon: laravel/Modules/Lang/docs/stories/12.1.retire-lang-http-switchers.story.md"
+gh -R laraxot/module_lang_fila5 issue create --title "12.1 Ritiro Http/Livewire Lang Switcher e Change" --body "Canon: laravel/Modules/Lang/docs/stories/0113-retire-lang-http-switchers.story.md"
 ```
 
 ## Story

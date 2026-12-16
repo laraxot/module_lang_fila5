@@ -134,7 +134,7 @@ inline né un componente Filament esterno, ma un test che consuma le proprie cla
 
 - `laravel/Modules/Lang/tests/Unit/LangCoverageBoostTest.php`
 - `laravel/Modules/Lang/docs/coverage.md`
-- `laravel/Modules/Lang/docs/stories/7.4.phpstan-canonical-schemas-static-call-fix.story.md`
+- `laravel/Modules/Lang/docs/stories/0116-phpstan-canonical-schemas-static-call-fix.story.md`
 
 ## Learnings from Previous Stories
 
@@ -164,7 +164,7 @@ istanziazione + chiamata di istanza (`TranslationFileResource`, `TranslationFile
 
 - `Modules/Lang/tests/Unit/LangCoverageBoostTest.php`
 - `Modules/Lang/docs/coverage.md`
-- `Modules/Lang/docs/stories/7.4.phpstan-canonical-schemas-static-call-fix.story.md`
+- `Modules/Lang/docs/stories/0116-phpstan-canonical-schemas-static-call-fix.story.md`
 
 ## Seguito 2026-11-19: il test cercava ancora il form vecchio
 

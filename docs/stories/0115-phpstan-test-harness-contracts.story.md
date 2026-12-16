@@ -81,7 +81,7 @@ file di questa story:
 
 Lo scope applicativo della story 7.1-LANG è già PHPStan verde; non va riaperto per
 correggere diagnostiche appartenenti ai test. [Source:
-laravel/Modules/Lang/docs/stories/7.1.phpstan-translation-contracts.story.md#verification-2026-08-24]
+laravel/Modules/Lang/docs/stories/0114-phpstan-translation-contracts.story.md#verification-2026-08-24]
 
 ### Root causes
 
@@ -185,4 +185,4 @@ separati i boundary opachi dalle asserzioni di dominio.
 - `Modules/Lang/tests/Unit/LangHundredPercentCoverageTest.php`
 - `Modules/Lang/tests/Unit/View/ThemeComposerCoverageTest.php`
 - `Modules/Lang/docs/phpstan.md`
-- `Modules/Lang/docs/stories/7.2.phpstan-test-harness-contracts.story.md`
+- `Modules/Lang/docs/stories/0115-phpstan-test-harness-contracts.story.md`

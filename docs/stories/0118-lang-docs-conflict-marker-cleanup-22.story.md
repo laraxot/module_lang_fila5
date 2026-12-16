@@ -38,12 +38,12 @@ Dei restanti 8 file: 6 a struttura piatta (un blocco per conflitto), 2
 ## Azione
 - 2 blocchi risolti automaticamente (un lato vuoto).
 - 6 blocchi divergenti risolti a mano, caso per caso: `00-index.md` → link
-  verificato al file reale (`AGENTS.md` maiuscolo esiste in root, `AGENTS.md`
+  verificato al file reale (`AGENTS.md` maiuscolo esiste in root, `agents.md`
   no); `README.md` → tenuto il contenuto reale HEAD, scartato lo stub
   generico DEV; `docs-archive-policy.md` → fusa la versione DEV (piu'
   aggiornata) con la frase aggiuntiva di HEAD, corretti 2 link rotti verso
   `bashscripts/ai/wiki/` (verificati via `find`, puntavano a `docs/wiki/`
-  inesistente); `wiki/index.md` (2 blocchi) → tenuta denominazione generica
+  inesistente); `wiki/INDEX.md` (2 blocchi) → tenuta denominazione generica
   "laraxot" invece del nome di progetto ospite hardcoded "base_fixcity_fila5"
   (Lang e' condiviso fra piu' progetti, `git remote -v`: `laraxot` +
   `provtv`), corretto lo slug rotto "progetto corrente" (spazio letterale)
@@ -63,13 +63,8 @@ esistenti.
 ```bash
 cd laravel/Modules/Lang
 grep -rl '^<<<<<<< \|^=======$\|^>>>>>>> ' docs/ --include='*.md'
-# atteso: solo docs/stories/changelog-case-duplicate-and-merge-conflict.story.md
+# atteso: solo docs/stories/0047-changelog-case-duplicate-and-merge-conflict.story.md
 # (citazione intenzionale, non un conflitto reale)
 ```
 
 Commit: `7402d521`.
-
-## Wave docs 2026-11-23
-
-Vedi canonica [lang-docs-conflict-marker-cleanup.story.md](./lang-docs-conflict-marker-cleanup.story.md):
-45 file docs Lang a 0 marker (`/bin/grep` line-start).
