@@ -1,4 +1,5 @@
 ---
+created: 2026-12-01
 status: active
 updated: 2026-12-16
 title: Lang — indice BMAD
@@ -16,7 +17,7 @@ qmd: "Lang indice BMAD documentazione"
 - [Architettura](./architecture/)
 - [Brainstorming](./brainstorming/)
 - [Epiche](./epics/)
-- [Stories](./stories/)
+- [Stories](../stories/)
 - [Wiki del modulo](../wiki/)
 
 ## Legacy da consultare, non da estendere

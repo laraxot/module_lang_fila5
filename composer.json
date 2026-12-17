@@ -13,9 +13,6 @@
         "localization"
     ],
 
-    "description": "",
-    "license": "MIT",
-    "homepage": "https://github.com/laraxot/module_lang_fila3.git",
     "license": "MIT",
     "homepage": "https://github.com/laraxot/module_lang_fila5.git",
     "authors": [
@@ -50,18 +47,6 @@
         }
         
     ],
-    "repositories-comment": [
-        {
-            "type": "path",
-            "url": "./packages/lara-zeus/spatie-translatable"
-        },
-        {
-            "type": "composer",
-            "url": "https://packagist.org",
-            "canonical": false
-        }
-    ],
-
     "repositories-comment": [
         {
             "type": "path",

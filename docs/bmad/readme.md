@@ -1,4 +1,5 @@
 ---
+created: 2026-12-01
 title: "Lang Module — Documentation"
 document_type: story
 status: active
@@ -59,7 +60,7 @@ docs/
 
 ### BMAD: Architecture & Decisions
 - **bmad/architecture/**: Core design, rules, API contract
-- **bmad/stories/**: Epic tracking & backlog
+- **[../stories/](../stories/)**: Epic tracking & backlog
 - **bmad/decision-log.md**: All architectural decisions
 
 ### Wiki: Knowledge Base
