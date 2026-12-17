@@ -489,7 +489,7 @@ Lang = traduzioni e auto-label: `Translation`/`LanguageLine`,
     riga per riga il 21/09), che dichiara "Campagna Lang **chiusa**".
 - **Le doc `docs/bmad/livewire-w
 
-### `bmad/stories/0022-continuazione-domani.story.md` — Continuazione domani
+### `stories/0080-continuazione-domani.story.md` — Continuazione domani
 
 
 # Continuazione domani
@@ -564,7 +564,7 @@ Canoniche: [`docs/bmad/architecture`](../architecture/), [`brainstorming`](../br
 
 Legacy: [`docs/integration`](../../integration/), [`docs/_integration`](../../_integration/), [`docs/raw`](../../raw/), [`docs/roadmap`](../../roadmap/), [`docs/chat`](../../c
 
-### `bmad/stories/0038-git-status-fleet-merge-markers-lang.story.md` — git-status-fleet-merge-markers-lang
+### `stories/0072-git-status-fleet-merge-markers-lang.story.md` — git-status-fleet-merge-markers-lang
 
 
 # git-status-fleet-merge-markers-lang
@@ -587,7 +587,7 @@ history. Tool: `bashscripts/tools/resolve-merge-markers.sh`.
 | Metrica | Valore |
 |---|---|
 
-### `bmad/stories/0045-lang-phpstan-l10.story.md` — Lang — PHPStan Level 10 fixes (2026-10-06)
+### `stories/0077-lang-phpstan-l10.story.md` — Lang — PHPStan Level 10 fixes (2026-10-06)
 
 
 # Lang — PHPStan Level 10 fixes (2026-10-06)
@@ -626,7 +626,7 @@ Come manutentore del modulo Lang, voglio una baseline BMAD verificabile, così d
 - [ ] Quality gate e second-brain write-back.
 
 
-### `bmad/stories/0031-module-bmad-audit.story.md` — Story: Lang: baseline BMAD
+### `stories/0031-module-bmad-audit.story.md` — Story: Lang: baseline BMAD
 
 # Story: Lang: baseline BMAD
 
@@ -641,7 +641,7 @@ Come manutentore del modulo Lang, voglio una baseline BMAD verificabile, così d
 - [ ] Pest `Modules/Lang`: `tests/Feature` 10 pass / 13 fail (schema `user_id`, E2); `tests/Unit` non eseguito.
 - [ ] E1–E5 chiuse con test
 
-### `bmad/stories/0026-phpstan-modules-zero.story.md` — Story: PHPStan zero — Lang
+### `stories/0026-phpstan-modules-zero.story.md` — Story: PHPStan zero — Lang
 
 
 # Story: PHPStan zero — Lang
