@@ -134,8 +134,8 @@ php artisan tinker
 ## Collegamenti Correlati
 
 ### Documentazione Modulo Lang:
-- [Errori Comuni Traduzione](../../../errori_comuni_traduzione.md)
-- [Errori Comuni Traduzione](../../../errori_comuni_traduzione.md)
+- [Errori Comuni Traduzione](../../reference/raccolta-diagnostica.md#errori-comuni-traduzione-ec1d317150)
+- [Errori Comuni Traduzione](../../reference/raccolta-diagnostica.md#errori-comuni-traduzione-ec1d317150)
 - [Correzioni Errori Sintassi 2025](../../../archive/correzioni_errori_sintassi_2025.md)
 - [Traduzioni Navigation 2025](../../../archive/traduzioni_navigation_2025.md)
 

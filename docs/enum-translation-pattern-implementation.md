@@ -223,14 +223,14 @@ return [
 
 ## Collegamenti
 
-- [Enum Translation Pattern](enum-translation-pattern.md)
+- [Enum Translation Pattern](wiki/reference/raccolta-architettura.md#enum-translation-pattern-8ff930a277)
 - [TableLayoutEnum Guide](../laravel/modules/ui/docs/table-layout-enum-complete-guide.md)
-- [Translation Management](translation-management.md)
+- [Translation Management](wiki/reference/raccolta-funzionalita-parte-e.md#translation-management-e8c2607011)
 
 ## Ultimo Aggiornamento
 [DATE] - Implementazione completa regola critica enum translation pattern
 - [TableLayoutEnum Guide](../laravel/Modules/UI/docs/table-layout-enum-complete-guide.md)
-- [Translation Management](translation-management.md)
+- [Translation Management](wiki/reference/raccolta-funzionalita-parte-e.md#translation-management-e8c2607011)
 
 ## Ultimo Aggiornamento
 2025-01-27 - Implementazione completa regola critica enum translation pattern

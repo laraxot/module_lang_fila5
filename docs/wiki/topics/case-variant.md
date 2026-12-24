@@ -85,7 +85,7 @@ _Fonte: `wiki/reference/case-variant-collisions.md`_
 
 **Misurato**: 2026-08-31
 **Regola violata**: `no-case-variations`, `case_sensitive_naming_critical`
-**Quadro generale**: [Modules/Xot/docs/stato-qualita-progetto-2026-08-31.md](../../../../Xot/docs/stato-qualita-progetto.md)
+**Quadro generale**: [Modules/Xot/docs/stato-qualita-progetto-2026-08-31.md](../../../../Xot/docs/wiki/reference/raccolta-verifiche.md#stato-qualita-progetto-292c3d1272)
 
 ## Il problema
 

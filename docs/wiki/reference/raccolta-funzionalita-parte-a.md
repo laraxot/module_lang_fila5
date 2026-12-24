@@ -1158,7 +1158,7 @@ return array(
 
 ## Collegamenti
 
-- [Regole Traduzioni](../../../docs/translation-standards.md)
+- [Regole Traduzioni](raccolta-funzionalita-parte-f.md#translation-standards-dce886a952)
 - [Regole Traduzioni](../../../../docs/translation-standards.md)
 - [Best Practices Filament](../../../docs/filament-best-practices.md)
 - [Convenzioni Laraxot](../../../docs/laraxot_conventions.md)
@@ -1461,7 +1461,7 @@ return array(
 
 ## Collegamenti
 
-- [Regole Traduzioni](../../../docs/translation-standards.md)
+- [Regole Traduzioni](raccolta-funzionalita-parte-f.md#translation-standards-dce886a952)
 - [Regole Traduzioni](../../../../docs/translation-standards.md)
 - [Best Practices Filament](../../../docs/filament-best-practices.md)
 - [Convenzioni Laraxot](../../../docs/laraxot_conventions.md)

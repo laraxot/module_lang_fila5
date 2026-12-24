@@ -134,7 +134,7 @@ status: draft
 
 ## 📚 Documentación
 
-- [Índice del Proyecto](../INDEX.md)
+- [Índice del Proyecto](../index.md)
 - [Workflow PHPStan](../PHPSTAN_WORKFLOW.md)
 - [Panorama de los Módulos](../MODULES.md)
 - [Arquitectura](architecture.md)
@@ -481,8 +481,8 @@ status: draft
 - [Indice del Progetto](../../index.md)
 - [Workflow PHPStan](../phpstan_workflow.md)
 - [Panoramica dei Moduli](../modules.md)
-- [Architettura](../architecture.md)
-- [Indice del Progetto](../INDEX.md)
+- [Architettura](../../architecture.md)
+- [Indice del Progetto](../index.md)
 - [Workflow PHPStan](../PHPSTAN_WORKFLOW.md)
 - [Panoramica dei Moduli](../MODULES.md)
 - [Architettura](architecture.md)
@@ -571,8 +571,8 @@ Questo progetto è open-source e disponibile sotto la [Licenza MIT](../../../LIC
 - [Indice del Progetto](../../index.md)
 - [Workflow PHPStan](../phpstan_workflow.md)
 - [Panoramica dei Moduli](../modules.md)
-- [Architettura](../architecture.md)
-- [Indice del Progetto](../INDEX.md)
+- [Architettura](../../architecture.md)
+- [Indice del Progetto](../index.md)
 - [Workflow PHPStan](../PHPSTAN_WORKFLOW.md)
 - [Panoramica dei Moduli](../MODULES.md)
 - [Architettura](architecture.md)
@@ -804,7 +804,7 @@ Durante l'audit delle traduzioni, sono state identificate numerose traduzioni ch
 2. **<nome progetto> Module**: `laravel/Modules/<nome progetto>/docs/translation_refactor_summary_2025.md`
 
 ### Collegamenti Bidirezionali
-- [Root Docs: Translation Standards](../../../docs/translation_standards.md)
+- [Root Docs: Translation Standards](raccolta-funzionalita-parte-f.md#translation-standards-507085b83e)
 - [Root Docs: Translation Standards](../../../../docs/translation_standards.md)
 - [Lang Module: Translation Best Practices](translation_best_practices.md)
 - [<nome progetto> Module: Translation Guidelines](../<nome progetto>/docs/translation_guidelines.md)

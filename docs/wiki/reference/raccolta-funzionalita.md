@@ -1706,7 +1706,7 @@ graph TD
 mkdir -p docs/wiki/{rules,skills,commands,memories,concepts,entities,decisions,troubleshooting}
 
 # 2. Crea INDEX files (già creati)
-cp docs/wiki/rules/INDEX.md docs/wiki/rules/
+cp docs/wiki/rules/index.md docs/wiki/rules/
 # ... etc
 
 # 3. Aggiungi a QMD collection (opzionale, già incluso global)
@@ -2586,8 +2586,8 @@ This file is a DRY local index for AI workflows in this module or theme.
 
 ## Canonical Sources
 
-- [OpenViking Integration Guide](../../../../docs/openviking-integration.md)
-- [AI Methodologies Integration](../../../../docs/project/ai-methodologies-integration.md)
+- [OpenViking Integration Guide](../../../../../../docs/openviking-integration.md)
+- [AI Methodologies Integration](../../../../../../docs/project/ai-methodologies-integration.md)
 - [Root Docs Index](../../../../../../docs/index.md)
 
 ## Local Workflow
@@ -3444,7 +3444,7 @@ status: draft
 ## Collegamenti tra versioni di bottlenecks.md
 * [bottlenecks.md](../../../../bashscripts/docs/bottlenecks.md)
 * [bottlenecks.md](../../Chart/docs/bottlenecks.md)
-* [bottlenecks.md](../../Chart/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../../Chart/docs/performance/bottlenecks.md)
 * [bottlenecks.md](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-a.md#bottlenecks-162feaeb51)
 * [bottlenecks.md](../../Gdpr/docs/performance/bottlenecks.md)
 * [bottlenecks.md](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51)
@@ -4642,7 +4642,7 @@ php artisan lang:find-missing it
 ## Collegamenti Correlati
 
 - [Translation System](raccolta-funzionalita-parte-f.md#translation-system-6bb113d2e4)
-- [Lang Module Architecture](./architecture.md)
+- [Lang Module Architecture](../../architecture.md)
 - [PHPStan Corrections](../../../../docs/phpstan-fixes.md)
 - [PHPStan Corrections](../../../docs/phpstan-fixes.md)
 - [PHPStan Corrections](../../../docs/phpstan-fixes.md)

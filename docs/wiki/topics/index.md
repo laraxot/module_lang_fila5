@@ -119,7 +119,7 @@ related:
 - [bmad/architecture](../../../../docs/wiki/bmad/architecture.md)
 - [frontmatter + GitHub](../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md)
 - [ai-harness-module-discipline](../../docs/wiki/concepts/ai-harness-module-discipline.md)
-- [second-brain-local-discipline](../concepts/second-brain-local-discipline.md) → canon Xot
+- [second-brain-local-discipline](../reference/raccolta-conoscenza-parte-a.md#second-brain-local-discipline-3dfc91984d) → canon Xot
 
 
 ## Indices
@@ -269,7 +269,7 @@ _Fonte: `wiki/index.md`_
 - [bmad/architecture](../../../../docs/wiki/bmad/architecture.md)
 - [frontmatter + GitHub](../../../../docs/wiki/rules/wiki-markdown-frontmatter-mandatory.md)
 - [ai-harness-module-discipline](../../docs/wiki/concepts/ai-harness-module-discipline.md)
-- [second-brain-local-discipline](../concepts/second-brain-local-discipline.md) → canon Xot
+- [second-brain-local-discipline](../reference/raccolta-conoscenza-parte-a.md#second-brain-local-discipline-3dfc91984d) → canon Xot
 
 
 ## Indices
@@ -283,9 +283,9 @@ _Fonte: `wiki/index.md`_
 ## On-Demand Focus
 
 - [translation-key-governance](../rules/translation-key-governance.md) — regola canonica su chiavi, path e ownership delle traduzioni
-- [translation-factory-auto-increment-id](../rules/translation-factory-auto-increment-id.md) — `TranslationFactory` non imposta `id` quando la migration usa `$table->id()`
+- [translation-factory-auto-increment-id](../reference/raccolta-conoscenza-parte-f.md#translation-factory-auto-increment-id-77057f93d9) — `TranslationFactory` non imposta `id` quando la migration usa `$table->id()`
 - [translation-key-audit](skills/translation-key-audit.md) — skill operativa per audit rapido tra modulo, tema e Filament
-- [laravel12-lang-path-rule](../concepts/laravel12-lang-path-rule.md) — promemoria locale sul path `lang/`
+- [laravel12-lang-path-rule](../reference/raccolta-conoscenza-parte-a.md#laravel12-lang-path-rule-fc6a31d3bd) — promemoria locale sul path `lang/`
 
 ## On-Demand Workflow
 
@@ -317,7 +317,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`PRODUCT_LAUNCH_PLAN.md`](./PRODUCT_LAUNCH_PLAN.md)
 - [`PRODUCT_STRATEGY.md`](./PRODUCT_STRATEGY.md)
 - [`PROJECT-STRUCTURE.md`](./PROJECT-STRUCTURE.md)
-- [`QMD-SETUP.md`](../../QMD-SETUP.md)
+- [`QMD-SETUP.md`](../../qmd-setup.md)
 - [`QUICK_REFERENCE.md`](./QUICK_REFERENCE.md)
 - [`REDUNDANCY_ANALYSIS.md`](./REDUNDANCY_ANALYSIS.md)
 - [`SPRINT_PLANNING.md`](./SPRINT_PLANNING.md)
@@ -339,7 +339,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`00-index.md`](./00-index.md)
 - [`00-index.md`](./00-index.md)
 - [`index.md`](./index.md)
-- [`LOCALE_MANAGEMENT.md`](../../locale_management.md)
+- [`LOCALE_MANAGEMENT.md`](../reference/raccolta-funzionalita-parte-b.md#locale-management-07e6c8320e)
 - [`MCAMARA_IMPLEMENTATION_GUIDE.md`](../../mcamara_implementation_guide.md)
 - [`metodi_duplicati_analisi.md`](../../metodi_duplicati_analisi.md)
 - [`migrations-3.md`](../../../migrations-3.md)
@@ -355,8 +355,8 @@ Documentation for `lang` module categorized as **integrations**.
 - [`QUICK_REFERENCE.md`](../../quick_reference.md)
 - [`redundancy_analysis.md`](./redundancy_analysis.md)
 - [`sprint-planning.md`](../../sprint-planning.md)
-- [`TRANSLATION_PROCESS.md`](../../translation_process.md)
-- [`TRANSLATION_STRATEGIES.md`](../../translation_strategies.md)
+- [`TRANSLATION_PROCESS.md`](../reference/raccolta-funzionalita-parte-f.md#translation-process-d768ca5c7f)
+- [`TRANSLATION_STRATEGIES.md`](../reference/raccolta-funzionalita-parte-f.md#translation-strategies-0de8a85b89)
 - [`user-research.md`](../../user-research.md)
 - [`advanced-language-switching.md`](./advanced-language-switching.md)
 
@@ -472,8 +472,8 @@ _Fonte: `wiki/rules/INDEX.md`_
 - [context-overflow-prevention](../../../../../docs/wiki/rules/context-overflow-prevention.md) — prevenzione 262K token overflow; file vietati; tool output compression
 
 - [translation-key-governance](../rules/translation-key-governance.md) — ownership delle chiavi, struttura semantica e divieto di `->label()`/stringhe inline
-- [translation-factory-auto-increment-id](../rules/translation-factory-auto-increment-id.md) — factory Lang: non impostare `id` manuale su colonne auto-increment
-- [laravel12-lang-path-rule](../concepts/laravel12-lang-path-rule.md) — il path canonico resta `lang/` e non `resources/lang/`
+- [translation-factory-auto-increment-id](../reference/raccolta-conoscenza-parte-f.md#translation-factory-auto-increment-id-77057f93d9) — factory Lang: non impostare `id` manuale su colonne auto-increment
+- [laravel12-lang-path-rule](../reference/raccolta-conoscenza-parte-a.md#laravel12-lang-path-rule-fc6a31d3bd) — il path canonico resta `lang/` e non `resources/lang/`
 - [schema-conventions](../../../../../docs/wiki/rules/schema-conventions.md) — convenzioni globali per label e traduzioni gestite da `LangServiceProvider`
 - [filament-rules-summary](../../../../../docs/wiki/rules/filament-rules-summary.md) — guardrail Filament che impattano anche il modulo Lang
 
@@ -499,8 +499,8 @@ _Fonte: `wiki/rules/index.md`_
 - [context-overflow-prevention](../../../../../docs/wiki/rules/context-overflow-prevention.md) — prevenzione 262K token overflow; file vietati; tool output compression
 
 - [translation-key-governance](../rules/translation-key-governance.md) — ownership delle chiavi, struttura semantica e divieto di `->label()`/stringhe inline
-- [translation-factory-auto-increment-id](../rules/translation-factory-auto-increment-id.md) — factory Lang: non impostare `id` manuale su colonne auto-increment
-- [laravel12-lang-path-rule](../concepts/laravel12-lang-path-rule.md) — il path canonico resta `lang/` e non `resources/lang/`
+- [translation-factory-auto-increment-id](../reference/raccolta-conoscenza-parte-f.md#translation-factory-auto-increment-id-77057f93d9) — factory Lang: non impostare `id` manuale su colonne auto-increment
+- [laravel12-lang-path-rule](../reference/raccolta-conoscenza-parte-a.md#laravel12-lang-path-rule-fc6a31d3bd) — il path canonico resta `lang/` e non `resources/lang/`
 - [schema-conventions](../../../../Notify/docs/schema-conventions-2.md) — convenzioni globali per label e traduzioni gestite da `LangServiceProvider`
 - [filament-rules-summary](../../../../../docs/wiki/rules/filament-rules-summary.md) — guardrail Filament che impattano anche il modulo Lang
 

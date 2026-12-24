@@ -329,7 +329,7 @@ This file is a DRY local index for AI workflows in this module or theme.
 - [OpenViking Integration Guide](../../../../docs/openviking-integration.md)
 - [AI Methodologies Integration](../../../../docs/project/ai-methodologies-integration.md)
 - [Root Docs Index](../../../../docs/index.md)
-- [OpenViking Integration Guide](../../../../../docs/openviking-integration.md)
+- [OpenViking Integration Guide](../../../../../../docs/openviking-integration.md)
 - [AI Methodologies Integration](../../../../docs/project/ai-methodologies-integration.md)
 - [Root Docs Index](../../../../../../docs/index.md)
 
@@ -1241,13 +1241,13 @@ public function get(string $key, array $replace = [], ?string $locale = null): s
 ## 🔗 **Riferimenti e Collegamenti**
 
 ### **1. Documentazione**
-- [README.md](../README.md) - Documentazione principale
+- [README.md](../../README.md) - Documentazione principale
 - [BEST_PRACTICES.md](BEST_PRACTICES.md) - Best practices
 - [TROUBLESHOOTING.md](troubleshooting.md) - Troubleshooting
-- [README.md](../README.md) - Documentazione principale
+- [README.md](../../README.md) - Documentazione principale
 - [BEST_PRACTICES.md](best_practices.md) - Best practices
 - [TROUBLESHOOTING.md](troubleshooting.md) - Troubleshooting
-- [README.md](../README.md) - Documentazione principale
+- [README.md](../../README.md) - Documentazione principale
 - [BEST_PRACTICES.md](best_practices.md) - Best practices
 - [TROUBLESHOOTING.md](troubleshooting.md) - Troubleshooting
 - [config/lang.php](../config/lang.php) - Configurazione
@@ -1256,10 +1256,10 @@ public function get(string $key, array $replace = [], ?string $locale = null): s
 - [Examples/](../Examples/) - Esempi di utilizzo
 - [Tests/](../Tests/) - Test unitari e di integrazione
 - [TROUBLESHOOTING.md](raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Troubleshooting
-- [README.md](../README.md) - Documentazione principale
+- [README.md](../../README.md) - Documentazione principale
 - [BEST_PRACTICES.md](best_practices.md) - Best practices
 - [TROUBLESHOOTING.md](raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Troubleshooting
-- [README.md](../README.md) - Documentazione principale
+- [README.md](../../README.md) - Documentazione principale
 - [BEST_PRACTICES.md](best_practices.md) - Best practices
 - [TROUBLESHOOTING.md](raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Troubleshooting
 - [config/lang.php](../../../config/lang.php) - Configurazione
@@ -4096,7 +4096,7 @@ status: draft
 - 🐒 **[Chaos Monkey Translation Fallbacks](./chaos-monkey-translation-fallbacks.md)** - Protocollo di recovery su regressioni i18n.
 
 ## 🧹 **Manutenzione**
-- 🗑️ **[Cleanup Plan](./docs-naming-convention-fix.md)** - Rimozione dei 260+ file obsoleti.
+- 🗑️ **[Cleanup Plan](../integrations/_da-riconciliare/docs-naming-convention-fix.md)** - Rimozione dei 260+ file obsoleti.
 
 ## 🔗 **Moduli Correlati**
 - [Xot](../../xot/docs/readme.md) - Base framework e classi `XotBaseChartWidget`.
@@ -4207,7 +4207,7 @@ related:
 - 🐒 **[Chaos Monkey Translation Fallbacks](./chaos-monkey-translation-fallbacks.md)** - Protocollo di recovery su regressioni i18n.
 
 ## 🧹 **Manutenzione**
-- 🗑️ **[Cleanup Plan](./docs-naming-convention-fix.md)** - Rimozione dei 260+ file obsoleti.
+- 🗑️ **[Cleanup Plan](../integrations/_da-riconciliare/docs-naming-convention-fix.md)** - Rimozione dei 260+ file obsoleti.
 - 📁 **[Path canonico migrazioni](./wiki/concepts/migration-path-canonical.md)**: solo `database/migrations/`; mai `Migrations/` annidata.
 
 ## 🔗 **Moduli Correlati**
@@ -4257,8 +4257,8 @@ superseded_by: index.divergenza.md
 
 Questo file veniva da `docs/wiki/integrations/modules/lang/INDEX.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
-- versione del modulo: `laravel/Modules/Lang/docs/INDEX.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/INDEX.md`
+- versione del modulo: `laravel/Modules/Lang/docs/index.md`
+- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/index.md`
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
@@ -4790,8 +4790,8 @@ superseded_by: project-structure.divergenza.md
 
 Questo file veniva da `docs/wiki/integrations/modules/lang/PROJECT-STRUCTURE.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
-- versione del modulo: `laravel/Modules/Lang/docs/PROJECT-STRUCTURE.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/PROJECT-STRUCTURE.md`
+- versione del modulo: `laravel/Modules/Lang/docs/project-structure.md`
+- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/project-structure.md`
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
@@ -7249,8 +7249,8 @@ status: draft
 
 Questo file veniva da `docs/wiki/integrations/modules/lang/INDEX.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
-- versione del modulo: `laravel/Modules/Lang/docs/INDEX.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/INDEX.md`
+- versione del modulo: `laravel/Modules/Lang/docs/index.md`
+- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/index.md`
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
@@ -7308,7 +7308,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`TRANSLATION_PROCESS.md`](raccolta-conoscenza-parte-a.md#translation-process-6ab8ad1426)
 - [`TRANSLATION_STRATEGIES.md`](raccolta-conoscenza-parte-a.md#translation-strategies-823f6e5c49)
 - [`USER_RESEARCH.md`](./USER_RESEARCH.md)
-- [`advanced-language-switching.md`](./advanced-language-switching.md)
+- [`advanced-language-switching.md`](../integrations/_da-riconciliare/advanced-language-switching.md)
 - [`advanced_language_switching.md`](raccolta-conoscenza-parte-a.md#advanced-language-switching-254fb9c2d8)
 - [`agent-confidence-discipline.md`](./agent-confidence-discipline.md)
 - [`agent-confidence-protocol.md`](./agent-confidence-protocol.md)
@@ -7320,20 +7320,20 @@ Documentation for `lang` module categorized as **integrations**.
 - [`automatic_translations.md`](./automatic_translations.md)
 - [`autoregistration-commands.md`](./autoregistration-commands.md)
 - [`best-practices.md`](./best-practices.md)
-- [`binary-assets.md`](./binary-assets.md)
+- [`binary-assets.md`](raccolta-conoscenza-parte-f.md#binary-assets-5ccd04f2ec)
 - [`bottlenecks.md`](./bottlenecks.md)
 - [`build-publish.yml.md`](./build-publish.yml.md)
 - [`business-logic-overview.md`](./business-logic-overview.md)
-- [`case-conflicts.md`](./case-conflicts.md)
+- [`case-conflicts.md`](raccolta-conoscenza-parte-f.md#case-conflicts-930cd08b1b)
 - [`case-sensitivity-rules.md`](./case-sensitivity-rules.md)
-- [`case-sensitivity.md`](./case-sensitivity.md)
-- [`cases.md`](./cases.md)
+- [`case-sensitivity.md`](raccolta-conoscenza-parte-f.md#case-sensitivity-647850d90f)
+- [`cases.md`](raccolta-conoscenza-parte-f.md#cases-7268c8eb89)
 - [`chaos-monkey-translation-fallbacks.md`](./chaos-monkey-translation-fallbacks.md)
-- [`cms-link.md`](./cms-link.md)
+- [`cms-link.md`](raccolta-conoscenza-parte-f.md#cms-link-7de4ef3d1f)
 - [`cms_link.md`](./cms_link.md)
 - [`codex-error-fix.md`](./codex-error-fix.md)
 - [`common-translation-errors.md`](./common-translation-errors.md)
-- [`common-translations.md`](./common-translations.md)
+- [`common-translations.md`](raccolta-conoscenza-parte-f.md#common-translations-819b2b2b1a)
 - [`composer-merge-plugin.md`](./composer-merge-plugin.md)
 - [`conflict-resolution-autolabelaction.md`](./conflict-resolution-autolabelaction.md)
 - [`conflict-resolution-edit-translation-file.md`](./conflict-resolution-edit-translation-file.md)
@@ -7354,7 +7354,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`conflicts.md`](./conflicts.md)
 - [`console-commands.md`](./console-commands.md)
 - [`correzioni-errori-sintassi-.md`](./correzioni-errori-sintassi-.md)
-- [`correzioni-errori-sintassi.md`](./correzioni-errori-sintassi.md)
+- [`correzioni-errori-sintassi.md`](../integrations/_da-riconciliare/correzioni-errori-sintassi.md)
 - [`correzioni-navigation.md`](./correzioni-navigation.md)
 - [`correzioni_errori_sintassi.md`](raccolta-diagnostica.md#correzioni-errori-sintassi-dd1e22e436)
 - [`correzionii-sintassi.md`](./correzionii-sintassi.md)
@@ -7364,7 +7364,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`dependencies.md`](./dependencies.md)
 - [`dependency-intelligence.md`](./dependency-intelligence.md)
 - [`docs-health.md`](./docs-health.md)
-- [`docs-naming-convention-fix.md`](./docs-naming-convention-fix.md)
+- [`docs-naming-convention-fix.md`](../integrations/_da-riconciliare/docs-naming-convention-fix.md)
 - [`docs-naming-convention.md`](./docs-naming-convention.md)
 - [`docs_naming_convention_fix.md`](raccolta-conoscenza-parte-a.md#docs-naming-convention-fix-fdd1bd40f3)
 - [`documentation-link-conventions.md`](raccolta-conoscenza-parte-a.md#documentation-link-conventions-60a5aeb4f6)
@@ -7402,12 +7402,12 @@ Documentation for `lang` module categorized as **integrations**.
 - [`italian-text-refined.md`](./italian-text-refined.md)
 - [`italian-text.md`](./italian-text.md)
 - [`lang-link.md`](./lang-link.md)
-- [`lang-service-helper-text-fix.md`](./lang-service-helper-text-fix.md)
+- [`lang-service-helper-text-fix.md`](../integrations/_da-riconciliare/lang-service-helper-text-fix.md)
 - [`lang-service-helper-text.md`](./lang-service-helper-text.md)
 - [`lang-service-provider-backlink.md`](./lang-service-provider-backlink.md)
 - [`lang-service-provider-improvements.md`](./lang-service-provider-improvements.md)
 - [`lang-service-provider.md`](./lang-service-provider.md)
-- [`lang-service-translation-updates-.md`](./lang-service-translation-updates-.md)
+- [`lang-service-translation-updates-.md`](../integrations/_da-riconciliare/lang-service-translation-updates-.md)
 - [`lang-service-translation-updates.md`](raccolta-conoscenza-parte-a.md#lang-service-translation-updates-cee6d5c0b9)
 - [`lang_link.md`](./lang-link.md)
 - [`lang_service_helper_text_fix.md`](raccolta-conoscenza-parte-a.md#lang-service-helper-text-fix-3c02448996)
@@ -7444,8 +7444,8 @@ Documentation for `lang` module categorized as **integrations**.
 - [`livewire_integration.md`](./livewire_integration.md)
 - [`locale-management.md`](raccolta-conoscenza-parte-a.md#locale-management-7e552a163b)
 - [`locale_management.md`](raccolta-conoscenza-parte-b.md#locale-management-9a32c5ba9b)
-- [`localizing-dates-and-currencies.md`](./localizing-dates-and-currencies.md)
-- [`localizing-dates-currencies.md`](./localizing-dates-currencies.md)
+- [`localizing-dates-and-currencies.md`](../integrations/_da-riconciliare/localizing-dates-and-currencies.md)
+- [`localizing-dates-currencies.md`](../integrations/_da-riconciliare/localizing-dates-currencies.md)
 - [`localizing_dates_and_currencies.md`](raccolta-conoscenza-parte-b.md#localizing-dates-and-currencies-64d02eb10a)
 - [`localizing_dates_currencies.md`](raccolta-conoscenza-parte-b.md#localizing-dates-currencies-50a85ccdf1)
 - [`localizingates-and-currencies.md`](./localizingates-and-currencies.md)
@@ -7526,7 +7526,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`italian-text-refined.md`](raccolta-funzionalita-parte-a.md#italian-text-refined-17eb34b470)
 - [`italian-text.md`](raccolta-funzionalita-parte-a.md#italian-text-1e9b8423da)
 - [`lang-link.md`](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-- [`lang-service-helper-text-fix.md`](./lang-service-helper-text-fix.md)
+- [`lang-service-helper-text-fix.md`](../integrations/_da-riconciliare/lang-service-helper-text-fix.md)
 - [`lang-service-helper-text.md`](raccolta-funzionalita-parte-a.md#lang-service-helper-text-3da2961f8a)
 - [`lang-service-provider-backlink.md`](raccolta-funzionalita-parte-a.md#lang-service-provider-backlink-b71f3c990b)
 - [`lang-service-provider-improvements.md`](raccolta-funzionalita-parte-a.md#lang-service-provider-improvements-11c10aa31b)
@@ -7588,9 +7588,9 @@ Documentation for `lang` module categorized as **integrations**.
 - [`metodi-duplicati-analisi.md`](raccolta-conoscenza-parte-b.md#metodi-duplicati-analisi-fb635dffa1)
 - [`metodiuplicati-analisi.md`](raccolta-conoscenza-parte-b.md#metodiuplicati-analisi-932187a89f)
 - [`model-factory-seeder.md`](./model-factory-seeder.md)
-- [`model-translations.md`](./model-translations.md)
+- [`model-translations.md`](../integrations/_da-riconciliare/model-translations.md)
 - [`model_translations.md`](raccolta-architettura.md#model-translations-225a96713c)
-- [`modelli-factory-seeder-analisi.md`](./modelli-factory-seeder-analisi.md)
+- [`modelli-factory-seeder-analisi.md`](../integrations/_da-riconciliare/modelli-factory-seeder-analisi.md)
 - [`modelli_factory_seeder_analisi.md`](raccolta-architettura.md#modelli-factory-seeder-analisi-9b72f8902c)
 - [`models-factory-seeder-analysis.md`](./models-factory-seeder-analysis.md)
 - [`models-factory-seeder.md`](./models-factory-seeder.md)
@@ -7637,7 +7637,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`prompt-link.md`](./prompt-link.md)
 - [`prompt-rules-link.md`](./prompt-rules-link.md)
 - [`publish.yml.md`](./publish.yml.md)
-- [`quality-analysis-.md`](./quality-analysis-.md)
+- [`quality-analysis-.md`](../integrations/_da-riconciliare/quality-analysis-.md)
 - [`quality-analysis.md`](raccolta-verifiche.md#quality-analysis-4152698ebc)
 - [`quality-improvements.md`](raccolta-verifiche.md#quality-improvements-2c0aecb22a)
 - [`quality.md`](./quality.md)
@@ -7704,9 +7704,9 @@ Documentation for `lang` module categorized as **integrations**.
 - [`resolution-permessi-lang-service.md`](./resolution-permessi-lang-service.md)
 - [`resolution-permissions-lang-service.md`](./resolution-permissions-lang-service.md)
 - [`riepilogo-correzioni-traduzioni-.md`](./riepilogo-correzioni-traduzioni-.md)
-- [`riepilogo-correzioni-traduzioni.md`](./riepilogo-correzioni-traduzioni.md)
+- [`riepilogo-correzioni-traduzioni.md`](../integrations/_da-riconciliare/riepilogo-correzioni-traduzioni.md)
 - [`riepilogo_correzioni_traduzioni.md`](./riepilogo_correzioni_traduzioni.md)
-- [`rinvex-countries-usage.md`](./rinvex-countries-usage.md)
+- [`rinvex-countries-usage.md`](../integrations/_da-riconciliare/rinvex-countries-usage.md)
 - [`rinvex_countries_usage.md`](raccolta-conoscenza-parte-b.md#rinvex-countries-usage-72d6cf0137)
 - [`risoluzione-permessi-lang-service.md`](./risoluzione-permessi-lang-service.md)
 - [`risoluzione_permessi_lang_service.md`](./risoluzione_permessi_lang_service.md)
@@ -7716,7 +7716,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`schema.md`](./schema.md)
 - [`second-brain.md`](./second-brain.md)
 - [`sprint-planning.md`](./sprint-planning.md)
-- [`static-text-translation.md`](./static-text-translation.md)
+- [`static-text-translation.md`](../integrations/_da-riconciliare/static-text-translation.md)
 - [`static_text_translation.md`](raccolta-conoscenza-parte-b.md#static-text-translation-860c352dff)
 - [`structure.md`](./structure.md)
 - [`struttura-traduzioni.md`](./struttura-traduzioni.md)
@@ -7725,16 +7725,16 @@ Documentation for `lang` module categorized as **integrations**.
 - [`syntax-errors-corrections.md`](./syntax-errors-corrections.md)
 - [`syntaxs-corrections.md`](./syntaxs-corrections.md)
 - [`traduzioni-navigation-.md`](./traduzioni-navigation-.md)
-- [`traduzioni-navigation.md`](./traduzioni-navigation.md)
+- [`traduzioni-navigation.md`](../integrations/_da-riconciliare/traduzioni-navigation.md)
 - [`traduzioni.md`](./traduzioni.md)
 - [`traduzioni_navigation.md`](raccolta-conoscenza-parte-b.md#traduzioni-navigation-95bedec38d)
-- [`translating-plural-singular-forms.md`](./translating-plural-singular-forms.md)
-- [`translating-validation-messages.md`](./translating-validation-messages.md)
+- [`translating-plural-singular-forms.md`](../integrations/_da-riconciliare/translating-plural-singular-forms.md)
+- [`translating-validation-messages.md`](../integrations/_da-riconciliare/translating-validation-messages.md)
 - [`translating_plural_singular_forms.md`](raccolta-interfaccia.md#translating-plural-singular-forms-f435064624)
 - [`translating_validation_messages.md`](raccolta-conoscenza-parte-b.md#translating-validation-messages-885ee9457c)
 - [`translation-completion.md`](./translation-completion.md)
 - [`translation-errors-correction-.md`](./translation-errors-correction-.md)
-- [`translation-errors-correction.md`](./translation-errors-correction.md)
+- [`translation-errors-correction.md`](../integrations/_da-riconciliare/translation-errors-correction.md)
 - [`translation-field-structure-complete.md`](./translation-field-structure-complete.md)
 - [`translation-field-structure.md`](./translation-field-structure.md)
 - [`translation-fields-mandatory-rule.md`](./translation-fields-mandatory-rule.md)
@@ -7744,7 +7744,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`translation-files-update-.md`](./translation-files-update-.md)
 - [`translation-files-update-67b1d4.md`](./translation-files-update-67b1d4.md)
 - [`translation-files-update-conflict-67b1d4.md`](./translation-files-update-conflict-67b1d4.md)
-- [`translation-files-update.md`](./translation-files-update.md)
+- [`translation-files-update.md`](../integrations/_da-riconciliare/translation-files-update.md)
 - [`translation-fixes-summary.md`](./translation-fixes-summary.md)
 - [`translation-fixes-sumy.md`](./translation-fixes-sumy.md)
 - [`translation-helper-text-standards.md`](./translation-helper-text-standards.md)
@@ -7757,7 +7757,7 @@ Documentation for `lang` module categorized as **integrations**.
 - [`translation-notify-conversion.md`](./translation-notify-conversion.md)
 - [`translation-preservation-rules.md`](./translation-preservation-rules.md)
 - [`translation-preservation.md`](./translation-preservation.md)
-- [`translation-refactor-complete-summary-.md`](./translation-refactor-complete-summary-.md)
+- [`translation-refactor-complete-summary-.md`](../integrations/_da-riconciliare/translation-refactor-complete-summary-.md)
 - [`translation-refactor-complete-summary.md`](raccolta-conoscenza-parte-b.md#translation-refactor-complete-summary-9ff8bc9660)
 - [`translation-refactor-complete-sumy.md`](./translation-refactor-complete-sumy.md)
 - [`translation-refactor.md`](./translation-refactor.md)
@@ -7812,11 +7812,11 @@ Documentation for `lang` module categorized as **integrations**.
 - [`volt_integration.md`](./volt_integration.md)
 - [`volt_localization_integration.md`](./volt_localization_integration.md)
 - [`widgets.md`](./widgets.md)
-- [`working-with-locales.md`](./working-with-locales.md)
+- [`working-with-locales.md`](../integrations/_da-riconciliare/working-with-locales.md)
 - [`resolution-permessi-lang-service.md`](raccolta-diagnostica.md#resolution-permessi-lang-service-6b0e2a73c6)
 - [`resolution-permissions-lang-service.md`](raccolta-sicurezza.md#resolution-permissions-lang-service-af97494d68)
 - [`riepilogo-correzioni-traduzioni-.md`](../../../riepilogo-correzioni-traduzioni-.md)
-- [`riepilogo-correzioni-traduzioni.md`](../../../riepilogo-correzioni-traduzioni.md)
+- [`riepilogo-correzioni-traduzioni.md`](../../riepilogo-correzioni-traduzioni.md)
 - [`riepilogo_correzioni_traduzioni.md`](./riepilogo_correzioni_traduzioni.md)
 - [`rinvex-countries-usage.md`](raccolta-funzionalita-parte-d.md#rinvex-countries-usage-a2e1cf4401)
 - [`rinvex_countries_usage.md`](raccolta-conoscenza-parte-b.md#rinvex-countries-usage-72d6cf0137)

@@ -1,13 +1,11 @@
 ---
-qmd: "Performance Optimization"
+qmd: "PERFORMANCE OPTIMIZATION"
 issues: []
 discussions: []
 title: "Performance Optimization — Module Lang"
-
-title: "Performance Optimization"
 type: documentation
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-12-24
 tags: [performance, optimization, tokens, context]
 related:
   - ../../docs/wiki/concepts/llm-wiki-operational-discipline.md
@@ -24,8 +22,6 @@ related:
 
 \`\`\`diff
 - 150+ rules embeddate in agents.md
-
-- 150+ rules embeddate in AGENTS.md
 + 0 rules embeddate — tutte on-demand
 \`\`\`
 

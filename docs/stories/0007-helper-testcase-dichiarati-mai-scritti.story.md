@@ -17,7 +17,7 @@ estimated_effort: "una giornata, dominata dalla lettura dei test per capirne l'i
 tags: [test, pest, testcase, difetto-runtime, coverage]
 blocked_by: []
 related:
-  - "../../../../../docs/planning-artifacts/brainstorming-phpstan-modules-2026-08-24.md"
+  - "../../../../../docs/planning-artifacts/brainstorming-phpstan-analisi-che-non-partiva.md"
   - "../../../../../docs/planning-artifacts/epics/epic-17-test-runtime-integrity.md"
   - "../../../Xot/docs/stories/17.5.xotbasepest-classe-o-script.story.md"
 ---

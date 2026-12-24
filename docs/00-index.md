@@ -26,7 +26,7 @@ Documentazione ridotta a <=100 file: solo canonica e corrente. Il materiale stor
 
 | Documento | Contenuto |
 |---|---|
-| [ARCHITECTURE.md](./ARCHITECTURE.md) | Architettura del modulo |
+| [architecture.md](./architecture.md) | Architettura del modulo |
 | [architecture/](./architecture/) | Flusso AutoLabel, struttura traduzioni |
 | [adr/](./adr/) | Decisioni architetturali (ADR 0001-0007 + indice) |
 | [contracts/](./contracts/) | Contratti delle Action e dei componenti (SSoT comportamentale) |
@@ -41,20 +41,20 @@ Documentazione ridotta a <=100 file: solo canonica e corrente. Il materiale stor
 | Documento | Contenuto |
 |---|---|
 | [README.md](./README.md) | Panoramica del sistema di traduzioni |
-| [QUICK-REFERENCE.md](./QUICK-REFERENCE.md) | Riferimento rapido |
-| [TRANSLATION-PROCESS.md](translation_process.md) | Processo di traduzione |
-| [translation_strategies.md](./translation_strategies.md) | Strategie di traduzione |
-| [translations-system.md](./translations-system.md) | Architettura sistema traduzioni |
-| [LOCALE-MANAGEMENT.md](locale_management.md) | Gestione lingue attive/default |
-| [MIGRATIONS.md](./MIGRATIONS.md) | Migrazioni del modulo |
+| [quick-reference.md](./quick-reference.md) | Riferimento rapido |
+| [TRANSLATION-PROCESS.md](wiki/reference/raccolta-funzionalita-parte-f.md#translation-process-d768ca5c7f) | Processo di traduzione |
+| [translation_strategies.md](wiki/reference/raccolta-funzionalita-parte-f.md#translation-strategies-0de8a85b89) | Strategie di traduzione |
+| [translations-system.md](wiki/reference/raccolta-funzionalita-parte-g.md#translations-system-8c630b8497) | Architettura sistema traduzioni |
+| [LOCALE-MANAGEMENT.md](wiki/reference/raccolta-funzionalita-parte-b.md#locale-management-07e6c8320e) | Gestione lingue attive/default |
+| [migrations.md](./migrations.md) | Migrazioni del modulo |
 | [mcamara_implementation_guide.md](./mcamara_implementation_guide.md) | Integrazione mcamara/laravel-localization |
-| [PERFORMANCE-OPTIMIZATION.md](./PERFORMANCE-OPTIMIZATION.md) | Ottimizzazione prestazioni |
+| [performance-optimization.md](./performance-optimization.md) | Ottimizzazione prestazioni |
 | [filament-integration.md](./filament-integration.md) | Integrazione Filament |
-| [livewire-integration.md](./livewire-integration.md) | Integrazione Livewire/Volt |
-| [laravel-localization.md](./laravel-localization.md) | URL e routing localizzati |
+| [livewire-integration.md](wiki/reference/raccolta-interfaccia.md#livewire-integration-dae815ba16) | Integrazione Livewire/Volt |
+| [laravel-localization.md](wiki/reference/raccolta-funzionalita-parte-b.md#laravel-localization-4945cbf47f) | URL e routing localizzati |
 | [language-switcher-and-flags.md](./language-switcher-and-flags.md) | Language switcher e bandiere |
 | [api-reference.md](./api-reference.md) | Riferimento API |
-| [console-commands.md](./console-commands.md) | Comandi Artisan |
+| [console-commands.md](wiki/reference/raccolta-funzionalita.md#console-commands-8fe50b3d6c) | Comandi Artisan |
 | [testing.md](./testing.md) | Testing del modulo |
 | [translation-file-editor.md](./translation-file-editor.md) | Editor file traduzioni |
 | [troubleshooting.md](./troubleshooting.md) | Risoluzione problemi |
@@ -63,11 +63,11 @@ Documentazione ridotta a <=100 file: solo canonica e corrente. Il materiale stor
 
 | Documento | Contenuto |
 |---|---|
-| [enum-translation.md](./enum-translation.md) | Traduzione Enum |
-| [translation-keys.md](./translation-keys.md) | Convenzioni chiavi di traduzione |
-| [translation-preservation.md](./translation-preservation.md) | Preservazione traduzioni esistenti |
+| [enum-translation.md](wiki/reference/raccolta-funzionalita-parte-a.md#enum-translation-78804b69e5) | Traduzione Enum |
+| [translation-keys.md](wiki/reference/raccolta-funzionalita-parte-e.md#translation-keys-a0a503acc5) | Convenzioni chiavi di traduzione |
+| [translation-preservation.md](wiki/reference/raccolta-funzionalita-parte-f.md#translation-preservation-5aa5c68e6d) | Preservazione traduzioni esistenti |
 | [pluralization-and-localization.md](./pluralization-and-localization.md) | Plurali e localizzazione |
-| [localizing-dates-and-currencies.md](./localizing-dates-and-currencies.md) | Date e valute localizzate |
+| [localizing-dates-and-currencies.md](wiki/reference/raccolta-funzionalita-parte-b.md#localizing-dates-and-currencies-d9eac4f5f1) | Date e valute localizzate |
 
 ## Link aggiuntivi (indice legacy)
 
@@ -80,27 +80,27 @@ Documenti referenziati dall'indice precedente non coperti dalle tabelle sopra:
 
 ### Configurazione e Setup
 - 🌍 **[Locale Management](./locale-management.md)** - Gestione delle lingue attive e default.
-- 🛣️ **[Route Localization](./laravel-localization-folio-integration.md)** - Integrazione con Folio e Volt per URL localizzati.
-- ⚙️ **[Service Provider](./lang-service-provider-improvements.md)** - Architettura del caricamento dinamico delle traduzioni.
+- 🛣️ **[Route Localization](wiki/reference/raccolta-funzionalita-parte-b.md#laravel-localization-folio-integration-9652cdcea5)** - Integrazione con Folio e Volt per URL localizzati.
+- ⚙️ **[Service Provider](wiki/reference/raccolta-funzionalita-parte-a.md#lang-service-provider-improvements-11c10aa31b)** - Architettura del caricamento dinamico delle traduzioni.
 
 ### Naming & Standards
 - 🚫 **[No Hardcoded Labels](./filament-label.md)** - Perché non usiamo mai `->label()` o `->placeholder()`.
-- 🗂️ **[Translation Keys](./translation-keys-best-practices.md)** - Convenzioni per la struttura delle chiavi (module::file.key).
+- 🗂️ **[Translation Keys](wiki/reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)** - Convenzioni per la struttura delle chiavi (module::file.key).
 - 📜 **[Enum Translation](./enum-translation-pattern-implementation.md)** - Pattern per la traduzione automatica degli Enum.
 
 ### Funzionalità Avanzate
-- ⚡ **[Auto-Registration](./autoregistration-commands.md)** - Comandi Artisan per scoprire e registrare nuove chiavi.
-- 🤖 **[Automatic Translations](./automatic-translations.md)** - (DAB) Integrazione con motori di traduzione esterna.
+- ⚡ **[Auto-Registration](wiki/reference/raccolta-funzionalita.md#autoregistration-commands-8ac89f03bc)** - Comandi Artisan per scoprire e registrare nuove chiavi.
+- 🤖 **[Automatic Translations](wiki/reference/raccolta-funzionalita.md#automatic-translations-9a0d497e10)** - (DAB) Integrazione con motori di traduzione esterna.
 
 ### Qualità e Testing
 - 🔬 **[Testing Guidelines](./testing.md)** - Verifica della presenza delle chiavi di traduzione.
-- 🐒 **[Chaos Monkey Translation Fallbacks](./chaos-monkey-translation-fallbacks.md)** - Protocollo di recovery su regressioni i18n.
+- 🐒 **[Chaos Monkey Translation Fallbacks](wiki/reference/raccolta-funzionalita.md#chaos-monkey-translation-fallbacks-0215337ba3)** - Protocollo di recovery su regressioni i18n.
 - ✅ **[PHPStan Analysis](./phpstan-analysis-lang.md)** - Report di conformità Level 10.
 
 ### Manutenzione e dipendenze
 - 🗑️ **[Cleanup Plan](./docs-naming-convention-fix.md)** - Rimozione dei 260+ file obsoleti.
-- [Dependency intelligence](dependency-intelligence.md)
-- [Package Dependency Chaos Map](package-dependency-chaos-map.md)
+- [Dependency intelligence](wiki/reference/raccolta-funzionalita.md#dependency-intelligence-535a24e29f)
+- [Package Dependency Chaos Map](wiki/reference/raccolta-funzionalita-parte-c.md#package-dependency-chaos-map-726eb1c339)
 - [Riferimento composer packages](../../../../bashscripts/ai/wiki/memories/composer-packages-reference.md)
 
 ## Lavoro in corso

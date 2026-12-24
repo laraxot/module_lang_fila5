@@ -6,11 +6,12 @@ module: "Lang"
 type: concept
 tags: [migration, filament, 4]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-12-24
 qmd: "migration filament 4"
 related:
   - "./italian-text-refined-audit-report.md"
 ---
+
 # Changelog
 
 All notable changes to `:package_name` will be documented in this file.

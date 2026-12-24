@@ -13,7 +13,7 @@ related:
   - ./translation-files.md
   - ./language-switcher-and-flags.md
   - ./adr/0007-missing-translations-written-only-in-local.md
-  - ./filament-table-architecture.md
+  - wiki/reference/raccolta-interfaccia.md#filament-table-architecture-6fd8db3506
 ---
 # Editor dei file di traduzione
 

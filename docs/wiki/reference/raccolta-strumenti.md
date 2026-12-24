@@ -702,7 +702,7 @@ Related:
 
 ## Related Documentation
 
-- [Project Wiki Integration](../README.md)
+- [Project Wiki Integration](../../README.md)
 - [Project Wiki Agent Instructions](../AGENTS.md)
 - [Module Documentation](../../README.md)
 
@@ -860,7 +860,7 @@ Related:
 
 ## Related Documentation
 
-- [Project Wiki Integration](../README.md)
+- [Project Wiki Integration](../../README.md)
 - [Project Wiki Agent Instructions](../AGENTS.md)
 - [Module Documentation](../../README.md)
 
@@ -1026,7 +1026,7 @@ Related:
 
 ## Related Documentation
 
-- [Project Wiki Integration](../README.md)
+- [Project Wiki Integration](../../README.md)
 - [Project Wiki Agent Instructions](../AGENTS.md)
 - [Module Documentation](../../README.md)
 
@@ -2171,7 +2171,7 @@ Related:
 
 ## Related Documentation
 
-- [Project Wiki Integration](../README.md)
+- [Project Wiki Integration](../../README.md)
 - [Project Wiki Agent Instructions](../../../../../../AGENTS.md)
 - [Module Documentation](../../README.md)
 

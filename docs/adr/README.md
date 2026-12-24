@@ -50,7 +50,7 @@ Questo README è l'indice di riferimento della cartella: ogni ADR vi compare com
 
 ## ADR presenti
 
-Indice machine-readable con stato: index.md (INDEX.md è uno stub `superseded`).
+Indice machine-readable con stato: [index.md](index.md).
 
 | ADR | Decisione | Conferma |
 |---|---|---|
@@ -86,7 +86,6 @@ Misura del 2026-11-26, su 7 ADR vivi e 2 stub.
 
 - `0002` ripete in forma locale Xot ADR [0037](../../../Xot/docs/adr/0037-translation-key-protocol.md) (stessa forma di chiave, `decision-makers: [Xot, Lang]`): tenerlo o marcarlo `superseded`?
 - `0003` e `0004` descrivono la stessa scelta (le etichette Filament si configurano con `configureUsing` dai file di lingua del modulo): fonderli?
-- `INDEX.md` (stub) e `index.md` in questa cartella differiscono solo per le maiuscole: su filesystem insensibili alle maiuscole collidono.
 
 <!-- harness:owner-map:v1 -->
 

@@ -1,15 +1,13 @@
 ---
-qmd: "Index"
+qmd: "INDEX"
 issues: []
 discussions: []
-title: "lang — product"
-
-title: "Index"
+title: "Lang — Product"
 module: lang
 type: product
 tags: [product, modules, lang]
 created: 2026-08-24
-updated: 2026-08-24
+updated: 2026-12-24
 ---
 
 # lang — product
@@ -17,8 +15,6 @@ updated: 2026-08-24
 Documentation for `lang` module categorized as **product**.
 
 ## Files
-
-- [`index-3.md`](./index.md)
 
 - [`index.md`](./index.md)
 - [`product-strategy.md`](../../../product-strategy.md)

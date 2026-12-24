@@ -185,9 +185,9 @@ Il LangServiceProvider è un componente fondamentale di <nome progetto> che gest
 
 La documentazione completa del LangServiceProvider è disponibile nel modulo Lang:
 
-- [Analisi e Proposte di Miglioramento](../../lang-service-provider.md)
-- [Analisi e Proposte di Miglioramento](../../lang-service-provider.md)
-- [Analisi e Proposte di Miglioramento](../../lang-service-provider.md)
+- [Analisi e Proposte di Miglioramento](../reference/raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
+- [Analisi e Proposte di Miglioramento](../reference/raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
+- [Analisi e Proposte di Miglioramento](../reference/raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
 
 ## Caratteristiche Principali
 
@@ -1293,13 +1293,13 @@ Nel campo `value`, il valore di `helper_text` era uguale alla chiave del padre (
 ## Collegamenti
 
 ### Documentazione Correlata
-- [Translation Standards](../../translation-standards.md)
-- [Helper Text Rules](../../translation-helper-text-standards.md)
-- [Lang Service Provider](../../lang-service-provider.md)
+- [Translation Standards](../reference/raccolta-funzionalita-parte-f.md#translation-standards-dce886a952)
+- [Helper Text Rules](../reference/raccolta-funzionalita-parte-e.md#translation-helper-text-standards-b5aa1eeda1)
+- [Lang Service Provider](../reference/raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
 
 ### Regole Applicate
 - [Regola Helper Text Critica](../../../docs/translation-helper-text-critical-rule.md)
-- [Struttura Espansa Traduzioni](../../struttura-traduzioni.md)
+- [Struttura Espansa Traduzioni](../reference/raccolta-funzionalita-parte-d.md#struttura-traduzioni-be63010634)
 - [Convenzioni Multi-Lingua](../../../../docs/multi-language-conventions.md)
 
 ## Note Implementative
@@ -1470,13 +1470,13 @@ Nel campo `value`, il valore di `helper_text` era uguale alla chiave del padre (
 ## Collegamenti
 
 ### Documentazione Correlata
-- [Translation Standards](../../translation-standards.md)
-- [Helper Text Rules](../../translation-helper-text-standards.md)
-- [Lang Service Provider](../../lang-service-provider.md)
+- [Translation Standards](../reference/raccolta-funzionalita-parte-f.md#translation-standards-dce886a952)
+- [Helper Text Rules](../reference/raccolta-funzionalita-parte-e.md#translation-helper-text-standards-b5aa1eeda1)
+- [Lang Service Provider](../reference/raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
 
 ### Regole Applicate
 - [Regola Helper Text Critica](../../docs/translation-helper-text-critical-rule.md)
-- [Struttura Espansa Traduzioni](../../struttura-traduzioni.md)
+- [Struttura Espansa Traduzioni](../reference/raccolta-funzionalita-parte-d.md#struttura-traduzioni-be63010634)
 - [Convenzioni Multi-Lingua](../../../docs/multi-language-conventions.md)
 
 ## Note Implementative

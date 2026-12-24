@@ -455,7 +455,7 @@ php artisan lang:install
 - [Quick Start](quick-start.md)
 - [Configuration](configuration.md)
 - [Usage Guide](usage-guide.md)
-- [Translation Management](../../translation-management.md)
+- [Translation Management](../reference/raccolta-funzionalita-parte-e.md#translation-management-e8c2607011)
 - [Best Practices](best-practices.md)
 - [API Reference](api-reference.md)
 

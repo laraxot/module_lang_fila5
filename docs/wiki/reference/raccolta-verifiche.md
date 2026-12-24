@@ -1165,7 +1165,7 @@ return array(
 ---
 
 **Ultimo aggiornamento**: 2025-01-06
-- [Regole Traduzioni](../../../docs/translation-standards.md)
+- [Regole Traduzioni](raccolta-funzionalita-parte-f.md#translation-standards-dce886a952)
 - [Regole Traduzioni](../../../../docs/translation-standards.md)
 - [Best Practices Filament](../../../docs/FILAMENT-BEST-PRACTICES.md)
 - [Convenzioni Laraxot](../../../docs/laraxot_conventions.md)
@@ -1173,7 +1173,7 @@ return array(
 ---
 
 **Ultimo aggiornamento**: 2025-01-06
-- [Regole Traduzioni](../../../docs/translation-standards.md)
+- [Regole Traduzioni](raccolta-funzionalita-parte-f.md#translation-standards-dce886a952)
 - [Regole Traduzioni](../../../../docs/translation-standards.md)
 - [Best Practices Filament](../../../docs/FILAMENT-BEST-PRACTICES.md)
 - [Convenzioni Laraxot](../../../docs/laraxot_conventions.md)
@@ -1554,7 +1554,7 @@ return array(
 ---
 
 **Ultimo aggiornamento**: 2025-01-06
-- [Regole Traduzioni](../../../docs/translation-standards.md)
+- [Regole Traduzioni](raccolta-funzionalita-parte-f.md#translation-standards-dce886a952)
 - [Regole Traduzioni](../../../../docs/translation-standards.md)
 - [Best Practices Filament](../../../docs/FILAMENT-BEST-PRACTICES.md)
 - [Convenzioni Laraxot](../../../docs/laraxot_conventions.md)
@@ -1575,7 +1575,7 @@ return array(
 ---
 
 **Ultimo aggiornamento**: 2025-01-06
-- [Regole Traduzioni](../../../docs/translation-standards.md)
+- [Regole Traduzioni](raccolta-funzionalita-parte-f.md#translation-standards-dce886a952)
 - [Regole Traduzioni](../../../../docs/translation-standards.md)
 - [Best Practices Filament](../../../docs/FILAMENT-BEST-PRACTICES.md)
 - [Convenzioni Laraxot](../../../docs/laraxot_conventions.md)

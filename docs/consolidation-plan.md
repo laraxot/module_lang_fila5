@@ -1,9 +1,9 @@
 ---
-title: "consolidation plan"
+title: "Consolidation Plan"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-12-24
 qmd: "consolidation plan"
 issues: []
 discussions: []
@@ -16,16 +16,6 @@ discussions: []
 **Target:** ≤30 files at root  
 **Strategy:** Delete duplicates → Consolidate by topic → Move research to wiki/
 
----
-
-title: "consolidation plan"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "consolidation plan"
-issues: []
-discussions: []
 ## Quick Stats
 
 | Category | Current | Target | Action |
@@ -177,7 +167,7 @@ mv MCAMARA_IMPLEMENTATION_GUIDE.md wiki/overviews/
 laravel/Modules/Lang/docs/
 ├── README.md                         # Entry point (anchor for all docs)
 ├── PHPSTAN_L10.md                   # Technical status & fixes
-├── MIGRATIONS.md                    # Schema/migrations
+├── migrations.md                    # Schema/migrations
 ├── product-strategy.md              # Product vision (optional: move to wiki/)
 ├── LOCALE_MANAGEMENT.md             # Locale management basics
 │

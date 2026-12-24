@@ -107,7 +107,7 @@ Molte traduzioni utilizzano ancora il pattern `.navigation` invece di traduzioni
 - ✅ Coerenza terminologica tra moduli
 
 ## Collegamenti Correlati
-- [Errori Comuni Traduzione](../../../errori_comuni_traduzione.md)
+- [Errori Comuni Traduzione](../../reference/raccolta-diagnostica.md#errori-comuni-traduzione-ec1d317150)
 - [Correzioni Errori Sintassi 2025](../correzioni_errori_sintassi_2025.md)
 - [Best Practices Traduzioni](../../Xot/docs/TRANSLATION_RULES.md)
 

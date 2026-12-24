@@ -4177,8 +4177,8 @@ status: draft
 
 Questo file veniva da `docs/wiki/integrations/modules/lang/PROJECT-STRUCTURE.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
-- versione del modulo: `laravel/Modules/Lang/docs/PROJECT-STRUCTURE.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/PROJECT-STRUCTURE.md`
+- versione del modulo: `laravel/Modules/Lang/docs/project-structure.md`
+- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/project-structure.md`
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
@@ -5285,7 +5285,7 @@ if ($country) {
 - [Translation File Management](translation-file-management.md)
 - [Filament Components](filament.md)
 - [Localization System](laravel-localization.md)
-- [Static Text Translation](static-text-translation.md)
+- [Static Text Translation](../integrations/_da-riconciliare/static-text-translation.md)
 - [Translation File Management](raccolta-funzionalita-parte-e.md#translation-file-management-46c01bb943)
 - [Filament Components](filament.md)
 - [Localization System](laravel-localization.md)

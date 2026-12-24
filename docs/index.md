@@ -6,12 +6,13 @@ module: "Lang"
 type: concept
 tags: [filament4, migration]
 created: 2026-07-14
-updated: 2026-07-14
+updated: 2026-12-24
 qmd: "filament4 migration"
 related:
   - "./italian-text-refined-audit-report.md"
 status: draft
 ---
+
 updated: 2026-10-14
 qmd: "filament4 migration"
 related:
@@ -414,6 +415,12 @@ php artisan lang:debug [--log-missing] [--log-performance]
 Modulo: Lang
 
 <!-- auto-generato: elencare i file .md presenti -->
+
+- [BMAD](./bmad/00-index.md)
+- [ECC](./ecc/00-index.md)
+- [Audit](./bmad/audit.md)
+
+## Pack qualità
 
 - [BMAD](./bmad/00-index.md)
 - [ECC](./ecc/00-index.md)

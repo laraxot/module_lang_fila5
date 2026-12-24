@@ -136,9 +136,9 @@ php artisan tinker
 ## Collegamenti Correlati
 
 ### Documentazione Modulo Lang:
-- [Errori Comuni Traduzione](errori_comuni_traduzione.md)
+- [Errori Comuni Traduzione](wiki/reference/raccolta-diagnostica.md#errori-comuni-traduzione-ec1d317150)
 - [Correzioni Errori Sintassi 2025](correzioni_errori_sintassi_2025.md)
-- [Traduzioni Navigation 2025](traduzioni_navigation_2025.md)
+- [Traduzioni Navigation 2025](wiki/reference/raccolta-funzionalita-parte-e.md#traduzioni-navigation-2025-9302d3cf35)
 
 ### Documentazione Tema:
 - [Traduzioni Mancanti Appointment 2025](../../../Themes/One/docs/traduzioni_mancanti_appointment_2025.md)
@@ -269,9 +269,9 @@ php artisan tinker
 ## Collegamenti Correlati
 
 ### Documentazione Modulo Lang:
-- [Errori Comuni Traduzione](errori_comuni_traduzione.md)
+- [Errori Comuni Traduzione](wiki/reference/raccolta-diagnostica.md#errori-comuni-traduzione-ec1d317150)
 - [Correzioni Errori Sintassi 2025](correzioni_errori_sintassi_2025.md)
-- [Traduzioni Navigation 2025](traduzioni_navigation_2025.md)
+- [Traduzioni Navigation 2025](wiki/reference/raccolta-funzionalita-parte-e.md#traduzioni-navigation-2025-9302d3cf35)
 
 ### Documentazione Tema:
 - [Traduzioni Mancanti Appointment 2025](../../../Themes/One/docs/traduzioni_mancanti_appointment_2025.md)

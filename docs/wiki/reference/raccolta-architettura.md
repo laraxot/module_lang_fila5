@@ -104,7 +104,7 @@ tags: [docs, lang]
 
 # Alias: ARCHITECTURE Lang
 
-Canonico: [bmad/architecture.md](raccolta-storie-e-requisiti.md#architecture-93fb08bfac). Regole brevi: [architecture.md](./architecture.md). Indice: [00-INDEX.md](./00-INDEX.md).
+Canonico: [bmad/architecture.md](raccolta-storie-e-requisiti.md#architecture-93fb08bfac). Regole brevi: [architecture.md](../../architecture.md). Indice: [00-INDEX.md](./00-INDEX.md).
 
 
 <a id="migrations-cb9d5b8565"></a>
@@ -13212,8 +13212,8 @@ superseded_by: on-demand-pattern.divergenza.md
 
 Questo file veniva da `docs/wiki/integrations/modules/lang/ON-DEMAND-PATTERN.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
-- versione del modulo: `laravel/Modules/Lang/docs/ON-DEMAND-PATTERN.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/ON-DEMAND-PATTERN.md`
+- versione del modulo: `laravel/Modules/Lang/docs/on-demand-pattern.md`
+- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/on-demand-pattern.md`
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
@@ -14186,8 +14186,8 @@ status: draft
 
 Questo file veniva da `docs/wiki/integrations/modules/lang/ON-DEMAND-PATTERN.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
-- versione del modulo: `laravel/Modules/Lang/docs/ON-DEMAND-PATTERN.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/ON-DEMAND-PATTERN.md`
+- versione del modulo: `laravel/Modules/Lang/docs/on-demand-pattern.md`
+- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/on-demand-pattern.md`
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 

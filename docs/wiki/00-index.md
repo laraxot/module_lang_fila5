@@ -21,12 +21,12 @@ related:
 
 ## 🏗️ **Configurazione e Setup**
 - 🌍 **[Locale Management](./locale-management.md)** - Gestione delle lingue attive e default.
-- 🛣️ **[Route Localization](../laravel-localization-folio-integration.md)** - Integrazione con Folio e Volt per URL localizzati.
-- ⚙️ **[Service Provider](../lang-service-provider-improvements.md)** - Architettura del caricamento dinamico delle traduzioni.
+- 🛣️ **[Route Localization](reference/raccolta-funzionalita-parte-b.md#laravel-localization-folio-integration-9652cdcea5)** - Integrazione con Folio e Volt per URL localizzati.
+- ⚙️ **[Service Provider](reference/raccolta-funzionalita-parte-a.md#lang-service-provider-improvements-11c10aa31b)** - Architettura del caricamento dinamico delle traduzioni.
 
 ## 🏷️ **Naming & Standards**
 - 🚫 **[No Hardcoded Labels](../filament-label.md)** - Perché non usiamo mai `->label()` o `->placeholder()`.
-- 🗂️ **[Translation Keys](../translation-keys-best-practices.md)** - Convenzioni per la struttura delle chiavi (module::file.key).
+- 🗂️ **[Translation Keys](reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)** - Convenzioni per la struttura delle chiavi (module::file.key).
 - 📜 **[Enum Translation](./enum-translation-pattern-implementation.md)** - Pattern per la traduzione automatica degli Enum.
 
 ## 🚀 **Funzionalità Avanzate**
@@ -37,7 +37,7 @@ related:
 ## 🧪 **Qualità e Testing**
 - ✅ **[PHPStan Analysis](./phpstan-analysis-lang.md)** - Report di conformità Level 10.
 - 🔬 **[Testing Guidelines](./testing.md)** - Verifica della presenza delle chiavi di traduzione.
-- 🐒 **[Chaos Monkey Translation Fallbacks](./chaos-monkey-translation-fallbacks.md)** - Protocollo di recovery su regressioni i18n.
+- 🐒 **[Chaos Monkey Translation Fallbacks](reference/raccolta-conoscenza-parte-a.md#chaos-monkey-translation-fallbacks-cc122413ac)** - Protocollo di recovery su regressioni i18n.
 
 ## 🧹 **Manutenzione**
 - 🗑️ **[Cleanup Plan](./docs-naming-convention-fix.md)** - Rimozione dei 260+ file obsoleti.
@@ -55,4 +55,4 @@ related:
 
 ## Dependency Intelligence
 
-- [Dependency intelligence](../dependency-intelligence.md)
+- [Dependency intelligence](reference/raccolta-funzionalita.md#dependency-intelligence-535a24e29f)

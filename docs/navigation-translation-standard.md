@@ -9,7 +9,7 @@ created: 2026-09-17
 updated: 2026-12-09
 tags: [traduzioni, filament, navigazione]
 related:
-  - ./translation-keys-best-practices.md
+  - wiki/reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93
   - ./TRANSLATION_PROCESS.md
 ---
 

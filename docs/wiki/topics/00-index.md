@@ -25,12 +25,12 @@ _Fonte: `00-index.md`_
 
 ## 🏗️ **Configurazione e Setup**
 - 🌍 **[Locale Management](./locale-management.md)** - Gestione delle lingue attive e default.
-- 🛣️ **[Route Localization](../../laravel-localization-folio-integration.md)** - Integrazione con Folio e Volt per URL localizzati.
-- ⚙️ **[Service Provider](../../lang-service-provider-improvements.md)** - Architettura del caricamento dinamico delle traduzioni.
+- 🛣️ **[Route Localization](../reference/raccolta-funzionalita-parte-b.md#laravel-localization-folio-integration-9652cdcea5)** - Integrazione con Folio e Volt per URL localizzati.
+- ⚙️ **[Service Provider](../reference/raccolta-funzionalita-parte-a.md#lang-service-provider-improvements-11c10aa31b)** - Architettura del caricamento dinamico delle traduzioni.
 
 ## 🏷️ **Naming & Standards**
 - 🚫 **[No Hardcoded Labels](../../filament-label.md)** - Perché non usiamo mai `->label()` o `->placeholder()`.
-- 🗂️ **[Translation Keys](../../translation-keys-best-practices.md)** - Convenzioni per la struttura delle chiavi (module::file.key).
+- 🗂️ **[Translation Keys](../reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)** - Convenzioni per la struttura delle chiavi (module::file.key).
 - 📜 **[Enum Translation](./enum-translation-pattern-implementation.md)** - Pattern per la traduzione automatica degli Enum.
 
 ## 🚀 **Funzionalità Avanzate**

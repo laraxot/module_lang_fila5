@@ -19,8 +19,8 @@ tags:
 estimated_effort: "0.5 dev-day"
 blocked_by: []
 related:
-  - "../epics/lang-epics-and-stories.md"
-  - "../conflict_resolution_autolabelaction.md"
+  - "../wiki/reference/raccolta-storie-e-requisiti.md#lang-epics-and-stories-9a55499378"
+  - "../wiki/reference/raccolta-architettura.md#conflict-resolution-autolabelaction-86b03c421a"
   - "../../../User/lang/it/user/validation.php"
   - "../../../User/lang/lang/it/validation.php"
 owned_scope:

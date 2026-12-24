@@ -1762,11 +1762,11 @@ Se la localizzazione dei path è fondamentale, valuta se usare ancora le rotte c
 - [Documentazione ufficiale mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
 - [Documentazione Laravel Folio](https://laravel.com/project_docs/12.x/folio)
 - [Esempio di mapping rotte](https://github.com/mcamara/laravel-localization#translated-routes)
-- [FAQ e problemi comuni](../../translations-faq.md)
+- [FAQ e problemi comuni](../reference/raccolta-funzionalita-parte-g.md#translations-faq-2dadb1a948)
 - [Guida language switcher](Modules/Lang/project_docs/readme.md)
-- [FAQ e problemi comuni](../../translations-faq.md)
+- [FAQ e problemi comuni](../reference/raccolta-funzionalita-parte-g.md#translations-faq-2dadb1a948)
 - [Guida language switcher](Modules/Lang/project_docs/readme.md)
-- [FAQ e problemi comuni](../../translations-faq.md)
+- [FAQ e problemi comuni](../reference/raccolta-funzionalita-parte-g.md#translations-faq-2dadb1a948)
 - [Guida language switcher](Modules/Lang/project_docs/readme.md)
 
 ---
@@ -1913,10 +1913,10 @@ Se la localizzazione dei path è fondamentale, valuta se usare ancora le rotte c
 - [Documentazione ufficiale mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
 - [Documentazione Laravel Folio](https://laravel.com/docs/12.x/folio)
 - [Esempio di mapping rotte](https://github.com/mcamara/laravel-localization#translated-routes)
-- [FAQ e problemi comuni](../../translations-faq.md)
-- [Guida language switcher](Modules/Lang/docs/readme.md)
-- [FAQ e problemi comuni](../../translations-faq.md)
-- [Guida language switcher](Modules/Lang/docs/readme.md)
+- [FAQ e problemi comuni](../reference/raccolta-funzionalita-parte-g.md#translations-faq-2dadb1a948)
+- [Guida language switcher](Modules/Lang/docs/README.md)
+- [FAQ e problemi comuni](../reference/raccolta-funzionalita-parte-g.md#translations-faq-2dadb1a948)
+- [Guida language switcher](Modules/Lang/docs/README.md)
 
 ---
 
@@ -1925,8 +1925,8 @@ Se la localizzazione dei path è fondamentale, valuta se usare ancora le rotte c
 ---
 
 **Se vuoi che aggiorni direttamente la documentazione o vuoi esempi pratici di override/mapping path Folio, chiedi pure!**
-- [FAQ e problemi comuni](../../translations-faq.md)
-- [Guida language switcher](Modules/Lang/docs/readme.md)
+- [FAQ e problemi comuni](../reference/raccolta-funzionalita-parte-g.md#translations-faq-2dadb1a948)
+- [Guida language switcher](Modules/Lang/docs/README.md)
 
 ---
 
@@ -1951,7 +1951,7 @@ related:
 # Implementazione della Localizzazione
 
 ## Collegamenti correlati
-- [Documentazione centrale](/docs/readme.md)
+- [Documentazione centrale](/docs/README.md)
 - [Collegamenti documentazione](/docs/collegamenti-documentazione.md)
 - [Regole Traduzioni Lang](/laravel/Modules/Lang/docs/translation_keys_rules.md)
 - [Componenti SVG Bandiere](/laravel/Modules/UI/docs/FLAGS_COMPONENTS.md)
@@ -2110,7 +2110,7 @@ Seguendo queste linee guida, è possibile implementare correttamente la localizz
 # Implementazione della Localizzazione
 
 ## Collegamenti correlati
-- [Documentazione centrale](/docs/readme.md)
+- [Documentazione centrale](/docs/README.md)
 - [Collegamenti documentazione](/docs/collegamenti-documentazione.md)
 - [Regole Traduzioni Lang](/laravel/Modules/Lang/docs/translation_keys_rules.md)
 - [Componenti SVG Bandiere](/laravel/Modules/UI/docs/FLAGS_COMPONENTS.md)
@@ -3313,13 +3313,13 @@ related:
 
 ## Collegamenti correlati
 - [README modulo Lang](./readme.md)
-- [Best Practices Chiavi di Traduzione](../../translation-keys-best-practices.md)
+- [Best Practices Chiavi di Traduzione](../reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)
 - [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/header_language_selector_with_flags.md)
 - [README modulo Lang](./readme.md)
-- [Best Practices Chiavi di Traduzione](../../translation-keys-best-practices.md)
+- [Best Practices Chiavi di Traduzione](../reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)
 - [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/header_language_selector_with_flags.md)
 - [README modulo Lang](./readme.md)
-- [Best Practices Chiavi di Traduzione](../../translation-keys-best-practices.md)
+- [Best Practices Chiavi di Traduzione](../reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)
 - [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/HEADER_LANGUAGE_SELECTOR_WITH_FLAGS.md)
 
 - [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/header_language_selector_with_flags.md)
@@ -3555,13 +3555,13 @@ Questi middleware sono già configurati  e non è necessario modificarli.
 
 ## Collegamenti correlati
 - [README modulo Lang](./readme.md)
-- [Best Practices Chiavi di Traduzione](../../translation-keys-best-practices.md)
+- [Best Practices Chiavi di Traduzione](../reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)
 - [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/header_language_selector_with_flags.md)
 - [README modulo Lang](./readme.md)
-- [Best Practices Chiavi di Traduzione](../../translation-keys-best-practices.md)
+- [Best Practices Chiavi di Traduzione](../reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)
 - [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/header_language_selector_with_flags.md)
 - [README modulo Lang](./readme.md)
-- [Best Practices Chiavi di Traduzione](../../translation-keys-best-practices.md)
+- [Best Practices Chiavi di Traduzione](../reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)
 - [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/HEADER_LANGUAGE_SELECTOR_WITH_FLAGS.md)
 
 - [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/header_language_selector_with_flags.md)
@@ -3916,9 +3916,9 @@ This document provides metadata for Cursor about the integration of `mcamara/lar
   ],
   ```
 - Consulta anche:
-  - [translation-keys-best-practices.md](../../translation-keys-best-practices.md)
-  - [translation_keys_rules.md](../../translation_keys_rules.md)
-  - [filament-translations.md](../../filament-translations.md)
+  - [translation-keys-best-practices.md](../reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)
+  - [translation_keys_rules.md](../reference/raccolta-funzionalita-parte-f.md#translation-keys-rules-e159120be0)
+  - [filament-translations.md](../reference/raccolta-interfaccia.md#filament-translations-75ae805fd0)
   - [docs <nome progetto>](../../../<nome progetto>/docs/translations.md)
 ## Modifiche Suggerite
 
@@ -4389,8 +4389,8 @@ Se la localizzazione dei path è fondamentale, valuta se usare ancora le rotte c
 - [Documentazione ufficiale mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
 - [Documentazione Laravel Folio](https://laravel.com/docs/12.x/folio)
 - [Esempio di mapping rotte](https://github.com/mcamara/laravel-localization#translated-routes)
-- [FAQ e problemi comuni](../../translations-faq.md)
-- [Guida language switcher]([project-root]/laravel/Modules/Lang/docs/readme.md)
+- [FAQ e problemi comuni](../reference/raccolta-funzionalita-parte-g.md#translations-faq-2dadb1a948)
+- [Guida language switcher]([project-root]/laravel/Modules/Lang/docs/README.md)
 
 ---
 
@@ -4620,7 +4620,7 @@ related:
 # Implementazione della Localizzazione 
 
 ## Collegamenti correlati
-- [Documentazione centrale](/docs/readme.md)
+- [Documentazione centrale](/docs/README.md)
 - [Collegamenti documentazione](/docs/collegamenti-documentazione.md)
 - [Regole Traduzioni Lang](/laravel/Modules/Lang/docs/translation_keys_rules.md)
 - [Componenti SVG Bandiere](/laravel/Modules/UI/docs/FLAGS_COMPONENTS.md)
@@ -5121,7 +5121,7 @@ related:
 
 ## Collegamenti correlati
 - [README modulo Lang](./readme.md)
-- [Best Practices Chiavi di Traduzione](../../translation-keys-best-practices.md)
+- [Best Practices Chiavi di Traduzione](../reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)
 - [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/HEADER_LANGUAGE_SELECTOR_WITH_FLAGS.md)
 
 - [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/header_language_selector_with_flags.md)

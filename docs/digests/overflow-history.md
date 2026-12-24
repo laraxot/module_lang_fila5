@@ -560,7 +560,7 @@ Eliminate duplicates, apply BMAD structure, zero orphans.
 
 ## Inventario
 
-Canoniche: [`docs/bmad/architecture`](../architecture/), [`brainstorming`](../brainstorming/), [`epics`](../epics/), [`stories`](../stories/), [`docs/wiki`](../../wiki/).
+Canoniche: [`docs/bmad/architecture`](../architecture/), [`brainstorming`](../brainstorming/), [`epics`](../wiki/reference/raccolta-storie-e-requisiti.md), [`stories`](../stories/), [`docs/wiki`](../../wiki/).
 
 Legacy: [`docs/integration`](../../integration/), [`docs/_integration`](../../_integration/), [`docs/raw`](../../raw/), [`docs/roadmap`](../../roadmap/), [`docs/chat`](../../c
 
@@ -2267,7 +2267,7 @@ Risoluzione deterministica per singolo blocco: lato non vuoto, superset, metadat
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [advanced.md](../../../Media/docs/html2pdf/advanced.md)
+→ [advanced.md](../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#advanced-6832084d7e)
 
 ### `html2pdf/laravel.md` — Html2Pdf — laravel
 
@@ -2276,7 +2276,7 @@ Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https:/
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [laravel.md](../../../Media/docs/html2pdf/laravel.md)
+→ [laravel.md](../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#laravel-fcf9868e36)
 
 ### `html2pdf/security.md` — Html2Pdf: security
 
@@ -2294,7 +2294,7 @@ Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https:/
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [styling.md](../../../Media/docs/html2pdf/styling.md)
+→ [styling.md](../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#styling-b6f1fd2379)
 
 ### `html2pdf/usage.md` — Html2Pdf — usage
 
@@ -2303,7 +2303,7 @@ Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https:/
 
 Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
 
-→ [usage.md](../../../Media/docs/html2pdf/usage.md)
+→ [usage.md](../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#usage-d586d31a41)
 
 ### `ide-helper-sushi-pattern.md` — IDE Helper + Sushi: Pattern di Caricamento Lazy
 
@@ -2345,9 +2345,9 @@ php artisan module_lang:install
 
 ```
 ## Collegamenti tra versioni di installation.md
-* [installation.md](../../../Xot/docs/filament/installation.md)
-* [installation.md](../../../Xot/docs/installation.md)
-* [installation.md](../../../Xot/docs/base/installation.md)
+* [installation.md](../../../Xot/docs/wiki/reference/raccolta-interfaccia.md#installation-cb46bdc2c6)
+* [installation.md](../../../Xot/docs/wiki/reference/raccolta-strumenti.md#installation-a0ab6b4c22)
+* [installation.md](../../../Xot/docs/wiki/reference/raccolta-strumenti.md#installation-aba609ccc7)
 * [installation.md](../../../User/docs/installation.md)
 * [installation.md](../../../Lang/docs/installation.md)
 
@@ -4521,7 +4521,7 @@ This module follows the global Laraxot coding standards.
 
 - [Coding Standards](../../../../docs/laraxot-coding-standards.md)
 - [Chaos Monkey Translation Fallbacks](./chaos-monkey-translation-fallbacks.md)
-- [Package Dependency Chaos Map](../package-dependency-chaos-map.md)
+- [Package Dependency Chaos Map](../wiki/reference/raccolta-funzionalita-parte-c.md#package-dependency-chaos-map-726eb1c339)
 
 ### `rules-testing-no-migrate-fresh.md` — CRITICAL ARCHITECTURE RULE: NO MIGRATE:FRESH
 

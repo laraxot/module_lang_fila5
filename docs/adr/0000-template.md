@@ -6,7 +6,7 @@ qmd: "0000 template adr MADR harness NNNN-slug"
 ---
 
 <!-- File: docs/adr/NNNN-titolo-con-trattini.md · formato MADR breve (harness).
-     Il basename DEVE iniziare con NNNN- (es. 0001-...). Eccezioni: README.md, INDEX.md, 0000-template.md.
+     Il basename DEVE iniziare con NNNN- (es. 0001-...). Eccezioni: README.md, index.md, 0000-template.md.
      Le intestazioni sono quelle italiane che il test Xot `PackagesHaveContractsAndAdrTest` controlla
      (`## Contesto`, `## Decisione`, `## Alternative scartate`, `## Conseguenze`): non tradurle in inglese.
      Scrivi un ADR solo se la decisione è difficile da invertire, sorprendente e frutto di un trade-off reale. -->

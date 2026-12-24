@@ -191,11 +191,11 @@ related:
 
 ## 4. Collegamenti correlati
 
-- [translations-faq.md](../../../translations-faq.md)
-- [TRANSLATION_KEYS_BEST_PRACTICES.md](../../../translation-keys-best-practices.md)
+- [translations-faq.md](../../reference/raccolta-funzionalita-parte-g.md#translations-faq-2dadb1a948)
+- [TRANSLATION_KEYS_BEST_PRACTICES.md](../../reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)
 ---
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](./TRANSLATION_KEYS_BEST_PRACTICES.md)
-- [translations-storage.md](../../../translations-storage.md)
+- [translations-storage.md](../../reference/raccolta-funzionalita-parte-g.md#translations-storage-65615e04d8)
 - [translation-process.md](./translation-process.md)
 - [readme.md](./readme.md)
 # Plurale/Singolare e Localizzazione Date/Valute
@@ -378,9 +378,9 @@ related:
 
 ## 4. Collegamenti correlati
 
-- [translations-faq.md](../../../translations-faq.md)
-- [TRANSLATION_KEYS_BEST_PRACTICES.md](../../../translation-keys-best-practices.md)
-- [translations-storage.md](../../../translations-storage.md)
+- [translations-faq.md](../../reference/raccolta-funzionalita-parte-g.md#translations-faq-2dadb1a948)
+- [TRANSLATION_KEYS_BEST_PRACTICES.md](../../reference/raccolta-conoscenza.md#translation-keys-best-practices-beb0767b93)
+- [translations-storage.md](../../reference/raccolta-funzionalita-parte-g.md#translations-storage-65615e04d8)
 - [translation-process.md](./translation-process.md)
 - [readme.md](./readme.md)
 - [readme.md](./readme.md)
@@ -389,6 +389,6 @@ related:
 - [readme.md](./readme.md)
 ---
 - [TRANSLATION_KEYS_BEST_PRACTICES.md](./TRANSLATION_KEYS_BEST_PRACTICES.md)
-- [translations-storage.md](../../../translations-storage.md)
+- [translations-storage.md](../../reference/raccolta-funzionalita-parte-g.md#translations-storage-65615e04d8)
 - [translation-process.md](./translation-process.md)
 - [readme.md](./readme.md)

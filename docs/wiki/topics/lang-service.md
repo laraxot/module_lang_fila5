@@ -41,9 +41,9 @@ Il LangServiceProvider è un componente fondamentale di <nome progetto> che gest
 
 La documentazione completa del LangServiceProvider è disponibile nel modulo Lang:
 
-- [Analisi e Proposte di Miglioramento](../../lang-service-provider.md)
-- [Analisi e Proposte di Miglioramento](../../lang-service-provider.md)
-- [Analisi e Proposte di Miglioramento](../../lang-service-provider.md)
+- [Analisi e Proposte di Miglioramento](../reference/raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
+- [Analisi e Proposte di Miglioramento](../reference/raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
+- [Analisi e Proposte di Miglioramento](../reference/raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
 
 ## Caratteristiche Principali
 

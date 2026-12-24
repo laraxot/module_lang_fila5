@@ -170,7 +170,7 @@ mv MCAMARA_IMPLEMENTATION_GUIDE.md wiki/overviews/
 laravel/Modules/Lang/docs/
 ├── README.md                         # Entry point (anchor for all docs)
 ├── PHPSTAN_L10.md                   # Technical status & fixes
-├── MIGRATIONS.md                    # Schema/migrations
+├── migrations.md                    # Schema/migrations
 ├── product-strategy.md              # Product vision (optional: move to wiki/)
 ├── LOCALE_MANAGEMENT.md             # Locale management basics
 │
@@ -269,7 +269,7 @@ rm -f \
 ---
   00-INDEX.md \
   00-index.md \
-  INDEX.md
+  index.md
 
 # 3. Delete conflict-resolution snake_case variants
 rm -f conflict_resolution_*.md

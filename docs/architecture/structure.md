@@ -487,15 +487,15 @@ tests/Unit
 
 ## Collegamenti tra versioni di structure.md
 * [structure.md](bashscripts/docs/structure.md)
-* [structure.md](../../../Gdpr/docs/structure.md)
-* [structure.md](../../../Notify/docs/structure.md)
-* [structure.md](../../../Xot/docs/structure.md)
+* [structure.md](../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-c.md#structure-762facfb81)
+* [structure.md](../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#structure-762facfb81)
+* [structure.md](../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#structure-762facfb81)
 * [structure.md](../../../Xot/docs/base/structure.md)
-* [structure.md](../../../Xot/docs/config/structure.md)
-* [structure.md](../../../User/docs/structure.md)
-* [structure.md](../../../UI/docs/structure.md)
+* [structure.md](../../../Xot/docs/wiki/reference/raccolta-strumenti.md#structure-9779617b16)
+* [structure.md](../../../User/docs/wiki/reference/raccolta-funzionalita.md#structure-762facfb81)
+* [structure.md](../../../UI/docs/wiki/reference/raccolta-funzionalita-parte-c.md#structure-762facfb81)
 * [structure.md](../../../Lang/docs/structure.md)
-* [structure.md](../../../Job/docs/structure.md)
+* [structure.md](../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-c.md#structure-762facfb81)
 * [structure.md](../../../Media/docs/structure.md)
 * [structure.md](../../../Tenant/docs/structure.md)
 * [structure.md](../../../Activity/docs/structure.md)
@@ -507,5 +507,5 @@ tests/Unit
 
 - Tutti i comandi console sono autoregistrati tramite la struttura di XotBaseServiceProvider.
 - Non aggiungere mai manualmente $this->commands([...]) nei provider.
-- Perché? Vedi [lang-service-provider.md](../lang-service-provider.md) e [PHILOSOPHY.md](./PHILOSOPHY.md)
-- Perché? Vedi [lang-service-provider.md](../lang-service-provider.md) e [PHILOSOPHY.md](./philosophy.md)
+- Perché? Vedi [lang-service-provider.md](../wiki/reference/raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5) e [PHILOSOPHY.md](./PHILOSOPHY.md)
+- Perché? Vedi [lang-service-provider.md](../wiki/reference/raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5) e [PHILOSOPHY.md](./philosophy.md)

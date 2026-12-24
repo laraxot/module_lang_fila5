@@ -2723,7 +2723,7 @@ Per dettagli completi, vedere: `laravel/docs/composer-merge-plugin.md`
 - [Indice modulo](../../index.md)
 - [Documentazione UI](../../../../UI/docs/README.md)
 - [Indice root](../../../docs/index.md)
-- [Composer Merge Plugin](../../../docs/composer-merge-plugin.md)
+- [Composer Merge Plugin](raccolta-funzionalita.md#composer-merge-plugin-47f88d56b1)
 - [Indice root](../../../../../../docs/index.md)
 - [Composer Merge Plugin](raccolta-funzionalita.md#composer-merge-plugin-47f88d56b1)
 
@@ -7336,8 +7336,8 @@ superseded_by: performance-optimization.divergenza.md
 
 Questo file veniva da `docs/wiki/integrations/modules/lang/PERFORMANCE-OPTIMIZATION.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
-- versione del modulo: `laravel/Modules/Lang/docs/PERFORMANCE-OPTIMIZATION.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/PERFORMANCE-OPTIMIZATION.md`
+- versione del modulo: `laravel/Modules/Lang/docs/performance-optimization.md`
+- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/performance-optimization.md`
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 
@@ -7509,8 +7509,8 @@ status: draft
 
 Questo file veniva da `docs/wiki/integrations/modules/lang/PERFORMANCE-OPTIMIZATION.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
 
-- versione del modulo: `laravel/Modules/Lang/docs/PERFORMANCE-OPTIMIZATION.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/PERFORMANCE-OPTIMIZATION.md`
+- versione del modulo: `laravel/Modules/Lang/docs/performance-optimization.md`
+- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/performance-optimization.md`
 
 Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
 

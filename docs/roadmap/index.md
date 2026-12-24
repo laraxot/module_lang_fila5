@@ -17,8 +17,8 @@ related:
 
 ## Indice
 
-- [Visione](vision.md)
-- [Fasi di sviluppo](phases.md)
+- [Visione](../wiki/reference/raccolta-storie-e-requisiti-parte-a.md#vision-319851775c)
+- [Fasi di sviluppo](../wiki/reference/raccolta-storie-e-requisiti-parte-a.md#phases-81f59e1e87)
 - [Checklist qualità](quality.md)
 
 ## Metriche rapide
