@@ -9,6 +9,7 @@ use Filament\Forms\Components\Field;
 use Filament\Forms\Components\Select;
 use Filament\Infolists\Components\Entry;
 use Filament\Schemas\Components\Section;
+use Filament\Schemas\Components\Tabs\Tab;
 use Filament\Schemas\Components\Wizard\Step;
 use Filament\Support\Components\Component;
 use Filament\Tables\Columns\Column;
@@ -85,6 +86,10 @@ class LangServiceProvider extends XotBaseServiceProvider
         // (`fi-sc-section-label`), quindi ogni sezione mostrava il titolo due volte.
         Section::configureUsing(function (Section $component) {
             return app(AutoLabelAction::class)->execute($component, 'heading');
+        });
+
+        Tab::configureUsing(function (Tab $component) {
+            return app(AutoLabelAction::class)->execute($component, 'label');
         });
 
         BaseFilter::configureUsing(function (BaseFilter $component) {
