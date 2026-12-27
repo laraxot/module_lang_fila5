@@ -28,9 +28,9 @@ use function Safe\preg_match;
  * Etichette, intestazioni, segnaposto e testi d'aiuto dei componenti Filament presi dai file di lingua del modulo che
  * li usa; applicata a tutti i componenti con `configureUsing()` in LangServiceProvider.
  *
- * @see docs/contracts/auto-label-action.md
+ * @see docs/wiki/contracts-01.md (AutoLabelAction)
  *
- * @contract docs/contracts/auto-label-action.md
+ * @contract docs/wiki/contracts-01.md (AutoLabelAction)
  */
 class AutoLabelAction
 {
@@ -284,26 +284,15 @@ class AutoLabelAction
 
         }
         */
-        if ($type === 'icon' && app(SvgExistsAction::class)->execute($label)) {
-            if (method_exists($component, 'iconButton')) {
-                $component->iconButton();
-            }
-            $component->{$type}($label);
-
-            // $component->label('FIX:'.$label_key);
-            return $component;
-        }
-        if ($type === 'icon' && ! app(SvgExistsAction::class)->execute($label)) {
-            // $component->{$type}($label);
-            if (method_exists($component, 'iconButton')) {
-                $component->iconButton();
+        // Icona tradotta: si applica solo se l'SVG esiste. L'aspetto dell'azione (pulsante, icona, link, voce di
+        // menu) non si tocca: lo decidono Filament e il codice che crea l'azione. Prima qui si chiamava
+        // `iconButton()`, mascherato dal `button()` forzato in LangServiceProvider: tolto quello, ogni azione con
+        // un'icona tradotta sarebbe diventata un'icona senza testo (vedi docs/wiki/contracts-01.md, AutoLabelAction INV-7).
+        if ($type === 'icon') {
+            if (app(SvgExistsAction::class)->execute($label)) {
+                $component->{$type}($label);
             }
 
-            // $component->label('FIX:'.$label_key);
-            // $component->tooltip('FIX:'.$label_key);
-            // $component->{$type}('heroicon-o-question-mark-circle');
-
-            // $component->{$type}(null);
             return $component;
         }
 

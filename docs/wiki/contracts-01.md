@@ -121,6 +121,7 @@ Invarianti con contratto ma senza group Pest (19), da scrivere:
 | `LANG-AUTOLABEL-INV-4` | sezione senza titolo: segmento `empty` ma valore vuoto salvato, mai «empty» |
 | `LANG-AUTOLABEL-INV-5` | azione con traduzione uguale al nome: etichetta di Filament invariata |
 | `LANG-AUTOLABEL-INV-6` | traduzione array: etichetta `FIX:<chiave>` |
+| `LANG-AUTOLABEL-INV-7` | la vista dell'azione resta quella di Filament (niente `button()`/`iconButton()` forzati) |
 | `LANG-CLEAN-INV-4` | con `$dryRun` nessun file scritto né cancellato |
 | `LANG-LOCOPT-INV-3` | bandiera vuota se il regionale non ha paese a due lettere |
 | `LANG-MERGE-INV-2` | fusione superficiale: l'array annidato successivo sostituisce il precedente |
@@ -263,6 +264,7 @@ un oggetto o una classe `Modules\…` concreta diversa dal componente (`:76-97`)
 | LANG-AUTOLABEL-INV-4 | Una sezione senza titolo usa il segmento `empty` ma salva il valore vuoto, mai la parola «empty» (`:176-184`). Se cade, la sezione mostra «empty» come intestazione. | — (non dimostrato) |
 | LANG-AUTOLABEL-INV-5 | Un'etichetta uguale al nome del componente (`executed_price`, `edit`) non si applica: resta quella di Filament; vale per tutti i tipi tranne `icon` (che per le azioni resta compreso). Se cade, nei form compaiono nomi di colonna (module_trade_fila5#36). | `LANG-AUTOLABEL-INV-5` |
 | LANG-AUTOLABEL-INV-6 | Una traduzione che è un array, non una stringa, produce l'etichetta `FIX:<chiave>`, visibile, invece di un errore (`:227-231`). | — (non dimostrato) |
+| LANG-AUTOLABEL-INV-7 | Etichette, icone e tooltip soltanto: l'aspetto di un'azione (pulsante, icona, link, voce di menu) non cambia mai, né qui né nel `configureUsing` di `LangServiceProvider`. Lo decidono Filament per contesto (azioni di riga e «Reimposta» dei filtri come link, voci di un `ActionGroup` come menu) e il codice che crea l'azione. Se cade, ogni azione torna un pulsante pieno: «Reimposta» dei filtri in rosso pieno, «Modifica»/«Elimina» pieni su ogni riga, pulsanti dentro i menu (audit UI/UX Roosko, base_roosko_fila5#35). | `LANG-AUTOLABEL-INV-7` |
 
 ## Effetti collaterali
 
@@ -273,7 +275,7 @@ In ordine:
 3. `trans($label_key)` (lettura del file di lingua).
 4. Solo per `label` con chiave mancante: `SaveTransAction::execute()` (`:216-218`), che scrive nel file di lingua solo dove
    l'interruttore lo permette (vedi [save-trans-action](contracts-01.md)).
-5. Modifica del componente (`label()`, `placeholder()`, `helperText()`, `icon()`, …); per `icon` anche `iconButton()` quando esiste (`:251-272`).
+5. Modifica del componente (`label()`, `placeholder()`, `helperText()`, `icon()`, …). L'icona si applica solo se l'SVG esiste; la vista dell'azione non si tocca (INV-7: fino al 2026-12-26 qui si chiamava `iconButton()` e il provider forzava `button()` su tutte le azioni).
 
 ## Errori
 
