@@ -12,9 +12,19 @@ class LangBasePanelProvider extends XotBasePanelProvider
 {
     protected string $module = 'Lang';
 
+    public function register(): void
+    {
+        if (static::class === self::class) {
+            return;
+        } parent::register();
+    }
+
     #[\Override]
     public function panel(Panel $panel): Panel
-    { if (self::class===static::class) { return ; }
+    {
+        if (static::class === self::class) {
+            return $panel;
+        }
         $panel = parent::panel($panel);
         // FilamentAsset::register(
         //     [
