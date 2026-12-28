@@ -8,13 +8,13 @@ use Filament\Panel;
 use LaraZeus\SpatieTranslatable\SpatieTranslatablePlugin;
 use Modules\Xot\Providers\Filament\XotBasePanelProvider;
 
-abstract class LangBasePanelProvider extends XotBasePanelProvider
+class LangBasePanelProvider extends XotBasePanelProvider
 {
     protected string $module = 'Lang';
 
     #[\Override]
     public function panel(Panel $panel): Panel
-    {
+    { if (self::class===static::class) { return ; }
         $panel = parent::panel($panel);
         // FilamentAsset::register(
         //     [
