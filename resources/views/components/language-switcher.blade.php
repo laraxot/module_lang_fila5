@@ -6,12 +6,15 @@ declare(strict_types=1);
     @var string $current_locale
     @var \Illuminate\Support\Collection $available_locales
     Each locale contains its URL resolved by LanguageSwitcherWidget.
-    @see Modules/Lang/docs/contracts/language-switcher-component.md
+    @see Modules/Lang/docs/contracts/operazioni-generali.md
+    Stili solo Tailwind: le classi DaisyUI (dropdown, btn, menu) non sono in nessun build, e il layout di UI
+    mostrava il pallino del <li>, il triangolo di <summary> e il menu aperto nel flusso della pagina. La radice
+    era un <li> fuori da ogni lista (markup non valido): ora <div> (#1315, story 6215).
 --}}
-<li class="language-switcher-container">
-        <details class="dropdown">
+<div class="language-switcher-container relative">
+        <details class="group relative">
             <summary
-                class="btn btn-ghost btn-sm m-1 hover:bg-emerald-50 hover:bg-opacity-20 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2"
+                class="flex cursor-pointer list-none items-center rounded-full px-3 py-2 [&::-webkit-details-marker]:hidden hover:bg-emerald-50 hover:bg-opacity-20 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-700 focus-visible:ring-offset-2"
                 aria-label="@lang('lang::widgets.language_switcher.select_language'): {{ $current_locale }}"
             >
                 @php
@@ -29,7 +32,7 @@ declare(strict_types=1);
                 </span>
             </summary>
 
-            <ul class="dropdown-content z-[1] menu p-2 shadow-lg bg-white dark:bg-gray-800 rounded-lg w-52 mt-2 border border-gray-200 dark:border-gray-700">
+            <ul class="absolute right-0 z-20 mt-2 list-none p-2 shadow-lg bg-white dark:bg-gray-800 rounded-lg w-52 border border-gray-200 dark:border-gray-700">
                 @foreach ($available_locales as $locale)
                     <li>
                         <a
@@ -62,4 +65,4 @@ declare(strict_types=1);
                 @endforeach
             </ul>
         </details>
-</li>
+</div>

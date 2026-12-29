@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace Modules\Lang\Filament\Resources\Pages;
 
-use LaraZeus\SpatieTranslatable\Actions\LocaleSwitcher;
 use LaraZeus\SpatieTranslatable\Resources\Pages\CreateRecord\Concerns\Translatable;
+use Modules\Lang\Filament\Actions\ActiveLocaleSelect;
 use Modules\Xot\Filament\Resources\Pages\XotBaseCreateRecord;
 
 /**
@@ -21,7 +21,7 @@ abstract class LangBaseCreateRecord extends XotBaseCreateRecord
     protected function getHeaderActions(): array
     {
         return [
-            LocaleSwitcher::make(),
+            ActiveLocaleSelect::make(),
             ...parent::getHeaderActions(),
         ];
     }

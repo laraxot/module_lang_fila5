@@ -43,4 +43,8 @@ return [
             'icon' => 'layout',
         ],
     ],
+    'table' => [
+        'empty_heading' => 'No translation files',
+        'empty_description' => 'There is nothing to show: clear the active filters.',
+    ],
 ];

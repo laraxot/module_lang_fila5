@@ -4,14 +4,14 @@ declare(strict_types=1);
 
 namespace Modules\Lang\Actions;
 
-use Modules\Xot\Actions\Cast\SafeStringCastAction;
+use Illuminate\Contracts\Support\Htmlable;
 use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
 
 /**
- * @see docs/contracts/read-translation-file-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/read-translation-file-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class ReadTranslationFileAction
 {
@@ -94,10 +94,24 @@ class ReadTranslationFileAction
                 continue;
             }
 
-            // I file di lingua contengono testi: numeri e booleani diventano stringhe come prima.
-            $content .= var_export(SafeStringCastAction::cast($value), true).",\n";
+            // Numeri, booleani e null restano tali (`navigation.sort => 10`).
+            $content .= var_export($this->literal($value), true).",\n";
         }
 
         return $content;
+    }
+
+    /**
+     * Un oggetto si salva come testo; quello che testo non ha ferma il salvataggio invece di cancellare la voce.
+     */
+    private function literal(mixed $value): string|int|float|bool|null
+    {
+        return match (true) {
+            is_scalar($value), $value === null => $value,
+            $value instanceof Htmlable => $value->toHtml(),
+            $value instanceof \BackedEnum => $value->value,
+            $value instanceof \Stringable => (string) $value,
+            default => throw new \InvalidArgumentException('Valore di traduzione non salvabile: '.get_debug_type($value)),
+        };
     }
 }

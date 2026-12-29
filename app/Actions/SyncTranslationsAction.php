@@ -8,9 +8,9 @@ use Illuminate\Support\Facades\File;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/sync-translations-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/sync-translations-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class SyncTranslationsAction
 {

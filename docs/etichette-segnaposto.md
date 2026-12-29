@@ -9,8 +9,8 @@ qmd: "etichette segnaposto label uguale al nome del campo check-lang-label-segna
 issues: [1284]
 discussions: []
 related:
-  - ./stories/0031-label-uguale-al-nome-del-campo.story.md
-  - ./stories/0066-autolabel-non-scrive-segnaposto-a-ogni-visita.story.md
+  - wiki/argomenti/storie-concluse.md
+  - wiki/argomenti/storie-aperte.md
 ---
 
 # Etichette segnaposto nei file di lingua
@@ -98,6 +98,17 @@ Corrette 692 (488 dalla stessa chiave nel modulo, 204 parole ovvie). Restano
 
 Tutto il monorepo: 3.946 prima, 3.254 dopo, in 421 file; 22 file non letti.
 Numeri riproducibili con `--conta` e `--correggi=Quaeris --prova`.
+
+## Misura (tutti i moduli tranne User, 2026-12-25, #1315)
+
+Prima: 1.613 nell'elenco del gate. Corrette 461 in due giri di `--correggi`: 177
+con le regole di sopra, poi 284 dopo aver aggiunto a `PAROLE_OVVIE` i pulsanti
+di tabella di Filament (`applyFilters`, `resetFilters`, `selectAll`, `restore`,
+`forceDelete`, `openColumnManager`...), che hanno lo stesso significato in ogni
+schermata, sia in `actions` sia in `fields`, dove li salva `AutoLabelAction`.
+`create` resta escluso. Dopo: 1.152 in 200 file. User non e' stato toccato
+perche' prenotato da un'altra corsia: `--correggi=User --prova` dice quante ne
+correggerebbe.
 
 ## Chi aggiunge un campo
 

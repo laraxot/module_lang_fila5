@@ -1,3 +1,10 @@
+---
+title: "LanguageSwitcher: cosa il componente passa alla vista"
+type: note
+created: 2026-11-23
+updated: 2026-12-28
+---
+
 
 ---
 title: "Contratto — LanguageSwitcher (componente Blade: dati alla vista)"
@@ -15,8 +22,8 @@ Il componente `<x-lang::language-switcher />` calcola i dati e sceglie la vista.
 Il contratto è su tre livelli, tutti sulla stessa classe o sulla stessa vista, senza duplicati:
 
 1. questo file: i dati che `render()` passa alla vista (`LANG-SWITCHER-INV-N`);
-2. [language-switcher-component](language-switcher-component.md): il markup della vista (`LANG-SWITCHVIEW-INV-N`);
-3. [language-switcher-view-data](language-switcher-view-data.md): il widget da cui arrivano lingue e URL (`LANG-SWITCHWIDGET-INV-N`).
+2. [language-switcher-component](operazioni-generali.md#language-switcher-component-be06a715a4): il markup della vista (`LANG-SWITCHVIEW-INV-N`);
+3. [language-switcher-view-data](operazioni-generali.md#language-switcher-view-data-83346e14cb): il widget da cui arrivano lingue e URL (`LANG-SWITCHWIDGET-INV-N`).
 
 Perché è un componente Blade e non Livewire: [ADR 0006](../adr/0006-language-switcher-standalone-view.md).
 
@@ -47,7 +54,7 @@ Test: `cd laravel && vendor/bin/pest Modules/Lang/tests/Unit/LangCoverageBoostTe
 
 ## Errori
 
-- `LaravelLocalization` che non riesce a produrre una stringa, o un `UnsupportedLocaleException`: l'URL ripiega su `/<codice>` (vedi [language-switcher-view-data](language-switcher-view-data.md), INV-2 e INV-3). Nessuna eccezione al chiamante.
+- `LaravelLocalization` che non riesce a produrre una stringa, o un `UnsupportedLocaleException`: l'URL ripiega su `/<codice>` (vedi [language-switcher-view-data](operazioni-generali.md#language-switcher-view-data-83346e14cb), INV-2 e INV-3). Nessuna eccezione al chiamante.
 
 ## Non fa
 

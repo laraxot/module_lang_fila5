@@ -9,7 +9,6 @@ use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\Config;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Str;
-use Modules\Xot\Actions\Arr\SaveArrayAction;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
@@ -17,9 +16,9 @@ use Spatie\QueueableAction\QueueableAction;
  * permette), `persist()` per il salvataggio voluto dal pannello di traduzione.
  *
  * @see docs/wiki/topics/translation-files.md
- * @see docs/contracts/save-trans-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/save-trans-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class SaveTransAction
 {
@@ -99,19 +98,10 @@ class SaveTransAction
             return;
         }
 
-        $cont = [];
-
         $filename = app(GetTransPathAction::class)->execute($key);
 
-        if (! File::exists($filename)) {
-            app(SaveArrayAction::class)->execute(
-                data: $cont,
-                filename: $filename,
-            );
-        }
-
         try {
-            $cont = File::getRequire($filename);
+            $cont = File::exists($filename) ? File::getRequire($filename) : [];
         } catch (\Exception $e) {
             // File di lingua illeggibile: segnalarlo e non riscriverlo, altrimenti
             // il salvataggio sotto lo sostituirebbe con la sola chiave nuova.
@@ -135,12 +125,6 @@ class SaveTransAction
             throw new \Exception('Error in SaveTransAction');
         }
 
-        /** @var array<string, mixed> $saveData */
-        $saveData = $cont;
-
-        app(SaveArrayAction::class)->execute(
-            data: $saveData,
-            filename: $filename,
-        );
+        app(WriteTranslationFileAction::class)->execute($filename, $cont);
     }
 }

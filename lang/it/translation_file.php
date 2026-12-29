@@ -63,22 +63,22 @@ return [
         'profile' => [
             'tooltip' => '',
             'icon' => 'profile',
-            'label' => 'Profile',
+            'label' => 'Profilo',
         ],
         'cancel' => [
             'tooltip' => '',
             'icon' => 'cancel',
-            'label' => 'cancel',
+            'label' => 'Annulla',
         ],
         'save' => [
             'icon' => 'save',
-            'label' => 'save',
+            'label' => 'Salva',
         ],
         'createAnother' => [
-            'label' => 'createAnother',
+            'label' => 'Crea e aggiungi un altro',
         ],
         'delete' => [
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
     ],
     'fields' => [
@@ -126,7 +126,7 @@ return [
                         'description' => 'Data e ora dell\'ultimo aggiornamento',
                         'helper_text' => '',
                         'placeholder' => 'Data aggiornamento',
-                        'label' => 'Data Aggiornamento',
+                        'label' => 'Data aggiornamento',
                     ],
                     'label' => [
                         'description' => 'Etichetta per la data di aggiornamento',
@@ -142,7 +142,7 @@ return [
             'description' => '',
         ],
         'openFilters' => [
-            'label' => 'Apri Filtri',
+            'label' => 'Apri filtri',
             'tooltip' => 'Apri il pannello dei filtri',
             'helper_text' => '',
             'description' => '',
@@ -163,13 +163,13 @@ return [
         ],
     ],
     'navigation' => [
-        'label' => 'File Traduzione',
-        'group' => 'Lang',
+        'label' => 'File di traduzione',
+        'group' => 'Traduzioni',
         'icon' => 'heroicon-o-language',
         'sort' => '73',
     ],
     'model' => [
-        'label' => 'File Traduzione',
+        'label' => 'File di traduzione',
         'placeholder' => 'Seleziona file traduzione',
         'helper_text' => 'File di traduzione per la gestione delle lingue',
     ],

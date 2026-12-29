@@ -10,7 +10,7 @@ qmd: "ADR Lang 0008 voci traduzione non si cancellano AutoLabel crea chiavi segn
 related:
   - ./0004-filament-labels-from-module-translation-files.md
   - ./0007-missing-translations-written-only-in-local.md
-  - ../stories/0066-autolabel-non-scrive-segnaposto-a-ogni-visita.story.md
+  - ../wiki/argomenti/storie-aperte.md
 ---
 
 # ADR — Le voci dei file di traduzione non si cancellano

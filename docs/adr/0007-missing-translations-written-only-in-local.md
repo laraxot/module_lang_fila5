@@ -1,7 +1,7 @@
 ---
 title: "ADR — Le chiavi di traduzione mancanti si scrivono nei file solo in ambiente locale"
 type: decision
-status: superseded by 0010
+status: superseded by ADR-0010
 created: 2026-11-24
 updated: 2026-12-23
 module: Lang
@@ -10,7 +10,7 @@ tags: [adr, lang, translations, runtime-write, testing, production]
 related:
   - ../../app/Actions/SaveTransAction.php
   - ../../app/Actions/Filament/AutoLabelAction.php
-  - ../contracts/save-trans-action.md
+  - ../contracts/operazioni-generali.md
   - ../../tests/Feature/SaveTransActionDefaultTest.php
 qmd: "missing translations written only local chiavi"
 ---
@@ -73,7 +73,7 @@ Domanda: quando un'etichetta mancante può diventare una scrittura su file?
 
 - `cd laravel && vendor/bin/pest Modules/Lang/tests/Feature/SaveTransActionDefaultTest.php Modules/Lang/tests/Feature/SaveTransActionRespectsSwitchTest.php`:
   nessuna scrittura in produzione, staging e test senza configurazione (`LANG-SAVETRANS-INV-1`); scrittura in locale (`-INV-2`);
-  la configurazione vince (`-INV-3`); `persist()` scrive anche a interruttore spento (`-INV-4`). Contratto: [save-trans-action](../contracts/save-trans-action.md).
+  la configurazione vince (`-INV-3`); `persist()` scrive anche a interruttore spento (`-INV-4`). Contratto: [save-trans-action](../contracts/operazioni-generali.md#save-trans-action-26cf0fc7e4).
 - `cd laravel && vendor/bin/pest Modules/Lang/tests/Feature/AutoLabelActionContractTest.php --group=LANG-AUTOLABEL-INV-2`: solo le
   etichette mancanti vengono proposte al salvataggio.
 - Non confermato: il debito di `config/lang.php:211` non ha un test. Proposta: togliere la chiave dal file (decisione del proprietario,

@@ -15,9 +15,13 @@ return [
     'php' => [
         'Modules\Lang\Actions\CleanPlaceholderTranslationsAction',
         'Modules\Lang\Actions\Filament\AutoLabelAction',
+        // `var_export()` scrive i valori nel file PHP delle traduzioni: e' il suo mestiere, non un residuo di debug.
+        'Modules\Lang\Actions\ReadTranslationFileAction',
     ],
     // md5/sha1/uniqid/rand/extract nel codice di produzione: quasi sempre usi non crittografici (chiavi di cache, id), da rivedere uno per uno; factory e seeder sono esclusi a parte
     'security' => [
+        // `tempnam()` crea il file in un colpo solo, leggibile solo dal processo: qui e' l'uso giusto.
+        'Modules\Lang\Actions\WriteTranslationFileAction',
         'Modules\Lang\View\Components\LanguageSwitcher',
     ],
 ];

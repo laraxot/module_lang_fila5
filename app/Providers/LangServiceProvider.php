@@ -13,6 +13,7 @@ use Filament\Schemas\Components\Wizard\Step;
 use Filament\Support\Components\Component;
 use Filament\Tables\Columns\Column;
 use Filament\Tables\Filters\BaseFilter;
+use Filament\Tables\Filters\TernaryFilter;
 use Illuminate\Container\Container;
 use Modules\Lang\Actions\Filament\AutoLabelAction;
 use Modules\Lang\Adapters\TranslatorAdapter;
@@ -87,6 +88,9 @@ class LangServiceProvider extends XotBaseServiceProvider
             return app(AutoLabelAction::class)->execute($component, 'heading');
         });
 
+        // «Tutti» invece di «-»: il filtro a tre stati spento non restringe l'elenco.
+        TernaryFilter::configureUsing(static fn (TernaryFilter $filter): TernaryFilter => $filter->placeholder(__('filament-tables::table.filters.select.placeholder')));
+
         BaseFilter::configureUsing(function (BaseFilter $component) {
             return app(AutoLabelAction::class)->execute($component);
         });
@@ -95,8 +99,9 @@ class LangServiceProvider extends XotBaseServiceProvider
             $component = app(AutoLabelAction::class)->execute($component);
             Assert::isInstanceOf($component, Column::class);
 
-            return $component->wrapHeader()->verticallyAlignStart()->grow();
-            // ->wrap()
+            // Niente grow() per tutte: con ogni colonna al 100% il browser dava lo spazio alla prima, di solito
+            // l'ID, e schiacciava le altre. Allineamento verticale di Filament (centro), come le azioni di riga.
+            return $component->wrapHeader();
         });
 
         Step::configureUsing(function (Step $component) {

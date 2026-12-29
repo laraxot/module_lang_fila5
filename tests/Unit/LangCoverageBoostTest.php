@@ -38,7 +38,6 @@ use Modules\Lang\View\Composers\ThemeComposer;
 use Modules\Xot\Actions\GetViewAction;
 use Modules\Xot\Contracts\UserContract;
 use PHPUnit\Framework\Assert;
-use RuntimeException;
 
 use function Safe\mkdir;
 use function Safe\rmdir;

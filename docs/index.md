@@ -35,50 +35,50 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 ### **Per Sviluppatori**
 1. [README.md](README.md) - Documentazione principale e panoramica
 2. [config/lang.php](../config/lang.php) - Configurazione centralizzata
-3. [EXAMPLES.md](examples.md) - Esempi pratici e casi d'uso
+3. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Esempi pratici e casi d'uso
 
 ### **Per Amministratori**
 1. [best_practices.md](best_practices.md) - Best practices e linee guida
-2. [troubleshooting.md](troubleshooting.md) - Guida troubleshooting
+2. [troubleshooting.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Guida troubleshooting
 3. [config/lang.php](../config/lang.php) - Configurazione e ottimizzazioni
 
 ### **Per Integratori**
 1. [API_REFERENCE.md](api_reference.md) - Riferimento API completo
-2. [EXAMPLES.md](examples.md) - Esempi di integrazione
+2. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Esempi di integrazione
 3. [BEST_PRACTICES.md](best_practices.md) - Pattern di implementazione
 
 3. [best_practices.md](best_practices.md) - Pattern di implementazione
 1. [README.md](README.md) - Documentazione principale e panoramica
 2. [config/lang.php](../config/lang.php) - Configurazione centralizzata
-3. [EXAMPLES.md](examples.md) - Esempi pratici e casi d'uso
+3. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Esempi pratici e casi d'uso
 
 ### **Per Amministratori**
 1. [BEST_PRACTICES.md](BEST_PRACTICES.md) - Best practices e linee guida
 
 1. [best_practices.md](best_practices.md) - Best practices e linee guida
-2. [TROUBLESHOOTING.md](troubleshooting.md) - Guida troubleshooting
+2. [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Guida troubleshooting
 3. [config/lang.php](../config/lang.php) - Configurazione e ottimizzazioni
 
 ### **Per Integratori**
 1. [API_REFERENCE.md](api_reference.md) - Riferimento API completo
-2. [EXAMPLES.md](examples.md) - Esempi di integrazione
+2. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Esempi di integrazione
 3. [BEST_PRACTICES.md](best_practices.md) - Pattern di implementazione
 
 3. [best_practices.md](best_practices.md) - Pattern di implementazione
 1. [README.md](README.md) - Documentazione principale e panoramica
 2. [config/lang.php](../config/lang.php) - Configurazione centralizzata
-3. [EXAMPLES.md](examples.md) - Esempi pratici e casi d'uso
+3. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Esempi pratici e casi d'uso
 
 ### **Per Amministratori**
 1. [BEST_PRACTICES.md](BEST_PRACTICES.md) - Best practices e linee guida
 
 1. [best_practices.md](best_practices.md) - Best practices e linee guida
-2. [TROUBLESHOOTING.md](troubleshooting.md) - Guida troubleshooting
+2. [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Guida troubleshooting
 3. [config/lang.php](../config/lang.php) - Configurazione e ottimizzazioni
 
 ### **Per Integratori**
 1. [API_REFERENCE.md](API_REFERENCE.md) - Riferimento API completo
-2. [EXAMPLES.md](examples.md) - Esempi di integrazione
+2. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Esempi di integrazione
 3. [BEST_PRACTICES.md](BEST_PRACTICES.md) - Pattern di implementazione
 
 3. [best_practices.md](best_practices.md) - Pattern di implementazione
@@ -90,7 +90,7 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 ### **🏗️ Architettura e Design**
 - **Principi Fondamentali**: [best-practices-3.md](best-practices-3.md#principi-architetturali)
 - **Struttura Modulo**: [README.md](README.md#architettura)
-- **Principi Fondamentali**: [best-practices-3.md](best-practices.md)
+- **Principi Fondamentali**: [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f)
 - **Struttura Modulo**: [README.md](README.md)
 - **Configurazione**: [config/lang.php](../config/lang.php)
 
@@ -98,28 +98,28 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 - **Setup Iniziale**: [README.md](README.md#installazione)
 - **Configurazione**: [README.md](README.md#configurazione)
 - **Utilizzo Base**: [README.md](README.md#utilizzo)
-- **Esempi Pratici**: [EXAMPLES.md](examples.md)
-- **Esempi Pratici**: [EXAMPLES.md](examples.md)
-- **Esempi Pratici**: [EXAMPLES.md](examples.md)
+- **Esempi Pratici**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
+- **Esempi Pratici**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
+- **Esempi Pratici**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
 
 ### **🎨 Integrazione Filament**
-- **Componenti Automatici**: [EXAMPLES.md](examples.md#integrazione-filament)
-- **Actions Personalizzate**: [EXAMPLES.md](examples.md#actions-personalizzate)
-- **Resources**: [EXAMPLES.md](examples.md#resource-base)
+- **Componenti Automatici**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
+- **Actions Personalizzate**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
+- **Resources**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
 - **Best Practices**: [best-practices-3.md](best-practices-3.md#integrazione-filament)
 
 ### **📁 Struttura File Traduzioni**
 - **Organizzazione**: [best-practices-3.md](best-practices-3.md#struttura-file-traduzioni)
 - **Convenzioni**: [best-practices-3.md](best-practices-3.md#convenzioni-naming)
-- **Esempi Completi**: [EXAMPLES.md](examples.md#struttura-file-traduzioni)
+- **Esempi Completi**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
 - **Validazione**: [best-practices-3.md](best-practices-3.md#validazione-e-controlli)
 
 ### **🔒 Sicurezza e Validazione**
 - **Validazione File**: [BEST_PRACTICES.md](BEST_PRACTICES.md#sicurezza-e-validazione)
 
 - **Validazione File**: [best_practices.md](best_practices.md#sicurezza-e-validazione)
-- **Controlli Integrità**: [TROUBLESHOOTING.md](troubleshooting.md#problemi-di-sicurezza)
-- **Rate Limiting**: [TROUBLESHOOTING.md](troubleshooting.md#rate-limiting)
+- **Controlli Integrità**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
+- **Rate Limiting**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
 
 ### **🚀 Performance e Ottimizzazione**
 - **Cache Strategy**: [BEST_PRACTICES.md](BEST_PRACTICES.md#performance-e-ottimizzazione)
@@ -129,11 +129,11 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 - **Cache Strategy**: [best_practices.md](best_practices.md#performance-e-ottimizzazione)
 - **Lazy Loading**: [best_practices.md](best_practices.md#lazy-loading)
 - **Memory Management**: [best_practices.md](best_practices.md#memory-management)
-- **Benchmark**: [TROUBLESHOOTING.md](troubleshooting.md#metriche-performance)
+- **Benchmark**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
 
 ### **🧪 Testing e Qualità**
-- **Test Unitari**: [EXAMPLES.md](examples.md#testing)
-- **Test Feature**: [EXAMPLES.md](examples.md#test-feature)
+- **Test Unitari**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
+- **Test Feature**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
 - **PHPStan Compliance**: [best-practices-3.md](best-practices-3.md#testing-e-qualità)
 - **Validazione Automatica**: [best-practices-3.md](best-practices-3.md#validazione-automatica)
 
@@ -141,19 +141,19 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 - **Versioning**: [best-practices-3.md](best-practices-3.md#versioning-traduzioni)
 - **Migrazione**: [best-practices-3.md](best-practices-3.md#migrazione-versioni)
 - **Rollback**: [best-practices-3.md](best-practices-3.md#rollback-e-recovery)
-- **Backup**: [TROUBLESHOOTING.md](troubleshooting.md#emergenze-e-rollback)
+- **Backup**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
 - **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md)
 - **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md)
 - **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md)
 - **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md)
-- **PHPStan Compliance**: [best-practices-3.md](best-practices.md)
-- **Validazione Automatica**: [best-practices-3.md](best-practices.md)
+- **PHPStan Compliance**: [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f)
+- **Validazione Automatica**: [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f)
 
 ### **🔄 Manutenzione e Aggiornamenti**
-- **Versioning**: [best-practices-3.md](best-practices.md)
-- **Migrazione**: [best-practices-3.md](best-practices.md)
-- **Rollback**: [best-practices-3.md](best-practices.md)
-- **Backup**: [TROUBLESHOOTING.md](troubleshooting.md#emergenze-e-rollback)
+- **Versioning**: [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f)
+- **Migrazione**: [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f)
+- **Rollback**: [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f)
+- **Backup**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
 - **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md) _(target mancante, verificato 2026-10-14)_
 - **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md) _(target mancante, verificato 2026-10-14)_
 - **Repository Composer Path**: [bugfix/composer-path-repository-priority.md](bugfix/composer-path-repository-priority.md) _(target mancante, verificato 2026-10-14)_
@@ -171,11 +171,11 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 
 **Documenti da Leggere**
 1. [README.md](README.md) - Sezioni: Panoramica, Installazione, Utilizzo
-2. [EXAMPLES.md](examples.md) - Sezioni: Struttura File Base
+2. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Sezioni: Struttura File Base
 1. [README.md](README.md) - Sezioni: Panoramica, Installazione, Utilizzo
-2. [EXAMPLES.md](examples.md) - Sezioni: Struttura File Base
+2. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Sezioni: Struttura File Base
 1. [README.md](README.md) - Sezioni: Panoramica, Installazione, Utilizzo
-2. [EXAMPLES.md](examples.md) - Sezioni: Struttura File Base
+2. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Sezioni: Struttura File Base
 3. [config/lang.php](../config/lang.php) - Configurazioni base
 
 **Obiettivi**
@@ -191,23 +191,23 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 
 **Documenti da Leggere**
 1. [best-practices-3.md](best-practices-3.md) - Tutte le sezioni
-2. [EXAMPLES.md](examples.md) - Integrazione Filament e Testing
-3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi comuni
+2. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Integrazione Filament e Testing
+3. [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Problemi comuni
 1. [BEST_PRACTICES.md](best_practices.md) - Tutte le sezioni
 
 1. [best_practices.md](best_practices.md) - Tutte le sezioni
-2. [EXAMPLES.md](examples.md) - Integrazione Filament e Testing
-3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi comuni
+2. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Integrazione Filament e Testing
+3. [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Problemi comuni
 1. [best-practices-3.md](best-practices-3.md) - Tutte le sezioni
-1. [best-practices-3.md](best-practices.md) - Tutte le sezioni
-2. [EXAMPLES.md](examples.md) - Integrazione Filament e Testing
-3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi comuni
-1. [best-practices-3.md](best-practices.md) - Tutte le sezioni
-2. [EXAMPLES.md](examples.md) - Integrazione Filament e Testing
-3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi comuni
-1. [best-practices-3.md](best-practices.md) - Tutte le sezioni
-2. [EXAMPLES.md](examples.md) - Integrazione Filament e Testing
-3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi comuni
+1. [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f) - Tutte le sezioni
+2. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Integrazione Filament e Testing
+3. [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Problemi comuni
+1. [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f) - Tutte le sezioni
+2. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Integrazione Filament e Testing
+3. [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Problemi comuni
+1. [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f) - Tutte le sezioni
+2. [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15) - Integrazione Filament e Testing
+3. [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Problemi comuni
 
 **Obiettivi**
 - Implementare best practices
@@ -223,15 +223,15 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 **Documenti da Leggere**
 1. [API_REFERENCE.md](API_REFERENCE.md) - Tutte le sezioni
 2. [best-practices-3.md](best-practices-3.md) - Pattern avanzati
-3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi complessi
+3. [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Problemi complessi
 1. [API_REFERENCE.md](api_reference.md) - Tutte le sezioni
 2. [best-practices-3.md](best-practices-3.md) - Pattern avanzati
-3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi complessi
+3. [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Problemi complessi
 1. [API_REFERENCE.md](api_reference.md) - Tutte le sezioni
 2. [BEST_PRACTICES.md](best_practices.md) - Pattern avanzati
 
 2. [best_practices.md](best_practices.md) - Pattern avanzati
-3. [TROUBLESHOOTING.md](troubleshooting.md) - Problemi complessi
+3. [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Problemi complessi
 
 **Obiettivi**
 - Estendere funzionalità
@@ -247,20 +247,20 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 
 - **File PHP**: [best_practices.md](best_practices.md#sintassi-file-php)
 - **File JSON**: [README.md](README.md#file-php-vs-json)
-- **Fallback**: [TROUBLESHOOTING.md](troubleshooting.md#fallback-traduzioni)
-- **Pluralizzazione**: [EXAMPLES.md](examples.md#gestione-pluralizzazione)
+- **Fallback**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
+- **Pluralizzazione**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
 
 ### **Filament**
-- **Componenti**: [EXAMPLES.md](examples.md#componenti-automatici)
-- **Actions**: [EXAMPLES.md](examples.md#actions-personalizzate)
-- **Resources**: [EXAMPLES.md](examples.md#resource-base)
+- **Componenti**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
+- **Actions**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
+- **Resources**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
 - **Integrazione**: [BEST_PRACTICES.md](BEST_PRACTICES.md#integrazione-filament)
 
 ### **Performance**
 - **Cache**: [best-practices-3.md](best-practices-3.md#cache-strategy)
 - **Lazy Loading**: [best-practices-3.md](best-practices-3.md#lazy-loading)
 - **Memory**: [best-practices-3.md](best-practices-3.md#memory-management)
-- **Benchmark**: [TROUBLESHOOTING.md](troubleshooting.md#benchmark-completo)
+- **Benchmark**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
 
 ### **Validazione**
 - **Sintassi**: [BEST_PRACTICES.md](BEST_PRACTICES.md#sintassi-valida)
@@ -269,20 +269,20 @@ Questo indice fornisce una mappa completa della documentazione del modulo Lang, 
 - **Integrazione**: [best_practices.md](best_practices.md#integrazione-filament)
 
 ### **Performance**
-- **Cache**: [best-practices-3.md](best-practices.md)
-- **Lazy Loading**: [best-practices-3.md](best-practices.md)
-- **Memory**: [best-practices-3.md](best-practices.md)
-- **Benchmark**: [TROUBLESHOOTING.md](troubleshooting.md#benchmark-completo)
+- **Cache**: [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f)
+- **Lazy Loading**: [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f)
+- **Memory**: [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f)
+- **Benchmark**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
 
 ### **Validazione**
-- **Sintassi**: [best-practices-3.md](best-practices.md)
-- **Struttura**: [best-practices-3.md](best-practices.md)
-- **Auto-fix**: [TROUBLESHOOTING.md](troubleshooting.md#fix-automatici)
-- **Report**: [TROUBLESHOOTING.md](troubleshooting.md#report-qualità)
+- **Sintassi**: [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f)
+- **Struttura**: [best-practices-3.md](wiki/reference/raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f)
+- **Auto-fix**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
+- **Report**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
 
 ### **Testing**
-- **Unit Test**: [EXAMPLES.md](examples.md#test-unitari)
-- **Feature Test**: [EXAMPLES.md](examples.md#test-feature)
+- **Unit Test**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
+- **Feature Test**: [EXAMPLES.md](wiki/reference/raccolta-funzionalita.md#examples-cfb2db6f15)
 - **PHPStan**: [BEST_PRACTICES.md](BEST_PRACTICES.md#phpstan-compliance)
 - **Validazione**: [BEST_PRACTICES.md](BEST_PRACTICES.md#validazione-automatica)
 
@@ -351,19 +351,19 @@ php artisan lang:debug [--log-missing] [--log-performance]
 
 ### **Traduzioni Non Caricate**
 - **Sintomi**: Chiavi visibili invece del testo
-- **Soluzione**: [TROUBLESHOOTING.md](troubleshooting.md#traduzioni-non-caricate)
+- **Soluzione**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
 
 ### **Performance Lente**
 - **Sintomi**: Caricamento pagine lento
-- **Soluzione**: [TROUBLESHOOTING.md](troubleshooting.md#performance-lente)
+- **Soluzione**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
 
 ### **Errori di Validazione**
 - **Sintomi**: Comandi `lang:validate` falliscono
-- **Soluzione**: [TROUBLESHOOTING.md](troubleshooting.md#errori-di-validazione)
+- **Soluzione**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
 
 ### **Integrazione Filament**
 - **Sintomi**: Componenti senza label
-- **Soluzione**: [TROUBLESHOOTING.md](troubleshooting.md#integrazione-filament)
+- **Soluzione**: [TROUBLESHOOTING.md](wiki/reference/raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
 
 ---
 
@@ -377,7 +377,7 @@ php artisan lang:debug [--log-missing] [--log-performance]
 
 ### **Strumenti e Risorse**
 - [Laravel IDE Helper](https://github.com/barryvdh/laravel-ide-helper) - Autocompletamento IDE
-- [ide-helper-sushi-pattern](./ide-helper-sushi-pattern.md) - TranslationFile + analisi statica (wave 2026-07-15)
+- [ide-helper-sushi-pattern](wiki/reference/raccolta-architettura.md#ide-helper-sushi-pattern-e62deab3cf) - TranslationFile + analisi statica (wave 2026-07-15)
 - [Xot: ide-helper-philosophy](../Xot/docs/ide-helper-philosophy.md) - Filosofia globale PHPDoc model
 - [Xot: ide-helper-philosophy](../Xot/docs/ide-helper-philosophy.md) _(target mancante, verificato 2026-10-14)_ - Filosofia globale PHPDoc model
 - [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar) - Debug e profiling
@@ -406,22 +406,10 @@ php artisan lang:debug [--log-missing] [--log-performance]
 **Autore**: Team Laraxot
 **Mantenuto da**: Community Laraxot
 
-- [Conflict Resolution](conflict-resolution.md)
-
-- [Conflict Resolution](conflict-resolution.md)
-
-## Contenuto fuso (origine: INDEX)
-
-Modulo: Lang
-
-<!-- auto-generato: elencare i file .md presenti -->
-
-- [BMAD](./bmad/00-index.md)
-- [ECC](./ecc/00-index.md)
-- [Audit](./bmad/audit.md)
+- [Conflict Resolution](wiki/reference/raccolta-diagnostica.md#conflict-resolution-a4141ba3a2)
 
 ## Pack qualità
 
-- [BMAD](./bmad/00-index.md)
-- [ECC](./ecc/00-index.md)
-- [Audit](./bmad/audit.md)
+- [BMAD](wiki/reference/raccolta-storie-e-requisiti.md#00-index-0e6117235f)
+- [ECC](wiki/argomenti/documentazione-e-agenti.md#00-index-f2ea291f2e)
+- [Audit](wiki/argomenti/documentazione-e-agenti.md#audit-47e20ca7c9)

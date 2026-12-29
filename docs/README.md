@@ -17,7 +17,7 @@ editor Filament, sincronizzazione tra lingue, switcher di lingua e supporto mult
 
 ## Indice
 
-Parti da [00-index.md](./00-index.md) per la mappa completa della documentazione mantenuta. I termini del dominio sono nel [glossario](./glossary.md).
+Parti da [00-index.md](./00-index.md) per la mappa completa della documentazione mantenuta. I termini del dominio sono nel [glossario](wiki/argomenti/altri-argomenti.md#glossary-d3ab3df725).
 
 Struttura corrente di `docs/` (<=100 file `.md`, consolidamento #63):
 

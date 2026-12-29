@@ -5,21 +5,21 @@ declare(strict_types=1);
 namespace Modules\Lang\Actions;
 
 use Illuminate\Support\Facades\File;
-use Illuminate\Support\Facades\Process;
+use Illuminate\Support\Str;
+use Illuminate\Translation\Translator;
 use Spatie\QueueableAction\QueueableAction;
-use Throwable;
 
 use function Safe\date;
-use function Safe\file_put_contents;
 use function Safe\rename;
-use function Safe\tempnam;
-use function Safe\unlink;
 
 /**
- * @see docs/wiki/topics/translation-files.md
- * @see docs/contracts/write-translation-file-action.md
+ * Sostituisce un file di lingua: copia di sicurezza, controllo della sintassi, scrittura atomica.
+ * Ci passa ogni salvataggio dal pannello di traduzione (`SaveTransAction::persist()`).
  *
- * @contract docs/contracts/write-translation-file-action.md
+ * @see docs/wiki/topics/translation-files.md
+ * @see docs/contracts/operazioni-generali.md
+ *
+ * @contract docs/contracts/operazioni-generali.md
  */
 class WriteTranslationFileAction
 {
@@ -29,20 +29,19 @@ class WriteTranslationFileAction
      * Scrive il contenuto in un file di traduzione con backup automatico.
      *
      * @param  string  $filePath  Percorso del file di traduzione
-     * @param  array<string, mixed>  $translations  Traduzioni da scrivere
+     * @param  array<array-key, mixed>  $translations  Traduzioni da scrivere
      * @return bool True se il file è stato scritto con successo
      */
     public function execute(string $filePath, array $translations): bool
     {
-        // Crea backup del file esistente
-        $this->createBackup($filePath);
-
         // Converte le traduzioni in formato PHP
         $readAction = app(ReadTranslationFileAction::class);
         $phpContent = $readAction->toPhp($translations);
 
         // Verifica la sintassi PHP prima di scrivere
         $this->validatePhpSyntax($phpContent);
+
+        $this->createBackup($filePath);
 
         if (! $this->putTranslationFile($filePath, $phpContent)) {
             throw new \Exception("Impossibile scrivere il file: {$filePath}");
@@ -64,14 +63,30 @@ class WriteTranslationFileAction
     protected function putTranslationFile(string $filePath, string $phpContent): bool
     {
         File::ensureDirectoryExists(\dirname($filePath));
+        // rename() tiene i permessi del file nuovo: si riportano quelli del file sostituito.
+        $mode = File::exists($filePath) ? File::chmod($filePath) : null;
 
         // Il suffisso non finisce in `.php`: il loader delle traduzioni non lo carica mai.
-        $tempFile = $filePath.'.'.uniqid('tmp', true);
-        if ($this->writeLangTempContents($tempFile, $phpContent) === false) {
-            return false;
+        $tempFile = $filePath.'.tmp'.Str::random(16);
+        try {
+            if ($this->writeLangTempContents($tempFile, $phpContent) === false) {
+                return false;
+            }
+
+            if (\is_string($mode)) {
+                File::chmod($tempFile, (int) octdec($mode));
+            }
+
+            rename($tempFile, $filePath);
+        } finally {
+            // Dopo il rename non c'e' piu'; se la scrittura e' fallita non deve restare fra i file di lingua.
+            File::delete($tempFile);
         }
 
-        rename($tempFile, $filePath);
+        // Con OPcache il `require` successivo darebbe ancora il file vecchio.
+        if (\function_exists('opcache_invalidate')) {
+            opcache_invalidate($filePath, true);
+        }
 
         return true;
     }
@@ -85,82 +100,56 @@ class WriteTranslationFileAction
     }
 
     /**
-     * Crea un backup del file di traduzione.
-     *
-     * @param  string  $filePath  Percorso del file
+     * Copia il file prima di sostituirlo. Il nome della copia porta il percorso dal progetto (modulo e lingua:
+     * `it/actions.php` esiste in quasi tutti i moduli) e un suffisso casuale, cosi' due salvataggi nello stesso
+     * secondo non si sovrascrivono. Se la copia non riesce il file originale non si tocca.
      */
     private function createBackup(string $filePath): void
     {
-        if (! file_exists($filePath)) {
+        if (! File::exists($filePath)) {
             return;
         }
 
         $backupDir = storage_path('app/backups/translations');
-        $backupPath = $backupDir.'/'.date('Y-m-d_H-i-s').'_'.basename($filePath);
+        File::ensureDirectoryExists($backupDir);
 
-        // Crea la directory di backup se non esiste
-        if (! File::exists($backupDir)) {
-            File::makeDirectory($backupDir, 0o755, true);
+        $origin = Str::of($filePath)->after(base_path())->ltrim('/\\')->replace(['/', '\\'], '__')->toString();
+        $backupPath = $backupDir.'/'.date('Y-m-d_H-i-s').'_'.Str::random(6).'_'.$origin;
+
+        if (! File::copy($filePath, $backupPath)) {
+            throw new \RuntimeException("Copia di sicurezza non riuscita, file non modificato: {$filePath}");
         }
-
-        // Copia il file
-        File::copy($filePath, $backupPath);
     }
 
     /**
-     * Valida la sintassi PHP del contenuto.
-     *
-     * @param  string  $phpContent  Contenuto PHP da validare
+     * Controlla la sintassi nel processo corrente. Prima lanciava `PHP_BINARY -l`: sotto PHP-FPM quel binario e'
+     * `php-fpm`, che non ha `-l`, quindi dal pannello ogni salvataggio sarebbe stato rifiutato.
      *
      * @throws \Exception Se la sintassi PHP non è valida
      */
     private function validatePhpSyntax(string $phpContent): void
     {
-        // Crea un file temporaneo per la validazione
-        $tempFile = tempnam(storage_path('framework/cache'), 'translation_');
-
-        if ($this->writeLangTempContents($tempFile, $phpContent) === false) {
-            unlink($tempFile);
-
-            throw new \Exception("Impossibile scrivere il file temporaneo di validazione: {$tempFile}");
-        }
-
-        // Esegue php -l per validare la sintassi
-        // stesso binario PHP che esegue l'app, argomenti in array (niente shell)
-        $result = Process::run([PHP_BINARY, '-l', $tempFile]);
-        $returnCode = $result->exitCode() ?? 1;
-        $output = explode("\n", trim($result->output()."\n".$result->errorOutput()));
-
-        unlink($tempFile);
-
-        if ($returnCode !== 0) {
-            $lines = $output;
-            $error = implode("\n", $lines);
-            throw new \Exception("Sintassi PHP non valida: {$error}");
+        try {
+            \PhpToken::tokenize($phpContent, TOKEN_PARSE);
+        } catch (\ParseError $error) {
+            throw new \Exception("Sintassi PHP non valida: {$error->getMessage()}", previous: $error);
         }
     }
 
     /**
-     * Pulisce la cache delle traduzioni.
+     * Fa rileggere le traduzioni dal disco. Solo quelle: svuotare la cache dell'applicazione toglierebbe anche
+     * sessioni, limiti di richieste e dati di altri moduli.
      */
     private function clearTranslationCache(): void
     {
-        // Pulisce la cache di Laravel
-        if (app()->bound('cache')) {
-            /** @var object $cache */
-            $cache = app('cache');
-            if (method_exists($cache, 'flush')) {
-                $cache->flush();
-            }
+        $loader = app()->bound('translation.loader') ? app('translation.loader') : null;
+        if (\is_object($loader) && method_exists($loader, 'flush')) {
+            $loader->flush();
         }
 
-        // Pulisce la cache delle traduzioni
-        if (app()->bound('translation.loader')) {
-            /** @var object $loader */
-            $loader = app('translation.loader');
-            if (method_exists($loader, 'flush')) {
-                $loader->flush();
-            }
+        $translator = app()->bound('translator') ? app('translator') : null;
+        if ($translator instanceof Translator) {
+            $translator->setLoaded([]);
         }
     }
 }

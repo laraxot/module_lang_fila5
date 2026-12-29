@@ -5,7 +5,7 @@ declare(strict_types=1);
 return [
     'fields' => [
         'stabilimento' => [
-            'label' => 'Nome Stabilimento',
+            'label' => 'Nome stabilimento',
             'placeholder' => 'Inserisci il nome dello stabilimento',
             'help' => 'Nome identificativo dello stabilimento',
             'tooltip' => '',
@@ -29,7 +29,7 @@ return [
             'description' => '',
         ],
         'totale' => [
-            'label' => 'Totale Performance',
+            'label' => 'Totale performance',
             'placeholder' => 'Inserisci il totale',
             'help' => 'Punteggio totale delle performance',
             'tooltip' => '',
@@ -37,7 +37,7 @@ return [
             'description' => '',
         ],
         'media' => [
-            'label' => 'Media Performance',
+            'label' => 'Media performance',
             'help' => 'Media delle performance individuali',
             'tooltip' => '',
             'helper_text' => '',
@@ -52,7 +52,7 @@ return [
             'description' => '',
         ],
         'numero' => [
-            'label' => 'Numero Dipendenti',
+            'label' => 'Numero dipendenti',
             'help' => 'Totale dipendenti dello stabilimento',
             'tooltip' => '',
             'helper_text' => '',
@@ -73,14 +73,14 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'help' => 'Data di creazione del record',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultimo Aggiornamento',
+            'label' => 'Ultimo aggiornamento',
             'help' => 'Data dell\'ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
@@ -89,12 +89,12 @@ return [
     ],
     'actions' => [
         'calculate' => [
-            'label' => 'Calcola Totali',
+            'label' => 'Calcola totali',
             'success' => 'Totali calcolati con successo',
             'error' => 'Errore durante il calcolo dei totali',
         ],
         'export' => [
-            'label' => 'Esporta Report',
+            'label' => 'Esporta report',
             'success' => 'Report esportato con successo',
             'error' => 'Errore durante l\'esportazione',
         ],

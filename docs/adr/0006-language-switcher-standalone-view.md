@@ -40,7 +40,7 @@ Il selettore funziona nelle pagine pubbliche Folio/Blade e resta compatibile con
 - `cd laravel && vendor/bin/pest Modules/Lang/tests/Unit/LangCoverageBoostTest.php`: il componente `LanguageSwitcher` rende la vista
   `lang::components.language-switcher` fuori da Livewire, senza `$this` nell'HTML e con `href=`
   (`LANG-SWITCHVIEW-INV-1`, `-INV-2`, `LANG-SWITCHER-INV-1`; test a `:195-221`). Contratti:
-  [language-switcher](../contracts/language-switcher.md), [language-switcher-component](../contracts/language-switcher-component.md).
+  [language-switcher](../contracts/language-switcher.md), [language-switcher-component](../contracts/operazioni-generali.md#language-switcher-component-be06a715a4).
 - Non confermato da un test: la resa su una pagina Folio vera, e che gli `href` coincidano con gli URL del widget (il test
   asserisce solo la presenza di `href=`). Proposta: un test che confronti gli `href` con `LanguageSwitcherWidget::getLanguageUrl()`
   per ogni lingua. `aria-current` e l'assenza di JavaScript (`LANG-SWITCHVIEW-INV-3`, `-4`) sono solo regola di revisione.

@@ -55,7 +55,7 @@ backoffice e nella pagina di configurazione dichiarata super-admin-only.
   prova: widget non auto-scoperto (`LANG-SWITCHWIDGET-INV-7`), lingue da
   `LaravelLocalization` (`-INV-1`), fallback `/<locale>` quando l'URL non è una
   stringa (`-INV-2`), redirect per una lingua supportata (`-INV-4`). Il contratto
-  è [language-switcher-view-data](../contracts/language-switcher-view-data.md).
+  è [language-switcher-view-data](../contracts/operazioni-generali.md#language-switcher-view-data-83346e14cb).
 - Non confermato da un test: nessun redirect per un codice non supportato
   (`-INV-5`; `tests/Unit/LangHundredPercentCoverageTest.php:646` chiama
   `changeLanguage('xx')` senza asserzione) e il fallback per

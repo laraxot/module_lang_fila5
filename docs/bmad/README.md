@@ -18,9 +18,9 @@ sistema completo di gestione di traduzioni e localizzazione per applicazioni
 Laravel.
 
 Punto di ingresso per il contenuto tecnico verificato:
-[architecture.md](./architecture.md). Scopo del modulo:
-[purpose.md](./purpose.md). Indice della cartella:
-[00-index.md](./00-index.md) e [index.md](./index.md).
+[architecture.md](../wiki/reference/raccolta-storie-e-requisiti.md#architecture-93fb08bfac). Scopo del modulo:
+[purpose.md](../wiki/argomenti/documentazione-e-agenti.md#purpose-b767d8ef75). Indice della cartella:
+[00-index.md](../wiki/reference/raccolta-storie-e-requisiti.md#00-index-0e6117235f) e [index.md](./index.md).
 
 ## Struttura
 
@@ -65,15 +65,15 @@ metodologie AI), `product/`, `overviews/`, `concepts/`.
 
 ## Da dove partire
 
-1. **Capire il modulo:** [00-index.md](./00-index.md) e
-   [purpose.md](./purpose.md).
-2. **Architettura:** [architecture.md](./architecture.md) — è la versione
+1. **Capire il modulo:** [00-index.md](../wiki/reference/raccolta-storie-e-requisiti.md#00-index-0e6117235f) e
+   [purpose.md](../wiki/argomenti/documentazione-e-agenti.md#purpose-b767d8ef75).
+2. **Architettura:** [architecture.md](../wiki/reference/raccolta-storie-e-requisiti.md#architecture-93fb08bfac) — è la versione
    verificata sul codice; `architecture/core-architecture.md` e
    `architecture/module-architecture-legacy.md` sono materiale di progetto più
    vecchio e vanno letti dopo, non prima.
 3. **Come si implementa:** `../wiki/how-to/`.
 4. **Pattern e terminologia:** `../wiki/reference/` e `../wiki/concepts/`.
-5. **Versione inglese della panoramica:** [readme-en.md](../readme-en.md).
+5. **Versione inglese della panoramica:** [readme-en.md](../wiki/reference/raccolta-funzionalita-parte-b.md#readme-en-38825943c4).
 
 ## Stato del consolidamento
 
@@ -86,7 +86,7 @@ Il 2026-12-03 sono state fuse le ultime due coppie di questa cartella che
 differivano solo per maiuscole (`ARCHITECTURE.md`/`architecture.md` e
 `README.md`/`readme.md`): due file tracciati che differiscono solo per il caso
 rendono il repository non clonabile su macOS e Windows
-([convenzione-file-md-rule.md](../../../../../docs/rules/convenzione-file-md-rule.md)).
+([convenzione-file-md-rule.md](../../../../../docs/agenti-e-operazioni/rules/convenzione-file-md-rule.md)).
 Nella cartella restano altre coppie con la variante a underscore
 (`advanced-language-switching.md`/`advanced_language_switching.md`,
 `automatic-translations.md`/`automatic_translations.md`,

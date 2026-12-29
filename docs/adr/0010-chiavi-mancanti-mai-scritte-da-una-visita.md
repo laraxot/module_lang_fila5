@@ -13,7 +13,7 @@ related:
   - ../../app/Actions/SaveTransAction.php
   - ../../app/Actions/Filament/AutoLabelAction.php
   - ../../../../config/lang.php
-  - ../contracts/save-trans-action.md
+  - ../contracts/operazioni-generali.md
   - ../../tests/Feature/SaveTransActionDefaultTest.php
   - ../../tests/Unit/NoAutoWrittenUserMenuKeysTest.php
 qmd: "0010 chiavi mancanti mai scritte visita locale save_missing_translations LANG_SAVE_MISSING_TRANSLATIONS"
@@ -23,7 +23,7 @@ qmd: "0010 chiavi mancanti mai scritte visita locale save_missing_translations L
 
 Supera [ADR 0007](0007-missing-translations-written-only-in-local.md) («solo in ambiente locale»).
 
-## Contesto
+## Context and Problem Statement
 
 - Con l'ADR 0007 `SaveTransAction::execute()` scriveva le chiavi mancanti quando `APP_ENV=local`, cioè su ogni macchina
   di sviluppo.
@@ -37,13 +37,13 @@ Supera [ADR 0007](0007-missing-translations-written-only-in-local.md) («solo in
 
 Domanda: chi decide che un'etichetta mancante diventi una riga in un file del repository?
 
-## Driver della decisione
+## Decision Drivers
 
 - I file di lingua sono sorgenti: cambiano solo per una scelta di chi li modifica o del traduttore dal pannello.
 - Chi sviluppa deve poter raccogliere le chiavi di una pagina nuova, se lo chiede.
 - Nessun file di lingua rotto in produzione (motivo dell'ADR 0007, che resta).
 
-## Alternative scartate
+## Considered Options
 
 - Lasciare il default locale e correggere solo la chiave del menu utente in `AutoLabelAction`: le voci del menu
   sparirebbero, ma ogni altro componente senza etichetta continuerebbe a riscrivere i file a ogni visita. E cambiare il
@@ -51,7 +51,9 @@ Domanda: chi decide che un'etichetta mancante diventi una riga in un file del re
 - Scrivere le chiavi mancanti fuori dal repository (in `storage/`): i file non verrebbero letti da `trans()`, e chi
   sviluppa dovrebbe comunque copiarle a mano.
 
-## Decisione
+## Decision Outcome
+
+Chosen option: "scrittura delle chiavi mancanti spenta in ogni ambiente, accendibile solo con LANG_SAVE_MISSING_TRANSLATIONS=true", because una visita non deve mai riscrivere i file di lingua del repository.
 
 - `SaveTransAction::execute()` scrive solo se `Config::get('lang.save_missing_translations', false)` è `true`, in ogni
   ambiente.
@@ -62,7 +64,7 @@ Domanda: chi decide che un'etichetta mancante diventi una riga in un file del re
   uguale a quello di prima meno le sole voci con valore uguale al nome, e `php -l` passa. Le voci tradotte davvero (per
   esempio `'logout' => ['label' => 'Esci']`) restano: sono lette e non è provato che non servano.
 
-## Conseguenze
+### Consequences
 
 - Pro: aprire pagine in locale non modifica più il repository; `git status` dopo una sessione di prova resta pulito.
 - Contro: un'etichetta mancante non compare più da sola nel file; chi vuole raccoglierle accende
@@ -70,7 +72,7 @@ Domanda: chi decide che un'etichetta mancante diventi una riga in un file del re
 - Resta aperto: la chiave delle voci del menu utente continua a dipendere dalla pagina (`AutoLabelAction`). Con la
   scrittura spenta non produce file, ma una voce tradotta in un solo namespace vale solo su quella pagina.
 
-## Conferma
+### Confirmation
 
 - `cd laravel && vendor/bin/pest Modules/Lang/tests/Feature/SaveTransActionDefaultTest.php --group=LANG-SAVETRANS-INV-2`:
   in `local` senza configurazione non si scrive, neanche passando da `AutoLabelAction`.

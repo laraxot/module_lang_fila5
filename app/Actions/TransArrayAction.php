@@ -11,9 +11,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Action per la traduzione di elementi di una collezione.
  *
- * @see docs/contracts/trans-array-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/trans-array-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class TransArrayAction
 {

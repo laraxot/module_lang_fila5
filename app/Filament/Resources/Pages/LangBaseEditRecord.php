@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace Modules\Lang\Filament\Resources\Pages;
 
-use LaraZeus\SpatieTranslatable\Actions\LocaleSwitcher;
 use LaraZeus\SpatieTranslatable\Resources\Pages\EditRecord\Concerns\Translatable;
+use Modules\Lang\Filament\Actions\ActiveLocaleSelect;
 use Modules\Xot\Filament\Resources\Pages\XotBaseEditRecord;
 
 abstract class LangBaseEditRecord extends XotBaseEditRecord
@@ -17,7 +17,7 @@ abstract class LangBaseEditRecord extends XotBaseEditRecord
     protected function getHeaderActions(): array
     {
         return array_merge(
-            ['locale-switcher' => LocaleSwitcher::make()],
+            ['locale-switcher' => ActiveLocaleSelect::make()],
             parent::getHeaderActions(),
         );
     }

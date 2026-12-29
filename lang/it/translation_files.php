@@ -38,7 +38,7 @@ return [
         ],
         'lang' => [
             'icon' => 'lang',
-            'label' => 'lang',
+            'label' => 'Lingua',
         ],
         'layout' => [
             'icon' => 'layout',
@@ -47,5 +47,9 @@ return [
         'create' => [
             'label' => 'create',
         ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessun file di traduzione',
+        'empty_description' => 'Non ci sono elementi da mostrare: rimuovi i filtri attivi.',
     ],
 ];

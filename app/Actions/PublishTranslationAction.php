@@ -10,9 +10,9 @@ use Modules\Xot\Actions\Arr\SaveArrayAction;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/publish-translation-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/publish-translation-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class PublishTranslationAction
 {

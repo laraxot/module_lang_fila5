@@ -22,7 +22,7 @@ return [
         'name' => 'Nome',
         'email' => 'Email',
         'password' => 'Password',
-        'password_confirmation' => 'Conferma Password',
+        'password_confirmation' => 'Conferma password',
         'submit' => 'Registrati',
         'already_registered' => 'Hai già un account?',
         'link' => 'Registrati',
@@ -42,7 +42,7 @@ return [
         'title' => 'Reimposta la password',
         'email' => 'Email',
         'password' => 'Password',
-        'password_confirmation' => 'Conferma Password',
+        'password_confirmation' => 'Conferma password',
         'submit' => 'Reimposta Password',
     ],
     'confirm_password' => [
@@ -65,7 +65,7 @@ return [
         'processing' => 'Disconnessione in corso...',
     ],
     'user_dropdown' => [
-        'manage_account' => 'Gestisci Account',
+        'manage_account' => 'Gestisci account',
         'profile' => 'Profilo',
         'settings' => 'Impostazioni',
         'logout' => 'Disconnetti',
@@ -91,13 +91,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -105,13 +105,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Auth',
+            'label' => 'Crea auth',
         ],
         'edit' => [
-            'label' => 'Modifica Auth',
+            'label' => 'Modifica auth',
         ],
         'delete' => [
-            'label' => 'Elimina Auth',
+            'label' => 'Elimina auth',
         ],
     ],
 ];

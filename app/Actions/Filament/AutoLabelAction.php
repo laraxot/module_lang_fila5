@@ -25,9 +25,9 @@ use Webmozart\Assert\Assert;
  * Etichette, intestazioni, segnaposto e testi d'aiuto dei componenti Filament presi dai file di lingua del modulo che
  * li usa; applicata a tutti i componenti con `configureUsing()` in LangServiceProvider.
  *
- * @see docs/contracts/auto-label-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/auto-label-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class AutoLabelAction
 {
@@ -99,7 +99,7 @@ class AutoLabelAction
 
     /**
      * Applica al componente il testo di tipo `$type` preso dal file di lingua del modulo del chiamante;
-     * se la traduzione manca, chiede di salvare solo l'etichetta (SaveTransAction, solo in locale).
+     * se la traduzione manca, chiede di salvare solo l'etichetta (SaveTransAction, spenta di norma).
      */
     public function execute(Field|Entry|BaseFilter|Column|Step|Action|Section $component, string $type = 'label'): Field|Entry|BaseFilter|Column|Step|Action|Section
     {
@@ -206,7 +206,7 @@ class AutoLabelAction
         }
 
         $label = trans($label_key);
-        // Se la traduzione manca si salva (solo in locale, vedi SaveTransAction) ma solo per l'etichetta:
+        // Se la traduzione manca si salva (se l'interruttore e' acceso, vedi SaveTransAction) ma solo per l'etichetta:
         // per helper_text, placeholder, description e tooltip il "valore di comodo" era il nome del campo,
         // che poi compariva sotto e dentro i campi ("route", "postal_code"). Meglio nessun testo d'aiuto.
         if (is_string($label) && $label_key === $label && $type === 'label') {
@@ -268,8 +268,9 @@ class AutoLabelAction
             return $component;
         }
 
+        // I testi si modificano dal pannello Lang e sono comuni a tutti i gestori: niente script nella sessione di chi apre il form.
         if (strip_tags($label) !== $label && in_array($type, ['helperText'], strict: true)) {
-            $component->{$type}(new HtmlString($label));
+            $component->{$type}(new HtmlString(Str::sanitizeHtml($label)));
 
             return $component;
         }

@@ -13,7 +13,7 @@ use PHPUnit\Framework\Assert;
 uses(TestCase::class);
 
 /*
- * Contratto: Modules/Lang/docs/contracts/auto-label-action.md. La chiave di traduzione e' fissata (GetTransKeyAction
+ * Contratto: Modules/Lang/docs/contracts/operazioni-generali.md. La chiave di traduzione e' fissata (GetTransKeyAction
  * finto) e SaveTransAction e' una spia: nessun file di lingua viene toccato. AutoLabelContractCaller fa da classe
  * chiamante (AutoLabelAction cerca nel backtrace la prima classe Modules\\ concreta che lo invoca).
  */

@@ -59,7 +59,7 @@ return [
             'error' => 'Errore durante il salvataggio',
         ],
         'create' => [
-            'label' => 'Crea Traduzione',
+            'label' => 'Crea traduzione',
             'tooltip' => 'Crea una nuova traduzione',
             'success' => 'Traduzione creata con successo',
             'error' => 'Errore durante la creazione della traduzione',
@@ -101,7 +101,7 @@ return [
         'icon' => 'heroicon-o-language',
     ],
     'page' => [
-        'title' => 'Gestione Traduzioni',
+        'title' => 'Gestione traduzioni',
         'heading' => 'Servizio Lingue',
         'description' => 'Gestisci le traduzioni e le lingue disponibili nel sistema',
     ],

@@ -66,14 +66,14 @@ return [
         ],
     ],
     'navigation' => [
-        'label' => 'Navigation Label',
+        'label' => 'Übersetzungsdateien',
         'sort' => '73',
         'icon' => 'heroicon-o-cog',
-        'group' => 'Lang',
+        'group' => 'Übersetzungen',
     ],
     'model' => [
         'label' => 'translation file.model',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Übersetzungsdatei',
+    'plural_label' => 'Übersetzungsdateien',
 ];

@@ -44,7 +44,7 @@ placeholder. Il riferimento operativo condiviso è
 
 ## Formato MADR
 
-Frontmatter (`title`, `type: decision`, `status`, `created`, `updated`, `module`, `decision-makers`, `qmd`) e sezioni nell'ordine: `## Contesto`, `## Driver della decisione`, `## Alternative scartate`, `## Decisione`, `## Conseguenze`, `## Conferma`. La Conferma è un test esistente, un comando eseguibile da `laravel/` o una regola di revisione; se non c'è, lo dice («Nessuna conferma automatica oggi; proposta: …»). Se il codice contraddice l'ADR si aggiunge `## Stato attuale` (caso di 0004). Nome file `NNNN-kebab-case.md`, senza date. Regole: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md), controllate da `laravel/Modules/Xot/tests/Unit/Docs/PackagesHaveContractsAndAdrTest.php`.
+Frontmatter (`title`, `type: decision`, `status`, `created`, `updated`, `module`, `decision-makers`, `qmd`) e sezioni nell'ordine: `## Contesto`, `## Driver della decisione`, `## Alternative scartate`, `## Decisione`, `## Conseguenze`, `## Conferma`. La Conferma è un test esistente, un comando eseguibile da `laravel/` o una regola di revisione; se non c'è, lo dice («Nessuna conferma automatica oggi; proposta: …»). Se il codice contraddice l'ADR si aggiunge `## Stato attuale` (caso di 0004). Nome file `NNNN-kebab-case.md`, senza date. Regole: [action-behavioral-contract](../../../Xot/docs/adr/rules/action-behavioral-contract.md), controllate da `laravel/Modules/Xot/tests/Unit/Docs/PackagesHaveContractsAndAdrTest.php`.
 
 Questo README è l'indice di riferimento della cartella: ogni ADR vi compare come `[titolo](file.md)`.
 
@@ -106,8 +106,9 @@ Voci aggiunte il 2026-12-18 perché l'indice non le citava (gate `PackagesHaveCo
 
 - [ADR — Le voci dei file di traduzione non si cancellano: AutoLabel le crea, si migliorano](0008-voci-di-traduzione-non-si-cancellano.md) — accepted
 - [ADR — Cambio lingua con URL localizzato (copia superseded)](../wiki/reference/raccolta-funzionalita.md#documenti-condensati-a67bf47cb7) — superseded by ADR-0001
-- ADR — Cambio lingua con URL localizzato — superseded
-- ADR — Le etichette Filament vengono dai file di lingua del modulo, applicate globalmente con configureUsing — superseded
-- Lang possiede i dati di localizzazione — superseded
-- Lang — vista language switcher standalone — superseded
-- ADR — Le chiavi di traduzione mancanti si scrivono nei file solo in ambiente locale — superseded
+- [ADR — Cambio lingua con URL localizzato](0009-cambio-lingua-con-url-localizzato.md) — superseded by ADR-0001
+- [ADR — Le etichette Filament vengono dai file di lingua del modulo, applicate globalmente con configureUsing](filament-labels-from-module-translation-files.md) — superseded
+- [Lang possiede i dati di localizzazione](lang-owns-localization-data.md) — superseded
+- [Lang — vista language switcher standalone](language-switcher-standalone-view.md) — superseded
+- [ADR — Le chiavi di traduzione mancanti si scrivono nei file solo in ambiente locale](missing-translations-written-only-in-local.md) — superseded
+- [ADR — Cambio lingua con URL localizzato](cambio-lingua-con-url-localizzato.md) — superseded

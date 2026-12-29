@@ -1,0 +1,86 @@
+{
+  "module": "Lang",
+  "note": "Istanza di prova locale con dati sintetici (nomi e indirizzi example.test); invii reali bloccati. Rigenerare con bin/capture-manuals.cjs Lang.",
+  "shots": [
+    {
+      "name": "lang-login",
+      "path": "/lang/admin/login",
+      "caption": "Pagina di accesso",
+      "auth": false,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:42:29.196Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 32968,
+        "sha256": "aac2f25857b39ce1df07a5dc9210aceb893850852c13ff2c44610ffb2fc34501"
+      }
+    },
+    {
+      "name": "lang-dashboard",
+      "path": "/lang/admin",
+      "caption": "Pagina iniziale del pannello",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:42:33.454Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 52452,
+        "sha256": "21ed74d6e0d9a86ab4d53c4bfb36c0081c4ee17462c9d819d03f2cc26e13bef3"
+      }
+    },
+    {
+      "name": "lang-file-elenco",
+      "path": "/lang/admin/translation-files",
+      "caption": "Elenco dei file di traduzione",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:42:35.714Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 98258,
+        "sha256": "6e7296121ec680507c9dc403d1c7fd80671e9a8400195496ff98921c673a3353"
+      }
+    },
+    {
+      "name": "lang-file-modifica",
+      "path": "/lang/admin/translation-files/{first}/edit",
+      "caption": "Modifica dei testi di un file",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:42:40.169Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 185878,
+        "sha256": "77f5d36a3077a0b4214cd757fde2ff98e5acfca57deece876187a5cb5e81f9cf"
+      }
+    },
+    {
+      "name": "lang-impostazioni",
+      "path": "/lang/admin/setting",
+      "caption": "Impostazioni delle lingue",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "captured": {
+        "at": "2026-12-28T10:42:42.292Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 75392,
+        "sha256": "dce3331b6b6c9e3b84d2ad005fb6f089c8df7740743d0f1b33af016d96f01226"
+      }
+    }
+  ]
+}

@@ -3,7 +3,8 @@ title: "Lang · Interfaccia"
 type: reference
 qmd: "Lang Interfaccia indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Lang · Interfaccia
@@ -14,15 +15,15 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [filament](#filament-01dfcca7d5) · `_integration/filament.md`
 - [Bug Fix: Duplicate Widget Instantiation in LanguageSwitcher](#duplicate-widget-instantiation-69874e5296) · `bugfix/duplicate-widget-instantiation.md`
 - [Lang Module - Business Logic Overview](#business-logic-overview-08162978a7) · `business-logic-overview.md`
-- [Lang: mai Filament*, sempre XotBase*](#xotbase-never-extend-filament-3208a4e383) · `concepts/xotbase-never-extend-filament.md`
+- [Mai Filament\* — sempre Modules\Xot\Filament\...\XotBase*](#xotbase-never-extend-filament-3208a4e383) · `concepts/xotbase-never-extend-filament.md` · stato draft
 - [English Translations Added for  nome progetto  Widgets](#english-translations-widgets-added-a2d331109b) · `english-translations-widgets-added.md`
 - [Classi LangBase per Modelli Traducibili](#langbasecreaterecord-05b52ddaff) · `filament/langbasecreaterecord.md`
-- [filament 5x compatibility](#filament-5x-compatibility-cacb8a85f4) · `filament-5x-compatibility.md`
-- [Integrazione di mcamara/laravel-localization con Filament](#filament-integration-565a2b0d77) · `filament-integration.md`
-- [Gestione automatica delle label in Filament tramite LangServiceProvider](#filament-label-8555a40e33) · `filament-label.md`
+- [Filament 5.x compatibility - modulo Lang](#filament-5x-compatibility-cacb8a85f4) · `filament-5x-compatibility.md` · stato draft
+- [Integrazione di mcamara/laravel-localization con Filament](#filament-integration-565a2b0d77) · `filament-integration.md` · stato draft
+- [Gestione automatica delle label in Filament tramite LangServiceProvider](#filament-label-8555a40e33) · `filament-label.md` · stato draft
 - [Dove si configura la tabella di una Resource Filament](#filament-table-architecture-6fd8db3506) · `filament-table-architecture.md`
 - [Regole per le Traduzioni in Filament](#filament-translations-75ae805fd0) · `filament-translations.md`
-- [Filament Version Declaration: Lang](#filament-version-da0eaa2acc) · `filament-version.md`
+- [Filament Version Declaration — Lang](#filament-version-da0eaa2acc) · `filament-version.md` · stato draft
 - [Language Module - Filament Widgets Integration](#filament-widgets-integration-f1c22b4492) · `filament-widgets-integration.md`
 - [Filament nel modulo Lang](#filament-d8de7d19cd) · `filament.md`
 - [Filament4 Migration](#filament4-migration-3dc50f3874) · `filament4-migration.md`
@@ -38,12 +39,12 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Lesson Learned: Errore Namespace Widget di Autenticazione](#widget-namespaces-error-4ab4003530) · `lessons-learned/widget-namespaces-error.md`
 - [Integrazione di mcamara/laravel-localization con Livewire](#livewire-integration-dae815ba16) · `livewire-integration.md`
 - [Integrazione di mcamara/laravel-localization con Livewire](#livewire-integration-00142cd165) · `livewire_integration.md`
-- [Migration Filament](#migration-filament-c0862b262b) · `migration-filament.md`
-- [Migrazione Filament](#migrazione-filament-73d39e7ad7) · `migrazione-filament.md`
-- [Performance](#performance-4bbada0061) · `packages/performance.md`
-- [Lang Module Performance Bottlenecks](#bottlenecks-47e430327f) · `performance/bottlenecks.md`
+- [Migration Filament](#migration-filament-c0862b262b) · `migration-filament.md` · stato draft
+- [Migrazione Filament](#migrazione-filament-73d39e7ad7) · `migrazione-filament.md` · stato draft
+- [Performance](#performance-4bbada0061) · `packages/performance.md` · stato draft
+- [Lang Module Performance Bottlenecks](#bottlenecks-47e430327f) · `performance/bottlenecks.md` · stato draft
 - [Ottimizzazioni Performance Modulo Lang](#lang-optimizations-61ecfcab83) · `performance/lang-optimizations.md`
-- [Performance Optimization: Module Lang](#performance-optimization-8c37e64ed5) · `performance-optimization.md`
+- [Performance Optimization: Module **Lang**](#performance-optimization-8c37e64ed5) · `performance-optimization.md` · stato draft
 - [Traduzione di Forme Plurali e Singolari](#translating-plural-singular-forms-0869a33ea8) · `translating-plural-singular-forms.md`
 - [Traduzione di Forme Plurali e Singolari](#translating-plural-singular-forms-adcf3e7006) · `translating_plural_singular_forms.md`
 - [Lang Module Widgets](#widgets-dfeec5104e) · `widgets.md`
@@ -51,21 +52,21 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Bug Fix: Duplicate Widget Instantiation in LanguageSwitcher](#duplicate-widget-instantiation-e1faacac17) · `wiki/bugfix/duplicate-widget-instantiation.md`
 - [Divergenza da riconciliare: PERFORMANCE-OPTIMIZATION.md](#performance-optimization-divergenza-4c8b6ccf73) · `wiki/integrations/_da-riconciliare/PERFORMANCE-OPTIMIZATION.DIVERGENZA.md`
 - [Performance Optimization: Module Lang](#performance-optimization-592ed2ab65) · `wiki/integrations/_da-riconciliare/PERFORMANCE-OPTIMIZATION.md`
-- [Divergenza da riconciliare: PERFORMANCE-OPTIMIZATION.md](#performance-optimization-divergenza-db671b27c5) · `wiki/integrations/_da-riconciliare/performance-optimization.divergenza.md`
-- [Performance Optimization: Module Lang](#performance-optimization-9984f2e0d4) · `wiki/integrations/_da-riconciliare/performance-optimization.md`
+- [Divergenza: performance-optimization.md](#performance-optimization-divergenza-db671b27c5) · `wiki/integrations/_da-riconciliare/performance-optimization.divergenza.md` · stato draft
+- [Performance Optimization — Module **Lang**](#performance-optimization-9984f2e0d4) · `wiki/integrations/_da-riconciliare/performance-optimization.md` · stato superseded
 - [Divergenza da riconciliare: translating_plural_singular_forms.md](#translating-plural-singular-forms-divergenza-5192d23d85) · `wiki/integrations/_da-riconciliare/translating-plural-singular-forms.divergenza.md`
 - [Divergenza da riconciliare: translating_plural_singular_forms.md](#translating-plural-singular-forms-divergenza-c4beadde4e) · `wiki/integrations/_da-riconciliare/translating_plural_singular_forms.DIVERGENZA.md`
 - [Divergenza da riconciliare: translating_plural_singular_forms.md](#translating-plural-singular-forms-divergenza-e85ad93fef) · `wiki/integrations/_da-riconciliare/translating_plural_singular_forms.divergenza.md`
 - [Traduzione di Forme Plurali e Singolari](#translating-plural-singular-forms-f435064624) · `wiki/integrations/_da-riconciliare/translating_plural_singular_forms.md`
 - [Wiki Overview](#overview-a7c4ded483) · `wiki/overview.md`
 - [Lang Module - Business Logic Overview](#business-logic-overview-86d0769698) · `wiki/overviews/business-logic-overview.md`
-- [lang module](#lang-module-e49b35007d) · `wiki/overviews/lang-module.md`
+- [Lang Module — Overview](#lang-module-e49b35007d) · `wiki/overviews/lang-module.md` · stato draft
 
 <a id="performance-optimization-b51caf660a"></a>
 
 ## Performance Optimization: Module Lang
 
-Fonte `PERFORMANCE-OPTIMIZATION.md`
+Fonte `PERFORMANCE-OPTIMIZATION.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -87,117 +88,12 @@ superseded_by: performance-optimization.md
 
 </details>
 
-# Performance Optimization: Module **Lang**
+Testo uguale o quasi a [Performance Optimization: Module **Lang**](#performance-optimization-8c37e64ed5). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-interfaccia.md`.
 
-## Ottimizzazioni Applicate
+Righe presenti solo qui:
 
-### 1. On-Demand Loading (principale)
 
-**Prima**: Bootstrap caricava tutte le rules (50K+ token)
-**Dopo**: Carico solo what's needed (~2K startup)
-
-\`\`\`diff
-- 150+ rules embeddate in AGENTS.md
-+ 0 rules embeddate: tutte on-demand
-\`\`\`
-
-### 2. Cache Esterna al Repo
-
-\`\`\`diff
-- .cache/ (8KB nel repo)
-+ ~/.cache/qmd-cache/ (fuori da git)
-\`\`\`
-
-**Risultato**:
-- Clone più veloce (nessuna cache da scaricare)
-- Git history pulito
-- Nessun rischio di commit cache
-
-### 3. Node Modules Puliti
-
-\`\`\`diff
-- bashscripts/ai/.agents/node_modules/ (58MB)
-+ laravel/node_modules/ (singola installazione)
-\`\`\`
-
-### 4. Wiki Indici Locali
-
-Ogni modulo ha i propri `rules/skills/commands/memories/INDEX.md`:
-- Ricerca più rapida (scope limitato)
-- Context rilevante per il modulo
-- Non mischia contenuti eterogenei
-
-## Metriche Attuali
-
-| Metric | Before | After |
-|--------|--------|-------|
-| **Token startup** | ~50,000 | ~2,000 |
-| **Context usage** | 90% | 60-70% |
-| **Ricerca regole** | 500ms (grep) | 30ms (qmd) |
-| **Repo size** | +58MB | -58MB |
-| **Cache in git** | 8KB tracked | 0KB |
-
-## Best Practice per Sviluppatori
-
-### Caricamento Efficiente
-
-\`\`\`python
-# ❌ MAI fare così
-Read all_rules = Read docs/wiki/rules/*.md  # TOO MANY TOKENS
-
-# ✅ SEMPRE fare così
-trigger = detect_task_trigger()
-if trigger in trigger_map:
-    Read specific_rule = Read docs/wiki/rules/$trigger.md
-\`\`\`
-
-### Query QMD Efficienti
-
-\`\`\`bash
-# ❌ Troppo generico: risultati enormi
-qmd search "form"
-
-# ✅ Specifico: risultati precisi
-qmd search "filament form schema conventions"
-\`\`\`
-
-### Limitare lo Scope
-
-\`\`\`bash
-# Cerca solo nel modulo corrente
-qmd search "validation" -c lang
-
-# Cerca globalmente (solo se necessario)
-qmd search "global validation rules"
-\`\`\`
-
-## Prossimi Miglioramenti (TODO)
-
-1. **Auto-index rebuild**: Dopo 500 file changes, `qmd index rebuild`
-2. **Hooks pre-task**: Auto-memory sync
-3. **Context-mode batch**: Convertire script in batch exec
-4. **Permissions allowlist**: .claude/settings.json
-
-## Monitoring
-
-Controlla performance attuali:
-
-\`\`\`bash
-# Dimensione cache
-du -sh ~/.cache/qmd-cache/
-
-# Token usage (se disponibile)
-context-mode ctx-stats
-\`\`\`
-
-## Riferimenti
-
-- [Global Performance Guide](../../docs/wiki/concepts/performance-optimization.md)
-- [On-Demand Pattern](raccolta-architettura.md#on-demand-pattern-f9bad3ffd7)
-- [QMD Setup](raccolta-strumenti.md#qmd-setup-b64aa36846)
-
----
-*Status: Ottimizzato | Token risparmiati: ~48K per session*
+**Performance Optimization: Module Lang**
 
 
 <a id="filament-01dfcca7d5"></a>
@@ -219,7 +115,7 @@ created: 2026-07-14
 updated: 2026-07-14
 qmd: "google translate"
 related:
-  - "../italian-text-refined-audit-report.md"
+  - "./italian-text-refined-audit-report.md"
 status: superseded
 superseded_by: ../integration/filament.md
 ~~~
@@ -241,196 +137,7 @@ https://filamentphp.com/plugins/34ml-translatable-field
 
 Fonte `bugfix/duplicate-widget-instantiation.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Bug Fix: Duplicate Widget Instantiation in LanguageSwitcher"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Bug Fix: Duplicate Widget Instantiation in LanguageSwitcher
-
-**File**: `app/View/Components/LanguageSwitcher.php`
-**Metodo**: `__construct()` (linee 26-30)
-**Data Fix**: 16 Dicembre 2025
-**Status**: ✅ PHPStan Level 10 Compliant
-
----
-
-## 🐛 Problema Identificato
-
-### Issue Description
-
-**Variabile**: `$this->widget` (linee 28-29)
-
-**Problema**: Duplicazione istanziazione widget
-
-**Codice Problematico**:
-```php
-public function __construct()
-{
-    $this->widget = new LanguageSwitcherWidget();
-    $this->widget = new LanguageSwitcherWidget(); // ← Duplicazione inutile!
-}
-```
-
-**Rischio**:
-- Creazione oggetto inutile che viene immediatamente sovrascritto
-- Spreco di memoria (garbage collection immediata)
-- Codice confuso e non ottimizzato
-- Possibile confusione durante code review
-
----
-
-## 🎯 Business Logic
-
-### Scopo di LanguageSwitcher
-
-**Contesto**: Componente Blade wrapper per `LanguageSwitcherWidget`.
-
-**Logica**:
-1. `LanguageSwitcher` è un componente Blade che wrappa `LanguageSwitcherWidget`
-2. Permette l'uso del widget nei temi tramite sintassi Blade: `<x-lang::language-switcher />`
-3. Il widget viene istanziato nel costruttore per essere utilizzato nel metodo `render()`
-4. Il widget fornisce i dati delle lingue disponibili tramite `getAvailableLocales()`
-
-**Perché un solo widget**:
-- Una sola istanza è sufficiente per il componente
-- Il widget viene utilizzato solo per ottenere i dati delle lingue
-- Non serve creare più istanze
-
----
-
-## 🔧 Soluzione Implementata
-
-### PRIMA (Bug)
-
-```php
-public function __construct()
-{
-    $this->widget = new LanguageSwitcherWidget(); // ← Prima istanza creata
-    $this->widget = new LanguageSwitcherWidget(); // ← Seconda istanza sovrascrive la prima
-}
-```
-
-**Problemi**:
-- Prima istanza creata e immediatamente scartata
-- Spreco di memoria
-- Codice confuso
-
-### DOPO (Fix)
-
-```php
-public function __construct()
-{
-    $this->widget = new LanguageSwitcherWidget; // ← Una sola istanza (parentesi vuote rimosse per best practice PHP)
-}
-```
-
-**Vantaggi**:
-- ✅ Nessuno spreco di memoria
-- ✅ Codice pulito e chiaro
-- ✅ Performance ottimizzata
-- ✅ Nessun oggetto inutile creato
-
----
-
-## ✅ Verifiche
-
-### 1. PHPStan Level 10
-
-```bash
-./vendor/bin/phpstan analyse Modules/Lang/app/View/Components/LanguageSwitcher.php --level=10
-
-✅ [OK] No errors
-```
-
-**Type Safety**: Confermata
-
-### 2. PHPMD Analysis
-
-```bash
-./vendor/bin/phpmd Modules/Lang/app/View/Components/LanguageSwitcher.php text codesize
-
-✅ No issues found
-```
-
-**Complexity**: Ottimale
-
-### 3. Code Review
-
-**Verificato**:
-- ✅ Una sola istanza widget creata
-- ✅ Widget utilizzato correttamente in `render()`
-- ✅ Nessun altro riferimento duplicato nel file
-
----
-
-## 🎯 Impatto Fix
-
-### Performance
-
-**PRIMA**: Creazione 2 oggetti (1 scartato)
-**DOPO**: Creazione 1 oggetto
-
-**Benefici**:
-- ✅ Riduzione allocazione memoria
-- ✅ Nessun garbage collection immediato
-- ✅ Codice più efficiente
-
-### Manutenibilità
-
-**PRIMA**: Codice confuso con duplicazione
-**DOPO**: Codice chiaro e pulito
-
-**Vantaggi**:
-- ✅ Più facile da capire
-- ✅ Nessuna confusione durante code review
-- ✅ Pattern corretto e consistente
-
----
-
-## 🔗 Collegamenti
-
-- [LanguageSwitcher Component](../../../app/View/Components/LanguageSwitcher.php)
-- [LanguageSwitcherWidget](../../../app/Filament/Widgets/LanguageSwitcherWidget.php)
-- [Widgets Documentation](raccolta-interfaccia.md#widgets-dfeec5104e)
-- [Super Mucca Workflow](../../Xot/docs/super-mucca-workflow.md)
-- [Super Mucca Workflow](../../xot/docs/super-mucca-workflow.md)
-
----
-
-## 📋 Checklist Fix
-
-- [x] Problema identificato e compreso
-- [x] Business logic analizzata
-- [x] Soluzione implementata (rimozione duplicazione)
-- [x] PHPStan Level 10: PASS ✅
-- [x] PHPMD: PASS ✅
-- [x] Documentazione creata
-- [x] Code review completata
-
----
-
-**Fix By**: Super Mucca 🐮⚡
-**Methodology**: Analizza → Litiga → Implementa → Triple Check → Documenta
-**Result**: Duplicate instantiation bug FIXED, PHPStan Level 10 maintained
-
----
-
-*"Un oggetto duplicato è come un'ombra che segue il codice senza scopo."* - Super Mucca Zen
+Testo uguale o quasi a [Bug Fix: Duplicate Widget Instantiation in LanguageSwitcher](#duplicate-widget-instantiation-e1faacac17). Originale: `git cat-file -p 2fb99f1e995a5ab20aea44de37aa13eed87a2cc5`.
 
 
 <a id="business-logic-overview-08162978a7"></a>
@@ -438,25 +145,6 @@ public function __construct()
 ## Lang Module - Business Logic Overview
 
 Fonte `business-logic-overview.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Lang Module - Business Logic Overview"
-module: "Lang"
-type: concept
-tags: [migration, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
 
 # Lang Module - Business Logic Overview
 
@@ -665,40 +353,13 @@ $localizedContent = Translation::getForKey(
 
 <a id="xotbase-never-extend-filament-3208a4e383"></a>
 
-## Lang: mai Filament*, sempre XotBase*
+## Mai `Filament\*` — sempre `Modules\Xot\Filament\...\XotBase*`
 
-Fonte `concepts/xotbase-never-extend-filament.md`
+Fonte `concepts/xotbase-never-extend-filament.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Lang: mai Filament*, sempre XotBase*"
-type: concept
-module: Lang
-tags: [lang, filament, xotbase, architecture]
-created: 2026-07-16
-updated: 2026-07-16
-qmd: "Lang filament never extend Filament class XotBase mirror path"
-related:
-  - ../../../../docs/wiki/rules/xotbase-critical-rules.md
-  - ../../../../docs/wiki/rules/xot-base-filament-widgets.md
-  - ../../../../docs/wiki/memories/xotbase-never-extend-filament.md
-  - ../../../../../docs/wiki/rules/xotbase-critical-rules.md
-  - ../../../../../docs/wiki/rules/xot-base-filament-widgets.md
-  - ../../../../../docs/wiki/memories/xotbase-never-extend-filament.md
-status: draft
-~~~
-
-</details>
-
-# Mai `Filament\*`: sempre `Modules\Xot\Filament\...\XotBase*`
-
-Bridge on-demand. Contenuto canonico: [docs/wiki/rules/xotbase-critical-rules.md](../../../../docs/wiki/rules/xotbase-critical-rules.md).
 Bridge on-demand. Contenuto canonico: [docs/wiki/rules/xotbase-critical-rules.md](../../../../../docs/wiki/rules/xotbase-critical-rules.md).
 
-## Zen (riassunto)
+#### Zen (riassunto)
 
 Nessuna classe in `Modules/Lang` estende una classe `Filament\...` direttamente.
 Si estende sempre lo "specchio" in `Modules\Xot\Filament\...` allo stesso
@@ -714,25 +375,6 @@ Non pre-caricare questo file: leggi la fonte canonica solo quando il task lo ric
 ## English Translations Added for  nome progetto  Widgets
 
 Fonte `english-translations-widgets-added.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "English Translations Added for <nome progetto> Widgets"
-module: "Lang"
-type: concept
-tags: [REDUNDANCY, ANALYSIS]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "redundancy analysis"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
 
 # English Translations Added for <nome progetto> Widgets
 
@@ -901,26 +543,6 @@ __('<nome progetto>::widgets.doctor_appointments.empty.description')
 
 Fonte `filament/langbasecreaterecord.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Classi LangBase per Modelli Traducibili"
-module: "Lang"
-type: concept
-tags: [readme.es, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "readme.es 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
 # Classi LangBase per Modelli Traducibili
 
 ## Introduzione
@@ -1065,47 +687,28 @@ Se si verificano errori di validazione durante il salvataggio, verificare:
 
 <a id="filament-5x-compatibility-cacb8a85f4"></a>
 
-## filament 5x compatibility
+## Filament 5.x compatibility - modulo Lang
 
-Fonte `filament-5x-compatibility.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament 5x compatibility"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament 5x compatibility"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Filament 5.x compatibility - modulo Lang
+Fonte `filament-5x-compatibility.md` · stato draft
 
 **Versione Filament:** v5.2.1
 
-## Stato compatibilità
+#### Stato compatibilità
 
 Il modulo Lang è **compatibile** con Filament 5.x. Nessun breaking change funzionale.
 
-## Note specifiche modulo
+#### Note specifiche modulo
 
-- `LangServiceProvider` gestisce le traduzioni automatiche per tutte le labels Filament: non impattato dall'upgrade
+- `LangServiceProvider` gestisce le traduzioni automatiche per tutte le labels Filament — non impattato dall'upgrade
 - Le traduzioni in `Modules/{ModuleName}/lang/` restano compatibili
 
-## Regole architetturali
+#### Regole architetturali
 
-Tutte le classi Filament **devono** estendere le classi `XotBase*` (vedi [regole Xot](../../Xot/docs/filament-5-laraxot-rules.md)).
+Tutte le classi Filament **devono** estendere le classi `XotBase*` (vedi [regole Xot](../../../../Xot/docs/filament-5-laraxot-rules.md)).
 
+#### Inclusione nei Blade View
 
-## Inclusione nei Blade View
-
-Per includere un widget Filament (che è un componente Livewire) all'interno di una vista Blade o di una pagina Folio, **non** usare la sintassi del tag `<livewire:module::widget-name />` a meno che non sia esplicitamente registrato.
+Per includere un widget Filament (che è un componente Livewire) all'interno di una vista Blade o di una pagina Folio, **non** usare la sintassi del tag `<livewire:module::widget-name />` a meno che non sia esplicitamente registrato. 
 
 La sintassi corretta e sicura per Filament 5.x è l'uso diretto della classe:
 
@@ -1115,71 +718,66 @@ La sintassi corretta e sicura per Filament 5.x è l'uso diretto della classe:
 
 Questo evita errori di `ComponentNotFoundException` nelle architetture modulari.
 
-## Checklist modulo
+#### Checklist modulo
 
 - [x] `LangServiceProvider` compatibile con Filament 5.x
 - [ ] Verificare compatibilità con Livewire 4.x dopo upgrade
 - [ ] Verificare Tailwind CSS 4.1+ dopo upgrade
 
-## Riferimenti
+#### Riferimenti
 
-- [Guida upgrade Filament 5 (Xot)](../../Xot/docs/filament-5-upgrade-guide.md)
+- [Guida upgrade Filament 5 (Xot)](../../../../Xot/docs/filament-5-upgrade-guide.md)
 - [Documentazione ufficiale](https://filamentphp.com/docs/5.x/upgrade-guide)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Filament 5.x compatibility - modulo Lang
+~~~~~~
+
+</details>
 
 
 <a id="filament-integration-565a2b0d77"></a>
 
 ## Integrazione di mcamara/laravel-localization con Filament
 
-Fonte `filament-integration.md`
+Fonte `filament-integration.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Indice
+1. [Introduzione](#filament-integration-565a2b0d77-introduzione)
+2. [Configurazione Iniziale](#filament-integration-565a2b0d77-configurazione-iniziale)
+   - [Installazione di Filament](#filament-integration-565a2b0d77-installazione-di-filament)
+   - [Configurazione di Laravel-Localization](#filament-integration-565a2b0d77-configurazione-di-laravel-localization)
+3. [Traduzione delle Risorse Filament](#filament-integration-565a2b0d77-traduzione-delle-risorse-filament)
+4. [Middleware per Filament](#filament-integration-565a2b0d77-middleware-per-filament)
+5. [Plugin per la Gestione delle Lingue](#filament-integration-565a2b0d77-plugin-per-la-gestione-delle-lingue)
+6. [Testing](#filament-integration-565a2b0d77-testing)
+7. [Best Practice](#filament-integration-565a2b0d77-best-practice)
+8. [Risoluzione Problemi](#filament-integration-565a2b0d77-risoluzione-problemi)
 
-~~~yaml
-issues: []
-discussions: []
-title: "Integrazione di mcamara/laravel-localization con Filament"
-module: "Lang"
-type: concept
-tags: [google, translate]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "google translate"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
+<a id="filament-integration-565a2b0d77-introduzione"></a>
 
-</details>
-
-# Integrazione di mcamara/laravel-localization con Filament
-
-## Indice
-1. [Introduzione](#introduzione)
-2. [Configurazione Iniziale](#configurazione-iniziale)
-   - [Installazione di Filament](#installazione-di-filament)
-   - [Configurazione di Laravel-Localization](#configurazione-di-laravel-localization)
-3. [Traduzione delle Risorse Filament](#traduzione-delle-risorse-filament)
-4. [Middleware per Filament](#middleware-per-filament)
-5. [Plugin per la Gestione delle Lingue](#plugin-per-la-gestione-delle-lingue)
-6. [Testing](#testing)
-7. [Best Practice](#best-practice)
-8. [Risoluzione Problemi](#risoluzione-problemi)
-
-## Introduzione
+#### Introduzione
 
 L'integrazione di `mcamara/laravel-localization` con Filament richiede un approccio specifico per garantire che il pannello di amministrazione supporti correttamente il multilingua. Questa guida ti mostrerà come implementare la localizzazione in Filament mantenendo la coerenza con il resto dell'applicazione.
 
-## Configurazione Iniziale
+<a id="filament-integration-565a2b0d77-configurazione-iniziale"></a>
 
-### Installazione di Filament
+#### Configurazione Iniziale
+
+<a id="filament-integration-565a2b0d77-installazione-di-filament"></a>
+
+##### Installazione di Filament
 
 ```bash
 composer require filament/filament
 php artisan filament:install --panels
 ```
 
-### Configurazione di Laravel-Localization
+<a id="filament-integration-565a2b0d77-configurazione-di-laravel-localization"></a>
+
+##### Configurazione di Laravel-Localization
 
 Assicurati di avere `mcamara/laravel-localization` installato e configurato:
 
@@ -1188,9 +786,11 @@ composer require mcamara/laravel-localization
 php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
 ```
 
-## Traduzione delle Risorse Filament
+<a id="filament-integration-565a2b0d77-traduzione-delle-risorse-filament"></a>
 
-### Creazione dei File di Traduzione
+#### Traduzione delle Risorse Filament
+
+##### Creazione dei File di Traduzione
 
 Crea i file di traduzione per Filament nella cartella delle lingue:
 
@@ -1206,7 +806,7 @@ return [
 ];
 ```
 
-### Traduzione delle Risorse
+##### Traduzione delle Risorse
 
 Per tradurre le risorse Filament, utilizza i metodi di localizzazione di Laravel:
 
@@ -1224,7 +824,9 @@ public static function getPluralModelLabel(): string
 }
 ```
 
-## Middleware per Filament
+<a id="filament-integration-565a2b0d77-middleware-per-filament"></a>
+
+#### Middleware per Filament
 
 Crea un middleware per gestire la localizzazione nel pannello di amministrazione:
 
@@ -1279,7 +881,9 @@ public function panel(Panel $panel): Panel
 }
 ```
 
-## Plugin per la Gestione delle Lingue
+<a id="filament-integration-565a2b0d77-plugin-per-la-gestione-delle-lingue"></a>
+
+#### Plugin per la Gestione delle Lingue
 
 Crea un plugin Filament per gestire il cambio lingua:
 
@@ -1388,9 +992,11 @@ public function panel(Panel $panel): Panel
 }
 ```
 
-## Testing
+<a id="filament-integration-565a2b0d77-testing"></a>
 
-### Test per il Middleware
+#### Testing
+
+##### Test per il Middleware
 
 ```php
 // tests/Feature/FilamentLocalizationTest.php
@@ -1435,7 +1041,9 @@ class FilamentLocalizationTest extends TestCase
 }
 ```
 
-## Best Practice
+<a id="filament-integration-565a2b0d77-best-practice"></a>
+
+#### Best Practice
 
 1. **Separazione delle Preoccupazioni**
    - Mantieni le stringhe di interfaccia utente nei file di traduzione
@@ -1453,50 +1061,52 @@ class FilamentLocalizationTest extends TestCase
    - Documenta tutte le chiavi di traduzione utilizzate
    - Mantieni i file di traduzione organizzati per contesto
 
-## Risoluzione Problemi
+<a id="filament-integration-565a2b0d77-risoluzione-problemi"></a>
 
-### Le traduzioni non vengono visualizzate
+#### Risoluzione Problemi
+
+##### Le traduzioni non vengono visualizzate
 - Verifica che i file di traduzione siano nella cartella corretta
 - Controlla che le chiavi di traduzione siano corrette
 - Esegui `php artisan view:clear` e `php artisan cache:clear`
 
-### Problemi con il cambio lingua
+##### Problemi con il cambio lingua
 - Assicurati che il middleware sia registrato correttamente
 - Verifica che le lingue supportate siano configurate in `config/laravellocalization.php`
 - Controlla i log di errore per eventuali eccezioni
 
-### Problemi con Filament
+##### Problemi con Filament
 - Verifica che la versione di Filament sia compatibile con la tua versione di Laravel
 - Controlla la documentazione ufficiale di Filament per aggiornamenti sulle funzionalità di localizzazione
 - Assicurati di aver pubblicato le risorse di Filament con `php artisan filament:upgrade`
-# Integrazione di mcamara/laravel-localization con Filament
+### Integrazione di mcamara/laravel-localization con Filament
 
-## Indice
-1. [Introduzione](#introduzione)
-2. [Configurazione Iniziale](#configurazione-iniziale)
-   - [Installazione di Filament](#installazione-di-filament)
-   - [Configurazione di Laravel-Localization](#configurazione-di-laravel-localization)
-3. [Traduzione delle Risorse Filament](#traduzione-delle-risorse-filament)
-4. [Middleware per Filament](#middleware-per-filament)
-5. [Plugin per la Gestione delle Lingue](#plugin-per-la-gestione-delle-lingue)
-6. [Testing](#testing)
-7. [Best Practice](#best-practice)
-8. [Risoluzione Problemi](#risoluzione-problemi)
+#### Indice
+1. [Introduzione](#filament-integration-565a2b0d77-introduzione)
+2. [Configurazione Iniziale](#filament-integration-565a2b0d77-configurazione-iniziale)
+   - [Installazione di Filament](#filament-integration-565a2b0d77-installazione-di-filament)
+   - [Configurazione di Laravel-Localization](#filament-integration-565a2b0d77-configurazione-di-laravel-localization)
+3. [Traduzione delle Risorse Filament](#filament-integration-565a2b0d77-traduzione-delle-risorse-filament)
+4. [Middleware per Filament](#filament-integration-565a2b0d77-middleware-per-filament)
+5. [Plugin per la Gestione delle Lingue](#filament-integration-565a2b0d77-plugin-per-la-gestione-delle-lingue)
+6. [Testing](#filament-integration-565a2b0d77-testing)
+7. [Best Practice](#filament-integration-565a2b0d77-best-practice)
+8. [Risoluzione Problemi](#filament-integration-565a2b0d77-risoluzione-problemi)
 
-## Introduzione
+#### Introduzione
 
 L'integrazione di `mcamara/laravel-localization` con Filament richiede un approccio specifico per garantire che il pannello di amministrazione supporti correttamente il multilingua. Questa guida ti mostrerà come implementare la localizzazione in Filament mantenendo la coerenza con il resto dell'applicazione.
 
-## Configurazione Iniziale
+#### Configurazione Iniziale
 
-### Installazione di Filament
+##### Installazione di Filament
 
 ```bash
 composer require filament/filament
 php artisan filament:install --panels
 ```
 
-### Configurazione di Laravel-Localization
+##### Configurazione di Laravel-Localization
 
 Assicurati di avere `mcamara/laravel-localization` installato e configurato:
 
@@ -1505,9 +1115,9 @@ composer require mcamara/laravel-localization
 php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
 ```
 
-## Traduzione delle Risorse Filament
+#### Traduzione delle Risorse Filament
 
-### Creazione dei File di Traduzione
+##### Creazione dei File di Traduzione
 
 Crea i file di traduzione per Filament nella cartella delle lingue:
 
@@ -1523,7 +1133,7 @@ return [
 ];
 ```
 
-### Traduzione delle Risorse
+##### Traduzione delle Risorse
 
 Per tradurre le risorse Filament, utilizza i metodi di localizzazione di Laravel:
 
@@ -1541,7 +1151,7 @@ public static function getPluralModelLabel(): string
 }
 ```
 
-## Middleware per Filament
+#### Middleware per Filament
 
 Crea un middleware per gestire la localizzazione nel pannello di amministrazione:
 
@@ -1596,7 +1206,7 @@ public function panel(Panel $panel): Panel
 }
 ```
 
-## Plugin per la Gestione delle Lingue
+#### Plugin per la Gestione delle Lingue
 
 Crea un plugin Filament per gestire il cambio lingua:
 
@@ -1705,9 +1315,9 @@ public function panel(Panel $panel): Panel
 }
 ```
 
-## Testing
+#### Testing
 
-### Test per il Middleware
+##### Test per il Middleware
 
 ```php
 // tests/Feature/FilamentLocalizationTest.php
@@ -1752,7 +1362,7 @@ class FilamentLocalizationTest extends TestCase
 }
 ```
 
-## Best Practice
+#### Best Practice
 
 1. **Separazione delle Preoccupazioni**
    - Mantieni le stringhe di interfaccia utente nei file di traduzione
@@ -1770,19 +1380,19 @@ class FilamentLocalizationTest extends TestCase
    - Documenta tutte le chiavi di traduzione utilizzate
    - Mantieni i file di traduzione organizzati per contesto
 
-## Risoluzione Problemi
+#### Risoluzione Problemi
 
-### Le traduzioni non vengono visualizzate
+##### Le traduzioni non vengono visualizzate
 - Verifica che i file di traduzione siano nella cartella corretta
 - Controlla che le chiavi di traduzione siano corrette
 - Esegui `php artisan view:clear` e `php artisan cache:clear`
 
-### Problemi con il cambio lingua
+##### Problemi con il cambio lingua
 - Assicurati che il middleware sia registrato correttamente
 - Verifica che le lingue supportate siano configurate in `config/laravellocalization.php`
 - Controlla i log di errore per eventuali eccezioni
 
-### Problemi con Filament
+##### Problemi con Filament
 - Verifica che la versione di Filament sia compatibile con la tua versione di Laravel
 - Controlla la documentazione ufficiale di Filament per aggiornamenti sulle funzionalità di localizzazione
 - Assicurati di aver pubblicato le risorse di Filament con `php artisan filament:upgrade`
@@ -1792,75 +1402,69 @@ class FilamentLocalizationTest extends TestCase
 
 ## Gestione automatica delle label in Filament tramite LangServiceProvider
 
-Fonte `filament-label.md`
+Fonte `filament-label.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Gestione automatica delle label in Filament tramite LangServiceProvider"
-module: "Lang"
-type: concept
-tags: [phpstan, level10, fixes, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "phpstan level10 fixes 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Gestione automatica delle label in Filament tramite LangServiceProvider
-
-## Funzionamento
+#### Funzionamento
 - LangServiceProvider applica automaticamente la label corretta tramite AutoLabelAction a tutte le colonne, actions e fields Filament.
 - Non serve mai usare ->label(): la label viene ricavata dalla chiave di traduzione secondo convenzione.
 - Se la traduzione non esiste, il sistema può crearla o segnalarla (fallback).
 
-## Pattern
+#### Pattern
 - Label, heading, help e placeholder SOLO in file di traduzione modulo.
 - Convenzione chiavi: `modulo.resource.fields.campo.label` o `modulo.resource.actions.azione.label`.
 - Nessuna label hardcoded nei file Filament.
 
-## Anti-pattern
+#### Anti-pattern
 - Uso di ->label() nei componenti Filament.
 - Label hardcoded.
 
-## Test di regressione
+#### Test di regressione
 - Test statico che cerca ->label( nei file Filament.
 - Test che verifica la presenza di tutte le chiavi di traduzione.
 
-## Collegamenti
-- [docs root](../../../../project_docs/actions.md)
-- [docs Xot](../../../Xot/project_docs/MODULE_NAMESPACE_RULES.md)
-# Gestione automatica delle label in Filament tramite LangServiceProvider
+#### Collegamenti
+- [docs root](../../../../../../project_docs/actions.md)
+- [docs Xot](../../../../../Xot/project_docs/MODULE_NAMESPACE_RULES.md)
+### Gestione automatica delle label in Filament tramite LangServiceProvider
 
-## Funzionamento
+#### Funzionamento
 - LangServiceProvider applica automaticamente la label corretta tramite AutoLabelAction a tutte le colonne, actions e fields Filament.
 - Non serve mai usare ->label(): la label viene ricavata dalla chiave di traduzione secondo convenzione.
 - Se la traduzione non esiste, il sistema può crearla o segnalarla (fallback).
 
-## Pattern
+#### Pattern
 - Label, heading, help e placeholder SOLO in file di traduzione modulo.
 - Convenzione chiavi: `modulo.resource.fields.campo.label` o `modulo.resource.actions.azione.label`.
 - Nessuna label hardcoded nei file Filament.
 
-## Anti-pattern
+#### Anti-pattern
 - Uso di ->label() nei componenti Filament.
 - Label hardcoded.
 
-## Test di regressione
+#### Test di regressione
 - Test statico che cerca ->label( nei file Filament.
 - Test che verifica la presenza di tutte le chiavi di traduzione.
 
-## Collegamenti
-- [docs root](../../../../docs/actions.md)
-- [docs Xot](../../../Xot/docs/MODULE_NAMESPACE_RULES.md)
-- [docs root](../../../../../docs/actions.md)
-- [docs Xot](../../../xot/docs/module_namespace_rules.md)
+#### Collegamenti
+- [docs root](../../../../../../docs/actions.md)
+- [docs Xot](../../../../../Xot/docs/MODULE_NAMESPACE_RULES.md)
+- [docs root](../../../../../../../docs/actions.md)
+- [docs Xot](../../../../../xot/docs/module_namespace_rules.md)
+
+#### Da quale file arriva un'etichetta (verificato 2026-12-09)
+
+* La chiave nasce dalla **classe che chiama `make()`** (`GetTransKeyAction` sul frame chiamante), non dalla pagina:
+  `WorkerSection` → `ptv::worker_section`; il form di modifica di SchedaDip → `progressioni::scheda_dip_form` (non
+  `scheda_form`); un relation manager → il lang del **modello collegato** (`PesiRelationManager` → `progressioni::pesi`).
+* Lo stesso file serve anche alla lista di quel modello: testi propri del relation manager in una chiave propria
+  (`relation_manager.heading/description`), non in `table.*` (story Progressioni 0058).
+* Titoli di sezione: `sections.{nome}.heading`; un valore uguale al nome non si applica (story Lang 0031), quindi
+  "lavoratore", "qua", "rep" restano grezzi finche' non si scrive il testo vero.
+* In locale ogni visita (anche `Livewire::test`) puo' scrivere voci e creare file (`compila_scheda_po.php`): e'
+  voluto. **Mai cancellare voci o file lang** (ADR Lang 0008): un valore inutile diventa `''`, meglio un valore vero
+  (`'placeholder' => 'mario@example.com'`).
+* Mai `->label('...')` nel codice: un altro agente l'ha rimesso nei relation manager, la guardia
+  `Progressioni/tests/Unit/Filament/PesiRelationManagersShowOnePesoTest.php` lo blocca.
 
 
 <a id="filament-table-architecture-6fd8db3506"></a>
@@ -1868,23 +1472,6 @@ status: draft
 ## Dove si configura la tabella di una Resource Filament
 
 Fonte `filament-table-architecture.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-issues: []
-discussions: []
-title: "Dove si configura la tabella di una Resource Filament"
-type: guideline
-module: Lang
-updated: 2026-09-01
-qmd: "tabella filament resource table class getTableFilters XotBaseResourceTable HasXotTable list page lang"
-status: draft
-~~~
-
-</details>
 
 # La tabella si configura nella Table class, non nella pagina
 
@@ -2023,25 +1610,6 @@ sbagliato.
 
 Fonte `filament-translations.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Regole per le Traduzioni in Filament"
-module: "Lang"
-type: concept
-tags: [phpstan, level10, fixes, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "phpstan level10 fixes 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
 # Regole per le Traduzioni in Filament
 
 > **Regola fondamentale:** MAI utilizzare il metodo `->label()` nei componenti Filament, specialmente nei Blocks. Le etichette sono gestite automaticamente dal LangServiceProvider.
@@ -2063,8 +1631,8 @@ status: draft
   'label' => 'patient.navigation',
   ```
 - Consulta anche:
-  - [translation-keys-best-practices.md](../translation-keys-best-practices.md)
-  - [translation_keys_rules.md](../translation_keys_rules.md)
+  - [translation-keys-best-practices.md](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+  - [translation_keys_rules.md](raccolta-funzionalita-parte-c.md#translation-keys-rules-e159120be0)
   - [docs Modulo Generico](../../<nome modulo>/docs/translations.md)
 
 ## Struttura Corretta per le Traduzioni
@@ -2133,12 +1701,12 @@ TextInput::make('title')
 
 ## Collegamenti Bidirezionali
 
-- [Convenzioni Namespace Filament](../../Cms/project_docs/convenzioni-namespace-filament.md) - Regole per i namespace e componenti Filament
-- [Regole Generali](../../Xot/project_docs/README.md) - Best practice e linee guida generali
-- [Convenzioni Namespace Filament](../../Cms/project_docs/convenzioni-namespace-filament.md) - Regole per i namespace e componenti Filament
-- [Regole Generali](../../Xot/project_docs/README.md) - Best practice e linee guida generali
-- [Convenzioni Namespace Filament](../../Cms/project_docs/convenzioni-namespace-filament.md) - Regole per i namespace e componenti Filament
-- [Regole Generali](../../Xot/project_docs/README.md) - Best practice e linee guida generali
+- [Convenzioni Namespace Filament](../../../../Cms/docs/convenzioni-namespace-filament.md) - Regole per i namespace e componenti Filament
+- [Regole Generali](../../../../Xot/docs/README.md) - Best practice e linee guida generali
+- [Convenzioni Namespace Filament](../../../../Cms/docs/convenzioni-namespace-filament.md) - Regole per i namespace e componenti Filament
+- [Regole Generali](../../../../Xot/docs/README.md) - Best practice e linee guida generali
+- [Convenzioni Namespace Filament](../../../../Cms/docs/convenzioni-namespace-filament.md) - Regole per i namespace e componenti Filament
+- [Regole Generali](../../../../Xot/docs/README.md) - Best practice e linee guida generali
 
 ---
 
@@ -2185,8 +1753,8 @@ Tutte le label, placeholder, messaggi e azioni relativi a disponibilità e appun
   'label' => 'patient.navigation',
   ```
 - Consulta anche:
-  - [translation-keys-best-practices.md](../translation-keys-best-practices.md)
-  - [translation_keys_rules.md](../translation_keys_rules.md)
+  - [translation-keys-best-practices.md](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+  - [translation_keys_rules.md](raccolta-funzionalita-parte-c.md#translation-keys-rules-e159120be0)
   - [docs <nome progetto>](../../<nome progetto>/docs/translations.md)
 
 ## Struttura Corretta per le Traduzioni
@@ -2255,11 +1823,11 @@ TextInput::make('title')
 
 ## Collegamenti Bidirezionali
 
-- [Convenzioni Namespace Filament](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-a.md#convenzioni-namespace-filament-24fe25af78) - Regole per i namespace e componenti Filament
+- [Convenzioni Namespace Filament](../../../../Cms/docs/wiki/reference/raccolta-interfaccia.md#convenzioni-namespace-filament-24fe25af78) - Regole per i namespace e componenti Filament
 - [Regole Generali](../../../../Xot/docs/README.md) - Best practice e linee guida generali
-- [Convenzioni Namespace Filament](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-a.md#convenzioni-namespace-filament-24fe25af78) - Regole per i namespace e componenti Filament
+- [Convenzioni Namespace Filament](../../../../Cms/docs/wiki/reference/raccolta-interfaccia.md#convenzioni-namespace-filament-24fe25af78) - Regole per i namespace e componenti Filament
 - [Regole Generali](../../../../Xot/docs/README.md) - Best practice e linee guida generali
-- [Convenzioni Namespace Filament](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-a.md#convenzioni-namespace-filament-24fe25af78) - Regole per i namespace e componenti Filament
+- [Convenzioni Namespace Filament](../../../../Cms/docs/wiki/reference/raccolta-interfaccia.md#convenzioni-namespace-filament-24fe25af78) - Regole per i namespace e componenti Filament
 - [Regole Generali](../../../../Xot/docs/README.md) - Best practice e linee guida generali
 
 ---
@@ -2294,30 +1862,9 @@ Tutte le label, placeholder, messaggi e azioni relativi a disponibilità e appun
 
 <a id="filament-version-da0eaa2acc"></a>
 
-## Filament Version Declaration: Lang
+## Filament Version Declaration — Lang
 
-Fonte `filament-version.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Filament Version Declaration: Lang"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Filament Version Declaration: Lang
+Fonte `filament-version.md` · stato draft
 
 **Current Version**: Filament v5 (Livewire v4 + Schemas)
 
@@ -2333,7 +1880,15 @@ All resources, forms, tables, infolists, widgets and actions must follow the v5 
 
 **Last verified**: 2026-05-21
 
-**Firmato:** Cursor Agent (Composer): template propagato ai package `docs/`
+**Firmato:** Cursor Agent (Composer) — template propagato ai package `docs/`
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Filament Version Declaration: Lang
+~~~~~~
+
+</details>
 
 
 <a id="filament-widgets-integration-f1c22b4492"></a>
@@ -2341,25 +1896,6 @@ All resources, forms, tables, infolists, widgets and actions must follow the v5 
 ## Language Module - Filament Widgets Integration
 
 Fonte `filament-widgets-integration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Language Module - Filament Widgets Integration"
-module: "Lang"
-type: concept
-tags: [readme.es, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "readme.es 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
 
 # Language Module - Filament Widgets Integration
 
@@ -2570,25 +2106,6 @@ Ensure proper Laravel localization setup:
 
 Fonte `filament.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Filament nel modulo Lang"
-module: "Lang"
-type: concept
-tags: [ottimizzazioni, correzioni]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ottimizzazioni correzioni"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
 https://github.com/statikbe/laravel-filament-chained-translation-manager
 
 https://filamentphp.com/plugins/34ml-translatable-field
@@ -2617,7 +2134,7 @@ https://filamentphp.com/plugins/34ml-translatable-field
 * [filament.md](../../../lang/docs/filament.md)
 * [filament.md](../../../../Job/docs/wiki/reference/raccolta-interfaccia.md#filament-d8de7d19cd)
 * [filament.md](../../../../Activity/docs/wiki/reference/raccolta-interfaccia.md#filament-d8de7d19cd)
-* [filament.md](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-b.md#filament-d8de7d19cd)
+* [filament.md](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-a.md#filament-d8de7d19cd)
 * [filament.md](../../../Chart/docs/filament.md)
 * [filament.md](../../../../Gdpr/docs/wiki/reference/raccolta-interfaccia.md#filament-d8de7d19cd)
 * [filament.md](../../../Xot/docs/technical/filament.md)
@@ -2625,7 +2142,7 @@ https://filamentphp.com/plugins/34ml-translatable-field
 * [filament.md](../../../Lang/docs/filament.md)
 * [filament.md](../../../../Job/docs/wiki/reference/raccolta-interfaccia.md#filament-d8de7d19cd)
 * [filament.md](../../../../Activity/docs/wiki/reference/raccolta-interfaccia.md#filament-d8de7d19cd)
-* [filament.md](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-b.md#filament-d8de7d19cd)
+* [filament.md](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-a.md#filament-d8de7d19cd)
 
 ## Extra risorse da _docs
 
@@ -2719,7 +2236,7 @@ Per dettagli completi, vedere: `laravel/docs/composer-merge-plugin.md`
 - [Widget Filament](raccolta-interfaccia.md#filament-widgets-integration-f1c22b4492)
 - [Traduzioni Filament](raccolta-interfaccia.md#filament-translations-75ae805fd0)
 - [Regole label Filament](raccolta-interfaccia.md#filament-label-8555a40e33)
-- [LangServiceProvider](raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
+- [LangServiceProvider](raccolta-funzionalita.md#lang-service-provider-f93d9299c5)
 - [Indice modulo](../../index.md)
 - [Documentazione UI](../../../../UI/docs/README.md)
 - [Indice root](../../../docs/index.md)
@@ -2734,7 +2251,7 @@ Per dettagli completi, vedere: `laravel/docs/composer-merge-plugin.md`
 - [Filament (Xot roadmap)](../../Xot/docs/roadmap/integration/filament.md)
 - [Filament (Job)](../../../../Job/docs/wiki/reference/raccolta-interfaccia.md#filament-d8de7d19cd)
 - [Filament (Activity)](../../../../Activity/docs/wiki/reference/raccolta-interfaccia.md#filament-d8de7d19cd)
-- [Filament (Cms)](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-b.md#filament-d8de7d19cd)
+- [Filament (Cms)](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-a.md#filament-d8de7d19cd)
 
 ## Risorse esterne
 - https://github.com/statikbe/laravel-filament-chained-translation-manager
@@ -2752,52 +2269,12 @@ Per dettagli completi, vedere: `laravel/docs/composer-merge-plugin.md`
 
 Fonte `filament4-migration.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Filament4 Migration"
-module: "Lang"
-type: concept
-tags: [filament4, migration]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "filament4 migration"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="filament5-migration-54e735db4d"></a>
 
 ## Filament 5 Migration Guide for Lang Module
 
 Fonte `filament5-migration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Filament 5 Migration Guide for Lang Module"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
 
 # Filament 5 Migration Guide for Lang Module
 
@@ -2868,392 +2345,27 @@ This document describes the migration of the Lang module from Filament 4 with `l
 
 Fonte `filament_integration.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Integrazione di mcamara/laravel-localization con Filament"
-module: "Lang"
-type: concept
-tags: [ottimizzazioni, correzioni]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ottimizzazioni correzioni"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Integrazione di mcamara/laravel-localization con Filament
-
-## Indice
-1. [Introduzione](#introduzione)
-2. [Configurazione Iniziale](#configurazione-iniziale)
-   - [Installazione di Filament](#installazione-di-filament)
-   - [Configurazione di Laravel-Localization](#configurazione-di-laravel-localization)
-3. [Traduzione delle Risorse Filament](#traduzione-delle-risorse-filament)
-4. [Middleware per Filament](#middleware-per-filament)
-5. [Plugin per la Gestione delle Lingue](#plugin-per-la-gestione-delle-lingue)
-6. [Testing](#testing)
-7. [Best Practice](#best-practice)
-8. [Risoluzione Problemi](#risoluzione-problemi)
-
-## Introduzione
-
-L'integrazione di `mcamara/laravel-localization` con Filament richiede un approccio specifico per garantire che il pannello di amministrazione supporti correttamente il multilingua. Questa guida ti mostrerà come implementare la localizzazione in Filament mantenendo la coerenza con il resto dell'applicazione.
-
-## Configurazione Iniziale
-
-### Installazione di Filament
-
-```bash
-composer require filament/filament
-php artisan filament:install --panels
-```
-
-### Configurazione di Laravel-Localization
-
-Assicurati di avere `mcamara/laravel-localization` installato e configurato:
-
-```bash
-composer require mcamara/laravel-localization
-php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
-```
-
-## Traduzione delle Risorse Filament
-
-### Creazione dei File di Traduzione
-
-Crea i file di traduzione per Filament nella cartella delle lingue:
-
-```php
-// resources/lang/it/filament.php
-
-return [
-    'navigation' => [
-        'label' => 'Navigazione',
-        'group' => 'Sistema',
-    ],
-    // Altre traduzioni per Filament...
-];
-```
-
-### Traduzione delle Risorse
-
-Per tradurre le risorse Filament, utilizza i metodi di localizzazione di Laravel:
-
-```php
-// app/Filament/Resources/PostResource.php
-
-public static function getModelLabel(): string
-{
-    return __('filament.resources.posts.label');
-}
-
-public static function getPluralModelLabel(): string
-{
-    return __('filament.resources.posts.plural_label');
-}
-```
-
-## Middleware per Filament
-
-Crea un middleware per gestire la localizzazione nel pannello di amministrazione:
-
-```php
-// app/Http/Middleware/FilamentLocalization.php
-
-namespace App\Http\Middleware;
-
-use Closure;
-use Mcamara\LaravelLocalization\LaravelLocalization;
-
-class FilamentLocalization
-{
-    protected $localization;
-
-    public function __construct(LaravelLocalization $localization)
-    {
-        $this->localization = $localization;
-    }
-
-    public function handle($request, Closure $next)
-    {
-        // Imposta la lingua in base alla preferenza dell'utente o alla lingua predefinita
-        $locale = auth()->user()->locale ?? config('app.locale');
-
-        if (in_array($locale, array_keys($this->localization->getSupportedLocales()))) {
-            app()->setLocale($locale);
-        }
-
-        return $next($request);
-    }
-}
-```
-
-Registra il middleware nel pannello Filament:
-
-```php
-// app/Providers/Filament/AdminPanelProvider.php
-
-use App\Http\Middleware\FilamentLocalization;
-
-public function panel(Panel $panel): Panel
-{
-    return $panel
-        ->id('admin')
-        ->path('admin')
-        ->middleware([
-            // ...
-            FilamentLocalization::class,
-        ])
-        // ...
-}
-```
-
-## Plugin per la Gestione delle Lingue
-
-Crea un plugin Filament per gestire il cambio lingua:
-
-```php
-// app/Filament/Plugins/LanguageSwitcher.php
-
-namespace App\Filament\Plugins;
-
-use Filament\Panel;
-use Filament\Support\Concerns\EvaluatesClosures;
-use Filament\Widgets\Widget;
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-
-class LanguageSwitcher extends \Filament\Support\Plugin
-{
-    use EvaluatesClosures;
-
-    protected string $widget = \App\Filament\Widgets\LanguageSwitcherWidget::class;
-
-    protected string $view = 'filament.plugins.language-switcher';
-
-    public static function make(): static
-    {
-        return app(static::class);
-    }
-
-    public function getSupportedLocales(): array
-    {
-        return LaravelLocalization::getSupportedLocales();
-    }
-
-    public function boot(Panel $panel): void
-    {
-        $panel->renderHook(
-            'panels::user-menu.before',
-            fn () => view($this->view, [
-                'locales' => $this->getSupportedLocales(),
-                'currentLocale' => app()->getLocale(),
-            ])
-        );
-    }
-}
-```
-
-Crea il widget per il cambio lingua:
-
-```php
-// app/Filament/Widgets/LanguageSwitcherWidget.php
-
-namespace App\Filament\Widgets;
-
-use Filament\Widgets\Widget;
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-
-class LanguageSwitcherWidget extends Widget
-{
-    protected static string $view = 'filament.widgets.language-switcher';
-
-    public function getSupportedLocales(): array
-    {
-        return LaravelLocalization::getSupportedLocales();
-    }
-}
-```
-
-Crea la vista per il widget:
-
-```blade
-<!-- resources/views/filament/widgets/language-switcher.blade.php -->
-
-@php
-    $locales = $this->getSupportedLocales();
-    $currentLocale = app()->getLocale();
-@endphp
-
-@if(count($locales) > 1)
-    <div class="flex items-center space-x-2">
-        @foreach($locales as $localeCode => $properties)
-            <a
-                href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}"
-                class="px-2 py-1 text-sm font-medium rounded-md {{ $currentLocale === $localeCode ? 'bg-primary-500 text-white' : 'text-gray-600 hover:text-gray-900' }}"
-            >
-                {{ strtoupper($localeCode) }}
-            </a>
-        @endforeach
-    </div>
-@endif
-```
-
-Registra il plugin in `AdminPanelProvider`:
-
-```php
-// app/Providers/Filament/AdminPanelProvider.php
-
-use App\Filament\Plugins\LanguageSwitcher;
-
-public function panel(Panel $panel): Panel
-{
-    return $panel
-        ->id('admin')
-        ->path('admin')
-        ->plugins([
-            LanguageSwitcher::make(),
-        ])
-        // ...
-}
-```
-
-## Testing
-
-### Test per il Middleware
-
-```php
-// tests/Feature/FilamentLocalizationTest.php
-
-namespace Tests\Feature;
-
-use App\Models\User;
-use Illuminate\Foundation\Testing\RefreshDatabase;
-use Tests\TestCase;
-
-class FilamentLocalizationTest extends TestCase
-{
-    use RefreshDatabase;
-
-    /** @test */
-    public function it_sets_locale_based_on_user_preference()
-    {
-        $user = User::factory()->create([
-            'locale' => 'it',
-        ]);
-
-        $response = $this->actingAs($user)
-            ->get('/admin');
-
-        $response->assertStatus(200);
-        $this->assertEquals('it', app()->getLocale());
-    }
-
-    /** @test */
-    public function it_falls_back_to_default_locale()
-    {
-        $user = User::factory()->create([
-            'locale' => 'xx', // Lingua non supportata
-        ]);
-
-        $response = $this->actingAs($user)
-            ->get('/admin');
-
-        $response->assertStatus(200);
-        $this->assertEquals(config('app.locale'), app()->getLocale());
-    }
-}
-```
-
-## Best Practice
-
-1. **Separazione delle Preoccupazioni**
-   - Mantieni le stringhe di interfaccia utente nei file di traduzione
-   - Usa i middleware per gestire la logica di localizzazione
-
-2. **Performance**
-   - Cache le traduzioni in produzione
-   - Carica solo le traduzioni necessarie per il contesto corrente
-
-3. **Accessibilità**
-   - Assicurati che il selettore della lingua sia facilmente accessibile
-   - Fornisci feedback visivi chiari sulla lingua attiva
-
-4. **Manutenzione**
-   - Documenta tutte le chiavi di traduzione utilizzate
-   - Mantieni i file di traduzione organizzati per contesto
-
-## Risoluzione Problemi
-
-### Le traduzioni non vengono visualizzate
-- Verifica che i file di traduzione siano nella cartella corretta
-- Controlla che le chiavi di traduzione siano corrette
-- Esegui `php artisan view:clear` e `php artisan cache:clear`
-
-### Problemi con il cambio lingua
-- Assicurati che il middleware sia registrato correttamente
-- Verifica che le lingue supportate siano configurate in `config/laravellocalization.php`
-- Controlla i log di errore per eventuali eccezioni
-
-### Problemi con Filament
-- Verifica che la versione di Filament sia compatibile con la tua versione di Laravel
-- Controlla la documentazione ufficiale di Filament per aggiornamenti sulle funzionalità di localizzazione
-- Assicurati di aver pubblicato le risorse di Filament con `php artisan filament:upgrade`
+<a id="filament-integration-823720d051-introduzione"></a>
+<a id="filament-integration-823720d051-configurazione-iniziale"></a>
+<a id="filament-integration-823720d051-installazione-di-filament"></a>
+<a id="filament-integration-823720d051-configurazione-di-laravel-localization"></a>
+<a id="filament-integration-823720d051-traduzione-delle-risorse-filament"></a>
+<a id="filament-integration-823720d051-middleware-per-filament"></a>
+<a id="filament-integration-823720d051-plugin-per-la-gestione-delle-lingue"></a>
+<a id="filament-integration-823720d051-testing"></a>
+<a id="filament-integration-823720d051-best-practice"></a>
+<a id="filament-integration-823720d051-risoluzione-problemi"></a>
+
+Testo uguale o quasi a [Integrazione di mcamara/laravel-localization con Filament](#filament-integration-565a2b0d77). Originale: `git cat-file -p 1a3cd3e5dfcb482263fc3a8191ebb2d631e932e8`.
 
 
 <a id="filament-label-2461c5e86c"></a>
 
 ## Gestione automatica delle label in Filament tramite LangServiceProvider
 
-Fonte `filament_label.md`
+Fonte `filament_label.md` · stato active
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Gestione automatica delle label in Filament tramite LangServiceProvider"
-module: "Lang"
-type: concept
-tags: [ottimizzazioni, correzioni]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ottimizzazioni correzioni"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Gestione automatica delle label in Filament tramite LangServiceProvider
-
-## Funzionamento
-- LangServiceProvider applica automaticamente la label corretta tramite AutoLabelAction a tutte le colonne, actions e fields Filament.
-- Non serve mai usare ->label(): la label viene ricavata dalla chiave di traduzione secondo convenzione.
-- Se la traduzione non esiste, il sistema può crearla o segnalarla (fallback).
-
-## Pattern
-- Label, heading, help e placeholder SOLO in file di traduzione modulo.
-- Convenzione chiavi: `modulo.resource.fields.campo.label` o `modulo.resource.actions.azione.label`.
-- Nessuna label hardcoded nei file Filament.
-
-## Anti-pattern
-- Uso di ->label() nei componenti Filament.
-- Label hardcoded.
-
-## Test di regressione
-- Test statico che cerca ->label( nei file Filament.
-- Test che verifica la presenza di tutte le chiavi di traduzione.
-
-## Collegamenti
-- [docs root](../../../../docs/actions.md)
-- [docs Xot](../../../Xot/docs/MODULE_NAMESPACE_RULES.md)
+Testo uguale o quasi a [Gestione automatica delle label in Filament tramite LangServiceProvider](#filament-label-8555a40e33). Originale: `git cat-file -p 30c3fca64308608deec805b5eafa9c1cac2dbc8e`.
 
 
 <a id="filament-translations-2c5b43c9f8"></a>
@@ -3262,139 +2374,18 @@ status: draft
 
 Fonte `filament_translations.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Regole per le Traduzioni in Filament](#filament-translations-75ae805fd0). Originale: `git cat-file -p 8c5aff5b3662cf7596e0135d513e9b1fc11d95cd`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-interfaccia.md`.
 
-~~~yaml
-issues: []
-discussions: []
-title: "Regole per le Traduzioni in Filament"
-module: "Lang"
-type: concept
-tags: [REDUNDANCY, ANALYSIS]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "redundancy analysis"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Regole per le Traduzioni in Filament
+**⚠️ Regola fondamentale: MAI usare chiavi che terminano con `.navigation` nei file di traduzione**
 
-> **Regola fondamentale:** MAI utilizzare il metodo `->label()` nei componenti Filament, specialmente nei Blocks. Le etichette sono gestite automaticamente dal LangServiceProvider.
-
-# ⚠️ Regola fondamentale: MAI usare chiavi che terminano con `.navigation` nei file di traduzione
-
-- Usa sempre la struttura array per navigation:
-  ```php
-  'navigation' => [
-      'label' => 'Gestione Pazienti',
-      'group' => 'Pazienti',
-      'icon' => 'heroicon-o-user-group',
-      'color' => 'primary',
-  ],
-  ```
-- **Esempio ERRATO:**
-  ```php
-  'group' => 'patient.navigation',
-  'label' => 'patient.navigation',
-  ```
-- Consulta anche:
-  - [translation_keys_best_practices.md](../translation_keys_best_practices.md)
-  - [translation_keys_rules.md](../translation_keys_rules.md)
   - [docs SaluteOra](../../SaluteOra/docs/translations.md)
 
-## Struttura Corretta per le Traduzioni
+**⚠️ Regola vincolante: MAI usare ->label() nei componenti Filament**
 
-Le traduzioni in Filament devono seguire questa struttura nei file di traduzione:
-
-```php
-// File: /Modules/<NomeModulo>/lang/<lingua>/<risorsa>.php
-return [
-    'fields' => [
-        'nome_campo' => [
-            'label' => 'Etichetta Campo',
-            'help' => 'Testo di aiuto',
-            'placeholder' => 'Placeholder',
-        ],
-    ],
-    'actions' => [
-        'nome_azione' => [
-            'label' => 'Etichetta Azione',
-        ],
-    ],
-    'sections' => [
-        'nome_sezione' => [
-            'label' => 'Etichetta Sezione',
-            'description' => 'Descrizione Sezione',
-        ],
-    ],
-];
-```
-
-## Come Funziona il LangServiceProvider
-
-Il `LangServiceProvider` registra automaticamente un sistema che intercetta la creazione dei componenti Filament e assegna le etichette basandosi sui file di traduzione, senza bisogno di chiamare manualmente `->label()`.
-
-```php
-// Esempio di come il LangServiceProvider gestisce le etichette
-// Questo avviene automaticamente, NON devi farlo tu
-$component = app(AutoLabelAction::class)->execute($component);
-```
-
-## Esempi Corretti e Incorretti
-
-### ❌ ERRATO
-```php
-// NON fare questo
-TextInput::make('title')
-    ->label('Titolo')
-    ->required();
-```
-
-### ✅ CORRETTO
-```php
-// Fai questo
-TextInput::make('title')
-    ->required();
-// L'etichetta "Titolo" sarà automaticamente aggiunta dal LangServiceProvider
-// prendendo il valore da '<modulo>::<risorsa>.fields.title.label'
-```
-
-## Vantaggi dell'Approccio Corretto
-
-1. **Coerenza**: tutte le etichette sono gestite in modo uniforme
-2. **Multilingua**: facilita la traduzione in più lingue
-3. **Manutenibilità**: le etichette sono centralizzate nei file di traduzione
-4. **Performance**: ottimizzazioni di caching implementate nel LangServiceProvider
-
-## Collegamenti Bidirezionali
-
-- [Convenzioni Namespace Filament](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-a.md#convenzioni-namespace-filament-24fe25af78) - Regole per i namespace e componenti Filament
-- [Regole Generali](../../../../Xot/docs/README.md) - Best practice e linee guida generali
-
----
-
-### Link Bidirezionale
-Questo documento è linkato anche dalla documentazione del modulo Cms per garantire coerenza tra i moduli.
-
-# ⚠️ Regola vincolante: MAI usare ->label() nei componenti Filament
-
-- Tutte le label sono gestite tramite i file di traduzione del modulo.
-- Consulta anche:
   - [docs SaluteOra](../../SaluteOra/docs/README.md)
-  - [docs Xot](../../../../Xot/docs/README.md)
-
-## Policy DRY sulle Traduzioni di Disponibilità/Appuntamenti
-
-Tutte le label, placeholder, messaggi e azioni relativi a disponibilità e appuntamenti sono centralizzate nel file di traduzione appointment.php del modulo. Non vanno mai create label custom o tabelle custom per la disponibilità. Tutte le logiche di fetch, creazione, modifica, cancellazione sono centralizzate su Appointment.
-
-### Motivazione filosofica, politica, zen
-- Un solo punto di verità: nessuna duplicazione, nessun lock-in
-- DRY, KISS, serenità del codice
-- Refactoring sicuro, massima estendibilità
 
 
 <a id="theme-translation-registration-543749efb1"></a>
@@ -3402,26 +2393,6 @@ Tutte le label, placeholder, messaggi e azioni relativi a disponibilità e appun
 ## Registrazione Traduzioni Temi - Standard Laraxot
 
 Fonte `frontend/theme-translation-registration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Registrazione Traduzioni Temi - Standard Laraxot"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
 
 # Registrazione Traduzioni Temi - Standard Laraxot
 
@@ -3550,26 +2521,6 @@ Time: Ora
 ## Regole per i Namespace delle View nei Widget
 
 Fonte `frontend/widget-view-namespaces.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Regole per i Namespace delle View nei Widget"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
 
 # Regole per i Namespace delle View nei Widget
 
@@ -3743,26 +2694,6 @@ protected static string $view = 'pub_theme::filament.widgets.doctor-appointments
 
 Fonte `integration/filament.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "filament"
-module: "Lang"
-type: concept
-tags: [phpstan, level10, fixes, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "phpstan level10 fixes 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
 # filament
 
 <!-- Contenuto migrato da _docs/filament.txt -->
@@ -3777,25 +2708,6 @@ https://filamentphp.com/plugins/34ml-translatable-field
 ## Integrazione di mcamara/laravel-localization con Livewire Volt
 
 Fonte `laravel-localization-livewire-volt.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Integrazione di mcamara/laravel-localization con Livewire Volt"
-module: "Lang"
-type: concept
-tags: [ottimizzazioni, correzioni]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ottimizzazioni correzioni"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
 
 # Integrazione di mcamara/laravel-localization con Livewire Volt
 
@@ -4073,159 +2985,7 @@ Vedi file `.cursor/rules/laravel-localization-livewire-volt.mdc` e `.windsurf/ru
 
 Fonte `laravel_localization_livewire_volt.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Integrazione di mcamara/laravel-localization con Livewire Volt"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Integrazione di mcamara/laravel-localization con Livewire Volt
-
-## Obiettivo
-Fornire una guida pratica per integrare la localizzazione delle rotte e dei contenuti con Livewire Volt, sfruttando le potenzialità di mcamara/laravel-localization.
-
----
-
-## 1. Cos'è Livewire Volt?
-Volt è una sintassi semplificata per creare componenti Livewire, che permette di scrivere componenti reattivi direttamente in Blade, con una sintassi più concisa e moderna.
-
----
-
-## 2. Sfida dell'integrazione
-- **Volt** genera componenti Livewire che vengono richiamati tramite rotte Laravel.
-- **mcamara/laravel-localization** lavora a livello di routing, aggiungendo il prefisso della lingua e gestendo la localizzazione delle rotte.
-- È necessario assicurarsi che i componenti Volt siano accessibili tramite rotte localizzate e che i contenuti siano tradotti correttamente.
-
----
-
-## 3. Best Practice per l'integrazione
-
-### a) Registrazione delle rotte Volt nel gruppo localizzato
-Assicurati che tutte le rotte che richiamano componenti Volt siano dichiarate all'interno del gruppo di localizzazione:
-
-```php
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-
-Route::group(
-    [
-        'prefix' => LaravelLocalization::setLocale(),
-        'middleware' => ['localize', 'localeSessionRedirect', 'localizationRedirect', 'localeViewPath']
-    ],
-    function () {
-        // Rotte Volt
-        Volt::route('dashboard', 'dashboard');
-        Volt::route('profile', 'profile');
-        // ...altre rotte Volt
-    }
-);
-```
-
-**Nota:**
-Se usi Folio, assicurati che anche le pagine Volt siano registrate nel gruppo localizzato.
-
----
-
-### b) Traduzione dei contenuti nei componenti Volt
-- Usa sempre le funzioni di traduzione Laravel (`__()`, `@lang`) all'interno dei template Blade dei componenti Volt.
-- Esempio:
-  ```blade
-  <h1>{{ __('Welcome') }}</h1>
-  <button>{{ __('Logout') }}</button>
-  ```
-- Per i messaggi dinamici, usa la funzione `__()` anche nel codice PHP del componente Volt:
-  ```php
-  $this->notify(__('Profile updated successfully!'));
-  ```
-
----
-
-### c) Gestione dei redirect e dei link
-- Quando effettui redirect o generi link all'interno dei componenti Volt, usa sempre i nomi delle rotte localizzate:
-  ```php
-  return redirect()->route(LaravelLocalization::getCurrentLocale().'.dashboard');
-  ```
-- Nei link Blade:
-  ```blade
-  <a href="{{ route(LaravelLocalization::getCurrentLocale().'.profile') }}">{{ __('Profile') }}</a>
-  ```
-
----
-
-### d) Middleware e Locale
-- Se hai logica custom che dipende dalla lingua, puoi accedere alla lingua corrente tramite:
-  ```php
-  app()->getLocale()
-  ```
-- Se necessario, puoi forzare la lingua in un componente Volt:
-  ```php
-  app()->setLocale($locale);
-  ```
-
----
-
-### e) Traduzione delle rotte Volt
-- Se vuoi tradurre anche i path delle rotte Volt (es: `/it/bacheca` invece di `/it/dashboard`), usa la funzionalità di route translation mapping di mcamara/laravel-localization.
-- Esempio in `resources/lang/it/routes.php`:
-  ```php
-  return [
-      'dashboard' => 'bacheca',
-      'profile' => 'profilo',
-  ];
-  ```
-- E registra le rotte Volt usando le chiavi tradotte:
-  ```php
-  Volt::route(__('routes.dashboard'), 'dashboard');
-  ```
-
----
-
-## 4. Checklist
-- [ ] Tutte le rotte Volt sono dentro il gruppo localizzato.
-- [ ] Tutti i testi nei componenti Volt sono tradotti con `__()` o `@lang`.
-- [ ] Tutti i link e redirect usano nomi di rotte localizzate.
-- [ ] Se necessario, i path delle rotte Volt sono tradotti tramite mapping.
-- [ ] Documenta ogni eccezione o workaround in `/Modules/Lang/docs/laravel-localization-livewire-volt.md`.
-
----
-
-## 5. FAQ e problemi comuni
-- **Perché il componente Volt non si localizza?**
-  Verifica che la rotta sia dentro il gruppo localizzato e che il middleware sia applicato.
-- **Come traduco i path delle rotte Volt?**
-  Usa il mapping delle rotte in `lang/{locale}/routes.php` e registra le rotte Volt con le chiavi tradotte.
-- **Come gestisco la lingua nei redirect?**
-  Usa sempre `LaravelLocalization::getCurrentLocale()` nei redirect e nei link.
-
----
-
-## 6. Modifiche consigliate ai file del progetto
-- **web.php**:
-  Sposta tutte le rotte Volt dentro il gruppo localizzato.
-- **lang/{locale}/routes.php**:
-  Aggiungi mapping per i path delle rotte Volt se vuoi path tradotti.
-- **Componenti Volt**:
-  Verifica che tutti i testi siano tradotti e che i redirect usino le rotte localizzate.
-- **Documentazione**:
-  Aggiorna sempre `/Modules/Lang/docs/laravel-localization-livewire-volt.md` ogni volta che cambi la struttura delle rotte o dei componenti Volt.
-
----
-
-## 7. Best Practices operative (.mdc)
-
-Vedi file `.cursor/rules/laravel-localization-livewire-volt.mdc` e `.windsurf/rules/laravel-localization-livewire-volt.mdc` per checklist e regole operative.
+Testo uguale o quasi a [Integrazione di mcamara/laravel-localization con Livewire Volt](#laravel-localization-livewire-volt-417815428d). Originale: `git cat-file -p 7a66eb5a16726211851fe1dd9fe17b8e0b7baabb`.
 
 
 <a id="widget-namespaces-error-4ab4003530"></a>
@@ -4233,26 +2993,6 @@ Vedi file `.cursor/rules/laravel-localization-livewire-volt.mdc` e `.windsurf/ru
 ## Lesson Learned: Errore Namespace Widget di Autenticazione
 
 Fonte `lessons-learned/widget-namespaces-error.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Lesson Learned: Errore Namespace Widget di Autenticazione"
-module: "Lang"
-type: concept
-tags: [filament4, migration]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "filament4 migration"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
 
 # Lesson Learned: Errore Namespace Widget di Autenticazione
 
@@ -4396,52 +3136,33 @@ La separazione tema/modulo è una decisione architetturale fondamentale che rich
 
 Fonte `livewire-integration.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Integrazione di mcamara/laravel-localization con Livewire"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
 # Integrazione di mcamara/laravel-localization con Livewire
 
 ## Indice
-1. [Introduzione](#introduzione)
-2. [Configurazione Iniziale](#configurazione-iniziale)
-   - [Installazione di Livewire](#installazione-di-livewire)
-   - [Configurazione di Laravel-Localization](#configurazione-di-laravel-localization)
-3. [Middleware per Livewire](#middleware-per-livewire)
-4. [Componenti Livewire Localizzati](#componenti-livewire-localizzati)
-5. [Gestione dei Form](#gestione-dei-form)
-6. [Testing](#testing)
-7. [Best Practice](#best-practice)
-8. [Risoluzione Problemi](#risoluzione-problemi)
+1. [Introduzione](#livewire-integration-dae815ba16-introduzione)
+2. [Configurazione Iniziale](#livewire-integration-dae815ba16-configurazione-iniziale)
+   - [Installazione di Livewire](#livewire-integration-dae815ba16-installazione-di-livewire)
+   - [Configurazione di Laravel-Localization](#livewire-integration-dae815ba16-configurazione-di-laravel-localization)
+3. [Middleware per Livewire](#livewire-integration-dae815ba16-middleware-per-livewire)
+4. [Componenti Livewire Localizzati](#livewire-integration-dae815ba16-componenti-livewire-localizzati)
+5. [Gestione dei Form](#livewire-integration-dae815ba16-gestione-dei-form)
+6. [Testing](#livewire-integration-dae815ba16-testing)
+7. [Best Practice](#livewire-integration-dae815ba16-best-practice)
+8. [Risoluzione Problemi](#livewire-integration-dae815ba16-risoluzione-problemi)
 
-## Introduzione
+## <a id="livewire-integration-dae815ba16-introduzione"></a>Introduzione
 
 L'integrazione tra `mcamara/laravel-localization` e Livewire richiede un'attenzione particolare alla gestione dello stato dell'applicazione e al ciclo di vita dei componenti. Questa guida ti mostrerà come implementare correttamente la localizzazione nei tuoi componenti Livewire.
 
-## Configurazione Iniziale
+## <a id="livewire-integration-dae815ba16-configurazione-iniziale"></a>Configurazione Iniziale
 
-### Installazione di Livewire
+### <a id="livewire-integration-dae815ba16-installazione-di-livewire"></a>Installazione di Livewire
 
 ```bash
 composer require livewire/livewire
 ```
 
-### Configurazione di Laravel-Localization
+### <a id="livewire-integration-dae815ba16-configurazione-di-laravel-localization"></a>Configurazione di Laravel-Localization
 
 Assicurati di avere `mcamara/laravel-localization` installato e configurato:
 
@@ -4450,7 +3171,7 @@ composer require mcamara/laravel-localization
 php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
 ```
 
-## Middleware per Livewire
+## <a id="livewire-integration-dae815ba16-middleware-per-livewire"></a>Middleware per Livewire
 
 Crea un middleware dedicato per gestire le richieste Livewire:
 
@@ -4506,7 +3227,7 @@ protected $middlewareGroups = [
 ];
 ```
 
-## Componenti Livewire Localizzati
+## <a id="livewire-integration-dae815ba16-componenti-livewire-localizzati"></a>Componenti Livewire Localizzati
 
 ### Creazione di un Componente Base
 
@@ -4577,7 +3298,7 @@ class ExampleComponent extends LocalizedComponent
 }
 ```
 
-## Gestione dei Form
+## <a id="livewire-integration-dae815ba16-gestione-dei-form"></a>Gestione dei Form
 
 ### Validazione Localizzata
 
@@ -4660,7 +3381,7 @@ class LanguageSwitcher extends Component
 }
 ```
 
-## Testing
+## <a id="livewire-integration-dae815ba16-testing"></a>Testing
 
 ### Test per il Middleware
 
@@ -4703,7 +3424,7 @@ class LivewireLocalizationTest extends TestCase
 }
 ```
 
-## Best Practice
+## <a id="livewire-integration-dae815ba16-best-practice"></a>Best Practice
 
 1. **Middleware Dedicato**
    Utilizza un middleware dedicato per gestire la localizzazione nelle richieste Livewire.
@@ -4720,7 +3441,7 @@ class LivewireLocalizationTest extends TestCase
 5. **Prestazioni**
    Utilizza la cache delle traduzioni in produzione per migliorare le prestazioni.
 
-## Risoluzione Problemi
+## <a id="livewire-integration-dae815ba16-risoluzione-problemi"></a>Risoluzione Problemi
 
 ### Le traduzioni non si aggiornano
 - Esegui `php artisan view:clear` e `php artisan cache:clear`
@@ -4744,16 +3465,16 @@ class LivewireLocalizationTest extends TestCase
 # Integrazione di mcamara/laravel-localization con Livewire
 
 ## Indice
-1. [Introduzione](#introduzione)
-2. [Configurazione Iniziale](#configurazione-iniziale)
-   - [Installazione di Livewire](#installazione-di-livewire)
-   - [Configurazione di Laravel-Localization](#configurazione-di-laravel-localization)
-3. [Middleware per Livewire](#middleware-per-livewire)
-4. [Componenti Livewire Localizzati](#componenti-livewire-localizzati)
-5. [Gestione dei Form](#gestione-dei-form)
-6. [Testing](#testing)
-7. [Best Practice](#best-practice)
-8. [Risoluzione Problemi](#risoluzione-problemi)
+1. [Introduzione](#livewire-integration-dae815ba16-introduzione)
+2. [Configurazione Iniziale](#livewire-integration-dae815ba16-configurazione-iniziale)
+   - [Installazione di Livewire](#livewire-integration-dae815ba16-installazione-di-livewire)
+   - [Configurazione di Laravel-Localization](#livewire-integration-dae815ba16-configurazione-di-laravel-localization)
+3. [Middleware per Livewire](#livewire-integration-dae815ba16-middleware-per-livewire)
+4. [Componenti Livewire Localizzati](#livewire-integration-dae815ba16-componenti-livewire-localizzati)
+5. [Gestione dei Form](#livewire-integration-dae815ba16-gestione-dei-form)
+6. [Testing](#livewire-integration-dae815ba16-testing)
+7. [Best Practice](#livewire-integration-dae815ba16-best-practice)
+8. [Risoluzione Problemi](#livewire-integration-dae815ba16-risoluzione-problemi)
 
 ## Introduzione
 
@@ -5075,454 +3796,57 @@ class LivewireLocalizationTest extends TestCase
 
 Fonte `livewire_integration.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Integrazione di mcamara/laravel-localization con Livewire"
-module: "Lang"
-type: concept
-tags: [migration, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Integrazione di mcamara/laravel-localization con Livewire
-
-## Indice
-1. [Introduzione](#introduzione)
-2. [Configurazione Iniziale](#configurazione-iniziale)
-   - [Installazione di Livewire](#installazione-di-livewire)
-   - [Configurazione di Laravel-Localization](#configurazione-di-laravel-localization)
-3. [Middleware per Livewire](#middleware-per-livewire)
-4. [Componenti Livewire Localizzati](#componenti-livewire-localizzati)
-5. [Gestione dei Form](#gestione-dei-form)
-6. [Testing](#testing)
-7. [Best Practice](#best-practice)
-8. [Risoluzione Problemi](#risoluzione-problemi)
-
-## Introduzione
-
-L'integrazione tra `mcamara/laravel-localization` e Livewire richiede un'attenzione particolare alla gestione dello stato dell'applicazione e al ciclo di vita dei componenti. Questa guida ti mostrerà come implementare correttamente la localizzazione nei tuoi componenti Livewire.
-
-## Configurazione Iniziale
-
-### Installazione di Livewire
-
-```bash
-composer require livewire/livewire
-```
-
-### Configurazione di Laravel-Localization
-
-Assicurati di avere `mcamara/laravel-localization` installato e configurato:
-
-```bash
-composer require mcamara/laravel-localization
-php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
-```
-
-## Middleware per Livewire
-
-Crea un middleware dedicato per gestire le richieste Livewire:
-
-```php
-// app/Http/Middleware/LivewireLocalization.php
-
-namespace App\Http\Middleware;
-
-use Closure;
-use Mcamara\LaravelLocalization\LaravelLocalization;
-
-class LivewireLocalization
-{
-    protected $localization;
-
-    public function __construct(LaravelLocalization $localization)
-    {
-        $this->localization = $localization;
-    }
-
-    public function handle($request, Closure $next)
-    {
-        if ($request->hasHeader('X-Livewire') && $request->hasHeader('Referer')) {
-            $referer = $request->header('Referer');
-            $locale = $this->localization->getCurrentLocale();
-
-            // Estrai la lingua dall'URL di riferimento
-            $path = parse_url($referer, PHP_URL_PATH);
-            $segments = explode('/', trim($path, '/'));
-
-            if (count($segments) > 0 && in_array($segments[0], array_keys($this->localization->getSupportedLocales()))) {
-                $locale = $segments[0];
-                app()->setLocale($locale);
-                session(['locale' => $locale]);
-            }
-        }
-
-        return $next($request);
-    }
-}
-```
-
-Registra il middleware nel kernel HTTP:
-
-```php
-// app/Http/Kernel.php
-
-protected $middlewareGroups = [
-    'web' => [
-        // ...
-        \App\Http\Middleware\LivewireLocalization::class,
-    ],
-];
-```
-
-## Componenti Livewire Localizzati
-
-### Creazione di un Componente Base
-
-Crea un componente Livewire di base che gestisca la localizzazione:
-
-```php
-// app/Http/Livewire/LocalizedComponent.php
-
-namespace App\Http\Livewire;
-
-use Livewire\Component;
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-
-class LocalizedComponent extends Component
-{
-    protected $listeners = ['languageChanged' => '$refresh'];
-
-    public function mount()
-    {
-        $this->setLocale();
-    }
-
-    protected function setLocale()
-    {
-        $locale = session('locale', config('app.locale'));
-        app()->setLocale($locale);
-    }
-
-    public function changeLanguage($locale)
-    {
-        if (array_key_exists($locale, LaravelLocalization::getSupportedLocales())) {
-            session(['locale' => $locale]);
-            app()->setLocale($locale);
-            $this->emit('languageChanged');
-        }
-    }
-}
-```
-
-### Esempio di Componente Localizzato
-
-```php
-// app/Http/Livewire/ExampleComponent.php
-
-namespace App\Http\Livewire;
-
-class ExampleComponent extends LocalizedComponent
-{
-    public $name = '';
-
-    protected $rules = [
-        'name' => 'required|min:3',
-    ];
-
-    public function save()
-    {
-        $this->validate();
-
-        // Logica di salvataggio...
-
-        session()->flash('message', __('messages.saved_successfully'));
-    }
-
-    public function render()
-    {
-        return view('livewire.example-component');
-    }
-}
-```
-
-## Gestione dei Form
-
-### Validazione Localizzata
-
-Per i messaggi di validazione localizzati, crea un file di traduzione per le regole di validazione:
-
-```php
-// resources/lang/it/validation.php
-
-return [
-    'required' => 'Il campo :attribute è obbligatorio.',
-    'min' => [
-        'string' => 'Il campo :attribute deve contenere almeno :min caratteri.',
-    ],
-    // Altre traduzioni...
-];
-
-// resources/lang/it/attributes.php
-
-return [
-    'name' => 'nome',
-    'email' => 'indirizzo email',
-    // Altri attributi...
-];
-```
-
-### Selezione della Lingua
-
-Crea un componente per il cambio lingua:
-
-```php
-// app/Http/Livewire/LanguageSwitcher.php
-
-namespace App\Http\Livewire;
-
-use Livewire\Component;
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-
-class LanguageSwitcher extends Component
-{
-    public $currentLocale;
-    public $availableLocales = [];
-
-    public function mount()
-    {
-        $this->currentLocale = app()->getLocale();
-        $this->availableLocales = LaravelLocalization::getSupportedLocales();
-    }
-
-    public function changeLanguage($locale)
-    {
-        if (array_key_exists($locale, $this->availableLocales)) {
-            session(['locale' => $locale]);
-            app()->setLocale($locale);
-
-            // Reindirizza alla stessa pagina nella nuova lingua
-            $currentUrl = url()->current();
-            $newUrl = LaravelLocalization::getLocalizedURL($locale, null, [], true);
-
-            // Se l'URL corrente non è localizzato, mantieni il percorso
-            $path = parse_url($currentUrl, PHP_URL_PATH);
-            $path = ltrim($path, '/');
-            $segments = explode('/', $path);
-
-            if (count($segments) > 0 && array_key_exists($segments[0], $this->availableLocales)) {
-                array_shift($segments);
-            }
-
-            if (!empty($segments)) {
-                $newUrl = rtrim($newUrl, '/') . '/' . implode('/', $segments);
-            }
-
-            return redirect($newUrl);
-        }
-    }
-
-    public function render()
-    {
-        return view('livewire.language-switcher');
-    }
-}
-```
-
-## Testing
-
-### Test per il Middleware
-
-```php
-// tests/Feature/LivewireLocalizationTest.php
-
-namespace Tests\Feature;
-
-use Illuminate\Foundation\Testing\RefreshDatabase;
-use Illuminate\Foundation\Testing\WithFaker;
-use Tests\TestCase;
-
-class LivewireLocalizationTest extends TestCase
-{
-    use RefreshDatabase;
-
-    /** @test */
-    public function it_sets_locale_from_referer()
-    {
-        $response = $this->withHeaders([
-            'X-Livewire' => true,
-            'Referer' => 'http://example.com/it/dashboard',
-        ])->get('/livewire/update');
-
-        $response->assertStatus(200);
-        $this->assertEquals('it', app()->getLocale());
-    }
-
-    /** @test */
-    public function it_handles_invalid_locale()
-    {
-        $response = $this->withHeaders([
-            'X-Livewire' => true,
-            'Referer' => 'http://example.com/xx/dashboard',
-        ])->get('/livewire/update');
-
-        $response->assertStatus(200);
-        $this->assertEquals(config('app.locale'), app()->getLocale());
-    }
-}
-```
-
-## Best Practice
-
-1. **Middleware Dedicato**
-   Utilizza un middleware dedicato per gestire la localizzazione nelle richieste Livewire.
-
-2. **Componente Base**
-   Crea un componente base che gestisca la logica di localizzazione comune.
-
-3. **Traduzioni**
-   Mantieni tutte le stringhe testuali nei file di traduzione.
-
-4. **Test**
-   Scrivi test per verificare il corretto funzionamento della localizzazione.
-
-5. **Prestazioni**
-   Utilizza la cache delle traduzioni in produzione per migliorare le prestazioni.
-
-## Risoluzione Problemi
-
-### Le traduzioni non si aggiornano
-- Esegui `php artisan view:clear` e `php artisan cache:clear`
-- Verifica che i file di traduzione siano nella cartella corretta
-- Controlla i permessi delle cartelle di cache
-
-### Problemi con le richieste Livewire
-- Assicurati che il middleware sia registrato correttamente
-- Verifica che l'header `X-Livewire` sia presente nelle richieste
-- Controlla i log di errore per eventuali eccezioni
-
-### Problemi con i form
-- Verifica che i nomi dei campi nei form corrispondano alle chiavi di traduzione
-- Assicurati che i file di traduzione contengano le chiavi necessarie
-- Controlla che la validazione venga eseguita correttamente
-
-### Problemi con il cambio lingua
-- Verifica che la lingua venga salvata correttamente nella sessione
-- Controlla che l'URL di reindirizzamento sia corretto
-- Assicurati che il middleware di localizzazione sia configurato correttamente
+<a id="livewire-integration-00142cd165-introduzione"></a>
+<a id="livewire-integration-00142cd165-configurazione-iniziale"></a>
+<a id="livewire-integration-00142cd165-installazione-di-livewire"></a>
+<a id="livewire-integration-00142cd165-configurazione-di-laravel-localization"></a>
+<a id="livewire-integration-00142cd165-middleware-per-livewire"></a>
+<a id="livewire-integration-00142cd165-componenti-livewire-localizzati"></a>
+<a id="livewire-integration-00142cd165-gestione-dei-form"></a>
+<a id="livewire-integration-00142cd165-testing"></a>
+<a id="livewire-integration-00142cd165-best-practice"></a>
+<a id="livewire-integration-00142cd165-risoluzione-problemi"></a>
+
+Testo uguale o quasi a [Integrazione di mcamara/laravel-localization con Livewire](#livewire-integration-dae815ba16). Originale: `git cat-file -p c886b5e20189e4dc4206ba4ed1b4dc965c939abd`.
 
 
 <a id="migration-filament-c0862b262b"></a>
 
 ## Migration Filament
 
-Fonte `migration-filament.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Migration Filament"
-module: "Lang"
-type: concept
-tags: [migration, filament]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-
+Fonte `migration-filament.md` · stato draft
 
 
 <a id="migrazione-filament-73d39e7ad7"></a>
 
 ## Migrazione Filament
 
-Fonte `migrazione-filament.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Migrazione Filament"
-module: "Lang"
-type: concept
-tags: [migrazione, filament]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migrazione filament"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-
+Fonte `migrazione-filament.md` · stato draft
 
 
 <a id="performance-4bbada0061"></a>
 
 ## Performance
 
-Fonte `packages/performance.md`
+Fonte `packages/performance.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Pacchetti Utilizzati
 
-~~~yaml
-issues: []
-discussions: []
-title: "Performance"
-module: "Lang"
-type: concept
-tags: [migration, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Performance
-
-## Pacchetti Utilizzati
-
-### Cache
+##### Cache
 - [spatie/laravel-translation-loader](https://github.com/spatie/laravel-translation-loader)
   - Cache traduzioni
   - Ottimizzazione query
   - Gestione memoria
 
-### Response Cache
+##### Response Cache
 - [spatie/laravel-responsecache](https://github.com/spatie/laravel-responsecache)
   - Cache risposte per lingua
   - Gestione cache utente
   - Invalido cache automatico
 
-## Implementazione
+#### Implementazione
 
-### Cache Traduzioni
+##### Cache Traduzioni
 ```php
 use Spatie\TranslationLoader\TranslationLoaderManager;
 
@@ -5537,7 +3861,7 @@ class TranslationServiceProvider extends ServiceProvider
 }
 ```
 
-### Response Cache
+##### Response Cache
 ```php
 use Spatie\ResponseCache\Middlewares\CacheResponse;
 
@@ -5550,70 +3874,72 @@ Route::middleware([
 });
 ```
 
-## Best Practices
+#### Best Practices
 
-### Cache
+##### Cache
 1. Implementare strategie appropriate
 2. Gestire invalidazione cache
 3. Monitorare hit/miss ratio
 
-### Query
+##### Query
 1. Ottimizzare query traduzioni
 2. Utilizzare eager loading
 3. Implementare indici
 
-## Performance
+#### Performance
 
-### Ottimizzazioni
+##### Ottimizzazioni
 - Implementare CDN per assets
 - Utilizzare HTTP/2
 - Minificare assets
 - Implementare compressione
 
-### Monitoring
+##### Monitoring
 - Monitorare utilizzo memoria
 - Tracciare query lente
 - Analizzare performance cache
 
-## Tools
+#### Tools
 
-### Sviluppo
+##### Sviluppo
 - Laravel Debugbar
 - Laravel Telescope
 - Blackfire
 
-### Testing
+##### Testing
 - Test performance query
 - Test cache hit/miss
 - Test memoria
 
-## Collegamenti
+#### Collegamenti
 
-- [Torna a packages.md](raccolta-funzionalita-parte-c.md#packages-e143b3a947)
-- [Localizzazione](raccolta-funzionalita-parte-c.md#localization-93a84db23a)
-- [Traduzioni](raccolta-funzionalita-parte-c.md#translations-3b00739483)
-### Versione HEAD
+- [Torna a packages.md](raccolta-funzionalita-parte-a.md#packages-e143b3a947)
+- [Localizzazione](raccolta-funzionalita-parte-a.md#localization-93a84db23a)
+- [Traduzioni](raccolta-funzionalita-parte-a.md#translations-3b00739483)
+##### Versione HEAD
 
-## Collegamenti tra versioni di performance.md
-* [performance.md](laravel/vendor/spatie/laravel-data/docs/advanced-usage/performance.md)
-* [performance.md](../../../xot/docs/features/performance.md)
-* [performance.md](../../../xot/docs/packages/performance.md)
-* [performance.md](../../../xot/docs/roadmap/architecture/performance.md)
-* [performance.md](../../../ui/docs/standards/performance.md)
-* [performance.md](../../../lang/docs/packages/performance.md)
-* [performance.md](../../../job/docs/packages/performance.md)
-* [performance.md](../../../cms/docs/frontoffice/performance.md)
+#### Collegamenti tra versioni di performance.md
+* [performance.md](../../packages/laravel/vendor/spatie/laravel-data/docs/advanced-usage/performance.md)
+* [performance.md](../../../../xot/docs/features/performance.md)
+* [performance.md](../../../../xot/docs/packages/performance.md)
+* [performance.md](../../../../xot/docs/roadmap/architecture/performance.md)
+* [performance.md](../../../../ui/docs/standards/performance.md)
+* [performance.md](../../../../lang/docs/packages/performance.md)
+* [performance.md](../../../../job/docs/packages/performance.md)
+* [performance.md](../../../../cms/docs/frontoffice/performance.md)
+
+* [performance.md](#performance-4bbada0061)
 * [performance.md](../../../../Job/docs/wiki/reference/raccolta-interfaccia.md#performance-4bbada0061)
-* [performance.md](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-b.md#performance-37a628175c)
-* [performance.md](../../../Xot/docs/features/performance.md)
-* [performance.md](../../../Xot/docs/packages/performance.md)
-* [performance.md](../../../Xot/docs/roadmap/architecture/performance.md)
-* [performance.md](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-e.md#performance-bd547b8812)
-* [performance.md](raccolta-interfaccia.md#performance-4bbada0061)
+* [performance.md](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-a.md#performance-37a628175c)
+* [performance.md](../../../../Xot/docs/features/performance.md)
+* [performance.md](../../../../Xot/docs/packages/performance.md)
+* [performance.md](../../../../Xot/docs/bmad/roadmap/architecture/performance.md)
+* [performance.md](../../../../UI/docs/wiki/reference/raccolta-interfaccia.md#performance-bd547b8812)
+* [performance.md](#performance-4bbada0061)
 * [performance.md](../../../../Job/docs/wiki/reference/raccolta-interfaccia.md#performance-4bbada0061)
-* [performance.md](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-b.md#performance-37a628175c)
+* [performance.md](../../../../Cms/docs/wiki/reference/raccolta-interfaccia-parte-a.md#performance-37a628175c)
 
-### Versione Incoming
+##### Versione Incoming
 
 ---
 
@@ -5622,33 +3948,11 @@ Route::middleware([
 
 ## Lang Module Performance Bottlenecks
 
-Fonte `performance/bottlenecks.md`
+Fonte `performance/bottlenecks.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Translation Management
 
-~~~yaml
-issues: []
-discussions: []
-title: "Lang Module Performance Bottlenecks"
-module: "Lang"
-type: concept
-tags: [migrazione, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migrazione filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Lang Module Performance Bottlenecks
-
-## Translation Management
-
-### 1. AutoLabelAction
+##### 1. AutoLabelAction
 File: `app/Actions/Filament/AutoLabelAction.php`
 
 **Bottlenecks:**
@@ -5677,7 +3981,7 @@ protected function findTranslation($key) {
 }
 ```
 
-### 2. Translation Loading
+##### 2. Translation Loading
 File: `app/Services/TranslationLoaderService.php`
 
 **Bottlenecks:**
@@ -5703,9 +4007,9 @@ protected function getTranslationFile($locale, $group) {
 }
 ```
 
-## Filament Integration
+#### Filament Integration
 
-### 1. Label Generation
+##### 1. Label Generation
 File: `app/Services/FilamentLabelService.php`
 
 **Bottlenecks:**
@@ -5734,9 +4038,9 @@ public function generateLabels($fields, $resource) {
 }
 ```
 
-## Translation File Management
+#### Translation File Management
 
-### 1. File Operations
+##### 1. File Operations
 File: `app/Services/TranslationFileService.php`
 
 **Bottlenecks:**
@@ -5765,9 +4069,9 @@ protected function parseTranslationFile($content) {
 }
 ```
 
-## Memory Management
+#### Memory Management
 
-### 1. Translation Registry
+##### 1. Translation Registry
 File: `app/Services/TranslationRegistryService.php`
 
 **Bottlenecks:**
@@ -5798,30 +4102,30 @@ protected function loadTranslations($path) {
 }
 ```
 
-## Monitoring Recommendations
+#### Monitoring Recommendations
 
-### 1. Performance Metrics
+##### 1. Performance Metrics
 Monitorare:
 - Tempo di generazione label
 - Cache hit ratio
 - Memoria utilizzata
 - I/O file
 
-### 2. Alerting
+##### 2. Alerting
 Alert per:
 - Cache miss eccessivi
 - Memoria alta
 - File lock timeout
 - Errori parsing
 
-### 3. Logging
+##### 3. Logging
 Implementare:
 - Translation access logging
 - Performance profiling
 - Error tracking
 - Cache statistics
 
-## Immediate Actions
+#### Immediate Actions
 
 1. **Implementare Caching:**
    ```php
@@ -5857,40 +4161,41 @@ Implementare:
          ->chunk(1000);
    }
    ```
-### Versione HEAD
+##### Versione HEAD
 
-## Collegamenti tra versioni di bottlenecks.md
-* [bottlenecks.md](../../../gdpr/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../../xot/docs/bottlenecks.md)
-* [bottlenecks.md](../../../xot/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../../xot/docs/roadmap/bottlenecks.md)
-* [bottlenecks.md](../../../user/docs/roadmap/bottlenecks.md)
-* [bottlenecks.md](../../../ui/docs/roadmap/bottlenecks.md)
-* [bottlenecks.md](../../../lang/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../../job/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../../media/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../../Gdpr/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../../xot/docs/bottlenecks.md)
-* [bottlenecks.md](../../../xot/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../../xot/docs/roadmap/bottlenecks.md)
+#### Collegamenti tra versioni di bottlenecks.md
+* [bottlenecks.md](../../../../gdpr/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../../xot/docs/bottlenecks.md)
+* [bottlenecks.md](../../../../xot/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../../xot/docs/roadmap/bottlenecks.md)
+* [bottlenecks.md](../../../../user/docs/roadmap/bottlenecks.md)
+* [bottlenecks.md](../../../../ui/docs/roadmap/bottlenecks.md)
+* [bottlenecks.md](../../../../lang/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../../job/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../../media/docs/performance/bottlenecks.md)
+
+* [bottlenecks.md](../../../../Gdpr/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../../xot/docs/bottlenecks.md)
+* [bottlenecks.md](../../../../xot/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../../xot/docs/roadmap/bottlenecks.md)
 * [bottlenecks.md](../../../../User/docs/wiki/reference/raccolta-storie-e-requisiti.md#bottlenecks-0674073caf)
-* [bottlenecks.md](../../../ui/docs/roadmap/bottlenecks.md)
-* [bottlenecks.md](../../../lang/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../../ui/docs/roadmap/bottlenecks.md)
+* [bottlenecks.md](#bottlenecks-47e430327f)
 * [bottlenecks.md](../../../../Job/docs/wiki/reference/raccolta-interfaccia.md#bottlenecks-47e430327f)
 * [bottlenecks.md](../../../../Media/docs/wiki/reference/raccolta-interfaccia.md#bottlenecks-47e430327f)
-* [bottlenecks.md](../../../patient/docs/roadmap/bottlenecks.md)
-* [bottlenecks.md](../../../Gdpr/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../../patient/docs/roadmap/bottlenecks.md)
+* [bottlenecks.md](../../../../Gdpr/docs/performance/bottlenecks.md)
 * [bottlenecks.md](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#bottlenecks-162feaeb51)
-* [bottlenecks.md](../../../Xot/docs/performance/bottlenecks.md)
-* [bottlenecks.md](../../../Xot/docs/roadmap/bottlenecks.md)
+* [bottlenecks.md](../../../../Xot/docs/performance/bottlenecks.md)
+* [bottlenecks.md](../../../../Xot/docs/bmad/roadmap/bottlenecks.md)
 * [bottlenecks.md](../../../../User/docs/wiki/reference/raccolta-storie-e-requisiti.md#bottlenecks-0674073caf)
-* [bottlenecks.md](../../../../UI/docs/wiki/reference/raccolta-storie-e-requisiti-parte-d.md#bottlenecks-0674073caf)
-* [bottlenecks.md](raccolta-interfaccia.md#bottlenecks-47e430327f)
+* [bottlenecks.md](../../../../UI/docs/wiki/reference/raccolta-storie-e-requisiti.md#bottlenecks-0674073caf)
+* [bottlenecks.md](#bottlenecks-47e430327f)
 * [bottlenecks.md](../../../../Job/docs/wiki/reference/raccolta-interfaccia.md#bottlenecks-47e430327f)
 * [bottlenecks.md](../../../../Media/docs/wiki/reference/raccolta-interfaccia.md#bottlenecks-47e430327f)
-* [bottlenecks.md](../../../Patient/docs/roadmap/bottlenecks.md)
+* [bottlenecks.md](../../../../Patient/docs/roadmap/bottlenecks.md)
 
-### Versione Incoming
+##### Versione Incoming
 
 ---
 
@@ -5900,26 +4205,6 @@ Implementare:
 ## Ottimizzazioni Performance Modulo Lang
 
 Fonte `performance/lang-optimizations.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Ottimizzazioni Performance Modulo Lang"
-module: "Lang"
-type: concept
-tags: [migrazione, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migrazione filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
 
 # Ottimizzazioni Performance Modulo Lang
 
@@ -6314,44 +4599,23 @@ final class SaveTransAction
 
 <a id="performance-optimization-8c37e64ed5"></a>
 
-## Performance Optimization: Module Lang
+## Performance Optimization: Module **Lang**
 
-Fonte `performance-optimization.md`
+Fonte `performance-optimization.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Ottimizzazioni Applicate
 
-~~~yaml
-qmd: "performance optimization"
-issues: []
-discussions: []
-title: "Performance Optimization: Module Lang"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [performance, optimization, tokens, context]
-related:
-  - ../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-  - ../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-status: draft
-~~~
-
-</details>
-
-# Performance Optimization: Module **Lang**
-
-## Ottimizzazioni Applicate
-
-### 1. On-Demand Loading (principale)
+##### 1. On-Demand Loading (principale)
 
 **Prima**: Bootstrap caricava tutte le rules (50K+ token)
 **Dopo**: Carico solo what's needed (~2K startup)
 
 \`\`\`diff
-- 150+ rules embeddate in agents.md
+- 150+ rules embeddate in AGENTS.md
 + 0 rules embeddate: tutte on-demand
 \`\`\`
 
-### 2. Cache Esterna al Repo
+##### 2. Cache Esterna al Repo
 
 \`\`\`diff
 - .cache/ (8KB nel repo)
@@ -6363,21 +4627,21 @@ status: draft
 - Git history pulito
 - Nessun rischio di commit cache
 
-### 3. Node Modules Puliti
+##### 3. Node Modules Puliti
 
 \`\`\`diff
 - bashscripts/ai/.agents/node_modules/ (58MB)
 + laravel/node_modules/ (singola installazione)
 \`\`\`
 
-### 4. Wiki Indici Locali
+##### 4. Wiki Indici Locali
 
 Ogni modulo ha i propri `rules/skills/commands/memories/index.md`:
 - Ricerca più rapida (scope limitato)
 - Context rilevante per il modulo
 - Non mischia contenuti eterogenei
 
-## Metriche Attuali
+#### Metriche Attuali
 
 | Metric | Before | After |
 |--------|--------|-------|
@@ -6387,64 +4651,64 @@ Ogni modulo ha i propri `rules/skills/commands/memories/index.md`:
 | **Repo size** | +58MB | -58MB |
 | **Cache in git** | 8KB tracked | 0KB |
 
-## Best Practice per Sviluppatori
+#### Best Practice per Sviluppatori
 
-### Caricamento Efficiente
+##### Caricamento Efficiente
 
 \`\`\`python
-# ❌ MAI fare così
+### ❌ MAI fare così
 Read all_rules = Read docs/wiki/rules/*.md  # TOO MANY TOKENS
 
-# ✅ SEMPRE fare così
+### ✅ SEMPRE fare così
 trigger = detect_task_trigger()
 if trigger in trigger_map:
     Read specific_rule = Read docs/wiki/rules/$trigger.md
 \`\`\`
 
-### Query QMD Efficienti
+##### Query QMD Efficienti
 
 \`\`\`bash
-# ❌ Troppo generico: risultati enormi
+### ❌ Troppo generico: risultati enormi
 qmd search "form"
 
-# ✅ Specifico: risultati precisi
+### ✅ Specifico: risultati precisi
 qmd search "filament form schema conventions"
 \`\`\`
 
-### Limitare lo Scope
+##### Limitare lo Scope
 
 \`\`\`bash
-# Cerca solo nel modulo corrente
+### Cerca solo nel modulo corrente
 qmd search "validation" -c lang
 
-# Cerca globalmente (solo se necessario)
+### Cerca globalmente (solo se necessario)
 qmd search "global validation rules"
 \`\`\`
 
-## Prossimi Miglioramenti (TODO)
+#### Prossimi Miglioramenti (TODO)
 
 1. **Auto-index rebuild**: Dopo 500 file changes, `qmd index rebuild`
 2. **Hooks pre-task**: Auto-memory sync
 3. **Context-mode batch**: Convertire script in batch exec
 4. **Permissions allowlist**: .claude/settings.json
 
-## Monitoring
+#### Monitoring
 
 Controlla performance attuali:
 
 \`\`\`bash
-# Dimensione cache
+### Dimensione cache
 du -sh ~/.cache/qmd-cache/
 
-# Token usage (se disponibile)
+### Token usage (se disponibile)
 context-mode ctx-stats
 \`\`\`
 
-## Riferimenti
+#### Riferimenti
 
-- [Global Performance Guide](../../docs/wiki/concepts/performance-optimization.md)
-- [On-Demand Pattern](raccolta-architettura.md#on-demand-pattern-f9bad3ffd7)
-- [QMD Setup](raccolta-strumenti.md#qmd-setup-b64aa36846)
+- [Global Performance Guide](../../../../docs/wiki/concepts/performance-optimization.md)
+- [On-Demand Pattern](raccolta-architettura.md#on-demand-pattern-1df90351a0)
+- [QMD Setup](raccolta-strumenti.md#qmd-setup-aae4857211)
 
 ---
 *Status: Ottimizzato | Token risparmiati: ~48K per session*
@@ -6455,25 +4719,6 @@ context-mode ctx-stats
 ## Traduzione di Forme Plurali e Singolari
 
 Fonte `translating-plural-singular-forms.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Traduzione di Forme Plurali e Singolari"
-module: "Lang"
-type: concept
-tags: [phpstan, level10, fixes, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "phpstan level10 fixes 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
 
 # Traduzione di Forme Plurali e Singolari
 
@@ -6701,25 +4946,6 @@ Di seguito elenco i file che modificherei e le modifiche specifiche che apporter
 
 Fonte `translating_plural_singular_forms.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Traduzione di Forme Plurali e Singolari"
-module: "Lang"
-type: concept
-tags: [migrazione, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migrazione filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
 # Traduzione di Forme Plurali e Singolari
 
 ## Introduzione
@@ -6836,25 +5062,6 @@ Di seguito elenco i file che modificherei e le modifiche specifiche che apporter
 ## Lang Module Widgets
 
 Fonte `widgets.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Lang Module Widgets"
-module: "Lang"
-type: concept
-tags: [REDUNDANCY, ANALYSIS]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "redundancy analysis"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
 
 # Lang Module Widgets
 
@@ -7051,13 +5258,13 @@ The widget includes robust error handling:
 ## Links
 
 - [Lang Module Documentation](../../../README.md)
-- [Translation Management](raccolta-funzionalita-parte-g.md#translations-103e91a802)
+- [Translation Management](raccolta-funzionalita-parte-c.md#translations-103e91a802)
 - [Internationalization Best Practices](./i18n-best-practices.md)
 - [Widget vs Livewire Components](../../../project_docs/widget_vs_livewire_components.md)
 
 *Last updated: January 2025*
 - [Lang Module Documentation](../../README.md)
-- [Translation Management](raccolta-funzionalita-parte-g.md#translations-103e91a802)
+- [Translation Management](raccolta-funzionalita-parte-c.md#translations-103e91a802)
 - [Internationalization Best Practices](./i18n-best-practices.md)
 - [Widget vs Livewire Components](../../../../docs/project/widget_vs_livewire_components.md)
 
@@ -7067,7 +5274,7 @@ The widget includes robust error handling:
 *
 *Last updated: January 2025*
 - [Lang Module Documentation](../../README.md)
-- [Translation Management](raccolta-funzionalita-parte-g.md#translations-103e91a802)
+- [Translation Management](raccolta-funzionalita-parte-c.md#translations-103e91a802)
 - [Internationalization Best Practices](./i18n-best-practices.md)
 - [Widget vs Livewire Components](../../../project_docs/widget_vs_livewire_components.md)
 
@@ -7113,24 +5320,6 @@ https://filamentphp.com/plugins/34ml-translatable-field
 ## Bug Fix: Duplicate Widget Instantiation in LanguageSwitcher
 
 Fonte `wiki/bugfix/duplicate-widget-instantiation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Bug Fix: Duplicate Widget Instantiation in LanguageSwitcher"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
 
 # Bug Fix: Duplicate Widget Instantiation in LanguageSwitcher
 
@@ -7348,7 +5537,7 @@ Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
 ## Performance Optimization: Module Lang
 
-Fonte `wiki/integrations/_da-riconciliare/PERFORMANCE-OPTIMIZATION.md`
+Fonte `wiki/integrations/_da-riconciliare/PERFORMANCE-OPTIMIZATION.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -7369,170 +5558,34 @@ superseded_by: ../../../performance-optimization.md
 
 </details>
 
-# Performance Optimization: Module **Lang**
-
-## Ottimizzazioni Applicate
-
-### 1. On-Demand Loading (principale)
-
-**Prima**: Bootstrap caricava tutte le rules (50K+ token)
-**Dopo**: Carico solo what's needed (~2K startup)
-
-\`\`\`diff
-- 150+ rules embeddate in agents.md
-+ 0 rules embeddate: tutte on-demand
-\`\`\`
-
-### 2. Cache Esterna al Repo
-
-\`\`\`diff
-- .cache/ (8KB nel repo)
-+ ~/.cache/qmd-cache/ (fuori da git)
-\`\`\`
-
-**Risultato**:
-- Clone più veloce (nessuna cache da scaricare)
-- Git history pulito
-- Nessun rischio di commit cache
-
-### 3. Node Modules Puliti
-
-\`\`\`diff
-- bashscripts/ai/.agents/node_modules/ (58MB)
-+ laravel/node_modules/ (singola installazione)
-\`\`\`
-
-### 4. Wiki Indici Locali
-
-Ogni modulo ha i propri `rules/skills/commands/memories/index.md`:
-- Ricerca più rapida (scope limitato)
-- Context rilevante per il modulo
-- Non mischia contenuti eterogenei
-
-## Metriche Attuali
-
-| Metric | Before | After |
-|--------|--------|-------|
-| **Token startup** | ~50,000 | ~2,000 |
-| **Context usage** | 90% | 60-70% |
-| **Ricerca regole** | 500ms (grep) | 30ms (qmd) |
-| **Repo size** | +58MB | -58MB |
-| **Cache in git** | 8KB tracked | 0KB |
-
-## Best Practice per Sviluppatori
-
-### Caricamento Efficiente
-
-\`\`\`python
-# ❌ MAI fare così
-Read all_rules = Read docs/wiki/rules/*.md  # TOO MANY TOKENS
-
-# ✅ SEMPRE fare così
-trigger = detect_task_trigger()
-if trigger in trigger_map:
-    Read specific_rule = Read docs/wiki/rules/$trigger.md
-\`\`\`
-
-### Query QMD Efficienti
-
-\`\`\`bash
-# ❌ Troppo generico: risultati enormi
-qmd search "form"
-
-# ✅ Specifico: risultati precisi
-qmd search "filament form schema conventions"
-\`\`\`
-
-### Limitare lo Scope
-
-\`\`\`bash
-# Cerca solo nel modulo corrente
-qmd search "validation" -c lang
-
-# Cerca globalmente (solo se necessario)
-qmd search "global validation rules"
-\`\`\`
-
-## Prossimi Miglioramenti (TODO)
-
-1. **Auto-index rebuild**: Dopo 500 file changes, `qmd index rebuild`
-2. **Hooks pre-task**: Auto-memory sync
-3. **Context-mode batch**: Convertire script in batch exec
-4. **Permissions allowlist**: .claude/settings.json
-
-## Monitoring
-
-Controlla performance attuali:
-
-\`\`\`bash
-# Dimensione cache
-du -sh ~/.cache/qmd-cache/
-
-# Token usage (se disponibile)
-context-mode ctx-stats
-\`\`\`
-
-## Riferimenti
-
-- [Global Performance Guide](../../docs/wiki/concepts/performance-optimization.md)
-- [On-Demand Pattern](raccolta-architettura.md#on-demand-pattern-c0e38ba040)
-- [QMD Setup](./QMD-SETUP.md)
-
----
-*Status: Ottimizzato | Token risparmiati: ~48K per session*
+Testo uguale o quasi a [Performance Optimization: Module **Lang**](#performance-optimization-8c37e64ed5). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="performance-optimization-divergenza-db671b27c5"></a>
 
-## Divergenza da riconciliare: PERFORMANCE-OPTIMIZATION.md
+## Divergenza: `performance-optimization.md`
 
-Fonte `wiki/integrations/_da-riconciliare/performance-optimization.divergenza.md`
+Fonte `wiki/integrations/_da-riconciliare/performance-optimization.divergenza.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "performance optimization.divergenza"
-issues: []
-discussions: []
-title: "Divergenza da riconciliare: PERFORMANCE-OPTIMIZATION.md"
-module: Lang
-type: note
-tags: [xot-5.39, riconciliazione, docs-ownership]
-created: 2026-08-24
-updated: 2026-08-24
-status: draft
-~~~
-
-</details>
-
-# Divergenza: `PERFORMANCE-OPTIMIZATION.md`
-
-Questo file veniva da `docs/wiki/integrations/modules/lang/PERFORMANCE-OPTIMIZATION.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
-
-- versione del modulo: `laravel/Modules/Lang/docs/performance-optimization.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/performance-optimization.md`
-
-Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
-
-Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+Testo uguale o quasi a [Divergenza da riconciliare: PERFORMANCE-OPTIMIZATION.md](#performance-optimization-divergenza-4c8b6ccf73). Originale: `git cat-file -p 1d10557bf2350a3f09349b0ed0df5531dea0a55e`.
 
 
 <a id="performance-optimization-9984f2e0d4"></a>
 
-## Performance Optimization: Module Lang
+## Performance Optimization — Module **Lang**
 
-Fonte `wiki/integrations/_da-riconciliare/performance-optimization.md`
+Fonte `wiki/integrations/_da-riconciliare/performance-optimization.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-qmd: "performance optimization"
+qmd: "PERFORMANCE OPTIMIZATION"
 issues: []
 discussions: []
-title: "Performance Optimization: Module Lang"
+title: "Performance Optimization — Module Lang"
 type: documentation
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-12-24
 tags: [performance, optimization, tokens, context]
 related:
   - ../../docs/wiki/concepts/llm-wiki-operational-discipline.md
@@ -7542,117 +5595,7 @@ superseded_by: ../../../performance-optimization.md
 
 </details>
 
-# Performance Optimization: Module **Lang**
-
-## Ottimizzazioni Applicate
-
-### 1. On-Demand Loading (principale)
-
-**Prima**: Bootstrap caricava tutte le rules (50K+ token)
-**Dopo**: Carico solo what's needed (~2K startup)
-
-\`\`\`diff
-- 150+ rules embeddate in agents.md
-+ 0 rules embeddate: tutte on-demand
-\`\`\`
-
-### 2. Cache Esterna al Repo
-
-\`\`\`diff
-- .cache/ (8KB nel repo)
-+ ~/.cache/qmd-cache/ (fuori da git)
-\`\`\`
-
-**Risultato**:
-- Clone più veloce (nessuna cache da scaricare)
-- Git history pulito
-- Nessun rischio di commit cache
-
-### 3. Node Modules Puliti
-
-\`\`\`diff
-- bashscripts/ai/.agents/node_modules/ (58MB)
-+ laravel/node_modules/ (singola installazione)
-\`\`\`
-
-### 4. Wiki Indici Locali
-
-Ogni modulo ha i propri `rules/skills/commands/memories/index.md`:
-- Ricerca più rapida (scope limitato)
-- Context rilevante per il modulo
-- Non mischia contenuti eterogenei
-
-## Metriche Attuali
-
-| Metric | Before | After |
-|--------|--------|-------|
-| **Token startup** | ~50,000 | ~2,000 |
-| **Context usage** | 90% | 60-70% |
-| **Ricerca regole** | 500ms (grep) | 30ms (qmd) |
-| **Repo size** | +58MB | -58MB |
-| **Cache in git** | 8KB tracked | 0KB |
-
-## Best Practice per Sviluppatori
-
-### Caricamento Efficiente
-
-\`\`\`python
-# ❌ MAI fare così
-Read all_rules = Read docs/wiki/rules/*.md  # TOO MANY TOKENS
-
-# ✅ SEMPRE fare così
-trigger = detect_task_trigger()
-if trigger in trigger_map:
-    Read specific_rule = Read docs/wiki/rules/$trigger.md
-\`\`\`
-
-### Query QMD Efficienti
-
-\`\`\`bash
-# ❌ Troppo generico: risultati enormi
-qmd search "form"
-
-# ✅ Specifico: risultati precisi
-qmd search "filament form schema conventions"
-\`\`\`
-
-### Limitare lo Scope
-
-\`\`\`bash
-# Cerca solo nel modulo corrente
-qmd search "validation" -c lang
-
-# Cerca globalmente (solo se necessario)
-qmd search "global validation rules"
-\`\`\`
-
-## Prossimi Miglioramenti (TODO)
-
-1. **Auto-index rebuild**: Dopo 500 file changes, `qmd index rebuild`
-2. **Hooks pre-task**: Auto-memory sync
-3. **Context-mode batch**: Convertire script in batch exec
-4. **Permissions allowlist**: .claude/settings.json
-
-## Monitoring
-
-Controlla performance attuali:
-
-\`\`\`bash
-# Dimensione cache
-du -sh ~/.cache/qmd-cache/
-
-# Token usage (se disponibile)
-context-mode ctx-stats
-\`\`\`
-
-## Riferimenti
-
-- [Global Performance Guide](../../docs/wiki/concepts/performance-optimization.md)
-- [On-Demand Pattern](raccolta-architettura.md#on-demand-pattern-c0e38ba040)
-- [QMD Setup](./QMD-SETUP.md)
-
----
-*Status: Ottimizzato | Token risparmiati: ~48K per session*
+Testo uguale o quasi a [Performance Optimization: Module **Lang**](#performance-optimization-8c37e64ed5). Originale: `git cat-file -p 3d38c1a348db0aea2559aaeeb3bfe53de091c767`.
 
 
 <a id="translating-plural-singular-forms-divergenza-5192d23d85"></a>
@@ -7660,23 +5603,6 @@ context-mode ctx-stats
 ## Divergenza da riconciliare: translating_plural_singular_forms.md
 
 Fonte `wiki/integrations/_da-riconciliare/translating-plural-singular-forms.divergenza.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "translating plural singular forms.divergenza"
-issues: []
-discussions: []
-title: "Divergenza da riconciliare: translating_plural_singular_forms.md"
-module: Lang
-type: note
-tags: [xot-5.39, riconciliazione, docs-ownership]
-created: 2026-08-24
-updated: 2026-08-24
-status: draft
-~~~
-
-</details>
 
 # Divergenza: `translating_plural_singular_forms.md`
 
@@ -7694,7 +5620,7 @@ Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
 ## Divergenza da riconciliare: translating_plural_singular_forms.md
 
-Fonte `wiki/integrations/_da-riconciliare/translating_plural_singular_forms.DIVERGENZA.md`
+Fonte `wiki/integrations/_da-riconciliare/translating_plural_singular_forms.DIVERGENZA.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -7714,23 +5640,14 @@ superseded_by: translating-plural-singular-forms.divergenza.md
 
 </details>
 
-# Divergenza: `translating_plural_singular_forms.md`
-
-Questo file veniva da `docs/wiki/integrations/modules/lang/translating_plural_singular_forms.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
-
-- versione del modulo: `laravel/Modules/Lang/docs/translating_plural_singular_forms.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/translating_plural_singular_forms.md`
-
-Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
-
-Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+Testo uguale o quasi a [Divergenza da riconciliare: translating_plural_singular_forms.md](#translating-plural-singular-forms-divergenza-5192d23d85). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="translating-plural-singular-forms-divergenza-e85ad93fef"></a>
 
 ## Divergenza da riconciliare: translating_plural_singular_forms.md
 
-Fonte `wiki/integrations/_da-riconciliare/translating_plural_singular_forms.divergenza.md`
+Fonte `wiki/integrations/_da-riconciliare/translating_plural_singular_forms.divergenza.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -7750,16 +5667,7 @@ superseded_by: translating-plural-singular-forms.divergenza.md
 
 </details>
 
-# Divergenza: `translating_plural_singular_forms.md`
-
-Questo file veniva da `docs/wiki/integrations/modules/lang/translating_plural_singular_forms.md`, cancellato dal working tree senza migrazione. Il modulo ha gia' un file con lo stesso nome, ma con **corpo diverso**:
-
-- versione del modulo: `laravel/Modules/Lang/docs/translating_plural_singular_forms.md`
-- versione recuperata: `laravel/Modules/Lang/docs/wiki/integrations/_da-riconciliare/translating_plural_singular_forms.md`
-
-Vanno confrontate e fuse a mano. Quando la fusione e' fatta, questo file e la nota vanno rimossi.
-
-Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
+Testo uguale o quasi a [Divergenza da riconciliare: translating_plural_singular_forms.md](#translating-plural-singular-forms-divergenza-5192d23d85). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="translating-plural-singular-forms-f435064624"></a>
@@ -7768,135 +5676,7 @@ Vedi [XOT-5.39](../../../stories/5.39.wiki-integrations-ownership.story.md).
 
 Fonte `wiki/integrations/_da-riconciliare/translating_plural_singular_forms.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Traduzione di Forme Plurali e Singolari"
-module: "Lang"
-type: concept
-tags: [migrazione, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migrazione filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../../../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Traduzione di Forme Plurali e Singolari
-
-## Introduzione
-
-In un'applicazione multilingue, è comune dover gestire traduzioni che cambiano in base al conteggio di elementi (singolare/plurale). Laravel offre strumenti come `trans_choice()` per semplificare questo processo. Questa documentazione, basata sul corso di Laravel Daily, esplora come implementare la pluralizzazione nel progetto `<nome progetto>corrente`, sia nei file JSON che PHP, e come utilizzare la direttiva `@choice` nelle viste Blade.
-
-## Uso di `trans_choice()` per Pluralizzazione
-
-Laravel fornisce la funzione helper `trans_choice()` che permette di scegliere la traduzione corretta in base a un numero passato come parametro. Le regole per definire le traduzioni plurali sono:
-- Usare il carattere `|` per separare le diverse opzioni di conteggio.
-- Usare `:count` per inserire il numero passato alla funzione.
-- Usare `{INT}` per specificare una traduzione per un numero esatto.
-- Usare `[INT,*]` per specificare una traduzione per un numero e tutti i numeri successivi.
-
-**Esempio** di stringa di traduzione:
-```
-{0} Non hai nuovi messaggi|{1} Hai 1 nuovo messaggio|[2,*] Hai :count nuovi messaggi
-```
-- `{0}`: Usato quando il numero è 0.
-- `{1}`: Usato quando il numero è 1.
-- `[2,*]`: Usato quando il numero è 2 o maggiore.
-
-La funzione `trans_choice()` seleziona la traduzione appropriata basandosi sul conteggio passato.
-
-## Pluralizzazione nei File JSON
-
-I file JSON supportano la pluralizzazione, ma non in modo particolarmente pulito, poiché la chiave e il valore sono identici.
-
-**Esempio** in `[project-root]/laravel/lang/en.json`:
-```json
-{
-    "{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages": "{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages"
-}
-```
-
-**Uso in Blade**:
-```blade
-{{ trans_choice('{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages', $messagesCount) }}
-```
-
-**Bonus**: Esiste anche una direttiva Blade `@choice()` che fa la stessa cosa:
-```blade
-{{ @choice('{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages', $messagesCount) }}
-```
-
-**Limitazione**: Questo approccio richiede di riscrivere la stessa stringa sia nel file JSON che nella vista, il che non è molto elegante.
-
-## Pluralizzazione nei File PHP
-
-I file PHP offrono un modo più pulito per gestire la pluralizzazione, utilizzando chiavi specifiche.
-
-**Esempio** in `[project-root]/laravel/lang/en/messages.php`:
-```php
-return [
-    'newMessageIndicator' => '{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages',
-];
-```
-
-**Uso in Blade**:
-```blade
-{{ trans_choice('messages.newMessageIndicator', $messagesCount) }}
-```
-Oppure con la direttiva Blade:
-```blade
-@choice('messages.newMessageIndicator', $messagesCount)
-```
-
-**Vantaggi**: Questo approccio è molto più pulito rispetto ai file JSON, poiché si utilizza una chiave specifica (`messages.newMessageIndicator`) che può essere riutilizzata in più punti senza dover riscrivere l'intera condizione di pluralizzazione.
-
-## Analisi e Ragionamento per il Progetto `<nome progetto>corrente`
-
-Nel contesto del progetto `<nome progetto>corrente`, la gestione delle forme plurali e singolari è importante per elementi come notifiche, appuntamenti o pazienti, dove il conteggio può variare. Raccomando di utilizzare file PHP per le traduzioni plurali, poiché offrono un approccio più strutturato e leggibile rispetto ai file JSON. Questo è coerente con le linee guida esistenti del progetto di usare file PHP per traduzioni modulari e strutturate. La direttiva `@choice` dovrebbe essere utilizzata nelle viste Blade per mantenere il codice pulito e leggibile.
-
-## Modifiche Proposte
-
-Di seguito elenco i file che modificherei e le modifiche specifiche che apporterei per implementare la traduzione di forme plurali e singolari nel progetto `<nome progetto>corrente`:
-
-1. **Aggiunta di Traduzioni Plurali nei File di Lingua PHP**:
-   - File: `[project-root]/laravel/lang/it/messages.php`
-   - Modifica: Creare o aggiornare il file con traduzioni plurali:
-     ```php
-     return [
-         'newMessageIndicator' => '{0} Non hai nuovi messaggi|{1} Hai 1 nuovo messaggio|[2,*] Hai :count nuovi messaggi',
-         'newAppointmentIndicator' => '{0} Non hai nuovi appuntamenti|{1} Hai 1 nuovo appuntamento|[2,*] Hai :count nuovi appuntamenti',
-         'newPatientIndicator' => '{0} Non hai nuovi pazienti|{1} Hai 1 nuovo paziente|[2,*] Hai :count nuovi pazienti',
-     ];
-     ```
-   - File: `[project-root]/laravel/lang/en/messages.php`
-   - Modifica: Creare o aggiornare il file con traduzioni equivalenti in inglese:
-     ```php
-     return [
-         'newMessageIndicator' => '{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages',
-         'newAppointmentIndicator' => '{0} You have no new appointments|{1} You have 1 new appointment|[2,*] You have :count new appointments',
-         'newPatientIndicator' => '{0} You have no new patients|{1} You have 1 new patient|[2,*] You have :count new patients',
-     ];
-     ```
-   - **Ragionamento**: Usare file PHP per le traduzioni plurali è più strutturato e leggibile rispetto ai file JSON, come raccomandato nelle linee guida del progetto. Ho scelto chiavi specifiche per notifiche relative a messaggi, appuntamenti e pazienti, che sono contesti comuni in un'applicazione sanitaria come `<nome progetto>corrente`. Le traduzioni plurali sono definite con la sintassi `{0}`, `{1}`, `[2,*]` per coprire i casi più comuni, e l'uso di `:count` permette di mostrare il numero esatto quando necessario. Creare file separati per ogni lingua supportata (es. 'it' e 'en') è coerente con il sistema di localizzazione del progetto.
-
-2. **Uso di `trans_choice()` o `@choice` nelle Viste Blade**:
-   - File: `[project-root]/laravel/Modules/User/Resources/views/dashboard.blade.php`
-   - Modifica: Aggiungere o aggiornare l'uso della direttiva `@choice` per mostrare notifiche:
-     ```blade
-     <div class="notification-bar">
-         @choice('messages.newMessageIndicator', $userMessagesCount)
-         @choice('messages.newAppointmentIndicator', $userAppointmentsCount)
-         @choice('messages.newPatientIndicator', $userPatientsCount)
-     </div>
-     ```
-   - **Ragionamento**: Usare la direttiva `@choice` nelle viste Blade è un modo pulito e leggibile per gestire traduzioni plurali, evitando condizioni `if` complesse. Questo esempio si applica a una dashboard utente nel modulo `User`, dove è comune mostrare conteggi di messaggi, appuntamenti o pazienti. La direttiva `@choice` recupera automaticamente la traduzione corretta dalla chiave specificata nel file di lingua, basandosi sul conteggio passato, migliorando la manutenibilità del codice.
+Testo uguale o quasi a [Traduzione di Forme Plurali e Singolari](../argomenti/traduzioni.md#translating-plural-singular-forms-8d427179a2), [Traduzione di Forme Plurali e Singolari](#translating-plural-singular-forms-adcf3e7006). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="overview-a7c4ded483"></a>
@@ -7904,23 +5684,6 @@ Di seguito elenco i file che modificherei e le modifiche specifiche che apporter
 ## Wiki Overview
 
 Fonte `wiki/overview.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-qmd: "overview"
-issues: []
-discussions: []
-title: "Wiki Overview"
-module: "Lang"
-type: overview
-created: "2026-04-15T08:28:44Z"
-updated: "2026-04-15T08:28:44Z"
-status: draft
-~~~
-
-</details>
 
 # Lang Wiki Overview
 
@@ -7986,7 +5749,7 @@ docs/
 
 ## Lang Module - Business Logic Overview
 
-Fonte `wiki/overviews/business-logic-overview.md`
+Fonte `wiki/overviews/business-logic-overview.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -7999,251 +5762,25 @@ created: 2026-07-14
 updated: 2026-07-14
 qmd: "migration filament 4"
 related:
-  - "../../italian-text-refined-audit-report.md"
+  - "./italian-text-refined-audit-report.md"
 status: superseded
 superseded_by: ../../business-logic-overview.md
 ~~~
 
 </details>
 
-# Lang Module - Business Logic Overview
-
-## Core Business Logic Components
-
-### 1. Multi-Language Content Management Architecture
-The Lang module implements comprehensive internationalization (i18n) and localization (l10n) for healthcare applications, supporting multiple languages for patient communication and medical documentation.
-
-#### Key Models
-
-- **Language**: Core language definitions with ISO codes and regional variants
-- **Translation**: Dynamic translation storage for database content
-- **TranslationKey**: Translation key management with context and metadata
-- **LocalizedContent**: Localized content versioning and approval workflows
-- **LanguagePreference**: User and patient language preferences
-
-#### Business Rules
-
-- All patient-facing content must support multiple languages
-- Medical terminology translations require professional validation
-- Language preferences cascade from user to patient to system default
-- Translation keys must follow hierarchical naming conventions
-- Content changes require re-translation approval workflows
-
-### 2. Healthcare Translation Management
-
-#### Core Functionality
-```php
-// Set patient language preference
-$patient->setLanguagePreference('it-IT', [
-    'medical_terms' => true,
-    'appointment_notifications' => true,
-    'billing_documents' => false // Keep in practice default language
-]);
-
-// Get localized medical content
-$localizedContent = Translation::getForKey(
-    'medical.procedures.dental_cleaning',
-    $patient->getPreferredLanguage(),
-    ['fallback_to_default' => true]
-);
-```
-
-#### Business Constraints
-
-- Medical translations must maintain clinical accuracy
-- Legal documents require certified translation approval
-- Emergency communications support primary languages only
-- Patient consent forms must be available in patient's preferred language
-- Billing information follows regional legal requirements
-
-### 3. Dynamic Translation System
-
-#### Translation Workflow
-
-- **Content Creation**: Original content created in default language
-- **Translation Request**: Automatic detection of translatable content
-- **Professional Translation**: Medical content routed to certified translators
-- **Quality Assurance**: Medical review of translated content
-- **Approval Process**: Clinical validation before publication
-- **Version Control**: Track translation changes and approvals
-
-#### Business Benefits
-
-- Improved patient comprehension and compliance
-- Reduced medical errors due to language barriers
-- Enhanced patient satisfaction and trust
-- Compliance with healthcare accessibility regulations
-- Streamlined multilingual content management
-
-### 4. Language Detection and Preferences
-
-#### Automatic Language Detection
-
-- **Browser Language**: Detect user's browser language preferences
-- **Geographic Location**: Infer language from patient address
-- **Previous Interactions**: Learn from patient's language choices
-- **Family Preferences**: Inherit language settings from family members
-- **Provider Recommendations**: Staff can set patient language preferences
-
-#### Business Rules
-
-- Patient language preference overrides all automatic detection
-- Medical staff can view content in their preferred language
-- System maintains audit trail of language preference changes
-- Emergency situations default to practice's primary language
-- Consent and legal documents require explicit language confirmation
-
-## Testing Strategy
-
-### Business Logic Tests Required
-
-#### Translation Management Tests
-
-- Translation key creation and hierarchical organization
-- Dynamic content translation and retrieval
-- Language fallback mechanisms
-- Translation approval workflow validation
-- Version control and change tracking
-
-#### Language Preference Tests
-
-- User and patient language preference setting
-- Preference inheritance and cascading logic
-- Language detection algorithm accuracy
-- Preference persistence across sessions
-- Emergency language override scenarios
-
-#### Healthcare Content Tests
-
-- Medical terminology translation accuracy
-- Legal document translation compliance
-- Patient communication localization
-- Appointment and notification language consistency
-- Billing document language requirements
-
-#### Integration Tests
-
-- Multi-language form rendering
-- Database content localization
-- Email and SMS language selection
-- PDF document language generation
-- API response localization
-
-## Configuration Management
-
-### Language Configuration
-
-- Supported languages with regional variants
-- Default language hierarchy and fallbacks
-- Translation approval workflows
-- Medical terminology validation rules
-
-### Healthcare-Specific Settings
-
-- Patient communication language requirements
-- Medical document translation policies
-- Legal compliance language rules
-- Emergency communication protocols
-
-## Dependencies
-
-### External Packages
-
-- `spatie/laravel-translatable`: Model translation support
-- `mcamara/laravel-localization`: Route localization
-- `symfony/intl`: International data handling
-
-### Internal Dependencies
-
-- User module for language preferences
-- Notify module for multilingual communications
-- Cms module for localized content management
-- Activity module for translation audit trails
-
-## Business Value
-
-### Patient Care Quality
-
-- Improved patient understanding of medical procedures
-- Reduced miscommunication and medical errors
-- Enhanced patient comfort and trust
-- Better informed consent processes
-
-### Operational Efficiency
-
-- Streamlined multilingual content management
-- Automated translation workflow
-- Consistent language handling across systems
-- Reduced manual translation overhead
-
-### Compliance and Risk Management
-
-- Healthcare accessibility compliance
-- Legal document translation accuracy
-- Audit trail for translation changes
-- Risk reduction through clear communication
-
-### Market Expansion
-
-- Support for diverse patient populations
-- Competitive advantage in multilingual markets
-- Improved patient acquisition and retention
-- Enhanced community healthcare access
-
----
-
-**Last Updated**: 2025-08-28
-
-**Module Version**: Latest
-**Business Logic Status**: Core functionality implemented
-
-**Module Version**: Latest
-**Business Logic Status**: Core functionality implemented
-
-**Module Version**: Latest
-**Business Logic Status**: Core functionality implemented
-
-**Module Version**: Latest
-**Business Logic Status**: Core functionality implemented
-**Last Updated**: 2025-08-28
-
-**Module Version**: Latest
-**Business Logic Status**: Core functionality implemented
+Testo uguale o quasi a [Lang Module - Business Logic Overview](#business-logic-overview-08162978a7). Originale: `git cat-file -p 9b3232123437cb525f3abca0db5192865bc590af`.
 
 
 <a id="lang-module-e49b35007d"></a>
 
-## lang module
+## Lang Module — Overview
 
-Fonte `wiki/overviews/lang-module.md`
+Fonte `wiki/overviews/lang-module.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+> **Ruolo**: Sistema di traduzioni automatizzato — auto-discovery i18n, routing localizzato, LangBase classes per moduli multilingua.
 
-~~~yaml
-title: "lang module"
-tags: [documentation]
-created: 2026-09-26
-qmd: "lang module"
-issues: []
-discussions: []
-type: overview
-module: Lang
-sources:
-  - ../../../docs/translations-system.md
-  - ../../../docs/filosofia-modulo-lang.md
-  - ../../../docs/mcamara-laravel-localization-governance.md
-confidence: high
-updated: 2026-04-15
-status: draft
-~~~
-
-</details>
-
-# Lang Module: Overview
-
-> **Ruolo**: Sistema di traduzioni automatizzato: auto-discovery i18n, routing localizzato, LangBase classes per moduli multilingua.
-
-## Responsabilità del Modulo
+#### Responsabilità del Modulo
 
 Il modulo Lang gestisce **tutta la localizzazione** dell'applicazione:
 
@@ -8253,7 +5790,7 @@ Il modulo Lang gestisce **tutta la localizzazione** dell'applicazione:
 - Fornisce `LangBase*` classes per moduli che gestiscono contenuto multilingua
 - Gestisce Filament Admin con switcher di locale inline
 
-## Auto-Discovery delle Traduzioni (Core Pattern)
+#### Auto-Discovery delle Traduzioni (Core Pattern)
 
 Il meccanismo centrale di Lang è l'**intercettazione automatica** di tutti i componenti Filament:
 
@@ -8277,7 +5814,7 @@ TextInput::make('name')->label('Nome')
 TextInput::make('name')  // Lang intercetta e traduce automaticamente
 ```
 
-## Struttura delle Chiavi di Traduzione
+#### Struttura delle Chiavi di Traduzione
 
 ```
 Modules/<Name>/lang/{locale}/
@@ -8296,11 +5833,11 @@ Modules/<Name>/lang/{locale}/
 | `cms::actions.create.label` | Azione "create" del modulo Cms |
 | `cms::sections.content.heading` | Sezione "content" del modulo Cms |
 
-## mcamara/laravel-localization: Regole
+#### mcamara/laravel-localization — Regole
 
 Il routing localizzato segue regole strict derivate dal pacchetto:
 
-### Regola 1: Route pubbliche nel gruppo localizzato
+##### Regola 1: Route pubbliche nel gruppo localizzato
 
 ```php
 Route::group([
@@ -8311,7 +5848,7 @@ Route::group([
 });
 ```
 
-### Regola 2: URL sempre via helper: mai concatenazione manuale
+##### Regola 2: URL sempre via helper — mai concatenazione manuale
 
 ```php
 // ✅ CORRETTO
@@ -8323,21 +5860,21 @@ url('/' . app()->getLocale() . '/servizi')
 '/it/servizi'   // hardcode locale
 ```
 
-### Regola 3: Prefisso locale sempre esplicito
+##### Regola 3: Prefisso locale sempre esplicito
 
 ```php
 // config/laravellocalization.php
 'hideDefaultLocaleInURL' => false  // anche it/ è esplicito
 ```
 
-### Regola 4: Metodi HTTP mutanti ignorati dal redirect
+##### Regola 4: Metodi HTTP mutanti ignorati dal redirect
 
 ```php
 'httpMethodsIgnored' => ['POST', 'PUT', 'PATCH', 'DELETE']
 // I form usano action localizzate, ma non vengono redirectati
 ```
 
-## LangBase Classes (per moduli multilingua)
+#### LangBase Classes (per moduli multilingua)
 
 I moduli con contenuto multilingua (Cms, Notify, Lang) usano **LangBase** invece di **XotBase**:
 
@@ -8349,7 +5886,7 @@ I moduli con contenuto multilingua (Cms, Notify, Lang) usano **LangBase** invece
 
 Locales supportate: `['it', 'en']` (configurabile per modulo).
 
-## Struttura File Lang
+#### Struttura File Lang
 
 ```
 Modules/<Name>/lang/
@@ -8365,7 +5902,7 @@ Modules/<Name>/lang/
     └── validation.php
 ```
 
-## Anti-Pattern
+#### Anti-Pattern
 
 - `->label()` espliciti nei componenti Filament (Lang lo fa automaticamente)
 - URL costruite concatenando `app()->getLocale()` alla stringa
@@ -8373,17 +5910,25 @@ Modules/<Name>/lang/
 - Hardcode di `/it`, `/en` nelle Blade
 - Route pubbliche registrate fuori dal gruppo localizzato
 
-## Cross-References
+#### Cross-References
 
-- [[../../../../../../laravel/Modules/Xot/docs/wiki/overviews/xot-module|Xot Module]]: XotBase* che LangBase* estende
-- [[../../../../../../laravel/Modules/Cms/docs/wiki/overviews/cms-module|Cms Module]]: usa LangBase per content multilingua
-- [[../../../../../../laravel/Modules/UI/docs/wiki/overviews/ui-module|UI Module]]: Filament intercettato da AutoLabelAction
+- [[../../../../../../laravel/Modules/Xot/docs/wiki/overviews/xot-module|Xot Module]] — XotBase* che LangBase* estende
+- [[../../../../../../laravel/Modules/Cms/docs/wiki/overviews/cms-module|Cms Module]] — usa LangBase per content multilingua
+- [[../../../../../../laravel/Modules/UI/docs/wiki/overviews/ui-module|UI Module]] — Filament intercettato da AutoLabelAction
 
-## Raw Sources Prioritari
+#### Raw Sources Prioritari
 
-- `docs/translations-system.md`: LangServiceProvider, struttura file, cache
-- `docs/filosofia-modulo-lang.md`: AutoLabelAction, LangBase classes, key pattern
-- `docs/mcamara-laravel-localization-governance.md`: regole URL, routing, anti-pattern
-- `docs/enum-translation-pattern.md`: traduzione degli Enum
+- `docs/translations-system.md` — LangServiceProvider, struttura file, cache
+- `docs/filosofia-modulo-lang.md` — AutoLabelAction, LangBase classes, key pattern
+- `docs/mcamara-laravel-localization-governance.md` — regole URL, routing, anti-pattern
+- `docs/enum-translation-pattern.md` — traduzione degli Enum
+- `docs/translation-preservation.md` — regole per non perdere traduzioni
+- `docs/architecture.md` — architettura completa del modulo
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
 - `docs/translation-preservation-rules.md`: regole per non perdere traduzioni
-- `docs/architecture.md`: architettura completa del modulo
+~~~~~~
+
+</details>

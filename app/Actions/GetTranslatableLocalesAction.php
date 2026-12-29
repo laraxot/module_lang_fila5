@@ -11,9 +11,9 @@ use Spatie\QueueableAction\QueueableAction;
  * Lingue in cui l'editor delle traduzioni lavora. Una lista vuota (file del tenant rovinato a mano)
  * non arriva mai all'editor: torna il default della Data.
  *
- * @see docs/contracts/get-translatable-locales-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/get-translatable-locales-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class GetTranslatableLocalesAction
 {

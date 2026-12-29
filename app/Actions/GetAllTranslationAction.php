@@ -13,9 +13,9 @@ use Spatie\QueueableAction\QueueableAction;
  * ciascuno con chiave `modulo::file`.
  *
  * @see docs/wiki/topics/translation-files.md
- * @see docs/contracts/get-all-translation-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/get-all-translation-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class GetAllTranslationAction
 {

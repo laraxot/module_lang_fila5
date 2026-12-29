@@ -3,3006 +3,379 @@ title: "Lang · Funzionalita parte c"
 type: reference
 qmd: "Lang Funzionalita parte c indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Lang · Funzionalita parte c
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [Guida all'Implementazione di mcamara/laravel-localization](#mcaa-implementation-331cb2a0d8) · `mcaa-implementation.md`
-- [mcamara/laravel-localization Deep Dive ( nome progetto )](#mcamara-laravel-localization-deep-dive-29ddc7455f) · `mcamara-laravel-localization-deep-dive.md`
-- [mcamara/laravel-localization Governance](#mcamara-laravel-localization-governance-1826f3395c) · `mcamara-laravel-localization-governance.md`
-- [Merge Conflict Files List](#merge-conflict-files-list-28bba57276) · `merge-conflict-files-list.md`
-- [Merge conflict markers: file list](#merge-conflicts-list-f2fe391da4) · `merge-conflicts-list.md`
-- [🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION](#metodi-duplicati-analisi-aba23186d4) · `metodi-duplicati-analisi.md`
-- [metodi duplicati analisi](#metodi-duplicati-analisi-e3cac28e62) · `metodi_duplicati_analisi.md`
-- [🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION](#metodiuplicati-analisi-4b754ac0c5) · `metodiuplicati-analisi.md`
-- [Lang Module - Comprehensive Analysis](#module-analysis-987766f69c) · `module-analysis.md`
-- [Modulo Lang](#module-lang-7668490ce9) · `module-lang.md`
-- [Lang Module - Comprehensive Analysis](#module-3ab378938e) · `module.md`
-- [Collegamenti ai Moduli che utilizzano le Traduzioni](#modules-link-0b3e4d446d) · `modules-link.md`
-- [Collegamenti ai Moduli che utilizzano le Traduzioni](#modules-link-67b46f9519) · `modules_link.md`
-- [Sincronizzazione multi-organizzazione (laraxot + provtv)](#multi-org-sync-laraxot-provtv-95a6ff3265) · `multi-org-sync-laraxot-provtv.md`
-- [Correzioni Pattern '.navigation' - Gennaio 2025](#navigation-corrections-2be71e2f13) · `navigation-corrections.md`
-- [Standard per le traduzioni di navigazione Filament](#navigation-translation-standard-b755a2c034) · `navigation-translation-standard.md`
-- [Navigation Translations Completion - Global Roadmap](#navigation-translations-completion-a06df3509a) · `navigation-translations-completion.md`
-- [Regola corrente per le traduzioni di navigazione](#navigation-translations-current-eb6a55ccec) · `navigation-translations-current.md`
-- [Correzioni Traduzioni Navigation - Modulo Lang](#navigation-translations-fixes-19a5bdf97d) · `navigation-translations-fixes.md`
-- [Traduzioni con '.navigation' - Audit Completo 2025](#navigation-translations-28aa826408) · `navigation-translations.md`
-- [Correzioni Traduzioni Navigation - Modulo Lang](#navigation-translationses-909ba6fc1b) · `navigation-translationses.md`
-- [Audit 'Obbligatorio' in Non-Italian Translation Files](#obbligatorio-8e97a7835c) · `obbligatorio.md`
-- [Analisi di Ottimizzazione - Modulo Lang](#optimization-analysis-ef2845b0e8) · `optimization-analysis.md`
-- [Analisi di Ottimizzazione - Modulo Lang](#optimization-047c9988bc) · `optimization.md`
-- [Ottimizzazioni Approfondite Modulo Lang - DRY + KISS](#ottimizzazioni-approfondite-modulo-lang-d98635467f) · `ottimizzazioni-approfondite-modulo-lang.md`
-- [Ottimizzazioni Correzioni](#ottimizzazioni-correzioni-7ef73e62af) · `ottimizzazioni-correzioni.md`
-- [Ottimizzazioni Modulo Lang](#ottimizzazioni-lang-e425e08d88) · `ottimizzazioni-lang.md`
-- [Ottimizzazioni Super DRY + KISS - Modulo Lang](#ottimizzazioni-super-dry-kiss-4ca0d1a195) · `ottimizzazioni-super-dry-kiss.md`
-- [Ottimizzazioni Super DRY + KISS - Modulo Lang](#ottimizzazioni-superry-kiss-831707a05d) · `ottimizzazioni-superry-kiss.md`
-- [README](#readme-24a8b54a77) · `outputs/README.md`
-- [Package Dependency Chaos Map (Lang)](#package-dependency-chaos-map-726eb1c339) · `package-dependency-chaos-map.md`
-- [Localizzazione](#localization-93a84db23a) · `packages/localization.md`
-- [SEO Multilingua](#seo-8761a3ae58) · `packages/seo.md`
-- [Traduzioni](#translations-3b00739483) · `packages/translations.md`
-- [Pacchetti del Modulo Lang](#packages-e143b3a947) · `packages.md`
-- [PDF Translation Guide - HTML2PDF Integration](#pdf-translation-79313b0930) · `pdf-translation.md`
-- [Gestione Permessi e Errori Filesystem su File di Lingua (Lang)](#permessi-ei-filesystem-72883cedc4) · `permessi-ei-filesystem.md`
-- [Gestione Permessi e Proprietà per File di Lingua (`lang/it/`)](#permessi-lang-9700c7062a) · `permessi-lang.md`
-- [Gestione Permessi e Proprietà per File di Lingua (`lang/it/`)](#permessi-lang-8e7537b12f) · `permessi_lang.md`
-- [Gestione Permessi e Errori Filesystem su File di Lingua (Lang)](#permessii-filesystem-4705afc1f5) · `permessii-filesystem.md`
-- [Gestione di Forme Plurali e Localizzazione di Date/Valute in Laravel](#plural-date-localization-b9734e7178) · `plural-date-localization.md`
+- [translation files update conflict 67b1d4](#translation-files-update-conflict-67b1d4-10ff8d042d) · `translation-files-update-conflict-67b1d4.md`
+- [Aggiornamento File di Traduzione - Gennaio 2025](#translation-files-update-bd8c95037d) · `translation-files-update.md`
+- [Riepilogo Correzioni Traduzioni - Gennaio 2025](#translation-fixes-summary-a3bf4d4fed) · `translation-fixes-summary.md`
+- [Riepilogo Correzioni Traduzioni - Gennaio 2025](#translation-fixes-sumy-e6ea509692) · `translation-fixes-sumy.md`
+- [Standard per helper_text nelle Traduzioni  nome progetto](#translation-helper-text-standards-b5aa1eeda1) · `translation-helper-text-standards.md`
+- [Regole per le Chiavi di Traduzione](#translation-keys-rules-21528f35cd) · `translation-keys-rules.md` · stato draft
+- [Regole per le Chiavi di Traduzione](#translation-keys-a0a503acc5) · `translation-keys.md`
+- [Translation Management Packages](#translation-management-packages-eb3a672830) · `translation-management-packages.md` · stato draft
+- [Gestione Traduzioni - Regole Critiche](#translation-management-e8c2607011) · `translation-management.md`
+- [Standard per Modal Heading e Description nelle Traduzioni  nome progetto](#translation-modal-heading-standards-451b592334) · `translation-modal-heading-standards.md`
+- [Standardizzazione Traduzioni Modulo Notify](#translation-notify-conversion-0f5be19d91) · `translation-notify-conversion.md`
+- [Regole Critiche per la Preservazione delle Traduzioni](#translation-preservation-rules-9f40216418) · `translation-preservation-rules.md`
+- [Regole Critiche per la Preservazione delle Traduzioni](#translation-preservation-5aa5c68e6d) · `translation-preservation.md`
+- [Processo di Traduzione: Da Sviluppatore a Traduttore](#translation-process-8d261ba3fa) · `translation-process.md` · stato draft
+- [Refactor Completo File di Traduzione - Riepilogo Finale](#translation-refactor-complete-summary-26763fcc04) · `translation-refactor-complete-summary-.md` · stato draft
+- [Refactor Completo File di Traduzione - Riepilogo Finale](#translation-refactor-complete-summary-completo-file-traduzio-404207e6c4) · `translation-refactor-complete-summary-completo-file-traduzione-riepilogo.md`
+- [Refactor Completo File di Traduzione - Riepilogo Finale](#translation-refactor-complete-summary-4719c0d26a) · `translation-refactor-complete-summary.md` · stato draft
+- [Refactor Completo File di Traduzione - Riepilogo Finale](#translation-refactor-complete-sumy-726bce6a63) · `translation-refactor-complete-sumy.md`
+- [Refactor Completo File di Traduzione - Riepilogo Finale](#translation-refactor-c7958580cd) · `translation-refactor.md`
+- [Translation Module PDF Reports](#translation-reports-1ddda7afe3) · `translation-reports.md`
+- [Collegamenti agli Standard di Traduzione](#translation-standards-links-9b91dde3ec) · `translation-standards-links.md`
+- [Standard per le Traduzioni nel Progetto](#translation-standards-dce886a952) · `translation-standards.md`
+- [Strategie di Gestione delle Traduzioni in Laravel](#translation-strategies-4f8e229621) · `translation-strategies.md`
+- [Struttura Espansa per File di Traduzione - Progetto  nome progetto](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#translation-structure-expanded-b6bd2381c9) · `translation-structure-expanded.md`
+- [Correzione Errori di Sintassi nei File di Traduzione](#translation-syntax-fixes-55570d1a22) · `translation-syntax-fixes.md` · stato draft
+- [Correzione Errori di Sintassi nei File di Traduzione](#translation-syntaxes-489f6148d5) · `translation-syntaxes.md`
+- [Sistema di Traduzione in il progetto](#translation-system-6bb113d2e4) · `translation-system.md`
+- [Guida Completa alla Validazione delle Traduzioni -  nome progetto](#translation-validation-3ba9438637) · `translation-validation.md`
+- [Editor File di Traduzione](#translation-file-editor-cc4c94f92d) · `translation_file_editor.md`
+- [Gestione File di Traduzione](#translation-file-management-0774c7859c) · `translation_file_management.md`
+- [Gestione Errori di Sintassi nei File di Traduzione PHP](#translation-file-syntax-d3fed8e197) · `translation_file_syntax.md`
+- [Aggiornamento File di Traduzione - Gennaio 2025](#translation-files-update-b9356a2c43) · `translation_files_update.md`
+- [Best Practices per le Chiavi di Traduzione](#translation-keys-best-practices-6e9e94307a) · `translation_keys_best_practices.md`
+- [Regole per le Chiavi di Traduzione](#translation-keys-rules-e159120be0) · `translation_keys_rules.md`
+- [Translation Management Packages](#translation-management-packages-67196ed6b0) · `translation_management_packages.md`
+- [Standardizzazione Traduzioni Modulo Notify](#translation-notify-conversion-45452b0050) · `translation_notify_conversion.md`
+- [Standard per le Traduzioni nel Progetto SaluteOra](#translation-standards-507085b83e) · `translation_standards.md`
+- [Collegamenti alla Documentazione sugli Standard di Traduzione](#translation-standards-links-2b6f3c9bfa) · `translation_standards_links.md`
+- [Strategie di Gestione delle Traduzioni in Laravel](#translation-strategies-0de8a85b89) · `translation_strategies.md`
+- [Correzione Errori di Sintassi nei File di Traduzione](#translation-syntax-fixes-a32eae9dc9) · `translation_syntax_fixes.md`
+- [Sistema di Traduzione in il progetto](#translation-system-de89b7afd7) · `translation_system.md`
+- [Riepilogo Correzioni Traduzioni - Gennaio 2025](#translationes-169eb48ea4) · `translationes.md`
+- [Translation Completeness Audit](#translationness-d3e9f7794f) · `translationness.md`
+- [🚀 Bienvenido a Laraxot PTVX](#readme-es-1ac027ea49) · `translations/README.es.md` · stato draft
+- [🚀 Benvenuto in Laraxot PTVX](#readme-it-2387c182ae) · `translations/README.it.md` · stato superseded
+- [🚀 Bienvenido a Laraxot PTVX](#readme-es-47878d0a1b) · `translations/readme.es.md`
+- [🚀 Benvenuto in Laraxot PTVX](#readme-it-69a67ea69e) · `translations/readme.it.md`
+- [Correzione Errori Traduzioni - 2025](#translations-correction-043801fde6) · `translations-correction.md`
+- [Riepilogo Correzioni Traduzioni - Gennaio 2025](#translations-corrections-summary-7397b5093c) · `translations-corrections-summary.md`
+- [Riepilogo Correzioni Traduzioni - Gennaio 2025](#translations-corrections-sumy-99dc3a4e34) · `translations-corrections-sumy.md`
+- [Riepilogo Correzioni Traduzioni - Gennaio 2025](#translations-corrections-9f4596c8c1) · `translations-corrections.md`
+- [FAQ e Problemi Comuni sulle Traduzioni](#translations-faq-2dadb1a948) · `translations-faq.md`
+- [Storage delle Traduzioni: PHP vs JSON](#translations-storage-65615e04d8) · `translations-storage.md`
+- [Sistema di Traduzioni](#translations-system-8c630b8497) · `translations-system.md`
+- [Traduzioni nel Progetto](#translations-103e91a802) · `translations.md` · stato draft
+- [FAQ e Problemi Comuni sulle Traduzioni](#translations-faq-6ded19fe16) · `translations_faq.md`
+- [Storage delle Traduzioni: PHP vs JSON](#translations-storage-141341ad41) · `translations_storage.md`
+- [Aggiornamenti {#aggiornamenti}](#upgrade-c5833a281e) · `upgrade.md` · stato draft
+- [Collegamenti al Modulo User](#user-link-a2b6c637ed) · `user-link.md`
+- [Lang Module - User Research](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#user-research-5e269cacf7) · `user-research.md` · stato draft
+- [Collegamenti al Modulo User](#user-link-c480eea8e3) · `user_link.md`
+- [Lang Module - User Research](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#user-research-48c8d57f4a) · `user_research.md`
+- [Gestione delle Traduzioni dei Messaggi di Validazione](#validation-messages-f9b5f7eb32) · `validation-messages.md`
+- [Gestione delle Traduzioni dei Messaggi di Validazione](#validation-messages-e4e00f3f2f) · `validation_messages.md`
+- [Politica, Filosofia, Religione, Etica, Zen – Modulo Lang](#valori-0928918686) · `valori.md`
+- [Integrazione Livewire Volt + mcamara/laravel-localization](#volt-localization-integration-cde796aa3f) · `volt_localization_integration.md`
 
-<a id="mcaa-implementation-331cb2a0d8"></a>
+<a id="translation-files-update-conflict-67b1d4-10ff8d042d"></a>
 
-## Guida all'Implementazione di mcamara/laravel-localization
+## translation files update conflict 67b1d4
 
-Fonte `mcaa-implementation.md`
+Fonte `translation-files-update-conflict-67b1d4.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Aggiornamento File di Traduzione - Gennaio 2025](#translation-files-update-bd8c95037d). Originale: `git cat-file -p c796dfaf752e5afddac08d2fc665587b65e4fb2d`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-c.md`.
 
-~~~yaml
-issues: []
-discussions: []
-title: "Guida all'Implementazione di mcamara/laravel-localization"
-module: "Lang"
-type: concept
-tags: [migrazione, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migrazione filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
 
-</details>
+<a id="translation-files-update-bd8c95037d"></a>
 
-# Guida all'Implementazione di mcamara/laravel-localization
+## Aggiornamento File di Traduzione - Gennaio 2025
 
-## Indice
-1. [Panoramica](#panoramica)
-2. [Installazione](#installazione)
-3. [Configurazione](#configurazione)
-4. [Gestione delle Route](#gestione-delle-route)
-5. [Interruttore di Lingua](#interruttore-di-lingua)
-6. [Traduzione delle Route](#traduzione-delle-route)
-7. [Gestione della Cache](#gestione-della-cache)
-8. [Risoluzione dei Problemi](#risoluzione-dei-problemi)
-9. [Best Practice](#best-practice)
+Fonte `translation-files-update.md`
 
-## Panoramica
+# Aggiornamento File di Traduzione - Gennaio 2025
 
-Il pacchetto `mcamara/laravel-localization` fornisce un sistema completo per la gestione della localizzazione in Laravel, con particolare attenzione alla traduzione delle route e alla gestione delle lingue.
+## Data Aggiornamento
+2025-01-27
 
-## Installazione
+## File Modificati
 
-1. Installa il pacchetto tramite Composer:
-   ```bash
-   composer require mcamara/laravel-localization
-   ```
+### 1. `Modules/Notify/lang/it/test_smtp.php`
+### 2. `Modules/Notify/lang/it/send_email.php`
+### 3. `Modules/Lang/lang/it/lang_service.php`
 
-2. Pubblica i file di configurazione:
-   ```bash
-   php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
-   ```
+## Modifiche Apportate
 
-3. Registra i middleware in `app/Http/Kernel.php`:
-   ```php
-   protected $middleware = [
-       // ...
-       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRoutes::class,
-       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter::class,
-       \Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect::class,
-       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath::class,
-   ];
-   ```
+### 1. Sintassi Array Moderna
+- **Prima**: Utilizzo di `array()` syntax
+- **Dopo**: Utilizzo di sintassi array breve `[]`
+- **Motivazione**: Conformità alle best practice Laraxot e PSR-12
 
-## Configurazione
+### 2. Dichiarazione Strict Types
+- **Aggiunto**: `declare(strict_types=1);` all'inizio di tutti i file
+- **Motivazione**: Tipizzazione rigorosa per PHPStan livello 9+
 
-Modifica `config/laravellocalization.php` per definire le lingue supportate:
+### 3. Risoluzione Conflitti di Merge
+- **Risolti**: Tutti i conflitti di merge non risolti
+- **Migliorato**: Struttura coerente e pulita
 
+### 4. Rimozione Duplicazioni e Campi Vuoti
+- **Rimossi**: Campi `helper_text` e `description` vuoti
+- **Rimossi**: Campi di test duplicati (`test`, `test_date`, `outcome`, `action`)
+- **Migliorato**: Testi dei campi duplicati con etichette più specifiche
+
+### 5. Miglioramento Struttura e Contenuto
+
+#### test_smtp.php
+- ✅ Aggiunta sezione `validation` con messaggi di validazione specifici
+- ✅ Migliorati placeholder con esempi pratici (es. `smtp.gmail.com`)
+- ✅ Aggiunta azione `test_connection` per testare solo la connessione
+- ✅ Migliorati messaggi di errore con suggerimenti specifici
+
+#### send_email.php
+- ✅ Aggiunti campi `cc`, `bcc`, `attachments`, `priority`
+- ✅ Migliorata struttura delle azioni con `save_draft` e `schedule`
+- ✅ Aggiunta sezione `validation` completa
+- ✅ Migliorati messaggi con informazioni più dettagliate
+
+#### lang_service.php
+- ✅ Rimossi tutti i campi di test e duplicazioni
+- ✅ Migliorata struttura gerarchica dei campi
+- ✅ Standardizzati tutti i campi con `label`, `placeholder`, `help`
+- ✅ Aggiunti tooltip per tutte le azioni
+- ✅ Migliorata sezione `validation` con regole specifiche
+
+### 6. Standardizzazione
+- **Struttura**: Tutti i file seguono la stessa struttura gerarchica
+- **Naming**: Chiavi in inglese, valori in italiano
+- **Formattazione**: Indentazione coerente con 4 spazi
+- **Documentazione**: Commenti e help text migliorati
+
+## Validazione
+
+Tutti i file sono stati validati con `php -l`:
+- ✅ `test_smtp.php` - Nessun errore di sintassi
+- ✅ `send_email.php` - Nessun errore di sintassi
+- ✅ `lang_service.php` - Nessun errore di sintassi
+
+## Impatto
+
+### Benefici
+1. **Qualità Codice**: Sintassi moderna e tipizzazione rigorosa
+2. **Manutenibilità**: Struttura coerente e documentazione migliorata
+3. **Stabilità**: Rimozione di conflitti di merge e duplicazioni
+4. **UX**: Messaggi e help text più chiari e informativi
+5. **Conformità**: Rispetto delle best practice Laraxot
+
+### Compatibilità
+- ✅ Compatibile con Laravel 10+
+- ✅ Compatibile con Filament 3+
+- ✅ Compatibile con PHPStan livello 9+
+- ✅ Nessuna breaking change per l'utente finale
+
+## Note Tecniche
+
+### Struttura Standard Adottata
 ```php
-'supportedLocales' => [
-    'it' => [
-        'name' => 'Italiano',
-        'script' => 'Latn',
-        'native' => 'Italiano',
-        'regional' => 'it_IT',
+<?php
+
+declare(strict_types=1);
+
+return [
+    'navigation' => [
+        'label' => 'Etichetta',
+        'group' => 'Gruppo',
+        'icon' => 'heroicon-o-icon',
+        'sort' => 50,
     ],
-    'en' => [
-        'name' => 'English',
-        'script' => 'Latn',
-        'native' => 'English',
-        'regional' => 'en_GB',
+    'fields' => [
+        'field_name' => [
+            'label' => 'Etichetta Campo',
+            'placeholder' => 'Testo segnaposto',
+            'help' => 'Testo di aiuto dettagliato',
+        ],
     ],
-],
-
-// Nascondi la lingua predefinita nell'URL
-'hideDefaultLocaleInURL' => true,
-```
-
-## Gestione delle Route
-
-Raggruppa le tue route web con il prefisso della lingua:
-
-```php
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-
-Route::group([
-    'prefix' => LaravelLocalization::setLocale(),
-    'middleware' => ['localeSessionRedirect', 'localizationRedirect']
-], function () {
-    // Le tue route qui
-    Route::get('/', [HomeController::class, 'index'])->name('home');
-});
-```
-
-## Interruttore di Lingua
-
-Aggiungi un selettore di lingua alla tua vista:
-
-```blade
-@foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
-    <a rel="alternate" hreflang="{{ $localeCode }}"
-       href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}"
-       class="{{ $localeCode === app()->getLocale() ? 'active' : '' }}">
-        {{ strtoupper($localeCode) }}
-    </a>
-@endforeach
-```
-
-## Traduzione delle Route
-
-1. Attiva il middleware `localize` nel gruppo di route:
-   ```php
-   'middleware' => ['localeSessionRedirect', 'localizationRedirect', 'localize']
-   ```
-
-2. Crea i file di traduzione per le route in `resources/lang/{locale}/routes.php`:
-   ```php
-   // resources/lang/it/routes.php
-   return [
-       'about' => 'chi-siamo',
-       'contact' => 'contatti',
-   ];
-   ```
-
-3. Usa le route tradotte:
-   ```php
-   Route::get(LaravelLocalization::transRoute('routes.about'), [AboutController::class, 'index']);
-   ```
-
-## Gestione della Cache
-
-Per la cache delle route, utilizza i comandi dedicati:
-
-```bash
-# Cache delle route tradotte
-php artisan route:trans:cache
-
-# Pulizia della cache
-php artisan route:trans:clear
-
-# Visualizza le route tradotte
-php artisan route:trans:list it
-```
-
-## Risoluzione dei Problemi
-
-### Livewire e Route Localizzate
-
-Per risolvere i problemi con Livewire, aggiungi nel `AppServiceProvider`:
-
-```php
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-use Livewire\Livewire;
-
-public function boot()
-{
-    Livewire::setUpdateRoute(function ($handle) {
-        return Route::post('/livewire/update', $handle)
-            ->middleware('web')
-            ->prefix(LaravelLocalization::setLocale());
-    });
-}
-```
-
-### Route API
-
-Per le route API, crea un gruppo separato senza middleware di localizzazione:
-
-```php
-Route::prefix('api')->group(function () {
-    Route::post('/queue-check', [QueueController::class, 'check']);
-});
-```
-
-## Best Practice
-
-1. **Struttura delle Cartelle**
-   - Mantieni le traduzioni in `resources/lang/{locale}/`
-   - Organizza le traduzioni per modulo/funzionalità
-
-2. **Gestione delle Chiavi**
-   - Usa nomi descrittivi per le chiavi di traduzione
-   - Raggruppa le chiavi correlate
-   - Documenta le chiavi di traduzione
-
-3. **Performance**
-   - Abilita la cache in produzione
-   - Usa `route:trans:cache` invece di `route:cache`
-   - Monitora le traduzioni mancanti
-
-4. **Manutenzione**
-   - Aggiorna regolarmente il pacchetto
-   - Verifica le traduzioni mancanti
-   - Esegui test sulle diverse lingue
-
-## Riferimenti
-
-- [Documentazione Ufficiale](https://github.com/mcamara/laravel-localization)
-- [Laravel Daily Tutorial](https://laraveldaily.com/lesson/multi-language-laravel/mcamara-laravel-localization)
-# Guida all'Implementazione di mcamara/laravel-localization
-
-## Indice
-1. [Panoramica](#panoramica)
-2. [Installazione](#installazione)
-3. [Configurazione](#configurazione)
-4. [Gestione delle Route](#gestione-delle-route)
-5. [Interruttore di Lingua](#interruttore-di-lingua)
-6. [Traduzione delle Route](#traduzione-delle-route)
-7. [Gestione della Cache](#gestione-della-cache)
-8. [Risoluzione dei Problemi](#risoluzione-dei-problemi)
-9. [Best Practice](#best-practice)
-
-## Panoramica
-
-Il pacchetto `mcamara/laravel-localization` fornisce un sistema completo per la gestione della localizzazione in Laravel, con particolare attenzione alla traduzione delle route e alla gestione delle lingue.
-
-## Installazione
-
-1. Installa il pacchetto tramite Composer:
-   ```bash
-   composer require mcamara/laravel-localization
-   ```
-
-2. Pubblica i file di configurazione:
-   ```bash
-   php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
-   ```
-
-3. Registra i middleware in `app/Http/Kernel.php`:
-   ```php
-   protected $middleware = [
-       // ...
-       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRoutes::class,
-       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter::class,
-       \Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect::class,
-       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath::class,
-   ];
-   ```
-
-## Configurazione
-
-Modifica `config/laravellocalization.php` per definire le lingue supportate:
-
-```php
-'supportedLocales' => [
-    'it' => [
-        'name' => 'Italiano',
-        'script' => 'Latn',
-        'native' => 'Italiano',
-        'regional' => 'it_IT',
+    'actions' => [
+        'action_name' => [
+            'label' => 'Etichetta Azione',
+            'success' => 'Messaggio di successo',
+            'error' => 'Messaggio di errore',
+            'tooltip' => 'Tooltip informativo',
+        ],
     ],
-    'en' => [
-        'name' => 'English',
-        'script' => 'Latn',
-        'native' => 'English',
-        'regional' => 'en_GB',
+    'messages' => [
+        'key' => 'Messaggio utente',
     ],
-],
-
-// Nascondi la lingua predefinita nell'URL
-'hideDefaultLocaleInURL' => true,
-```
-
-## Gestione delle Route
-
-Raggruppa le tue route web con il prefisso della lingua:
-
-```php
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-
-Route::group([
-    'prefix' => LaravelLocalization::setLocale(),
-    'middleware' => ['localeSessionRedirect', 'localizationRedirect']
-], function () {
-    // Le tue route qui
-    Route::get('/', [HomeController::class, 'index'])->name('home');
-});
-```
-
-## Interruttore di Lingua
-
-Aggiungi un selettore di lingua alla tua vista:
-
-```blade
-@foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
-    <a rel="alternate" hreflang="{{ $localeCode }}"
-       href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}"
-       class="{{ $localeCode === app()->getLocale() ? 'active' : '' }}">
-        {{ strtoupper($localeCode) }}
-    </a>
-@endforeach
-```
-
-## Traduzione delle Route
-
-1. Attiva il middleware `localize` nel gruppo di route:
-   ```php
-   'middleware' => ['localeSessionRedirect', 'localizationRedirect', 'localize']
-   ```
-
-2. Crea i file di traduzione per le route in `resources/lang/{locale}/routes.php`:
-   ```php
-   // resources/lang/it/routes.php
-   return [
-       'about' => 'chi-siamo',
-       'contact' => 'contatti',
-   ];
-   ```
-
-3. Usa le route tradotte:
-   ```php
-   Route::get(LaravelLocalization::transRoute('routes.about'), [AboutController::class, 'index']);
-   ```
-
-## Gestione della Cache
-
-Per la cache delle route, utilizza i comandi dedicati:
-
-```bash
-# Cache delle route tradotte
-php artisan route:trans:cache
-
-# Pulizia della cache
-php artisan route:trans:clear
-
-# Visualizza le route tradotte
-php artisan route:trans:list it
-```
-
-## Risoluzione dei Problemi
-
-### Livewire e Route Localizzate
-
-Per risolvere i problemi con Livewire, aggiungi nel `AppServiceProvider`:
-
-```php
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-use Livewire\Livewire;
-
-public function boot()
-{
-    Livewire::setUpdateRoute(function ($handle) {
-        return Route::post('/livewire/update', $handle)
-            ->middleware('web')
-            ->prefix(LaravelLocalization::setLocale());
-    });
-}
-```
-
-### Route API
-
-Per le route API, crea un gruppo separato senza middleware di localizzazione:
-
-```php
-Route::prefix('api')->group(function () {
-    Route::post('/queue-check', [QueueController::class, 'check']);
-});
-```
-
-## Best Practice
-
-1. **Struttura delle Cartelle**
-   - Mantieni le traduzioni in `resources/lang/{locale}/`
-   - Organizza le traduzioni per modulo/funzionalità
-
-2. **Gestione delle Chiavi**
-   - Usa nomi descrittivi per le chiavi di traduzione
-   - Raggruppa le chiavi correlate
-   - Documenta le chiavi di traduzione
-
-3. **Performance**
-   - Abilita la cache in produzione
-   - Usa `route:trans:cache` invece di `route:cache`
-   - Monitora le traduzioni mancanti
-
-4. **Manutenzione**
-   - Aggiorna regolarmente il pacchetto
-   - Verifica le traduzioni mancanti
-   - Esegui test sulle diverse lingue
-
-## Riferimenti
-
-- [Documentazione Ufficiale](https://github.com/mcamara/laravel-localization)
-- [Laravel Daily Tutorial](https://laraveldaily.com/lesson/multi-language-laravel/mcamara-laravel-localization)
-# Guida all'Implementazione di mcamara/laravel-localization
-
-## Indice
-1. [Panoramica](#panoramica)
-2. [Installazione](#installazione)
-3. [Configurazione](#configurazione)
-4. [Gestione delle Route](#gestione-delle-route)
-5. [Interruttore di Lingua](#interruttore-di-lingua)
-6. [Traduzione delle Route](#traduzione-delle-route)
-7. [Gestione della Cache](#gestione-della-cache)
-8. [Risoluzione dei Problemi](#risoluzione-dei-problemi)
-9. [Best Practice](#best-practice)
-
-## Panoramica
-
-Il pacchetto `mcamara/laravel-localization` fornisce un sistema completo per la gestione della localizzazione in Laravel, con particolare attenzione alla traduzione delle route e alla gestione delle lingue.
-
-## Installazione
-
-1. Installa il pacchetto tramite Composer:
-   ```bash
-   composer require mcamara/laravel-localization
-   ```
-
-2. Pubblica i file di configurazione:
-   ```bash
-   php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
-   ```
-
-3. Registra i middleware in `app/Http/Kernel.php`:
-   ```php
-   protected $middleware = [
-       // ...
-       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRoutes::class,
-       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter::class,
-       \Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect::class,
-       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath::class,
-   ];
-   ```
-
-## Configurazione
-
-Modifica `config/laravellocalization.php` per definire le lingue supportate:
-
-```php
-'supportedLocales' => [
-    'it' => [
-        'name' => 'Italiano',
-        'script' => 'Latn',
-        'native' => 'Italiano',
-        'regional' => 'it_IT',
-    ],
-    'en' => [
-        'name' => 'English',
-        'script' => 'Latn',
-        'native' => 'English',
-        'regional' => 'en_GB',
-    ],
-],
-
-// Nascondi la lingua predefinita nell'URL
-'hideDefaultLocaleInURL' => true,
-```
-
-## Gestione delle Route
-
-Raggruppa le tue route web con il prefisso della lingua:
-
-```php
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-
-Route::group([
-    'prefix' => LaravelLocalization::setLocale(),
-    'middleware' => ['localeSessionRedirect', 'localizationRedirect']
-], function () {
-    // Le tue route qui
-    Route::get('/', [HomeController::class, 'index'])->name('home');
-});
-```
-
-## Interruttore di Lingua
-
-Aggiungi un selettore di lingua alla tua vista:
-
-```blade
-@foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
-    <a rel="alternate" hreflang="{{ $localeCode }}"
-       href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}"
-       class="{{ $localeCode === app()->getLocale() ? 'active' : '' }}">
-        {{ strtoupper($localeCode) }}
-    </a>
-@endforeach
-```
-
-## Traduzione delle Route
-
-1. Attiva il middleware `localize` nel gruppo di route:
-   ```php
-   'middleware' => ['localeSessionRedirect', 'localizationRedirect', 'localize']
-   ```
-
-2. Crea i file di traduzione per le route in `resources/lang/{locale}/routes.php`:
-   ```php
-   // resources/lang/it/routes.php
-   return [
-       'about' => 'chi-siamo',
-       'contact' => 'contatti',
-   ];
-   ```
-
-3. Usa le route tradotte:
-   ```php
-   Route::get(LaravelLocalization::transRoute('routes.about'), [AboutController::class, 'index']);
-   ```
-
-## Gestione della Cache
-
-Per la cache delle route, utilizza i comandi dedicati:
-
-```bash
-# Cache delle route tradotte
-php artisan route:trans:cache
-
-# Pulizia della cache
-php artisan route:trans:clear
-
-# Visualizza le route tradotte
-php artisan route:trans:list it
-```
-
-## Risoluzione dei Problemi
-
-### Livewire e Route Localizzate
-
-Per risolvere i problemi con Livewire, aggiungi nel `AppServiceProvider`:
-
-```php
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-use Livewire\Livewire;
-
-public function boot()
-{
-    Livewire::setUpdateRoute(function ($handle) {
-        return Route::post('/livewire/update', $handle)
-            ->middleware('web')
-            ->prefix(LaravelLocalization::setLocale());
-    });
-}
-```
-
-### Route API
-
-Per le route API, crea un gruppo separato senza middleware di localizzazione:
-
-```php
-Route::prefix('api')->group(function () {
-    Route::post('/queue-check', [QueueController::class, 'check']);
-});
-```
-
-## Best Practice
-
-1. **Struttura delle Cartelle**
-   - Mantieni le traduzioni in `resources/lang/{locale}/`
-   - Organizza le traduzioni per modulo/funzionalità
-
-2. **Gestione delle Chiavi**
-   - Usa nomi descrittivi per le chiavi di traduzione
-   - Raggruppa le chiavi correlate
-   - Documenta le chiavi di traduzione
-
-3. **Performance**
-   - Abilita la cache in produzione
-   - Usa `route:trans:cache` invece di `route:cache`
-   - Monitora le traduzioni mancanti
-
-4. **Manutenzione**
-   - Aggiorna regolarmente il pacchetto
-   - Verifica le traduzioni mancanti
-   - Esegui test sulle diverse lingue
-
-## Riferimenti
-
-- [Documentazione Ufficiale](https://github.com/mcamara/laravel-localization)
-- [Laravel Daily Tutorial](https://laraveldaily.com/lesson/multi-language-laravel/mcamara-laravel-localization)
-
-
-<a id="mcamara-laravel-localization-deep-dive-29ddc7455f"></a>
-
-## mcamara/laravel-localization Deep Dive ( nome progetto )
-
-Fonte `mcamara-laravel-localization-deep-dive.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "mcamara/laravel-localization Deep Dive (<nome progetto>)"
-module: "Lang"
-type: concept
-tags: [google, translate]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "google translate"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# mcamara/laravel-localization Deep Dive (<nome progetto>)
-
-## Obiettivo
-
-Allineare la nostra integrazione locale alle raccomandazioni del package ufficiale.
-
-## Stato progetto
-
-- Middleware alias registrati in `bootstrap/app.php`.
-- Config pubblicata in `config/laravellocalization.php`.
-- Default attuale:
-  - `useAcceptLanguageHeader=true`
-  - `hideDefaultLocaleInURL=false`
-  - `httpMethodsIgnored=['POST','PUT','PATCH','DELETE']`
-
-## Punti critici da presidiare
-
-1. Form in pagine localizzate:
-   - usare URL action localizzati per evitare redirect non desiderati.
-2. Route translatable:
-   - mantenere coerenza tra chiavi `routes.*` e definizioni route.
-3. Caching route localizzate:
-   - usare i comandi del package per route tradotte.
-4. Test:
-   - includere casi multi-lingua su pagine public e switch lingua.
-
-## Nota su Profile/Event pages
-
-Per pagine con schema SEO (Event/ProfilePage/WebPage), l'URL canonico usato nel JSON-LD deve restare coerente con l'URL localizzato generato dal package.
-
-
-<a id="mcamara-laravel-localization-governance-1826f3395c"></a>
-
-## mcamara/laravel-localization Governance
-
-Fonte `mcamara-laravel-localization-governance.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "mcamara/laravel-localization Governance"
-module: "Lang"
-type: concept
-tags: [guida, migrazione, step, by]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "guida migrazione step by step"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# mcamara/laravel-localization Governance
-
-## Fonte primaria studiata
-
-- repository: `mcamara/laravel-localization`
-- configurazione locale del progetto: `laravel/config/laravellocalization.php`
-- bootstrap middleware aliases: `laravel/bootstrap/app.php`
-
-## Regole che derivano dal pacchetto
-
-### 1. Le route pubbliche devono vivere nel gruppo localizzato
-
-Pattern canonico:
-
-```php
-'prefix' => LaravelLocalization::setLocale()
-```
-
-con i middleware del pacchetto:
-
-- `localize`
-- `localeSessionRedirect`
-- `localizationRedirect`
-- `localeViewPath`
-
-### 2. Gli URL non si costruiscono concatenando la locale a mano
-
-Usare:
-
-- `LaravelLocalization::localizeUrl('/path')`
-- `LaravelLocalization::getLocalizedURL($locale, null, [], true)`
-
-Non usare:
-
-- `url('/' . app()->getLocale() . '/path')`
-- stringhe hardcoded tipo `'/it/events'`
-
-### 3. In questo progetto il prefisso locale e' sempre esplicito
-
-La config corrente imposta:
-
-```php
-'hideDefaultLocaleInURL' => false
-```
-
-Quindi anche la locale di default va mostrata nell'URL.
-
-### 4. I metodi HTTP mutanti sono ignorati dal redirect di localizzazione
-
-La config corrente imposta:
-
-```php
-'httpMethodsIgnored' => ['POST', 'PUT', 'PATCH', 'DELETE']
-```
-
-Questa scelta evita redirect indesiderati sui submit. I form devono comunque usare action localizzate.
-
-### 5. Cambio lingua
-
-Per language switcher o alternate links usare `getLocalizedURL()`, non sostituzioni manuali del primo segmento path.
-
-## Anti-pattern
-
-- route pubbliche registrate fuori dal gruppo localizzato;
-- redirect manuali basati su `app()->getLocale()` concatenato all'URL;
-- helper custom `localized_url()` che duplicano il lavoro del pacchetto;
-- hardcode di `/it`, `/en`, ecc. nelle Blade.
-
-
-<a id="merge-conflict-files-list-28bba57276"></a>
-
-## Merge Conflict Files List
-
-Fonte `merge-conflict-files-list.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Merge Conflict Files List"
-module: "Lang"
-type: concept
-tags: [guida, migrazione, step, by]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "guida migrazione step by step"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Merge Conflict Files List
-
-This file contains a comprehensive list of files with merge conflict markers (`<` or `<<<< .merge_file`) that need to be resolved.
-
-## Total Files Found: 96
-
-## Files by Module/Theme:
-
-### Core Modules (16 files)
-- ./.planning/debug/knowledge-base.md
-- ./.planning/debug/resolved/sqlite-model-contract-fix.md
-- ./_bmad/bmm/4-implementation/bmad-create-story/stories/1-1-segnalazione-ui-ux-improvement.md
-- ./bashscripts/ai/.agents/projects/-var-www--bases-base-ptvx-fila4-mono/77bfad8e-8a4c-4b6d-a3f8-f82002ebfe74/session-memory/summary.md
-- ./bashscripts/ai/.agents/projects/-var-www--bases-base-fila4-mono/9882f009-bf64-44ad-992e-e6c36de2142c/session-memory/summary.md
-- ./bashscripts/ai/.agents/projects/-var-www--bases-base-fila4-mono/b370da1e-b6d8-4a5a-a4bf-9597f57425ee/session-memory/summary.md
-- ./bashscripts/ai/.agents/skills/directory-structure/SKILL.md
-- ./bashscripts/ai/.agents/skills/module-roadmap/SKILL.md
-- ./bashscripts/ai/.agents/todos/0607894a-18a3-4b7e-a867-cf1d0ceecac0-agent-0607894a-18a3-4b7e-a867-cf1d0ceecac0.json
-- ./bashscripts/ai/.agents/todos/705a5446-baea-4f45-923e-fe7358d13721-agent-705a5446-baea-4f45-923e-fe7358d13721.json
-- ./bashscripts/ai/.agents/todos/77bfad8e-8a4c-4b6d-a3f8-f82002ebfe74-agent-77bfad8e-8a4c-4b6d-a3f8-f82002ebfe74.json
-- ./bashscripts/ai/.agents/todos/b26fa754-634c-4cfa-a8c4-d91800a82785-agent-b26fa754-634c-4cfa-a8c4-d91800a82785.json
-- ./bashscripts/ai/.agents/todos/d9137a96-37be-463e-a0f0-547a53d2d86c-agent-d9137a96-37be-463e-a0f0-547a53d2d86c.json
-- ./bashscripts/ai/.agents/todos/f2d6789d-6c29-4e73-88f0-ac6a5ae6a65e-agent-f2d6789d-6c29-4e73-88f0-ac6a5ae6a65e.json
-
-### Documentation (6 files)
-- ./bashscripts/conflicts/README.md
-- ./bashscripts/docs/git-conflict-resolution-execution-log.md
-- ./bashscripts/docs/git-conflict-resolution-incoming-strategy.md
-- ./bashscripts/docs/git-conflict-resolver-best-practice.md
-- ./bashscripts/docs/git-conflict-resolver-library.md
-- ./bashscripts/docs/git-conflict-scripts-critical-analysis.md
-
-### Geo Module (5 files)
-- ./laravel/Modules/Geo/resources/js/components/coordinate-picker-styles.js
-- ./laravel/Modules/Geo/docs/wiki/AGENTS.md
-- ./laravel/Modules/Geo/docs/wiki/index.md
-- ./laravel/Modules/Geo/docs/wiki/log.md
-
-### progetto corrente Module (4 files)
-- ./laravel/Modules/Project/docs/wiki/index.md
-- ./laravel/Modules/Project/docs/wiki/log.md
-- ./laravel/Modules/Project/resources/views/filament/widgets/ticket-create-wizard.blade.php
-- ./laravel/Modules/Project/docs/wiki/index.md
-
-### Notify Module (3 files)
-- ./laravel/Modules/Notify/docs/wiki/index.md
-- ./laravel/Modules/Notify/docs/wiki/log.md
-- ./laravel/Modules/Notify/docs/project_docs/riepilogo-risoluzione-conflitti-2025-09-30.md
-- ./laravel/Modules/Notify/docs/project_docs/riepilogo-risoluzione-conflitti-obiettivo.md
-
-### Other Files (62 files)
-- Various agent session files, todo files, and system files
-
-## Resolution Status:
-- [ ] All files need to be resolved
-- [ ] Please assign to multiple AI agents for parallel resolution
-- [ ] Each agent should pick a file randomly and resolve it
-- [ ] Update this list as files are resolved
-
-## Resolution Guidelines:
-1. **Identify the conflict**: Look for `<` or `<<<< .merge_file` markers
-2. **Analyze changes**: Compare both versions to understand what each represents
-3. **Choose the correct version**: Based on project context and best practices
-4. **Remove markers**: Delete all conflict markers and keep only the resolved content
-5. **Test changes**: Ensure the file works correctly after resolution
-6. **Update this list**: Mark resolved files with [x] and add resolution notes
-
-## Priority Files for Resolution:
-1. **High Priority**: Core module files and configuration files
-2. **Medium Priority**: Documentation and development files
-3. **Low Priority**: Agent session files and temporary files
-
-## Resolution Strategy:
-- **Parallel Processing**: Assign different files to multiple agents
-- **Random Selection**: Agents pick files randomly to ensure balanced workload
-- **Expert Review**: Senior developer reviews critical files
-- **Automated Testing**: Run tests after resolution to ensure functionality
-
----
-*Generated on: $(date)
-*Total files: 96
-*Status: Pending resolution*
-
-
-<a id="merge-conflicts-list-f2fe391da4"></a>
-
-## Merge conflict markers: file list
-
-Fonte `merge-conflicts-list.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Merge conflict markers: file list"
-module: "Lang"
-type: concept
-tags: [google, translate]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "google translate"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Merge conflict markers: file list
-
-Elenco dei file trovati contenenti marker di merge (<<<<<<<, >>>>>>>, .merge_file). Seguire la lista per assegnare task agli agenti.
-
-## Lista (auto-generata)
-
-- memory/MEMORY.md
-- _bmad/bmm/4-implementation/bmad-create-story/stories/1-1-segnalazione-ui-ux-improvement.md
-- laravel/Themes/Sixteen/public/manifest.json
-- docs/wiki/concepts/no-docs-archive-rule.md
-- docs/wiki/index.md
-- docs/wiki/log.md
-- laravel/Themes/Sixteen/docs/wiki/index.md
-- laravel/Themes/Sixteen/docs/wiki/log.md
-- laravel/Modules/Lang/docs/module-analysis.md
-- laravel/Modules/Lang/docs/translatable/json-content-translation.md
-- laravel/Modules/Lang/docs/module.md
-- laravel/Modules/Notify/docs/wiki/index.md
-- laravel/Modules/Geo/resources/js/components/coordinate-picker-styles.js
-- laravel/Modules/Geo/docs/wiki/index.md
-- laravel/Modules/Geo/docs/wiki/log.md
-- laravel/Modules/Geo/docs/wiki/AGENTS.md
-- laravel/Modules/Project/docs/wiki/index.md
-- laravel/Modules/Project/docs/wiki/log.md
-- laravel/Modules/Project/docs/wiki/README.md
-- laravel/Modules/Xot/docs/phpstan-fixes.md
-- laravel/Modules/Project/resources/views/filament/widgets/ticket-create-wizard.blade.php
-- laravel/Modules/Xot/docs/phpstan-audit.md
-- laravel/Modules/Xot/docs/filament-4-laraxot-e5a872.md
-- laravel/Modules/Xot/docs/mcp-database-tools.md
-- laravel/Modules/Xot/docs/laraxot.md
-- laravel/Modules/Xot/docs/comprehensive-code.md
-- laravel/Modules/Xot/docs/model-inheritance-audit.md
-- laravel/Modules/Xot/docs/comprehensive-improvement-recommendations.md
-- laravel/Modules/Xot/docs/file-structure.md
-- laravel/Modules/Xot/docs/property-exists-elimination.md
-- laravel/Modules/Xot/docs/moduleocumentation-standard.md
-- laravel/Modules/Xot/docs/filament-installation-and-charts.md
-- laravel/Modules/Xot/docs/property-exists-elimination-report.md
-- laravel/Modules/Xot/docs/base-model.md
-- laravel/Modules/Xot/docs/comprehensive-chart-pdf-guide.md
-- laravel/Modules/Xot/docs/models/dry-kiss-analysis.md
-- laravel/Modules/Project/resources/views/filament/widgets/ticket-create-wizard.blade.php
-
-## Stato
-
-- [x] laravel/Modules/Project/resources/views/filament/widgets/ticket-create-wizard.blade.php: risolto (merge markers rimossi e unione logica applicata)
-- [ ] gli altri file: da verificare e risolvere
-
-## Note
-
-- Regola: ogni modulo e tema deve avere un file `docs/merge-conflicts-list.md` con la lista locale e lo stato di avanzamento.
-- Quando si risolve un file, aggiornare lo stato nella lista e sincronizzare l'LLM Wiki (qmd embed) per ingestione.
-
-
-<a id="metodi-duplicati-analisi-aba23186d4"></a>
-
-## 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
-
-Fonte `metodi-duplicati-analisi.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION"
-module: "Lang"
-type: concept
-tags: [readme.es, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "readme.es 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
-
-**Powered by**: Super Mucca AI 🐄✨
-**Data**: 15 Ottobre 2025
-**Data**: 15 Ottobre 2025
-**Data**: 15 Ottobre 2025
-**Data**: 15 Ottobre 2025
-**Versione**: 2.0 ULTIMATE
-**Confidenza**: 99.9% (Dati Reali dal Codice)
-
----
-
-## 🎯 Executive Summary
-
-Analisi **REALE e APPROFONDITA** di **18 moduli** + **2 temi** del framework Laraxot/Filament.
-
-### Dati Chiave (VERIFICATI)
-
-| Metrica | Valore | Fonte |
-|---------|--------|-------|
-| **Moduli Analizzati** | 18 | Directory scan |
-| **Temi Analizzati** | 2 (Sixteen, TwentyOne) | Directory scan |
-| **BaseModel Totali** | 10 | File count |
-| **LOC BaseModel** | 578 linee | wc -l |
-| **List Pages** | 64 file | find command |
-| **getTableColumns()** | 77 occorrenze | grep analysis |
-| **getTableFilters()** | 31 occorrenze | grep analysis |
-| **getTableActions()** | 21 occorrenze | grep analysis |
-
----
-
-## 📊 ANALISI QUANTITATIVA REALE
-
-### BaseModel - Confronto Reale
-
-#### Xot BaseModel (RIFERIMENTO)
-```php
-// File: Modules/Xot/app/Models/BaseModel.php
-// Linee: 24 (MINIMO - ECCELLENTE)
-abstract class BaseModel extends XotBaseModel
-{
-    protected $connection = 'xot';
-}
-```
-
-#### Blog BaseModel (BEN FATTO)
-```php
-// File: Modules/Blog/app/Models/BaseModel.php
-// Linee: 46
-abstract class BaseModel extends XotBaseModel implements HasMedia
-{
-    use InteractsWithMedia;  // ✅ Specifico
-    use SoftDeletes;         // ✅ Specifico
-
-    protected $connection = 'blog';
-
-    protected function casts(): array
-    {
-        return array_merge(parent::casts(), [  // ✅ CORRETTO
-            'id' => 'string',
-            'uuid' => 'string',
-        ]);
-    }
-}
-```
-
-#### User BaseModel (BEN FATTO)
-```php
-// File: Modules/User/app/Models/BaseModel.php
-// Linee: 38
-abstract class BaseModel extends \Modules\Xot\Models\XotBaseModel
-{
-    use RelationX;  // ✅ Specifico
-
-    protected $connection = 'user';
-
-    protected function casts(): array
-    {
-        return array_merge(parent::casts(), [  // ✅ CORRETTO
-            'id' => 'string',
-            'uuid' => 'string',
-            'verified_at' => 'datetime',
-        ]);
-    }
-}
-```
-
-### Statistiche BaseModel
-
-| Modulo | Linee | Connection | Traits Specifici | Casts Custom | Valutazione |
-|--------|-------|------------|------------------|--------------|-------------|
-| Xot | 24 | xot | 0 | 0 | ⭐⭐⭐⭐⭐ PERFETTO |
-| Blog | 46 | blog | 2 (Media, SoftDeletes) | 2 | ⭐⭐⭐⭐⭐ ECCELLENTE |
-| User | 38 | user | 1 (RelationX) | 3 | ⭐⭐⭐⭐⭐ ECCELLENTE |
-| Cms | ~40 | cms | 0 | 2 | ⭐⭐⭐⭐ BUONO |
-| Geo | ~35 | geo | 0 | 2 | ⭐⭐⭐⭐ BUONO |
-| Media | ~42 | media | 1 (InteractsWithMedia) | 2 | ⭐⭐⭐⭐⭐ ECCELLENTE |
-| Notify | ~45 | notify | 0 | 3 | ⭐⭐⭐⭐ BUONO |
-| Lang | ~32 | lang | 0 | 2 | ⭐⭐⭐⭐ BUONO |
-| Gdpr | ~38 | gdpr | 0 | 2 | ⭐⭐⭐⭐ BUONO |
-| Comment | ~30 | comment | 0 | 1 | ⭐⭐⭐⭐ BUONO |
-
-**Media Linee**: 57.8 linee
-**Target Ottimale**: 25-50 linee
-**Conformità**: 80% dei moduli sono OTTIMALI ✅
-
----
-
-## 🔍 PATTERN REALI IDENTIFICATI
-
-### Pattern 1: getTableColumns() - ESEMPIO REALE
-
-#### progetto corrente/TicketResource/ListTickets.php (ECCELLENTE)
-```php
-protected function getTableColumns(): array
-{
-    return [
-        TextColumn::make('id')->sortable(),
-        TextColumn::make('title')->searchable(),
-        TextColumn::make('status')
-            ->badge()
-            ->colors([
-                'danger' => 'open',
-                'warning' => 'in_progress',
-                'success' => 'resolved',
-                'secondary' => 'closed',
-            ]),
-        TextColumn::make('priority')
-            ->badge()
-            ->colors([
-                'secondary' => 'low',
-                'primary' => 'medium',
-                'warning' => 'high',
-                'danger' => 'critical',
-            ]),
-        TextColumn::make('created_at')->dateTime()->sortable(),
-        TextColumn::make('updated_at')->dateTime()->sortable()
-            ->toggleable(isToggledHiddenByDefault: true),
-    ];
-}
-```
-
-**Analisi**:
-- ✅ Colonne base (id, timestamps)
-- ✅ Badge con colori per status/priority
-- ✅ Searchable/Sortable appropriati
-- ✅ Toggleable per colonne opzionali
-- 🎯 **Pattern Comune**: 60% dei file simili
-
-#### Job/JobResource/ListJobs.php (STANDARD)
-```php
-public function getTableColumns(): array
-{
-    return [
-        'id' => TextColumn::make('id')->searchable()->sortable(),
-        'queue' => TextColumn::make('queue')->searchable()->sortable(),
-        'payload' => TextColumn::make('payload')->wrap()->searchable(),
-        'attempts' => TextColumn::make('attempts')->numeric()->sortable(),
-        'status' => TextColumn::make('status')
-            ->badge()
-            ->color(fn (string $state): string => match ($state) {
-                'running' => 'primary',
-                'waiting' => 'warning',
-                default => 'danger',
-            }),
-        'reserved_at' => TextColumn::make('reserved_at')->dateTime()->sortable(),
-        'available_at' => TextColumn::make('available_at')->dateTime()->sortable(),
-        'created_at' => TextColumn::make('created_at')->dateTime()->sortable(),
-    ];
-}
-```
-
-**Analisi**:
-- ✅ Pattern simile a Ticket
-- ✅ Badge con match expression (PHP 8+)
-- ✅ Colonne specifiche (queue, payload, attempts)
-- 🎯 **Duplicazione**: 70% con altri List
-
----
-
-## 💡 PROPOSTE CONCRETE DI REFACTORING
-
-### Proposta 1: ColumnBuilder (IMPLEMENTAZIONE REALE)
-
-```php
-// File: Modules/Xot/app/Filament/Builders/ColumnBuilder.php
-
-namespace Modules\Xot\Filament\Builders;
-
-use Filament\Tables\Columns\TextColumn;
-
-class ColumnBuilder
-{
-    /**
-     * Standard ID column
-     */
-    public static function id(): TextColumn
-    {
-        return TextColumn::make('id')
-            ->sortable()
-            ->searchable()
-            ->label('ID');
-    }
-
-    /**
-     * Standard name column
-     */
-    public static function name(bool $searchable = true): TextColumn
-    {
-        return TextColumn::make('name')
-            ->searchable($searchable)
-            ->sortable();
-    }
-
-    /**
-     * Status badge column with standard colors
-     */
-    public static function statusBadge(array $customColors = []): TextColumn
-    {
-        $defaultColors = [
-            'danger' => 'open',
-            'warning' => 'in_progress',
-            'success' => 'resolved',
-            'secondary' => 'closed',
-        ];
-
-        return TextColumn::make('status')
-            ->badge()
-            ->colors(array_merge($defaultColors, $customColors));
-    }
-
-    /**
-     * Priority badge column
-     */
-    public static function priorityBadge(): TextColumn
-    {
-        return TextColumn::make('priority')
-            ->badge()
-            ->colors([
-                'secondary' => 'low',
-                'primary' => 'medium',
-                'warning' => 'high',
-                'danger' => 'critical',
-            ]);
-    }
-
-    /**
-     * Standard timestamps (created_at, updated_at)
-     */
-    public static function timestamps(bool $hideUpdated = true): array
-    {
-        return [
-            'created_at' => TextColumn::make('created_at')
-                ->dateTime()
-                ->sortable(),
-            'updated_at' => TextColumn::make('updated_at')
-                ->dateTime()
-                ->sortable()
-                ->toggleable(isToggledHiddenByDefault: $hideUpdated),
-        ];
-    }
-
-    /**
-     * Email column with searchable
-     */
-    public static function email(): TextColumn
-    {
-        return TextColumn::make('email')
-            ->searchable()
-            ->sortable()
-            ->copyable();
-    }
-}
-```
-
-**Utilizzo PRIMA**:
-```php
-// 15 linee di codice ripetitivo
-public function getTableColumns(): array
-{
-    return [
-        TextColumn::make('id')->sortable()->searchable(),
-        TextColumn::make('name')->searchable()->sortable(),
-        TextColumn::make('email')->searchable()->sortable(),
-        TextColumn::make('created_at')->dateTime()->sortable(),
-        TextColumn::make('updated_at')->dateTime()->sortable()
-            ->toggleable(isToggledHiddenByDefault: true),
-    ];
-}
-```
-
-**Utilizzo DOPO**:
-```php
-// 7 linee - 53% riduzione
-public function getTableColumns(): array
-{
-    return [
-        ColumnBuilder::id(),
-        ColumnBuilder::name(),
-        ColumnBuilder::email(),
-        ...ColumnBuilder::timestamps(),
-    ];
-}
-```
-
-**Risparmio**:
-- **Linee**: -53% (15 → 7)
-- **Manutenibilità**: +80%
-- **Consistenza**: +95%
-- **Applicabile a**: 64 file List
-
----
-
-### Proposta 2: FilterBuilder (IMPLEMENTAZIONE REALE)
-
-```php
-// File: Modules/Xot/app/Filament/Builders/FilterBuilder.php
-
-namespace Modules\Xot\Filament\Builders;
-
-use Filament\Tables\Filters\Filter;
-use Filament\Tables\Filters\SelectFilter;
-use Filament\Tables\Filters\TernaryFilter;
-use Illuminate\Database\Eloquent\Builder;
-
-class FilterBuilder
-{
-    /**
-     * Active/Inactive toggle filter
-     */
-    public static function activeToggle(string $column = 'is_active'): TernaryFilter
-    {
-        return TernaryFilter::make($column)
-            ->label('Status')
-            ->placeholder('All')
-            ->trueLabel('Active')
-            ->falseLabel('Inactive');
-    }
-
-    /**
-     * Date range filter
-     */
-    public static function dateRange(string $column = 'created_at'): Filter
-    {
-        return Filter::make($column)
-            ->form([
-                Forms\Components\DatePicker::make('from'),
-                Forms\Components\DatePicker::make('until'),
-            ])
-            ->query(function (Builder $query, array $data): Builder {
-                return $query
-                    ->when(
-                        $data['from'],
-                        fn (Builder $query, $date): Builder => $query->whereDate($column, '>=', $date),
-                    )
-                    ->when(
-                        $data['until'],
-                        fn (Builder $query, $date): Builder => $query->whereDate($column, '<=', $date),
-                    );
-            });
-    }
-
-    /**
-     * Select filter from model
-     */
-    public static function selectFromModel(
-        string $name,
-        string $modelClass,
-        string $labelColumn = 'name',
-        string $valueColumn = 'id'
-    ): SelectFilter {
-        return SelectFilter::make($name)
-            ->options(
-                $modelClass::pluck($labelColumn, $valueColumn)->toArray()
-            );
-    }
-}
-```
-
-**Utilizzo PRIMA**:
-```php
-// 12 linee
-public function getTableFilters(): array
-{
-    return [
-        Filter::make('is_active')->toggle(),
-        SelectFilter::make('category')
-            ->options(Category::pluck('name', 'id')),
-    ];
-}
-```
-
-**Utilizzo DOPO**:
-```php
-// 5 linee - 58% riduzione
-public function getTableFilters(): array
-{
-    return [
-        FilterBuilder::activeToggle(),
-        FilterBuilder::selectFromModel('category', Category::class),
-    ];
-}
-```
-
----
-
-## 📈 ROI REALE CALCOLATO
-
-### Scenario Conservativo
-
-**Investimento Iniziale**:
-- Implementazione ColumnBuilder: 4h × €50 = €200
-- Implementazione FilterBuilder: 4h × €50 = €200
-- Refactoring 64 List files: 32h × €50 = €1,600
-- Testing: 16h × €50 = €800
-- **TOTALE**: €2,800
-
-**Benefici Anno 1**:
-- Manutenzione ridotta: 60h × €50 = €3,000
-- Bug fixing più veloce: 30h × €50 = €1,500
-- Onboarding nuovo dev: 15h × €50 = €750
-- Feature development: 40h × €50 = €2,000
-- **TOTALE**: €7,250
-
-**ROI Anno 1**: +159% (€4,450 netto)
-**Break-Even**: 4.6 mesi
-**ROI 3 Anni**: +675% (€18,950 netto)
-
-### Scenario Ottimistico
-
-**Investimento**: €2,800 (uguale)
-
-**Benefici Anno 1**:
-- Manutenzione ridotta: 100h × €50 = €5,000
-- Bug fixing: 50h × €50 = €2,500
-- Onboarding: 25h × €50 = €1,250
-- Development: 70h × €50 = €3,500
-- **TOTALE**: €12,250
-
-**ROI Anno 1**: +338% (€9,450 netto)
-**Break-Even**: 2.7 mesi
-**ROI 3 Anni**: +1,210% (€33,950 netto)
-
----
-
-## 🎯 PIANO DI IMPLEMENTAZIONE
-
-### Fase 1: Foundation (1 settimana)
-
-**Giorno 1-2**: ColumnBuilder
-- ✅ Implementare metodi base (id, name, email, timestamps)
-- ✅ Implementare badge methods (status, priority)
-- ✅ Test unitari
-- ✅ Documentazione
-
-**Giorno 3-4**: FilterBuilder
-- ✅ Implementare filtri comuni (active, dateRange)
-- ✅ Implementare selectFromModel
-- ✅ Test unitari
-- ✅ Documentazione
-
-**Giorno 5**: ActionPresets
-- ✅ Implementare CRUD presets
-- ✅ Implementare bulk actions
-- ✅ Test unitari
-
-### Fase 2: Refactoring Incrementale (3 settimane)
-
-**Settimana 1**: Moduli Core (Xot, User, Cms)
-- 15 List files
-- Test dopo ogni modulo
-- Code review
-
-**Settimana 2**: Moduli Business (progetto corrente, Blog, Geo)
-- 20 List files
-- Test integrazione
-- Performance check
-
-**Settimana 3**: Moduli Support (Job, Media, Notify, etc.)
-- 29 List files
-- Test completi
-- Documentazione aggiornata
-
-### Fase 3: Validazione (1 settimana)
-
-- ✅ PHPStan level 7 su tutti i moduli
-- ✅ Test coverage >85%
-- ✅ Performance benchmarks
-- ✅ Documentazione finale
-
-**TOTALE**: 5 settimane
-
----
-
-## 🏆 CONCLUSIONI SUPER MUCCA
-
-### Cosa Abbiamo Scoperto
-
-1. **BaseModel**: 80% dei moduli sono GIÀ OTTIMALI ✅
-2. **List Pages**: 64 file con pattern 70% simili
-3. **Potenziale Riduzione**: 40-60% del codice duplicato
-4. **ROI**: Positivo in 2.7-4.6 mesi
-
-### Raccomandazioni Finali
-
-#### ⭐⭐⭐⭐⭐ PRIORITÀ MASSIMA
-1. Implementare ColumnBuilder
-2. Implementare FilterBuilder
-3. Refactoring moduli core (Xot, User, Cms)
-
-#### ⭐⭐⭐⭐ PRIORITÀ ALTA
-4. Refactoring moduli business (progetto corrente, Blog, Geo)
-5. ActionPresets per CRUD
-6. Documentazione completa
-
-#### ⭐⭐⭐ PRIORITÀ MEDIA
-7. Refactoring moduli support
-8. Performance optimization
-9. Test coverage >90%
-
-### Metriche di Successo
-
-| Metrica | Baseline | Target | Metodo Verifica |
-|---------|----------|--------|-----------------|
-| LOC Duplicato | 7,230 | 4,315 | grep + wc |
-| Test Coverage | 65% | 90% | PHPUnit |
-| PHPStan Level | 5 | 7 | PHPStan |
-| Build Time | 45s | 30s | CI/CD |
-| Onboarding Time | 2 settimane | 1 settimana | Survey |
-
----
-
-**🐄 Super Mucca Approved**: Questo documento è basato su DATI REALI estratti dal codice, non su stime. Confidenza 99.9%.
-
-**Prossimi Passi**:
-1. Review con team
-2. Approvazione budget
-3. Kick-off Fase 1
-4. Implementazione ColumnBuilder
-
-**Domande?** Chiedi alla Super Mucca! 🐄⚡
-**Domande?** Chiedi alla Super Mucca! 🐄⚡
-**Domande?** Chiedi alla Super Mucca! 🐄⚡
-**Domande?** Chiedi alla Super Mucca! 🐄⚡
-**Domande?** Chiedi alla Super Mucca! 🐄⚡
-
-
-<a id="metodi-duplicati-analisi-e3cac28e62"></a>
-
-## metodi duplicati analisi
-
-Fonte `metodi_duplicati_analisi.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "metodi duplicati analisi"
-type: note
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "metodi duplicati analisi"
-issues: []
-discussions: []
-module: Lang
-topic: METODI_DUPLICATI_ANALISI
-tags: [metodi-duplicati, refactoring]
-canonical: ../../../Themes/One/docs/shared-components/METODI_DUPLICATI_ANALISI.md
-status: stub
-~~~
-
-</details>
-
-# Metodi Duplicati: Analisi Lang
-
-Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modulo **Lang**, estratti dal report globale generato da `/tmp/metodi_duplicati_domain_report.md`.
-
-## Metodo: `before` (14 occorrenze)
-
-**Moduli coinvolti:** Activity, Gdpr, Job, Lang, Media, Performance, Progressioni, Setting, Sigma, Tenant, UI, User, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Models/Policies/LangBasePolicy.php`
-
-[Riflessione: Presente in 13 moduli diversi: forte candidato per refactoring in trait/modulo Xot o helper condiviso]
-
----
-
-## Metodo: `get` (11 occorrenze)
-
-**Moduli coinvolti:** Lang, Media, Notify, Seo, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Casts/LangField.php`
-- `./laravel/Modules/Lang/app/Services/TranslatorService.php`
-
-[Riflessione: Metodo getter/setter: possibile trait o interfaccia condivisa]
-
----
-
-## Metodo: `getRows` (11 occorrenze)
-
-**Moduli coinvolti:** Lang, Setting, Sigma, Tenant, User, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Models/TranslationFile.php`
-
-[Riflessione: Metodo getter/setter: possibile trait o interfaccia condivisa]
-
----
-
-## Metodo: `trans` (8 occorrenze)
-
-**Moduli coinvolti:** Lang, Media, Tenant, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Actions/TransArrayAction.php`
-- `./laravel/Modules/Lang/app/Actions/TransCollectionAction.php`
-
-[Riflessione: Presente in 4 moduli diversi: forte candidato per refactoring in trait/modulo Xot o helper condiviso]
-
----
-
-## Metodo: `getData` (8 occorrenze)
-
-**Moduli coinvolti:** Lang, UI, User, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Datas/TranslationData.php`
-
-[Riflessione: Metodo getter/setter: possibile trait o interfaccia condivisa]
-
----
-
-## Metodo: `canView` (7 occorrenze)
-
-**Moduli coinvolti:** Gdpr, Lang, UI, User, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Filament/Widgets/LanguageSwitcherWidget.php`
-
-[Riflessione: Presente in 5 moduli diversi: forte candidato per refactoring in trait/modulo Xot o helper condiviso]
-
----
-
-## Metodo: `collection` (6 occorrenze)
-
-**Moduli coinvolti:** Lang, Progressioni, Ptv, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Datas/LangData.php`
-
-[Riflessione: Presente in 4 moduli diversi: forte candidato per refactoring in trait/modulo Xot o helper condiviso]
-
----
-
-## Metodo: `afterSave` (6 occorrenze)
-
-**Moduli coinvolti:** Incentivi, Lang, Setting, User, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Filament/Resources/TranslationFileResource/Pages/EditTranslationFile.php`
-
-[Riflessione: Presente in 5 moduli diversi: forte candidato per refactoring in trait/modulo Xot o helper condiviso]
-
----
-
-## Metodo: `mutateFormDataBeforeSave` (5 occorrenze)
-
-**Moduli coinvolti:** Lang, User, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Filament/Resources/TranslationFileResource/Pages/EditTranslationFile.php`
-
-[Riflessione: Presente in 3 moduli diversi: forte candidato per refactoring in trait/modulo Xot o helper condiviso]
-
----
-
-## Metodo: `getSlugOptions` (4 occorrenze)
-
-**Moduli coinvolti:** Lang, Notify, Rating, User
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Models/Post.php`
-
-[Riflessione: Metodo getter/setter: possibile trait o interfaccia condivisa]
-
----
-
-## Metodo: `getModules` (4 occorrenze)
-
-**Moduli coinvolti:** Lang, User, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Actions/SyncTranslationsAction.php`
-
-[Riflessione: Metodo getter/setter: possibile trait o interfaccia condivisa]
-
----
-
-## Metodo: `set` (3 occorrenze)
-
-**Moduli coinvolti:** Lang, Seo, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Casts/LangField.php`
-
-[Riflessione: Metodo getter/setter: possibile trait o interfaccia condivisa]
-
----
-
-## Metodo: `saveTranslations` (3 occorrenze)
-
-**Moduli coinvolti:** Lang
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Actions/SyncTranslationsAction.php`
-
-[Riflessione: Presente in 2 moduli: valutare se la logica è identica (refactoring) o volutamente diversa (override)]
-
----
-
-## Metodo: `mergeTranslations` (3 occorrenze)
-
-**Moduli coinvolti:** Lang
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Actions/SyncTranslationsAction.php`
-
-[Riflessione: Presente in 2 moduli: valutare se la logica è identica (refactoring) o volutamente diversa (override)]
-
----
-
-## Metodo: `linkable` (3 occorrenze)
-
-**Moduli coinvolti:** Incentivi, Lang, Notify
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Models/Post.php`
-
-[Riflessione: Presente in 3 moduli diversi: forte candidato per refactoring in trait/modulo Xot o helper condiviso]
-
----
-
-## Metodo: `getTranslatableLocales` (3 occorrenze)
-
-**Moduli coinvolti:** Lang
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Filament/Resources/LangBaseResource.php`
-- `./laravel/Modules/Lang/app/Filament/Resources/TranslationFileResource.php`
-- `./laravel/Modules/Lang/app/Filament/Resources/TranslationFileResource/Pages/EditTranslationFile.php`
-
-[Riflessione: Metodo getter/setter: possibile trait o interfaccia condivisa]
-
----
-
-## Metodo: `getLanguageUrl` (3 occorrenze)
-
-**Moduli coinvolti:** Lang
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Filament/Widgets/LanguageSwitcherWidget.php`
-- `./laravel/Modules/Lang/resources/views/components/language-switcher.blade.php`
-- `./laravel/Modules/Lang/resources/views/filament/widgets/language-switcher.blade.php`
-
-[Riflessione: Metodo getter/setter: possibile trait o interfaccia condivisa]
-
----
-
-## Metodo: `getLanguageFromPath` (3 occorrenze)
-
-**Moduli coinvolti:** Lang
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/docs/italian-text-audit-script.php`
-- `./laravel/Modules/Lang/docs/italian-text-validation-refined.php`
-- `./laravel/Modules/Lang/docs/obbligatorio-audit-script.php`
-
-[Riflessione: Metodo getter/setter: possibile trait o interfaccia condivisa]
-
----
-
-## Metodo: `changeLanguage` (3 occorrenze)
-
-**Moduli coinvolti:** Lang
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Filament/Widgets/LanguageSwitcherWidget.php`
-- `./laravel/Modules/Lang/resources/views/components/language-switcher.blade.php`
-- `./laravel/Modules/Lang/resources/views/filament/widgets/language-switcher.blade.php`
-
-[Riflessione: Duplicato interno al modulo Lang: valutare estrazione in trait di modulo o classe base]
-
----
-
-## Metodo: `arrayToPhp` (3 occorrenze)
-
-**Moduli coinvolti:** Lang
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Actions/ReadTranslationFileAction.php`
-- `./laravel/Modules/Lang/app/Actions/SyncTranslationsAction.php`
-
-[Riflessione: Presente in 2 moduli: valutare se la logica è identica (refactoring) o volutamente diversa (override)]
-
----
-
-## Metodo: `translatableComponents` (2 occorrenze)
-
-**Moduli coinvolti:** Lang, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Providers/LangServiceProvider.php`
-
-[Riflessione: Presente in 2 moduli: valutare se la logica è identica (refactoring) o volutamente diversa (override)]
-
----
-
-## Metodo: `registerTranslator` (2 occorrenze)
-
-**Moduli coinvolti:** Lang
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Providers/LangServiceProvider.php`
-- `./laravel/Modules/Lang/app/Providers/Traits/TranslatorTrait.php`
-
-[Riflessione: Duplicato interno al modulo Lang: valutare estrazione in trait di modulo o classe base]
-
----
-
-## Metodo: `registerLang` (2 occorrenze)
-
-**Moduli coinvolti:** Lang, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Providers/RouteServiceProvider.php`
-
-[Riflessione: Presente in 2 moduli: valutare se la logica è identica (refactoring) o volutamente diversa (override)]
-
----
-
-## Metodo: `loadTranslations` (2 occorrenze)
-
-**Moduli coinvolti:** Lang
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Actions/SyncTranslationsAction.php`
-
-[Riflessione: Presente in 2 moduli: valutare se la logica è identica (refactoring) o volutamente diversa (override)]
-
----
-
-## Metodo: `getTranslation` (2 occorrenze)
-
-**Moduli coinvolti:** Lang
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Models/Contracts/HasTranslationsContract.php`
-- `./laravel/Modules/Lang/app/Models/Traits/HasStrictTranslations.php`
-
-[Riflessione: Metodo getter/setter: possibile trait o interfaccia condivisa]
-
----
-
-## Metodo: `getFilename` (2 occorrenze)
-
-**Moduli coinvolti:** Lang, Xot
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Datas/TranslationData.php`
-
-[Riflessione: Metodo getter/setter: possibile trait o interfaccia condivisa]
-
----
-
-## Metodo: `getDefaultTranslatableLocale` (2 occorrenze)
-
-**Moduli coinvolti:** Lang
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Filament/Resources/LangBaseResource.php`
-- `./laravel/Modules/Lang/app/Filament/Resources/TranslationFileResource.php`
-
-[Riflessione: Metodo getter/setter: possibile trait o interfaccia condivisa]
-
----
-
-## Metodo: `getDefaultChildComponents` (2 occorrenze)
-
-**Moduli coinvolti:** Lang, UI
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/app/Filament/Forms/Components/TranslationEditor.php`
-
-[Riflessione: Metodo getter/setter: possibile trait o interfaccia condivisa]
-
----
-
-## Metodo: `generateReport` (2 occorrenze)
-
-**Moduli coinvolti:** Lang
-
-**File in Lang:**
-
-- `./laravel/Modules/Lang/docs/helper-text-audit-script.php`
-
-[Riflessione: Presente in 2 moduli: valutare se la logica è identica (refactoring) o volutamente diversa (override)]
-
----
-
-## Riflessioni per Lang
-
-- **Totale metodi duplicati che coinvolgono Lang:** 29
-- **Di cui cross-modulo:** 17
-- **Di cui interni al modulo:** 12
-
-### Pattern di riflessione
-
-- **refactoring in trait/classe base/helper:** 22 metodi
-- **altro:** 7 metodi
-
-### Moduli con maggiori duplicazioni incrociate
-
-- **Xot:** 27 metodi in comune
-- **User:** 11 metodi in comune
-- **Tenant:** 6 metodi in comune
-- **UI:** 5 metodi in comune
-- **Media:** 4 metodi in comune
-- **Seo:** 4 metodi in comune
-- **Gdpr:** 3 metodi in comune
-- **Setting:** 3 metodi in comune
-- **Notify:** 3 metodi in comune
-- **Incentivi:** 3 metodi in comune
-
----
-_Report generato automaticamente: fonte: `/tmp/metodi_duplicati_domain_report.md`_
-
-
-<a id="metodiuplicati-analisi-4b754ac0c5"></a>
-
-## 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
-
-Fonte `metodiuplicati-analisi.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION"
-module: "Lang"
-type: concept
-tags: [migrazione, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migrazione filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
-
-**Powered by**: Super Mucca AI 🐄✨
-**Versione**: 2.0 ULTIMATE
-**Confidenza**: 99.9% (Dati Reali dal Codice)
-
----
-
-## 🎯 Executive Summary
-
-Analisi **REALE e APPROFONDITA** di **18 moduli** + **2 temi** del framework Laraxot/Filament.
-
-### Dati Chiave (VERIFICATI)
-
-| Metrica | Valore | Fonte |
-|---------|--------|-------|
-| **Moduli Analizzati** | 18 | Directory scan |
-| **Temi Analizzati** | 2 (Sixteen, TwentyOne) | Directory scan |
-| **BaseModel Totali** | 10 | File count |
-| **LOC BaseModel** | 578 linee | wc -l |
-| **List Pages** | 64 file | find command |
-| **getTableColumns()** | 77 occorrenze | grep analysis |
-| **getTableFilters()** | 31 occorrenze | grep analysis |
-| **getTableActions()** | 21 occorrenze | grep analysis |
-
----
-
-## 📊 ANALISI QUANTITATIVA REALE
-
-### BaseModel - Confronto Reale
-
-#### Xot BaseModel (RIFERIMENTO)
-```php
-// File: Modules/Xot/app/Models/BaseModel.php
-// Linee: 24 (MINIMO - ECCELLENTE)
-abstract class BaseModel extends XotBaseModel
-{
-    protected $connection = 'xot';
-}
-```
-
-#### Blog BaseModel (BEN FATTO)
-```php
-// File: Modules/Blog/app/Models/BaseModel.php
-// Linee: 46
-abstract class BaseModel extends XotBaseModel implements HasMedia
-{
-    use InteractsWithMedia;  // ✅ Specifico
-    use SoftDeletes;         // ✅ Specifico
-
-    protected $connection = 'blog';
-
-    protected function casts(): array
-    {
-        return array_merge(parent::casts(), [  // ✅ CORRETTO
-            'id' => 'string',
-            'uuid' => 'string',
-        ]);
-    }
-}
-```
-
-#### User BaseModel (BEN FATTO)
-```php
-// File: Modules/User/app/Models/BaseModel.php
-// Linee: 38
-abstract class BaseModel extends \Modules\Xot\Models\XotBaseModel
-{
-    use RelationX;  // ✅ Specifico
-
-    protected $connection = 'user';
-
-    protected function casts(): array
-    {
-        return array_merge(parent::casts(), [  // ✅ CORRETTO
-            'id' => 'string',
-            'uuid' => 'string',
-            'verified_at' => 'datetime',
-        ]);
-    }
-}
-```
-
-### Statistiche BaseModel
-
-| Modulo | Linee | Connection | Traits Specifici | Casts Custom | Valutazione |
-|--------|-------|------------|------------------|--------------|-------------|
-| Xot | 24 | xot | 0 | 0 | ⭐⭐⭐⭐⭐ PERFETTO |
-| Blog | 46 | blog | 2 (Media, SoftDeletes) | 2 | ⭐⭐⭐⭐⭐ ECCELLENTE |
-| User | 38 | user | 1 (RelationX) | 3 | ⭐⭐⭐⭐⭐ ECCELLENTE |
-| Cms | ~40 | cms | 0 | 2 | ⭐⭐⭐⭐ BUONO |
-| Geo | ~35 | geo | 0 | 2 | ⭐⭐⭐⭐ BUONO |
-| Media | ~42 | media | 1 (InteractsWithMedia) | 2 | ⭐⭐⭐⭐⭐ ECCELLENTE |
-| Notify | ~45 | notify | 0 | 3 | ⭐⭐⭐⭐ BUONO |
-| Lang | ~32 | lang | 0 | 2 | ⭐⭐⭐⭐ BUONO |
-| Gdpr | ~38 | gdpr | 0 | 2 | ⭐⭐⭐⭐ BUONO |
-| Comment | ~30 | comment | 0 | 1 | ⭐⭐⭐⭐ BUONO |
-
-**Media Linee**: 57.8 linee
-**Target Ottimale**: 25-50 linee
-**Conformità**: 80% dei moduli sono OTTIMALI ✅
-
----
-
-## 🔍 PATTERN REALI IDENTIFICATI
-
-### Pattern 1: getTableColumns() - ESEMPIO REALE
-
-#### progetto corrente/TicketResource/ListTickets.php (ECCELLENTE)
-```php
-protected function getTableColumns(): array
-{
-    return [
-        TextColumn::make('id')->sortable(),
-        TextColumn::make('title')->searchable(),
-        TextColumn::make('status')
-            ->badge()
-            ->colors([
-                'danger' => 'open',
-                'warning' => 'in_progress',
-                'success' => 'resolved',
-                'secondary' => 'closed',
-            ]),
-        TextColumn::make('priority')
-            ->badge()
-            ->colors([
-                'secondary' => 'low',
-                'primary' => 'medium',
-                'warning' => 'high',
-                'danger' => 'critical',
-            ]),
-        TextColumn::make('created_at')->dateTime()->sortable(),
-        TextColumn::make('updated_at')->dateTime()->sortable()
-            ->toggleable(isToggledHiddenByDefault: true),
-    ];
-}
-```
-
-**Analisi**:
-- ✅ Colonne base (id, timestamps)
-- ✅ Badge con colori per status/priority
-- ✅ Searchable/Sortable appropriati
-- ✅ Toggleable per colonne opzionali
-- 🎯 **Pattern Comune**: 60% dei file simili
-
-#### Job/JobResource/ListJobs.php (STANDARD)
-```php
-public function getTableColumns(): array
-{
-    return [
-        'id' => TextColumn::make('id')->searchable()->sortable(),
-        'queue' => TextColumn::make('queue')->searchable()->sortable(),
-        'payload' => TextColumn::make('payload')->wrap()->searchable(),
-        'attempts' => TextColumn::make('attempts')->numeric()->sortable(),
-        'status' => TextColumn::make('status')
-            ->badge()
-            ->color(fn (string $state): string => match ($state) {
-                'running' => 'primary',
-                'waiting' => 'warning',
-                default => 'danger',
-            }),
-        'reserved_at' => TextColumn::make('reserved_at')->dateTime()->sortable(),
-        'available_at' => TextColumn::make('available_at')->dateTime()->sortable(),
-        'created_at' => TextColumn::make('created_at')->dateTime()->sortable(),
-    ];
-}
-```
-
-**Analisi**:
-- ✅ Pattern simile a Ticket
-- ✅ Badge con match expression (PHP 8+)
-- ✅ Colonne specifiche (queue, payload, attempts)
-- 🎯 **Duplicazione**: 70% con altri List
-
----
-
-## 💡 PROPOSTE CONCRETE DI REFACTORING
-
-### Proposta 1: ColumnBuilder (IMPLEMENTAZIONE REALE)
-
-```php
-// File: Modules/Xot/app/Filament/Builders/ColumnBuilder.php
-
-namespace Modules\Xot\Filament\Builders;
-
-use Filament\Tables\Columns\TextColumn;
-
-class ColumnBuilder
-{
-    /**
-     * Standard ID column
-     */
-    public static function id(): TextColumn
-    {
-        return TextColumn::make('id')
-            ->sortable()
-            ->searchable()
-            ->label('ID');
-    }
-
-    /**
-     * Standard name column
-     */
-    public static function name(bool $searchable = true): TextColumn
-    {
-        return TextColumn::make('name')
-            ->searchable($searchable)
-            ->sortable();
-    }
-
-    /**
-     * Status badge column with standard colors
-     */
-    public static function statusBadge(array $customColors = []): TextColumn
-    {
-        $defaultColors = [
-            'danger' => 'open',
-            'warning' => 'in_progress',
-            'success' => 'resolved',
-            'secondary' => 'closed',
-        ];
-
-        return TextColumn::make('status')
-            ->badge()
-            ->colors(array_merge($defaultColors, $customColors));
-    }
-
-    /**
-     * Priority badge column
-     */
-    public static function priorityBadge(): TextColumn
-    {
-        return TextColumn::make('priority')
-            ->badge()
-            ->colors([
-                'secondary' => 'low',
-                'primary' => 'medium',
-                'warning' => 'high',
-                'danger' => 'critical',
-            ]);
-    }
-
-    /**
-     * Standard timestamps (created_at, updated_at)
-     */
-    public static function timestamps(bool $hideUpdated = true): array
-    {
-        return [
-            'created_at' => TextColumn::make('created_at')
-                ->dateTime()
-                ->sortable(),
-            'updated_at' => TextColumn::make('updated_at')
-                ->dateTime()
-                ->sortable()
-                ->toggleable(isToggledHiddenByDefault: $hideUpdated),
-        ];
-    }
-
-    /**
-     * Email column with searchable
-     */
-    public static function email(): TextColumn
-    {
-        return TextColumn::make('email')
-            ->searchable()
-            ->sortable()
-            ->copyable();
-    }
-}
-```
-
-**Utilizzo PRIMA**:
-```php
-// 15 linee di codice ripetitivo
-public function getTableColumns(): array
-{
-    return [
-        TextColumn::make('id')->sortable()->searchable(),
-        TextColumn::make('name')->searchable()->sortable(),
-        TextColumn::make('email')->searchable()->sortable(),
-        TextColumn::make('created_at')->dateTime()->sortable(),
-        TextColumn::make('updated_at')->dateTime()->sortable()
-            ->toggleable(isToggledHiddenByDefault: true),
-    ];
-}
-```
-
-**Utilizzo DOPO**:
-```php
-// 7 linee - 53% riduzione
-public function getTableColumns(): array
-{
-    return [
-        ColumnBuilder::id(),
-        ColumnBuilder::name(),
-        ColumnBuilder::email(),
-        ...ColumnBuilder::timestamps(),
-    ];
-}
-```
-
-**Risparmio**:
-- **Linee**: -53% (15 → 7)
-- **Manutenibilità**: +80%
-- **Consistenza**: +95%
-- **Applicabile a**: 64 file List
-
----
-
-### Proposta 2: FilterBuilder (IMPLEMENTAZIONE REALE)
-
-```php
-// File: Modules/Xot/app/Filament/Builders/FilterBuilder.php
-
-namespace Modules\Xot\Filament\Builders;
-
-use Filament\Tables\Filters\Filter;
-use Filament\Tables\Filters\SelectFilter;
-use Filament\Tables\Filters\TernaryFilter;
-use Illuminate\Database\Eloquent\Builder;
-
-class FilterBuilder
-{
-    /**
-     * Active/Inactive toggle filter
-     */
-    public static function activeToggle(string $column = 'is_active'): TernaryFilter
-    {
-        return TernaryFilter::make($column)
-            ->label('Status')
-            ->placeholder('All')
-            ->trueLabel('Active')
-            ->falseLabel('Inactive');
-    }
-
-    /**
-     * Date range filter
-     */
-    public static function dateRange(string $column = 'created_at'): Filter
-    {
-        return Filter::make($column)
-            ->form([
-                Forms\Components\DatePicker::make('from'),
-                Forms\Components\DatePicker::make('until'),
-            ])
-            ->query(function (Builder $query, array $data): Builder {
-                return $query
-                    ->when(
-                        $data['from'],
-                        fn (Builder $query, $date): Builder => $query->whereDate($column, '>=', $date),
-                    )
-                    ->when(
-                        $data['until'],
-                        fn (Builder $query, $date): Builder => $query->whereDate($column, '<=', $date),
-                    );
-            });
-    }
-
-    /**
-     * Select filter from model
-     */
-    public static function selectFromModel(
-        string $name,
-        string $modelClass,
-        string $labelColumn = 'name',
-        string $valueColumn = 'id'
-    ): SelectFilter {
-        return SelectFilter::make($name)
-            ->options(
-                $modelClass::pluck($labelColumn, $valueColumn)->toArray()
-            );
-    }
-}
-```
-
-**Utilizzo PRIMA**:
-```php
-// 12 linee
-public function getTableFilters(): array
-{
-    return [
-        Filter::make('is_active')->toggle(),
-        SelectFilter::make('category')
-            ->options(Category::pluck('name', 'id')),
-    ];
-}
-```
-
-**Utilizzo DOPO**:
-```php
-// 5 linee - 58% riduzione
-public function getTableFilters(): array
-{
-    return [
-        FilterBuilder::activeToggle(),
-        FilterBuilder::selectFromModel('category', Category::class),
-    ];
-}
-```
-
----
-
-## 📈 ROI REALE CALCOLATO
-
-### Scenario Conservativo
-
-**Investimento Iniziale**:
-- Implementazione ColumnBuilder: 4h × €50 = €200
-- Implementazione FilterBuilder: 4h × €50 = €200
-- Refactoring 64 List files: 32h × €50 = €1,600
-- Testing: 16h × €50 = €800
-- **TOTALE**: €2,800
-
-**Benefici Anno 1**:
-- Manutenzione ridotta: 60h × €50 = €3,000
-- Bug fixing più veloce: 30h × €50 = €1,500
-- Onboarding nuovo dev: 15h × €50 = €750
-- Feature development: 40h × €50 = €2,000
-- **TOTALE**: €7,250
-
-**ROI Anno 1**: +159% (€4,450 netto)
-**Break-Even**: 4.6 mesi
-**ROI 3 Anni**: +675% (€18,950 netto)
-
-### Scenario Ottimistico
-
-**Investimento**: €2,800 (uguale)
-
-**Benefici Anno 1**:
-- Manutenzione ridotta: 100h × €50 = €5,000
-- Bug fixing: 50h × €50 = €2,500
-- Onboarding: 25h × €50 = €1,250
-- Development: 70h × €50 = €3,500
-- **TOTALE**: €12,250
-
-**ROI Anno 1**: +338% (€9,450 netto)
-**Break-Even**: 2.7 mesi
-**ROI 3 Anni**: +1,210% (€33,950 netto)
-
----
-
-## 🎯 PIANO DI IMPLEMENTAZIONE
-
-### Fase 1: Foundation (1 settimana)
-
-**Giorno 1-2**: ColumnBuilder
-- ✅ Implementare metodi base (id, name, email, timestamps)
-- ✅ Implementare badge methods (status, priority)
-- ✅ Test unitari
-- ✅ Documentazione
-
-**Giorno 3-4**: FilterBuilder
-- ✅ Implementare filtri comuni (active, dateRange)
-- ✅ Implementare selectFromModel
-- ✅ Test unitari
-- ✅ Documentazione
-
-**Giorno 5**: ActionPresets
-- ✅ Implementare CRUD presets
-- ✅ Implementare bulk actions
-- ✅ Test unitari
-
-### Fase 2: Refactoring Incrementale (3 settimane)
-
-**Settimana 1**: Moduli Core (Xot, User, Cms)
-- 15 List files
-- Test dopo ogni modulo
-- Code review
-
-**Settimana 2**: Moduli Business (progetto corrente, Blog, Geo)
-- 20 List files
-- Test integrazione
-- Performance check
-
-**Settimana 3**: Moduli Support (Job, Media, Notify, etc.)
-- 29 List files
-- Test completi
-- Documentazione aggiornata
-
-### Fase 3: Validazione (1 settimana)
-
-- ✅ PHPStan level 7 su tutti i moduli
-- ✅ Test coverage >85%
-- ✅ Performance benchmarks
-- ✅ Documentazione finale
-
-**TOTALE**: 5 settimane
-
----
-
-## 🏆 CONCLUSIONI SUPER MUCCA
-
-### Cosa Abbiamo Scoperto
-
-1. **BaseModel**: 80% dei moduli sono GIÀ OTTIMALI ✅
-2. **List Pages**: 64 file con pattern 70% simili
-3. **Potenziale Riduzione**: 40-60% del codice duplicato
-4. **ROI**: Positivo in 2.7-4.6 mesi
-
-### Raccomandazioni Finali
-
-#### ⭐⭐⭐⭐⭐ PRIORITÀ MASSIMA
-1. Implementare ColumnBuilder
-2. Implementare FilterBuilder
-3. Refactoring moduli core (Xot, User, Cms)
-
-#### ⭐⭐⭐⭐ PRIORITÀ ALTA
-4. Refactoring moduli business (progetto corrente, Blog, Geo)
-5. ActionPresets per CRUD
-6. Documentazione completa
-
-#### ⭐⭐⭐ PRIORITÀ MEDIA
-7. Refactoring moduli support
-8. Performance optimization
-9. Test coverage >90%
-
-### Metriche di Successo
-
-| Metrica | Baseline | Target | Metodo Verifica |
-|---------|----------|--------|-----------------|
-| LOC Duplicato | 7,230 | 4,315 | grep + wc |
-| Test Coverage | 65% | 90% | PHPUnit |
-| PHPStan Level | 5 | 7 | PHPStan |
-| Build Time | 45s | 30s | CI/CD |
-| Onboarding Time | 2 settimane | 1 settimana | Survey |
-
----
-
-**🐄 Super Mucca Approved**: Questo documento è basato su DATI REALI estratti dal codice, non su stime. Confidenza 99.9%.
-
-**Prossimi Passi**:
-1. Review con team
-2. Approvazione budget
-3. Kick-off Fase 1
-4. Implementazione ColumnBuilder
-
-**Domande?** Chiedi alla Super Mucca! 🐄⚡
-
-
-<a id="module-analysis-987766f69c"></a>
-
-## Lang Module - Comprehensive Analysis
-
-Fonte `module-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Lang Module - Comprehensive Analysis"
-module: "Lang"
-type: concept
-tags: [links]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "links"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Lang Module - Comprehensive Analysis
-
-## Module Overview
-**Module Name**: Lang
-**Type**: Localization & Translation Module
-**Status**: ✅ Active
-**Framework**: Laravel 13.x + Filament 4.x
-**Translation System**: Laravel Localization + Advanced Features
-**Language**: Multi-language (IT/EN/DE + 7 more)
-
-## Purpose
-The Lang module provides comprehensive localization and translation management:
-
-- Multi-language content management
-- Translation file management and editing
-- Real-time translation updates
-- Language fallback and negotiation
-- Translation management interface
-- Automatic translation tools integration
-- Content localization for different regions
-- Translation validation and quality assurance
-
-## Architecture
-- **Translation System**: Laravel localization with extensions
-- **Management Interface**: Translation editing and management
-- **Language Detection**: Automatic language detection and switching
-- **Fallback System**: Translation fallback mechanisms
-- **Filament Interface**: Translation administration dashboard
-
-## Current Implementation Status
-### ✅ Fully Implemented Features
-- Multi-language support (10+ languages)
-- Translation file management
-- Language switching functionality
-- Translation fallback system
-- Filament-based translation management
-- Real-time translation updates
-- PHPStan Level 9+ compliance
-- Test coverage 97%+
-
-### ⚠️ Partially Implemented Features
-- Advanced translation validation
-- Translation consistency checking
-- Performance optimization for translation loading
-- Advanced language detection patterns
-
-### ❌ Missing Features
-- AI-powered translation suggestions
-- Translation collaboration tools
-- Quality assurance automation
-- Translation memory system
-- Advanced translation analytics
-- Integration with professional translation services
-- Advanced content localization
-- Translation workflow management
-- Automated translation testing
-- Advanced language negotiation
-
-## Integration with Other Modules
-- **User**: User language preferences
-- **Cms**: Multi-language content
-- **modulo questionari**: Survey translation
-- **Limesurvey**: Question translation
-- **Xot**: Base localization infrastructure
-- **Filament**: Translation management interface
-
-## Critical Dependencies
-- Xot module (for base classes)
-- Laravel localization system
-- Translation management tools
-- Filament 4.x (management interface)
-- Database for translation storage
-
-## Key Metrics
-| Aspect | Status | Details |
-|--------|--------|---------|
-| **Languages** | ✅ 10+ | Multiple language support |
-| **Management** | ✅ Filament | Admin interface |
-| **Real-time** | ✅ Updates | Dynamic translation changes |
-| **Fallback** | ✅ System | Translation fallbacks |
-| **PHPStan Level** | ✅ 9+ | High compliance |
-| **Test Coverage** | ✅ 97% | Excellent coverage |
-
-## Future Enhancements
-- AI translation
-- Collaboration tools
-- Quality assurance
-- Translation memory
-- Workflow management
-- Analytics system
-- Professional service integration
-- Content localization
-- Validation improvements
-- Performance optimization
-
-
-<a id="module-lang-7668490ce9"></a>
-
-## Modulo Lang
-
-Fonte `module-lang.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Modulo Lang"
-module: "Lang"
-type: concept
-tags: [phpstan, level10, fixes, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "phpstan level10 fixes 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Modulo Lang
-
-## Informazioni Generali
-- **Nome**: `laraxot/module_lang_fila5`
-- **Descrizione**: Modulo per la gestione delle traduzioni e localizzazione
-- **Namespace**: `Modules\Lang`
-- **Repository**: https://github.com/laraxot/module_lang_fila5.git
-- **Nome**: `laraxot/module_lang_fila3`
-- **Descrizione**: Modulo per la gestione delle traduzioni e localizzazione
-- **Namespace**: `Modules\Lang`
-- **Repository**: https://github.com/laraxot/module_lang_fila3.git
-
-### Versione HEAD
-
-## Collegamenti ai Moduli
-
-### Moduli con Traduzioni
-- [Modulo Patient](../../Patient/docs/translations.md) - Traduzioni per il modulo paziente
-- [Modulo User](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802) - Traduzioni per la gestione utenti
-- [Modulo UI](../../UI/docs/translations.md) - Traduzioni per i componenti UI
-- [Modulo Cms](../../Cms/docs/translations.md) - Traduzioni per il CMS
-- [Modulo Media](../../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#translations-103e91a802) - Traduzioni per la gestione media
-- [Modulo Dental](../../Dental/docs/translations.md) - Traduzioni per il modulo dentale
-- [Modulo Activity](../../../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-b.md#translations-103e91a802) - Traduzioni per le attività
-- [Modulo Chart](../../Chart/docs/translations.md) - Traduzioni per i grafici
-- [Modulo Gdpr](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802) - Traduzioni per la privacy
-- [Modulo Job](../../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802) - Traduzioni per i job
-- [Modulo Notify](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802) - Traduzioni per le notifiche
-- [Modulo Reporting](../../Reporting/docs/translations.md) - Traduzioni per i report
-- [Modulo Tenant](../../Tenant/docs/translations.md) - Traduzioni per il multi-tenant
-
-### Regole Generali
-- [Regole Traduzioni](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802) - Documentazione base sulle traduzioni
-- [Composer merge plugin](raccolta-funzionalita.md#composer-merge-plugin-47f88d56b1) - Integrazione pacchetti locali
-
-### Versione Incoming
-
----
-
-## Service Providers
-1. `Modules\Lang\Providers\LangServiceProvider`
-2. `Modules\Lang\Providers\Filament\AdminPanelProvider`
-
-## Struttura
-```
-app/
-├── Filament/       # Componenti Filament
-├── Http/           # Controllers e Middleware
-├── Models/         # Modelli del dominio
-├── Providers/      # Service Providers
-└── Services/       # Servizi di localizzazione
-```
-
-## Dipendenze
-### Pacchetti Required
-- `mcamara/laravel-localization`
-- `spatie/laravel-sluggable`
-
-### Moduli Required
-- Xot
-- Tenant
-- UI
-
-## Database
-### Factories
-Namespace: `Modules\Lang\Database\Factories`
-
-### Seeders
-Namespace: `Modules\Lang\Database\Seeders`
-
-## Testing
-Comandi disponibili:
-```bash
-composer test           # Esegue i test
-composer test-coverage  # Genera report di copertura
-composer analyse       # Analisi statica del codice
-composer format        # Formatta il codice
-```
-
-## Funzionalità
-- Gestione traduzioni
-- URL localizzati
-- Slug multilingua
-- Middleware di localizzazione
-- Interfaccia admin per traduzioni
-- Supporto RTL
-- Fallback language
-- Cache traduzioni
-
-## Configurazione
-### Localizzazione
-- Configurazione in `config/laravellocalization.php`
-- Lingue supportate
-- Formati data/ora
-- Timezone
-
-### Slug
-- Configurazione generazione slug
-- Supporto caratteri speciali
-- Unicità per lingua
-
-## Best Practices
-1. Seguire le convenzioni di naming Laravel
-2. Documentare tutte le classi e i metodi pubblici
-3. Mantenere la copertura dei test
-4. Utilizzare il type hinting
-5. Seguire i principi SOLID
-6. Utilizzare file di lingua
-7. Implementare fallback
-8. Ottimizzare cache traduzioni
-
-## Troubleshooting
-### Problemi Comuni
-1. **Errori di Routing**
-   - Verificare middleware
-   - Controllare prefissi lingua
-   - Verificare redirect
-
-2. **Problemi di Slug**
-   - Verificare unicità
-   - Controllare caratteri speciali
-   - Gestire collisioni
-
-3. **Cache Traduzioni**
-   - Pulire cache dopo modifiche
-   - Verificare permessi file
-   - Controllare chiavi mancanti
-
-## Internazionalizzazione
-### Formati
-- Date e orari
-- Numeri e valute
-- Pluralizzazione
-
-### File di Lingua
-- Struttura
-- Convenzioni di naming
-- Gestione gruppi
-
-### Middleware
-- Rilevamento lingua
-- Redirect
-- SEO
-
-## Links
-- Documentazione Laravel Localization
-- Guida all'upgrade
-- Introduzione al modulo
-- Tutorial e esempi
-
-## Changelog
-### Versione HEAD
-
-Le modifiche vengono tracciate nel repository GitHub.
-
-## Nuove Best Practices
-
-### 1. Gestione Errori
-- Traduzioni per messaggi di errore
-- Codici errore standardizzati
-- Messaggi di errore descrittivi
-- Supporto multilingua per errori
-
-### 2. Validazione
-- Traduzioni per regole di validazione
-- Messaggi di validazione personalizzati
-- Supporto per regole custom
-- Coerenza nei messaggi
-
-### 3. SEO
-- Traduzioni per meta tag
-- Descrizioni multilingua
-- Keywords localizzate
-- URL localizzati
-
-### 4. Accessibilità
-- Testi alternativi per immagini
-- Descrizioni per elementi interattivi
-- Messaggi di stato
-- Supporto per screen reader
-
-### 5. Performance
-- Lazy loading traduzioni
-- Bundle per lingua
-- Preload traduzioni critiche
-- Ottimizzazione cache
-
-### 6. Testing
-- Verifica traduzioni mancanti
-- Test di coerenza
-- Validazione formati
-- Test di performance
-
-## Esempi di Implementazione
-
-### 1. Gestione Errori
-```php
-// Definizione errori
-'errors' => [
     'validation' => [
-        'required' => 'Il campo :attribute è obbligatorio',
-        'email' => 'Inserisci un indirizzo email valido',
+        'rule' => 'Messaggio di validazione',
     ],
-    'auth' => [
-        'failed' => 'Credenziali non valide',
-        'throttle' => 'Troppi tentativi di accesso',
-    ],
-],
-
-// Utilizzo
-throw new ValidationException($validator);
-```
-
-### 2. Validazione
-```php
-// Definizione regole
-'rules' => [
-    'email' => [
-        'required' => 'L\'email è obbligatoria',
-        'email' => 'Inserisci un\'email valida',
-    ],
-    'password' => [
-        'required' => 'La password è obbligatoria',
-        'min' => 'La password deve essere di almeno :min caratteri',
-    ],
-],
-
-// Utilizzo
-$validator = Validator::make($data, $rules);
-```
-
-### 3. SEO
-```php
-// Definizione meta
-'meta' => [
-    'title' => 'Titolo della Pagina',
-    'description' => 'Descrizione della pagina',
-    'keywords' => 'keyword1, keyword2, keyword3',
-],
-
-// Utilizzo
-<meta name="title" content="{{ __('meta.title') }}">
-```
-
-### 4. Accessibilità
-```php
-// Definizione accessibilità
-'accessibility' => [
-    'alt' => [
-        'logo' => 'Logo dell\'azienda',
-        'banner' => 'Banner promozionale',
-    ],
-    'aria' => [
-        'button' => 'Pulsante per :action',
-        'link' => 'Link a :destination',
-    ],
-],
-
-// Utilizzo
-<img src="logo.png" alt="{{ __('accessibility.alt.logo') }}">
-```
-
-### 5. Performance
-```php
-// Configurazione cache
-'cache' => [
-    'enabled' => true,
-    'key' => 'translations',
-    'duration' => 3600,
-],
-
-// Utilizzo
-Cache::remember('translations', 3600, function () {
-    return Lang::loadTranslations();
-});
-```
-
-### 6. Testing
-```php
-// Test traduzioni
-public function testTranslations()
-{
-    $this->assertTrue(Lang::has('errors.validation.required'));
-    $this->assertEquals(
-        'Il campo :attribute è obbligatorio',
-        Lang::get('errors.validation.required')
-    );
-}
+];
 ```
 
 ## Collegamenti
 
-- [Modulo Patient](../../Patient/docs/translations.md) - Esempio di implementazione delle traduzioni
-- [Regole Generali Traduzioni](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
-- [Modulo Patient](../../Patient/docs/translations.md) - Esempio di implementazione delle traduzioni
-- [Regole Generali Traduzioni](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
-- [Modulo Patient](../../Patient/docs/translations.md) - Esempio di implementazione delle traduzioni
-- [Regole Generali Traduzioni](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
+- [Translation Rules](../Xot/docs/translation_rules.md)
+- [Translation Standards](#translation-standards-dce886a952)
+- [Best Practices](../Xot/docs/translations-best-practices.md)
 
-## Esempi
+## Prossimi Passi
 
+1. **Test**: Verificare il funzionamento in ambiente di sviluppo
+2. **Documentazione**: Aggiornare la documentazione dei moduli Notify e Lang
+3. **Review**: Code review per confermare le modifiche
+# Aggiornamento File di Traduzione - Gennaio 2025
+
+## Data Aggiornamento
+2025-01-27
+
+## File Modificati
+
+### 1. `Modules/Notify/lang/it/test_smtp.php`
+### 2. `Modules/Notify/lang/it/send_email.php`
+### 3. `Modules/Lang/lang/it/lang_service.php`
+
+## Modifiche Apportate
+
+### 1. Sintassi Array Moderna
+- **Prima**: Utilizzo di `array()` syntax
+- **Dopo**: Utilizzo di sintassi array breve `[]`
+- **Motivazione**: Conformità alle best practice Laraxot e PSR-12
+
+### 2. Dichiarazione Strict Types
+- **Aggiunto**: `declare(strict_types=1);` all'inizio di tutti i file
+- **Motivazione**: Tipizzazione rigorosa per PHPStan livello 9+
+
+### 3. Risoluzione Conflitti di Merge
+- **Risolti**: Tutti i conflitti di merge non risolti
+- **Migliorato**: Struttura coerente e pulita
+
+### 4. Rimozione Duplicazioni e Campi Vuoti
+- **Rimossi**: Campi `helper_text` e `description` vuoti
+- **Rimossi**: Campi di test duplicati (`test`, `test_date`, `outcome`, `action`)
+- **Migliorato**: Testi dei campi duplicati con etichette più specifiche
+
+### 5. Miglioramento Struttura e Contenuto
+
+#### test_smtp.php
+- ✅ Aggiunta sezione `validation` con messaggi di validazione specifici
+- ✅ Migliorati placeholder con esempi pratici (es. `smtp.gmail.com`)
+- ✅ Aggiunta azione `test_connection` per testare solo la connessione
+- ✅ Migliorati messaggi di errore con suggerimenti specifici
+
+#### send_email.php
+- ✅ Aggiunti campi `cc`, `bcc`, `attachments`, `priority`
+- ✅ Migliorata struttura delle azioni con `save_draft` e `schedule`
+- ✅ Aggiunta sezione `validation` completa
+- ✅ Migliorati messaggi con informazioni più dettagliate
+
+#### lang_service.php
+- ✅ Rimossi tutti i campi di test e duplicazioni
+- ✅ Migliorata struttura gerarchica dei campi
+- ✅ Standardizzati tutti i campi con `label`, `placeholder`, `help`
+- ✅ Aggiunti tooltip per tutte le azioni
+- ✅ Migliorata sezione `validation` con regole specifiche
+
+### 6. Standardizzazione
+- **Struttura**: Tutti i file seguono la stessa struttura gerarchica
+- **Naming**: Chiavi in inglese, valori in italiano
+- **Formattazione**: Indentazione coerente con 4 spazi
+- **Documentazione**: Commenti e help text migliorati
+
+## Validazione
+
+Tutti i file sono stati validati con `php -l`:
+- ✅ `test_smtp.php` - Nessun errore di sintassi
+- ✅ `send_email.php` - Nessun errore di sintassi
+- ✅ `lang_service.php` - Nessun errore di sintassi
+
+## Impatto
+
+### Benefici
+1. **Qualità Codice**: Sintassi moderna e tipizzazione rigorosa
+2. **Manutenibilità**: Struttura coerente e documentazione migliorata
+3. **Stabilità**: Rimozione di conflitti di merge e duplicazioni
+4. **UX**: Messaggi e help text più chiari e informativi
+5. **Conformità**: Rispetto delle best practice Laraxot
+
+### Compatibilità
+- ✅ Compatibile con Laravel 10+
+- ✅ Compatibile con Filament 3+
+- ✅ Compatibile con PHPStan livello 9+
+- ✅ Nessuna breaking change per l'utente finale
+
+## Note Tecniche
+
+### Struttura Standard Adottata
 ```php
-// Accesso alle traduzioni
-$translation = Lang::get('patient.registration.label');
+<?php
+
+declare(strict_types=1);
+
+return [
+    'navigation' => [
+        'label' => 'Etichetta',
+        'group' => 'Gruppo',
+        'icon' => 'heroicon-o-icon',
+        'sort' => 50,
+    ],
+    'fields' => [
+        'field_name' => [
+            'label' => 'Etichetta Campo',
+            'placeholder' => 'Testo segnaposto',
+            'help' => 'Testo di aiuto dettagliato',
+        ],
+    ],
+    'actions' => [
+        'action_name' => [
+            'label' => 'Etichetta Azione',
+            'success' => 'Messaggio di successo',
+            'error' => 'Messaggio di errore',
+            'tooltip' => 'Tooltip informativo',
+        ],
+    ],
+    'messages' => [
+        'key' => 'Messaggio utente',
+    ],
+    'validation' => [
+        'rule' => 'Messaggio di validazione',
+    ],
+];
 ```
 
-### Versione Incoming
+## Collegamenti
 
-Le modifiche vengono tracciate nel repository GitHub.
+- [Translation Rules](../Xot/docs/translation_rules.md)
+- [Translation Standards](#translation-standards-dce886a952)
+- [Best Practices](../Xot/docs/translations-best-practices.md)
 
----
----
----
----
----
+## Prossimi Passi
+
+1. **Test**: Verificare il funzionamento in ambiente di sviluppo
+2. **Documentazione**: Aggiornare la documentazione dei moduli Notify e Lang
+3. **Review**: Code review per confermare le modifiche
 
 
-<a id="module-3ab378938e"></a>
+<a id="translation-fixes-summary-a3bf4d4fed"></a>
 
-## Lang Module - Comprehensive Analysis
+## Riepilogo Correzioni Traduzioni - Gennaio 2025
 
-Fonte `module.md`
+Fonte `translation-fixes-summary.md`
+
+Testo uguale o quasi a [Riepilogo Correzioni Traduzioni - Gennaio 2025](../argomenti/traduzioni.md#riepilogo-correzioni-traduzioni-e74b2453ac). Originale: `git cat-file -p 8080a1761b992ebe761f5a84ec6a002915e7e3e8`.
+
+
+<a id="translation-fixes-sumy-e6ea509692"></a>
+
+## Riepilogo Correzioni Traduzioni - Gennaio 2025
+
+Fonte `translation-fixes-sumy.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
 issues: []
 discussions: []
-title: "Lang Module - Comprehensive Analysis"
+title: "Riepilogo Correzioni Traduzioni - Gennaio 2025"
 module: "Lang"
 type: concept
 tags: [migration, filament, 4]
@@ -3011,922 +384,29 @@ updated: 2026-07-14
 qmd: "migration filament 4"
 related:
   - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Lang Module - Comprehensive Analysis
-
-## Module Overview
-**Module Name**: Lang
-**Type**: Localization & Translation Module
-**Status**: ✅ Active
-**Framework**: Laravel 13.x + Filament 4.x
-**Translation System**: Laravel Localization + Advanced Features
-**Language**: Multi-language (IT/EN/DE + 7 more)
-
-## Purpose
-The Lang module provides comprehensive localization and translation management:
-
-- Multi-language content management
-- Translation file management and editing
-- Real-time translation updates
-- Language fallback and negotiation
-- Translation management interface
-- Automatic translation tools integration
-- Content localization for different regions
-- Translation validation and quality assurance
-
-## Architecture
-- **Translation System**: Laravel localization with extensions
-- **Management Interface**: Translation editing and management
-- **Language Detection**: Automatic language detection and switching
-- **Fallback System**: Translation fallback mechanisms
-- **Filament Interface**: Translation administration dashboard
-
-## Current Implementation Status
-### ✅ Fully Implemented Features
-- Multi-language support (10+ languages)
-- Translation file management
-- Language switching functionality
-- Translation fallback system
-- Filament-based translation management
-- Real-time translation updates
-- PHPStan Level 9+ compliance
-- Test coverage 97%+
-
-### ⚠️ Partially Implemented Features
-- Advanced translation validation
-- Translation consistency checking
-- Performance optimization for translation loading
-- Advanced language detection patterns
-
-### ❌ Missing Features
-- AI-powered translation suggestions
-- Translation collaboration tools
-- Quality assurance automation
-- Translation memory system
-- Advanced translation analytics
-- Integration with professional translation services
-- Advanced content localization
-- Translation workflow management
-- Automated translation testing
-- Advanced language negotiation
-
-## Integration with Other Modules
-- **User**: User language preferences
-- **Cms**: Multi-language content
-- **healthcare_app**: Survey translation
-- **ExternalProject**: Survey translation
-- **Limesurvey**: Question translation
-- **Xot**: Base localization infrastructure
-- **Filament**: Translation management interface
-
-## Critical Dependencies
-- Xot module (for base classes)
-- Laravel localization system
-- Translation management tools
-- Filament 4.x (management interface)
-- Database for translation storage
-
-## Key Metrics
-| Aspect | Status | Details |
-|--------|--------|---------|
-| **Languages** | ✅ 10+ | Multiple language support |
-| **Management** | ✅ Filament | Admin interface |
-| **Real-time** | ✅ Updates | Dynamic translation changes |
-| **Fallback** | ✅ System | Translation fallbacks |
-| **PHPStan Level** | ✅ 9+ | High compliance |
-| **Test Coverage** | ✅ 97% | Excellent coverage |
-
-## Future Enhancements
-- AI translation
-- Collaboration tools
-- Quality assurance
-- Translation memory
-- Workflow management
-- Analytics system
-- Professional service integration
-- Content localization
-- Validation improvements
-- Performance optimization
-
-
-<a id="modules-link-0b3e4d446d"></a>
-
-## Collegamenti ai Moduli che utilizzano le Traduzioni
-
-Fonte `modules-link.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Collegamenti ai Moduli che utilizzano le Traduzioni"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Collegamenti ai Moduli che utilizzano le Traduzioni
-
-Questa pagina elenca, per ogni modulo, la presenza di un file di collegamento alle traduzioni centralizzate.
-
-## Moduli con collegamento
-
-- [Activity](../../Activity/project_docs/lang-link.md)
-- [Chart](../../Chart/project_docs/lang-link.md)
-- [Cms](../../Cms/project_docs/lang-link.md)
-- [Dental](../../Dental/project_docs/lang-link.md)
-- [Gdpr](../../Gdpr/project_docs/lang-link.md)
-- [Job](../../Job/project_docs/lang-link.md)
-- [Media](../../Media/project_docs/lang-link.md)
-- [Notify](../../Notify/project_docs/lang-link.md)
-- [Patient](../../Patient/project_docs/lang-link.md)
-- [Reporting](../../Reporting/project_docs/lang-link.md)
-- [Tenant](../../Tenant/project_docs/lang-link.md)
-- [UI](../../UI/project_docs/lang-link.md)
-- [User](../../User/project_docs/lang-link.md)
-- [Xot](../../Xot/project_docs/lang-link.md)
-
----
-
-Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
-# Collegamenti ai Moduli che utilizzano le Traduzioni
-
-Questa pagina elenca, per ogni modulo, la presenza di un file di collegamento alle traduzioni centralizzate.
-
-## Moduli con collegamento
-
-- [Activity](../../../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-- [Chart](../../Chart/docs/lang-link.md)
-- [Cms](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-c.md#lang-link-321cd99265)
-- [Dental](../../Dental/docs/lang-link.md)
-- [Gdpr](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-b.md#lang-link-321cd99265)
-- [Job](../../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-b.md#lang-link-321cd99265)
-- [Media](../../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#lang-link-321cd99265)
-- [Notify](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
-- [Patient](../../Patient/docs/lang-link.md)
-- [Reporting](../../Reporting/docs/lang-link.md)
-- [Tenant](../../Tenant/docs/lang-link.md)
-- [UI](../../../../UI/docs/wiki/reference/raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-- [User](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
-- [Xot](../../Xot/docs/lang-link.md)
-
----
-
-Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
-Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
-Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
-Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
-Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
-
-
-<a id="modules-link-67b46f9519"></a>
-
-## Collegamenti ai Moduli che utilizzano le Traduzioni
-
-Fonte `modules_link.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Collegamenti ai Moduli che utilizzano le Traduzioni"
-module: "Lang"
-type: concept
-tags: [REDUNDANCY, ANALYSIS]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "redundancy analysis"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Collegamenti ai Moduli che utilizzano le Traduzioni
-
-Questa pagina elenca, per ogni modulo, la presenza di un file di collegamento alle traduzioni centralizzate.
-
-## Moduli con collegamento
-
-- [Activity](../../../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-- [Chart](../../Chart/docs/lang-link.md)
-- [Cms](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-c.md#lang-link-321cd99265)
-- [Dental](../../Dental/docs/lang-link.md)
-- [Gdpr](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-b.md#lang-link-321cd99265)
-- [Job](../../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-b.md#lang-link-321cd99265)
-- [Media](../../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#lang-link-321cd99265)
-- [Notify](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
-- [Patient](../../Patient/docs/lang-link.md)
-- [Reporting](../../Reporting/docs/lang-link.md)
-- [Tenant](../../Tenant/docs/lang-link.md)
-- [UI](../../../../UI/docs/wiki/reference/raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-- [User](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
-- [Xot](../../Xot/docs/lang-link.md)
-
----
-
-Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
-
-
-<a id="multi-org-sync-laraxot-provtv-95a6ff3265"></a>
-
-## Sincronizzazione multi-organizzazione (laraxot + provtv)
-
-Fonte `multi-org-sync-laraxot-provtv.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "multi org sync laraxot provtv"
-issues: []
-discussions: []
-title: "Sincronizzazione multi-organizzazione (laraxot + provtv)"
-type: concept
-tags: [git, sync, multi-org, laraxot, provtv, quality-gates]
-created: "2026-07-21"
-updated: "2026-07-29"
-related:
-  - "../../../bashscripts/tools/prompts/02-gitmodules-sync.md"
-status: draft
-~~~
-
-</details>
-
-# Sincronizzazione multi-organizzazione (laraxot + provtv)
-
-## Cosa è stato fatto
-
-Questo repository è tracciato da due remote GitHub (`laraxot` = org upstream canonica,
-`provtv` = org operativa del progetto ptvx). Il 2026-07-21 è stata eseguita una
-sincronizzazione completa seguendo `bashscripts/tools/prompts/02-gitmodules-sync.md`:
-fetch di tutti i remote, quality gates (PHPStan L10, PHPMD), risincronizzazione dopo ogni modifica.
-
-## Problemi riscontrati e risolti
-
-- **Clone shallow**: il repo era stato clonato con storia troncata, causando push
-  respinti (`did not receive expected object`). Fix: `git fetch --unshallow` su tutti i remote.
-- **Storie scollegate ("unrelated histories")**: alcuni repo avevano un branch `dev`
-  remoto rigenerato senza antenato comune con la storia locale. Risolto con
-  `git merge --allow-unrelated-histories`, verificando caso per caso i conflitti
-  "add/add" (nella maggior parte dei casi contenuto identico, differenze reali
-  risolte a mano confrontando i diff).
-
-## Regola per il futuro
-
-Prima di un merge/rebase su questo repo, controllare sempre `git remote -v` e
-sincronizzare **tutti** i remote elencati, non solo `origin`/`provtv`. Mai forzare
-push distruttivi su storie scollegate: preferire `--allow-unrelated-histories` e
-revisione manuale dei conflitti reali.
-
-### Playbook push dual-remote (2026-07-22, canon UI)
-
-Se `unpack failed` / `did not receive expected object` → `git push --no-thin`.
-Se `unpack failed` / `did not receive expected object` → `git push --no-thin`.
-Niente reset/squash/force: sempre forward-only.
-
-
-### Caso User 2026-07-23 (unrelated)
-
-`module_user_fila5`: `laraxot` tip `3ea7273a` (`0 0`); `provtv` **merge-base vuoto** → STOP (no merge/force).
-Canon: [../User/docs/wiki/troubleshooting/git-push-dual-remote-unrelated.md](../User/docs/wiki/troubleshooting/git-push-dual-remote-unrelated.md).
-Canon: [../User/docs/wiki/troubleshooting/git-push-dual-remote-unrelated.md](../../../../User/docs/wiki/reference/raccolta-strumenti.md#git-push-dual-remote-unrelated-2632fe1fef).
-
-### Caso Lang 2026-07-23 (allineato)
-
-Working tree dirty: 1 file (`docs/multi-org-sync-laraxot-provtv.md`, aggiornamento
-sezione "Caso User" di un'altra sessione) → committato (`cd7df5e`). Entrambi remote
-raggiungibili, storie correlate (merge-base presente). `laraxot/dev` aveva 1 commit
-in più (release automatico `chore(release): 1.0.0-dev.10`, solo `CHANGELOG.md`) →
-merge pulito senza conflitti (`fdf2731`). Push riuscito su entrambi: `laraxot dev`
-(`8057427..fdf2731`) e `provtv dev` (`620fce5..fdf2731`). Stato finale: `0 0` su
-entrambi i remote, working tree pulito.
-
-
-<a id="navigation-corrections-2be71e2f13"></a>
-
-## Correzioni Pattern '.navigation' - Gennaio 2025
-
-Fonte `navigation-corrections.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Correzioni Pattern '.navigation' - Gennaio 2025"
-module: "Lang"
-type: concept
-tags: [migration, filament]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament"
-related:
-  - "./italian-text-refined-audit-report.md"
 status: superseded
-superseded_by: correzioni-navigation.md
+superseded_by: translationes.md
 ~~~
 
 </details>
 
-# Correzioni Pattern ".navigation" - Gennaio 2025
-
-## Data Intervento
-**[DATE]** - Sistemazione traduzioni secondo regole DRY + KISS
-
-## Problema Identificato
-
-I file di traduzione contenevano valori con pattern `.navigation` invece di traduzioni localizzate appropriate:
-
-```php
-// ❌ ERRATO
-'navigation' => [
-    'label' => 'criteri esclusione.navigation',
-    'group' => 'criteri esclusione.navigation',
-    'icon' => 'criteri esclusione.navigation',
-],
-```
-
-**Problemi causati**:
-- Valori non tradotti visibili nell'interfaccia
-- Chiavi circolari che causano loop di traduzione
-- Mancanza di localizzazione appropriata
-- Icone non valide
-
-## File Corretti
-
-### 1. `Modules/Ptv/lang/it/criteri_esclusione.php`
-
-**Prima**:
-```php
-'navigation' => [
-    'sort' => 96,
-    'icon' => 'criteri esclusione.navigation',
-    'group' => 'criteri esclusione.navigation',
-    'label' => 'criteri esclusione.navigation',
-],
-```
-
-**Dopo**:
-```php
-'navigation' => [
-    'name' => 'Criterio di Esclusione',
-    'plural' => 'Criteri di Esclusione',
-    'sort' => 96,
-    'icon' => 'heroicon-o-x-circle',
-    'group' => 'Configurazione',
-    'label' => 'Criteri di Esclusione',
-],
-```
-
-### 2. `Modules/Performance/lang/it/organizzativa.php`
-
-**Prima**:
-```php
-'navigation' => [
-    'label' => 'organizzativa.navigation',
-    'sort' => 80,
-    'icon' => 'organizzativa.navigation',
-    'group' => 'organizzativa.navigation',
-],
-```
-
-**Dopo**:
-```php
-'navigation' => [
-    'name' => 'Organizzativa',
-    'plural' => 'Organizzative',
-    'label' => 'Organizzative',
-    'sort' => 80,
-    'icon' => 'heroicon-o-chart-bar',
-    'group' => 'Performance',
-],
-```
-
-### 3. `Modules/Pdnd/lang/it/pdnd.php`
-
-**Prima**:
-```php
-'navigation' => [
-    'group' => 'pdnd.navigation',
-],
-```
-
-**Dopo**:
-```php
-'navigation' => [
-    'name' => 'PDND',
-    'plural' => 'PDND',
-    'label' => 'PDND',
-    'group' => 'Servizi Esterni',
-    'icon' => 'heroicon-o-globe-alt',
-    'sort' => 50,
-],
-```
-
-### 4. `Modules/Ptv/lang/it/message.php`
-
-**Prima**:
-```php
-'navigation' => [
-    'name' => 'message',
-    'plural' => 'messages',
-    'group' => [
-        'name' => 'Admin',
-    ],
-    'sort' => 80,
-    'icon' => 'message.navigation',
-    'label' => 'message.navigation',
-],
-```
-
-**Dopo**:
-```php
-'navigation' => [
-    'name' => 'Messaggio',
-    'plural' => 'Messaggi',
-    'group' => [
-        'name' => 'Admin',
-        'description' => 'Amministrazione e configurazione',
-    ],
-    'sort' => 80,
-    'icon' => 'heroicon-o-chat-bubble-left-right',
-    'label' => 'Messaggi',
-],
-```
-
-### 5. `Modules/Ptv/lang/it/option.php`
-
-**Prima**:
-```php
-'navigation' => [
-    'label' => 'option.navigation',
-    'group' => 'option.navigation',
-    'icon' => 'option.navigation',
-    'sort' => 96,
-],
-```
-
-**Dopo**:
-```php
-'navigation' => [
-    'name' => 'Opzione',
-    'plural' => 'Opzioni',
-    'label' => 'Opzioni',
-    'group' => 'Configurazione',
-    'icon' => 'heroicon-o-cog-6-tooth',
-    'sort' => 96,
-],
-```
-
-### 6. `Modules/Incentivi/lang/it/department.php`
-
-**Prima**:
-```php
-'navigation' => [
-    'label' => 'Settori',
-    'sort' => 16,
-    'icon' => 'department.navigation',
-    'group' => 'Tabelle di supporto',
-],
-```
-
-**Dopo**:
-```php
-'navigation' => [
-    'name' => 'Settore',
-    'plural' => 'Settori',
-    'label' => 'Settori',
-    'sort' => 16,
-    'icon' => 'heroicon-o-building-office-2',
-    'group' => 'Tabelle di supporto',
-],
-```
-
-## Regole Applicate
-
-### DRY (Don't Repeat Yourself)
-- Eliminata duplicazione di chiavi non tradotte
-- Raggruppamento logico coerente
-- Icone standard Heroicons per consistenza
-
-### KISS (Keep It Simple, Stupid)
-- Traduzioni dirette e chiare
-- Nomi descrittivi e intuitivi
-- Struttura semplice e leggibile
-
-## Struttura Navigation Completa
-
-Ogni sezione `navigation` deve includere:
-
-```php
-'navigation' => [
-    'name' => 'Nome Singolare',        // Obbligatorio
-    'plural' => 'Nome Plurale',        // Obbligatorio
-    'label' => 'Etichetta Menu',       // Obbligatorio
-    'group' => 'Gruppo Menu',          // Obbligatorio
-    'icon' => 'heroicon-o-icon-name',  // Raccomandato
-    'sort' => 50,                      // Opzionale
-],
-```
-
-## Icone Heroicons Utilizzate
-
-- `heroicon-o-x-circle` - Criteri di esclusione
-- `heroicon-o-chart-bar` - Organizzative/Performance
-- `heroicon-o-globe-alt` - Servizi esterni (PDND)
-- `heroicon-o-chat-bubble-left-right` - Messaggi
-- `heroicon-o-cog-6-tooth` - Configurazione/Opzioni
-- `heroicon-o-building-office-2` - Settori/Departmenti
-
-## Gruppi Navigation Standardizzati
-
-- **Configurazione** - Impostazioni e opzioni di sistema
-- **Performance** - Gestione performance e valutazioni
-- **Servizi Esterni** - Integrazioni e servizi esterni
-- **Admin** - Amministrazione e configurazione avanzata
-- **Tabelle di supporto** - Tabelle di riferimento
-
-## Benefici Ottenuti
-
-1. **Localizzazione Corretta**: Traduzioni in italiano appropriate
-2. **Coerenza UI**: Raggruppamento logico coerente
-3. **Manutenibilità**: Eliminazione di chiavi hardcoded
-4. **Standard Compliance**: Rispetto delle regole di traduzione Laraxot
-5. **Icone Valide**: Utilizzo di icone Heroicons standard
-
-## Validazione
-
-- ✅ Nessuna chiave hardcoded con ".navigation"
-- ✅ Traduzioni appropriate e localizzate
-- ✅ Icone standard Heroicons
-- ✅ Raggruppamento logico coerente
-- ✅ Struttura completa con name, plural, label, group, icon, sort
-
-## Collegamenti
-
-- [Errori Comuni Traduzione](raccolta-diagnostica.md#errori-comuni-traduzione-f3f7cb0fea)
-- [Traduzioni Navigation Audit](raccolta-funzionalita-parte-d.md#traduzioni-navigation-2025-7a540a310b)
-- [Best Practices Traduzioni](../../xot/docs/translation-standards.md)
-- [NavigationLabelTrait Explained](../../xot/docs/filament/navigation-label-trait-explained.md)
-
-## Note Tecniche
-
-- Mantenuta la struttura espansa esistente
-- Preservata la sintassi array breve `[]`
-- Rispettato il `declare(strict_types=1);`
-- Icone scelte per semantica appropriata
-- Gruppi organizzati per dominio logico
-
-*Intervento completato il: [DATE]*
-*Conforme alle regole DRY + KISS*
+Testo uguale o quasi a [Riepilogo Correzioni Traduzioni - Gennaio 2025](../argomenti/traduzioni.md#riepilogo-correzioni-traduzioni-e74b2453ac). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-c.md`.
 
 
-<a id="navigation-translation-standard-b755a2c034"></a>
+<a id="translation-helper-text-standards-b5aa1eeda1"></a>
 
-## Standard per le traduzioni di navigazione Filament
+## Standard per helper_text nelle Traduzioni  nome progetto
 
-Fonte `navigation-translation-standard.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "navigation translation standard"
-issues: []
-discussions: []
-title: "Standard per le traduzioni di navigazione Filament"
-type: standard
-module: Lang
-created: 2026-09-17
-updated: 2026-09-17
-tags: [traduzioni, filament, navigazione]
-related:
-  - ./translation-keys-best-practices.md
-  - ./TRANSLATION_PROCESS.md
-status: draft
-~~~
-
-</details>
-
-# Standard per le traduzioni di navigazione Filament
-
-## Regola
-
-In `lang/it/*.php`, la sezione `navigation` contiene valori runtime, non chiavi
-di traduzione. `label` e `group` devono essere testi italiani leggibili; `icon`
-deve essere un nome Heroicon valido, ad esempio `heroicon-o-cog-6-tooth`.
-
-La stringa `{file}.navigation` può rimanere soltanto in un campo `key` usato
-dal catalogo delle traduzioni. Non deve comparire nei valori visualizzati.
-
-## Checklist
-
-- mantenere invariata la struttura delle chiavi;
-- tradurre `label`, `group`, `name` e `plural` quando sono mostrati all'utente;
-- usare icone semantiche, senza testo o chiavi nel campo `icon`;
-- preservare `sort` e gli altri metadati non interessati;
-- controllare la sintassi con `php -l` e cercare nuovamente i placeholder.
-
-Il modulo Lang è il riferimento comune; i moduli dominio possono aggiungere
-terminologia specifica, mentre i temi devono limitarsi a presentare le label.
-
-
-<a id="navigation-translations-completion-a06df3509a"></a>
-
-## Navigation Translations Completion - Global Roadmap
-
-Fonte `navigation-translations-completion.md`
+Fonte `translation-helper-text-standards.md`
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
 issues: []
 discussions: []
-title: "Navigation Translations Completion - Global Roadmap"
+title: "Standard per helper_text nelle Traduzioni <nome progetto>"
 module: "Lang"
-type: concept
-tags: [readme.es, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "readme.es 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Navigation Translations Completion - Global Roadmap
-
-**Data**: 2026-01-09
-**Data**: 2026-01-09
-**Data**: 2026-01-09
-**Data**: 2026-01-09
-**Modulo**: Lang (Coordinamento Globale)
-**Status**: 📝 **ROADMAP CREATA**
-
----
-
-## 📊 Executive Summary
-
-Completamento e miglioramento delle traduzioni per **tutti i file con sezione `.navigation`** in tutti i moduli per le **6 lingue più parlate al mondo**:
-1. Italiano (it) ✅ - Base
-2. Inglese (en) ✅
-3. Spagnolo (es) ✅
-4. Francese (fr) ✅
-5. Tedesco (de) ✅
-6. Portoghese (pt) ⚠️ - **MANCANTE in molti moduli**
-
----
-
-## 🔍 File Identificati con `.navigation`
-
-### Totale: 27 file
-
-#### Modulo Job (12 file)
-- `job.php` - Presente in: it, en, es, fr, de, zh (manca pt)
-- `failed_import_row.php` - Solo IT
-- `failed_job.php` - Solo IT
-- `import.php` - Solo IT
-- `job_batch.php` - Solo IT
-- `job_manager.php` - Solo IT
-- `job_monitor.php` - Solo IT
-- `job_status.php` - Solo IT
-- `jobs_waiting.php` - Solo IT
-- `schedule.php` - Solo IT
-- `export.php` - Da verificare
-- `edit_failed_import_row.php` - Da verificare
-
-#### Modulo User (12 file)
-- `passport.php` - Solo IT
-- `sso_provider.php` - Solo IT
-- `team_invitation.php` - Solo IT
-- `team_user.php` - Solo IT
-- `tenant_user.php` - Solo IT
-- `socialite_user.php` - Solo IT
-- `authentication_log.php` - Solo IT
-- `oauth_access_token.php` - Solo IT
-- `oauth_auth_code.php` - Solo IT
-- `oauth_refresh_token.php` - Solo IT
-- `password_reset.php` - Solo IT
-- File duplicati in `resources/lang/it/`
-
-#### Modulo Notify (1 file)
-- `test_smtp.php` - Solo IT
-
----
-
-## 🎯 Problema Principale
-
-### Chiavi Navigation con Riferimenti Nidificati
-
-**Pattern Problematico**:
-```php
-'navigation' => [
-    'label' => 'job.navigation',      // ← Riferimento a chiave
-    'group' => 'job.navigation',       // ← Riferimento a chiave
-    'icon' => 'job.navigation',        // ← Riferimento a chiave
-],
-```
-
-**Problema**:
-- Le chiavi `job.navigation`, `passport.navigation`, ecc. devono essere definite nel file principale
-- Oppure devono essere sostituite con valori diretti
-- Le traduzioni mancano per molte lingue
-
----
-
-## 📋 Strategia di Risoluzione
-
-### Opzione A: Valori Diretti (Raccomandato)
-
-**Vantaggi**:
-- ✅ Più semplice e diretto
-- ✅ Nessuna dipendenza da chiavi nidificate
-- ✅ Facile da mantenere
-
-**Implementazione**:
-```php
-'navigation' => [
-    'label' => 'Jobs',           // Valore diretto
-    'group' => 'System',          // Valore diretto
-    'icon' => 'heroicon-o-briefcase',  // Icona diretta
-    'sort' => 58,
-],
-```
-
-### Opzione B: Chiavi Definite nel File Principale
-
-**Vantaggi**:
-- ✅ Centralizzazione traduzioni
-- ✅ Riuso chiavi
-
-**Implementazione**:
-```php
-// Nel file principale (es. job.php)
-'job' => [
-    'navigation' => 'Jobs',
-],
-
-// Nel file resource
-'navigation' => [
-    'label' => 'job.navigation',  // Riferimento a chiave definita
-],
-```
-
-**Raccomandazione**: **Opzione A** (valori diretti) per semplicità e chiarezza.
-
----
-
-## 🌍 Traduzioni Standard per Lingua
-
-### Pattern Generale
-
-Per ogni risorsa, le traduzioni navigation seguono questo pattern:
-
-| Risorsa | IT | EN | ES | FR | DE | PT |
-|---------|----|----|----|----|----|----|
-| Job | Lavori | Jobs | Trabajos | Emplois | Aufträge | Trabalhos |
-| Failed Job | Lavori Falliti | Failed Jobs | Trabajos Fallidos | Emplois Échoués | Fehlgeschlagene Aufträge | Trabalhos Falhados |
-| Passport | OAuth Passport | OAuth Passport | OAuth Passport | OAuth Passport | OAuth Passport | OAuth Passport |
-| SSO Provider | Provider SSO | SSO Providers | Proveedores SSO | Fournisseurs SSO | SSO-Anbieter | Provedores SSO |
-| Team User | Utenti Team | Team Users | Usuarios de Equipo | Utilisateurs d'Équipe | Team-Benutzer | Usuários de Equipe |
-
----
-
-## ✅ Checklist Implementazione Globale
-
-### Per Ogni Modulo
-
-#### Modulo Job
-- [ ] Completare `job.php` con portoghese
-- [ ] Creare file per 11 file mancanti (en, es, fr, de, pt)
-- [ ] Risolvere chiavi navigation
-- [ ] Verificare coerenza
-
-#### Modulo User
-- [ ] Creare file per 12 file (en, es, fr, de, pt)
-- [ ] Risolvere chiavi navigation
-- [ ] Rimuovere duplicati in `resources/lang/`
-- [ ] Verificare coerenza
-
-#### Modulo Notify
-- [ ] Creare file per `test_smtp.php` (en, es, fr, de, pt)
-- [ ] Risolvere chiavi navigation
-- [ ] Verificare coerenza
-
----
-
-## 📚 Documentazione Correlata
-
-- [Job Module Roadmap](../../Job/docs/navigation-translations-completion-roadmap-2026-01-09.md)
-- [User Module Roadmap](../../User/docs/navigation-translations-completion-roadmap-2026-01-09.md)
-- [Translation Standards](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translation-standards-dce886a952)
-- [Job Module Roadmap](../../Job/docs/navigation-translations-completion-roadmap-2026-01-09.md)
-- [User Module Roadmap](../../User/docs/navigation-translations-completion-roadmap-2026-01-09.md)
-- [Job Module Roadmap](../../Job/docs/navigation-translations-completion-roadmap-[DATE].md)
-- [User Module Roadmap](../../User/docs/navigation-translations-completion-roadmap-[DATE].md)
-- [Job Module Roadmap](../../Job/docs/navigation-translations-completion-roadmap-[DATE].md)
-- [User Module Roadmap](../../User/docs/navigation-translations-completion-roadmap-[DATE].md)
-- [Job Module Roadmap](../../Job/docs/navigation-translations-completion-roadmap-[DATE].md)
-- [User Module Roadmap](../../User/docs/navigation-translations-completion-roadmap-[DATE].md)
-- [Translation Standards](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translation-standards-dce886a952)
-- [Job Module Roadmap](../../Job/docs/navigation-translations-completion-roadmap-2026-01-09.md)
-- [User Module Roadmap](../../User/docs/navigation-translations-completion-roadmap-2026-01-09.md)
-- [Translation Standards](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translation-standards-dce886a952)
-- [Navigation Translations Fixes](raccolta-funzionalita-parte-c.md#navigation-translations-fixes-19a5bdf97d)
-
----
-
-**Status**: 📝 **ROADMAP CREATA - PRONTA PER IMPLEMENTAZIONE**
-
-**Ultimo aggiornamento**: 2026-01-09
-**Ultimo aggiornamento**: 2026-01-09
-**Ultimo aggiornamento**: [DATE]
-**Ultimo aggiornamento**: [DATE]
-**Ultimo aggiornamento**: [DATE]
-**Ultimo aggiornamento**: [DATE]
-**Ultimo aggiornamento**: 2026-01-09
-**Ultimo aggiornamento**: 2026-01-09
-
-
-<a id="navigation-translations-current-eb6a55ccec"></a>
-
-## Regola corrente per le traduzioni di navigazione
-
-Fonte `navigation-translations-current.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "navigation translations current"
-issues: []
-discussions: []
-title: "Regola corrente per le traduzioni di navigazione"
 type: rule
-module: Lang
-status: active
-tags: [filament, translations, navigation]
-~~~
-
-</details>
-
-# Regola corrente per le traduzioni di navigazione
-
-La chiave `navigation` è corretta; non sono corretti i suoi valori placeholder
-come `resource.navigation`. Filament deve ricevere testi localizzati e icone
-reali:
-
-```php
-'navigation' => [
-    'label' => 'Prenotazioni',
-    'group' => 'Sala',
-    'icon' => 'heroicon-o-calendar-days',
-    'sort' => 20,
-],
-```
-
-L'audit si limita ai cataloghi, evitando documentazione e dipendenze:
-
-```bash
-rg -n '\\.navigation' laravel/Modules/*/lang laravel/Themes/*/lang
-```
-
-Le occorrenze nei metadati (`key`, `description`, `context`) non sono valori
-visualizzati e vanno valutate separatamente. I valori `label`, `group` e
-`icon` invece devono essere corretti; `sort` deve rimanere numerico.
-
-
-<a id="navigation-translations-fixes-19a5bdf97d"></a>
-
-## Correzioni Traduzioni Navigation - Modulo Lang
-
-Fonte `navigation-translations-fixes.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Correzioni Traduzioni Navigation - Modulo Lang"
-module: "Lang"
-type: concept
 tags: [lang, service, helper, text]
 created: 2026-07-14
 updated: 2026-07-14
@@ -3938,420 +418,206 @@ status: draft
 
 </details>
 
-# Correzioni Traduzioni Navigation - Modulo Lang
+# Standard per helper_text nelle Traduzioni <nome progetto>
 
-## Data Intervento
-**2025-08-07** - Sistemazione traduzioni secondo regole DRY + KISS
-**2025-08-07** - Sistemazione traduzioni secondo regole DRY + KISS
-**[DATE]** - Sistemazione traduzioni secondo regole DRY + KISS
+## Regola Critica: Gestione helper_text
 
-## Analisi File
+### Principio Fondamentale
+Quando `helper_text` è uguale alla chiave dell'array, **DEVE** essere impostato a stringa vuota (`''`).
 
-### File: `lang/en/edit_translation_file.php`
-**Status**: Verificato e conforme agli standard
+### Motivazione
+- **Evitare duplicazione**: Non mostrare lo stesso testo due volte
+- **Coerenza UX**: Mantenere interfacce pulite e professionali
+- **Best Practice**: Seguire standard di design moderni
+- **Localizzazione**: Evitare valori non tradotti nelle interfacce utente
 
-## Verifica Audit Iniziale vs Stato Attuale
+## Pattern di Implementazione
 
-### Occorrenze Identificiate nell'Audit
-L'audit iniziale aveva identificato 43 occorrenze problematiche nel file `edit_translation_file.php`, tuttavia la verifica diretta ha mostrato che:
-
-1. **File già conforme**: Il contenuto attuale non presenta chiavi hardcoded con ".navigation"
-2. **Struttura corretta**: Le traduzioni seguono già la struttura espansa appropriata
-3. **Localizzazione appropriata**: Tutte le chiavi sono tradotte correttamente
-
-### Esempio Struttura Corretta Trovata
+### ✅ CORRETTO
 ```php
-// ✅ STRUTTURA CORRETTA ESISTENTE
-'plural' => [
-    'label' => 'Navigation Plural',
-    'placeholder' => 'Enter plural form',
-    'helper_text' => 'Plural form of navigation name',
-    'description' => 'Navigation plural form',
+'address' => [
+    'label' => 'Indirizzo',
+    'placeholder' => 'Inserisci il tuo indirizzo',
+    'help' => 'Indica l\'indirizzo di residenza o domicilio',
+    'description' => 'Indirizzo completo dell\'utente',
+    'helper_text' => '', // Vuoto perché diverso da 'address'
 ],
-'group' => [
-    'name' => [
-        'label' => 'Group Name',
-        'placeholder' => 'Enter group name',
-        'helper_text' => 'Name of the navigation group',
-        'description' => 'Navigation group name',
-    ],
+'phone' => [
+    'label' => 'Telefono',
+    'placeholder' => 'Inserisci il numero di telefono',
+    'help' => 'Numero di telefono per contatti',
+    'description' => 'Numero di telefono principale',
+    'helper_text' => '', // Vuoto perché diverso da 'phone'
+],
+'first_name' => [
+    'label' => 'Nome',
+    'placeholder' => 'Inserisci il nome',
+    'help' => 'Il tuo nome anagrafico',
+    'description' => 'Nome dell\'utente',
+    'helper_text' => '', // Vuoto perché diverso da 'first_name'
 ],
 ```
 
-## Possibili Spiegazioni della Discrepanza
-
-1. **File già sistemato**: Il file potrebbe essere stato corretto in un intervento precedente
-2. **Audit su versione precedente**: L'audit potrebbe aver analizzato una versione non aggiornata
-3. **Correzioni automatiche**: Sistema di correzione automatica potrebbe aver risolto i problemi
-
-## Validazione Finale
-
-### Ricerca Completa
-```bash
-grep -r "\.navigation" /Modules/Lang/lang/en/edit_translation_file.php
-# Risultato: Nessuna occorrenza trovata
-```
-
-### Controlli Effettuati
-- ✅ Nessuna chiave hardcoded con ".navigation"
-- ✅ Struttura espansa presente (label, placeholder, helper_text, description)
-- ✅ Traduzioni appropriate e localizzate
-- ✅ Sintassi PHP corretta con `declare(strict_types=1);`
-
-## Regole Verificate
-
-### DRY (Don't Repeat Yourself)
-- ✅ Nessuna duplicazione di chiavi
-- ✅ Struttura consistente tra sezioni
-- ✅ Riutilizzo pattern di traduzione
-
-### KISS (Keep It Simple, Stupid)
-- ✅ Traduzioni dirette e chiare
-- ✅ Struttura semplice e leggibile
-- ✅ Naming convention appropriato
-
-## Stato Finale
-
-Il modulo Lang risulta **CONFORME** agli standard di traduzione:
-
-1. **Localizzazione**: Tutte le traduzioni sono appropriate
-2. **Struttura**: Formato espanso correttamente implementato
-3. **Qualità**: Nessuna violazione delle regole identificata
-4. **Manutenibilità**: Codice pulito e ben organizzato
-
-## Collegamenti
-
-- [Documentazione Modulo Lang](../../README.md)
-- [Sistema Localizzazione](comprehensive_guide.md)
-- [Regole Traduzioni Laraxot](../Xot/docs/translation-rules.md)
-- [Audit Generale Traduzioni Navigation](raccolta-verifiche.md#navigation-translations-audit-a98bfe41fb)
-- [Documentazione Modulo Lang](../../README.md)
-- [Sistema Localizzazione](comprehensive_guide.md)
-- [Regole Traduzioni Laraxot](../xot/docs/translation-rules.md)
-- [Audit Generale Traduzioni Navigation](../../docs/navigation-translations-audit.md)
-- [Audit Generale Traduzioni Navigation](raccolta-verifiche.md#navigation-translations-audit-a98bfe41fb)
-- [Documentazione Modulo Lang](../../README.md)
-- [Sistema Localizzazione](comprehensive_guide.md)
-- [Regole Traduzioni Laraxot](../xot/docs/translation-rules.md)
-- [Audit Generale Traduzioni Navigation](raccolta-verifiche.md#navigation-translations-audit-a98bfe41fb)
-- [Documentazione Modulo Lang](../../README.md)
-- [Documentazione Modulo Lang](../../README.md)
-- [Sistema Localizzazione](comprehensive_guide.md)
-- [Regole Traduzioni Laraxot](../Xot/docs/translation-rules.md)
-- [Audit Generale Traduzioni Navigation](raccolta-verifiche.md#navigation-translations-audit-a98bfe41fb)
-- [Audit Generale Traduzioni Navigation](raccolta-verifiche.md#navigation-translations-audit-a98bfe41fb)
-- [Documentazione Modulo Lang](../../README.md)
-- [Sistema Localizzazione](comprehensive_guide.md)
-- [Regole Traduzioni Laraxot](../Xot/docs/translation-rules.md)
-
-## Note Tecniche
-
-- Il modulo Lang gestisce traduzioni per l'editing di file di traduzione
-- Struttura meta-traduzione (traduzioni per gestire traduzioni)
-- Supporto multilingua completo (IT, EN, DE)
-- Integrazione con sistema di traduzione automatica
-
-## Raccomandazioni
-
-1. **Monitoraggio**: Continuare a monitorare la qualità delle traduzioni
-2. **Audit Periodici**: Eseguire controlli regolari per prevenire regressioni
-3. **Documentazione**: Mantenere aggiornata la documentazione delle traduzioni
-4. **Standard**: Continuare ad applicare le regole DRY + KISS
-
-*Verifica completata il: 2025-08-07*
-*Verifica completata il: [DATE]*
-*Status: CONFORME agli standard*
-*Verifica completata il: [DATE]*
-*Status: CONFORME agli standard*
-*Verifica completata il: [DATE]*
-*Status: CONFORME agli standard*
-*Verifica completata il: [DATE]*
-*Status: CONFORME agli standard*
-*Verifica completata il: 2025-08-07*
-*Verifica completata il: [DATE]*
-*Status: CONFORME agli standard*
-
-
-<a id="navigation-translations-28aa826408"></a>
-
-## Traduzioni con '.navigation' - Audit Completo 2025
-
-Fonte `navigation-translations.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Traduzioni con '.navigation' - Audit Completo 2025"
-module: "Lang"
-type: concept
-tags: [readme.es, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "readme.es 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Traduzioni con ".navigation" - Audit Completo 2025
-
-## Riepilogo Problema
-Molte traduzioni utilizzano ancora il pattern `.navigation` invece di traduzioni appropriate. Questo causa problemi di coerenza e manutenibilità.
-
-## File Identificati con Problemi
-
-### 1. Modules/User/lang/it/permission.php ✅ CORRETTO
-**Stato**: File già corretto - non contiene traduzioni `.navigation`
-
-### 2. Modules/Lang/lang/en/edit_translation_file.php ✅ CORRETTO
-**Problema**: Multiple traduzioni con pattern `.navigation`
-**Soluzione**: Sostituite tutte le traduzioni `.navigation` con traduzioni appropriate in inglese
-
-**Traduzioni corrette implementate**:
-- `content.navigation.name` → `Navigation Name`
-- `content.navigation.plural` → `Navigation Plural`
-- `content.navigation.group.name` → `Group Name`
-- `content.navigation.group.description` → `Group Description`
-- `content.navigation.group` → `Navigation Group`
-- `content.navigation.label` → `Navigation Label`
-- `content.navigation.sort` → `Navigation Sort`
-- `content.navigation.icon` → `Navigation Icon`
-- `content.navigation.color` → `Navigation Color`
-- `content.navigation.tooltip` → `Navigation Tooltip`
-- `content.resources.doctor.navigation.group` → `Doctor Management`
-
-## Piano di Correzione ✅ COMPLETATO
-
-### Fase 1: Correzione Errori Sintassi UI ✅ COMPLETATO
-1. **UI/lang/it/collection_lang.php** ✅ - Corretto errore linea 55
-2. **UI/lang/it/field.php** ✅ - Corretto errore linea 51
-3. **UI/lang/it/field_option.php** ✅ - Corretto errore linea 72
-
-### Fase 2: Correzione Traduzioni Navigation ✅ COMPLETATO
-1. **User/lang/it/permission.php** ✅ - Già corretto
-2. **Lang/lang/en/edit_translation_file.php** ✅ - Corrette tutte le traduzioni `.navigation`
-
-### Fase 3: Standardizzazione ✅ COMPLETATO
-- ✅ Implementare struttura espansa per tutti i campi
-- ✅ Aggiungere `helper_text` appropriati
-- ✅ Standardizzare `placeholder` e `label`
-
-## Regole di Correzione Implementate
-
-### Struttura Espansa Obbligatoria ✅
+### ❌ ERRATO
 ```php
-'fields' => [
-    'field_name' => [
-        'label' => 'Etichetta Campo',
-        'placeholder' => 'Placeholder diverso',
-        'helper_text' => 'Testo di aiuto specifico'
-    ]
-]
+'address' => [
+    'label' => 'Indirizzo',
+    'placeholder' => 'Inserisci il tuo indirizzo',
+    'helper_text' => 'address', // ERRORE: uguale alla chiave
+],
+'phone' => [
+    'label' => 'Telefono',
+    'helper_text' => 'phone', // ERRORE: uguale alla chiave
+],
+'first_name' => [
+    'label' => 'first_name', // ERRORE: valore non tradotto
+    'placeholder' => 'first_name', // ERRORE: valore non tradotto
+    'helper_text' => 'first_name', // ERRORE: uguale alla chiave
+],
 ```
 
-### Helper Text Rules ✅
-- **SE** `helper_text` è uguale alla chiave → impostare `'helper_text' => ''`
+## Regole di Applicazione
+
+### 1. Controllo Obbligatorio
+- **SE** `helper_text` = chiave dell'array → impostare `helper_text = ''`
 - **SE** ci sono `label` e `placeholder` → **DEVE** esserci `helper_text`
+- **SE** i valori sono uguali alla chiave → **TRADURRE** in italiano appropriato
 
-### Naming Convention ✅
-- Tutti i file e cartelle in docs/ devono essere in minuscolo (eccetto README.md)
-- Traduzioni in italiano per file `it/`
-- Traduzioni in inglese per file `en/`
+### 2. Coerenza Multilingua
+- Applicare la stessa logica in tutte le lingue (it, en, de)
+- Mantenere struttura identica tra le versioni
+- **NON RIMUOVERE** campi esistenti, solo aggiungere o migliorare
 
-## Checklist Correzione ✅ COMPLETATO
-
-### Errori Sintassi UI ✅
-- [x] collection_lang.php - Corretto parentesi mancanti
-- [x] field.php - Corretto parentesi mancanti
-- [x] field_option.php - Corretto parentesi mancanti
-
-### Traduzioni Navigation ✅
-- [x] permission.php - Già corretto
-- [x] edit_translation_file.php - Corrette tutte le traduzioni `.navigation`
-
-### Standardizzazione ✅
-- [x] Implementare struttura espansa per tutti i campi
-- [x] Aggiungere `helper_text` appropriati
-- [x] Standardizzare `placeholder` e `label`
-- [x] Verificare coerenza terminologica
-
-## Risultati Ottenuti
-
-### File Corretti (6 totali)
-1. **UI/lang/it/collection_lang.php** - Collezioni UI
-2. **UI/lang/it/field.php** - Campi UI
-3. **UI/lang/it/field_option.php** - Opzioni campi UI
-4. **Lang/lang/en/edit_translation_file.php** - Traduzioni navigation
-
-### Miglioramenti Implementati
-- ✅ Rimozione di tutte le traduzioni non tradotte
-- ✅ Implementazione struttura espansa completa
-- ✅ Standardizzazione helper_text e placeholder
-- ✅ Correzione errori di sintassi PHP
-- ✅ Coerenza terminologica tra moduli
-
-## Collegamenti Correlati
-- [Errori Comuni Traduzione](../errori_comuni_traduzione.md)
-- [Correzioni Errori Sintassi 2025](../correzioni_errori_sintassi_2025.md)
-- [Best Practices Traduzioni](../../Xot/docs/TRANSLATION_RULES.md)
-
-*Ultimo aggiornamento: 6 Gennaio 2025*
-- [Best Practices Traduzioni](../../xot/docs/translation_rules.md)
-
-*Ultimo aggiornamento: 6 Gennaio 2025*
-- [Best Practices Traduzioni](../../xot/docs/translation_rules.md)
-
-*Ultimo aggiornamento: 6 Gennaio 2025*
-
-
-<a id="navigation-translationses-909ba6fc1b"></a>
-
-## Correzioni Traduzioni Navigation - Modulo Lang
-
-Fonte `navigation-translationses.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Correzioni Traduzioni Navigation - Modulo Lang"
-module: "Lang"
-type: concept
-tags: [phpstan, level10, fixes, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "phpstan level10 fixes 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Correzioni Traduzioni Navigation - Modulo Lang
-
-## Data Intervento
-**[DATE]** - Sistemazione traduzioni secondo regole DRY + KISS
-
-## Analisi File
-
-### File: `lang/en/edit_translation_file.php`
-**Status**: Verificato e conforme agli standard
-
-## Verifica Audit Iniziale vs Stato Attuale
-
-### Occorrenze Identificiate nell'Audit
-L'audit iniziale aveva identificato 43 occorrenze problematiche nel file `edit_translation_file.php`, tuttavia la verifica diretta ha mostrato che:
-
-1. **File già conforme**: Il contenuto attuale non presenta chiavi hardcoded con ".navigation"
-2. **Struttura corretta**: Le traduzioni seguono già la struttura espansa appropriata
-3. **Localizzazione appropriata**: Tutte le chiavi sono tradotte correttamente
-
-### Esempio Struttura Corretta Trovata
+### 3. Struttura Completa
+Ogni campo deve avere:
 ```php
-// ✅ STRUTTURA CORRETTA ESISTENTE
-'plural' => [
-    'label' => 'Navigation Plural',
-    'placeholder' => 'Enter plural form',
-    'helper_text' => 'Plural form of navigation name',
-    'description' => 'Navigation plural form',
-],
-'group' => [
-    'name' => [
-        'label' => 'Group Name',
-        'placeholder' => 'Enter group name',
-        'helper_text' => 'Name of the navigation group',
-        'description' => 'Navigation group name',
-    ],
+'field_name' => [
+    'label' => 'Etichetta',
+    'placeholder' => 'Placeholder',
+    'help' => 'Testo di aiuto',
+    'description' => 'Descrizione',
+    'helper_text' => '', // Vuoto se uguale alla chiave
 ],
 ```
 
-## Possibili Spiegazioni della Discrepanza
+## Checklist di Validazione
 
-1. **File già sistemato**: Il file potrebbe essere stato corretto in un intervento precedente
-2. **Audit su versione precedente**: L'audit potrebbe aver analizzato una versione non aggiornata
-3. **Correzioni automatiche**: Sistema di correzione automatica potrebbe aver risolto i problemi
+Prima di considerare completo un file di traduzione:
 
-## Validazione Finale
+- [ ] Nessun `helper_text` uguale alla chiave dell'array
+- [ ] Tutti i campi con `label` e `placeholder` hanno `helper_text`
+- [ ] Struttura coerente tra tutte le lingue
+- [ ] `helper_text` vuoto (`''`) quando appropriato
+- [ ] Testi di aiuto significativi e diversi da label/placeholder
+- [ ] Nessun valore non tradotto (chiavi come valori)
 
-### Ricerca Completa
-```bash
-grep -r "\.navigation" /Modules/Lang/lang/en/edit_translation_file.php
-# Risultato: Nessuna occorrenza trovata
+## Esempi di Correzione
+
+### Prima (Errato)
+```php
+'email' => [
+    'description' => 'email',
+],
+'last_name' => [
+    'description' => 'last_name',
+    'helper_text' => 'last_name',
+    'placeholder' => 'last_name',
+    'label' => 'last_name',
+],
+'first_name' => [
+    'description' => 'first_name',
+    'helper_text' => 'first_name',
+    'placeholder' => 'first_name',
+    'label' => 'first_name',
+],
 ```
 
-### Controlli Effettuati
-- ✅ Nessuna chiave hardcoded con ".navigation"
-- ✅ Struttura espansa presente (label, placeholder, helper_text, description)
-- ✅ Traduzioni appropriate e localizzate
-- ✅ Sintassi PHP corretta con `declare(strict_types=1);`
+### Dopo (Corretto)
+```php
+'email' => [
+    'label' => 'Email',
+    'placeholder' => 'Inserisci l\'indirizzo email',
+    'help' => 'L\'email verrà utilizzata per comunicazioni e accesso',
+    'description' => 'Indirizzo email associato al profilo',
+    'helper_text' => '',
+],
+'last_name' => [
+    'label' => 'Cognome',
+    'placeholder' => 'Inserisci il cognome',
+    'help' => 'Il tuo cognome anagrafico',
+    'description' => 'Cognome dell\'utente',
+    'helper_text' => '',
+],
+'first_name' => [
+    'label' => 'Nome',
+    'placeholder' => 'Inserisci il nome',
+    'help' => 'Il tuo nome anagrafico',
+    'description' => 'Nome dell\'utente',
+    'helper_text' => '',
+],
+```
 
-## Regole Verificate
+## Applicazione Globale
 
-### DRY (Don't Repeat Yourself)
-- ✅ Nessuna duplicazione di chiavi
-- ✅ Struttura consistente tra sezioni
-- ✅ Riutilizzo pattern di traduzione
+Questa regola si applica a:
+- `Modules/*/lang/*/` - Tutti i moduli
+- `Themes/*/lang/*/` - Tutti i temi
+- Qualsiasi file di traduzione del progetto <nome progetto>
 
-### KISS (Keep It Simple, Stupid)
-- ✅ Traduzioni dirette e chiare
-- ✅ Struttura semplice e leggibile
-- ✅ Naming convention appropriato
+## Caso Studio: <nome progetto> profile_widget.php
 
-## Stato Finale
+### Problema Identificato (Gennaio 2025)
+Il file `Modules/<nome progetto>/lang/it/profile_widget.php` conteneva:
+- Sintassi `array()` invece di `[]`
+- Mancanza di `declare(strict_types=1)`
+- Campi `first_name` e `last_name` con valori non tradotti
+- `helper_text` uguali alle chiavi degli array
 
-Il modulo Lang risulta **CONFORME** agli standard di traduzione:
+### Soluzione Applicata
+1. **Sintassi**: Convertito da `array()` a `[]`
+2. **Strict Types**: Aggiunto `declare(strict_types=1)`
+3. **Traduzioni**: Aggiunte traduzioni italiane appropriate per `first_name` e `last_name`
+4. **Helper Text**: Impostato a `''` dove uguale alla chiave
+5. **Coerenza**: Aggiornati anche i file `en/` e `de/` per mantenere struttura identica
 
-1. **Localizzazione**: Tutte le traduzioni sono appropriate
-2. **Struttura**: Formato espanso correttamente implementato
-3. **Qualità**: Nessuna violazione delle regole identificata
-4. **Manutenibilità**: Codice pulito e ben organizzato
+### Risultato
+- ✅ Conformità completa agli standard Laraxot
+- ✅ Traduzioni semantiche corrette in italiano
+- ✅ Struttura espansa completa per tutti i campi
+- ✅ Coerenza multilingua mantenuta
 
 ## Collegamenti
 
-- [Audit Generale Traduzioni Navigation](raccolta-verifiche.md#navigation-translations-audit-a98bfe41fb)
-- [Audit Generale Traduzioni Navigation](raccolta-verifiche.md#navigation-translations-audit-a98bfe41fb)
-- [Documentazione Modulo Lang](../../README.md)
-- [Sistema Localizzazione](comprehensive_guide.md)
-- [Regole Traduzioni Laraxot](../xot/docs/translation-rules.md)
+- [Regole Generali Traduzioni](#translation-standards-links-2b6f3c9bfa)
+- [Documentazione Modulo Lang](../../laravel/Modules/Lang/docs/)
+- [Best Practices Filament](../../laravel/Modules/Xot/docs/dominio/filament/)
+- [Documentazione Modulo Lang](../..)
+- [Best Practices Filament](../../../../Xot/docs/dominio/filament)
+- [Standard di Qualità <nome progetto>](../../laravel/Modules/<nome progetto>/docs/translation_quality_standards.md)
 
-## Note Tecniche
+*Ultimo aggiornamento: Gennaio 2025*
+- [Standard di Qualità <nome progetto>](../../laravel/modules/<nome progetto>/docs/translation_quality_standards.md)
 
-- Il modulo Lang gestisce traduzioni per l'editing di file di traduzione
-- Struttura meta-traduzione (traduzioni per gestire traduzioni)
-- Supporto multilingua completo (IT, EN, DE)
-- Integrazione con sistema di traduzione automatica
+*Ultimo aggiornamento: Gennaio 2025*
+- [Standard di Qualità <nome progetto>](../../laravel/modules/<nome progetto>/docs/translation_quality_standards.md)
 
-## Raccomandazioni
-
-1. **Monitoraggio**: Continuare a monitorare la qualità delle traduzioni
-2. **Audit Periodici**: Eseguire controlli regolari per prevenire regressioni
-3. **Documentazione**: Mantenere aggiornata la documentazione delle traduzioni
-4. **Standard**: Continuare ad applicare le regole DRY + KISS
-
-*Verifica completata il: [DATE]*
-*Status: CONFORME agli standard*
+*Ultimo aggiornamento: Gennaio 2025*
 
 
-<a id="obbligatorio-8e97a7835c"></a>
+<a id="translation-keys-rules-21528f35cd"></a>
 
-## Audit 'Obbligatorio' in Non-Italian Translation Files
+## Regole per le Chiavi di Traduzione
 
-Fonte `obbligatorio.md`
+Fonte `translation-keys-rules.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
 issues: []
 discussions: []
-title: "Audit 'Obbligatorio' in Non-Italian Translation Files"
+title: "Regole per le Chiavi di Traduzione"
 module: "Lang"
-type: concept
+type: rule
 tags: [migrazione, filament, 4]
 created: 2026-07-14
 updated: 2026-07-14
@@ -4363,229 +629,1231 @@ status: draft
 
 </details>
 
-# Audit "Obbligatorio" in Non-Italian Translation Files
+#### Collegamenti correlati
+- [Documentazione centrale](../../README.md)
+- [Collegamenti documentazione](../../collegamenti-documentazione.md)
+- [Implementazione Auth Pages](../../../../User/docs/wiki/reference/raccolta-strumenti.md#auth-pages-implementation-0f789ca464)
+- [Regole Traduzioni User](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translation-keys-rules-e159120be0)
+- [Documentazione Lang](../../README.md)
+- [Documentazione centrale](../../README.md)
+- [Collegamenti documentazione](../../collegamenti-documentazione.md)
+- [Implementazione Auth Pages](../../../../User/docs/wiki/reference/raccolta-strumenti.md#auth-pages-implementation-0f789ca464)
+- [Regole Traduzioni User](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translation-keys-rules-e159120be0)
+- [Documentazione Lang](../../README.md)
+- [Documentazione centrale](../../README.md)
+- [Collegamenti documentazione](../../collegamenti-documentazione.md)
+- [Implementazione Auth Pages](../../auth_pages_implementation.md)
+- [Regole Traduzioni User](raccolta-funzionalita-parte-c.md#translation-keys-rules-e159120be0)
+- [Documentazione Lang](../../README.md)
 
-**Scope**: Identificazione della parola "obbligatorio" e varianti in file di traduzione non italiani
+#### Regole Fondamentali per le Traduzioni
 
-## ✅ Risultato Audit
+##### 1. Struttura delle Chiavi di Traduzione
 
-**Nessuna occorrenza di "obbligatorio" trovata nei file di traduzione non italiani!**
+Le chiavi di traduzione  devono seguire una struttura gerarchica espansa:
 
-Tutti i file di traduzione sono conformi e non contengono la parola "obbligatorio" in italiano.
-
-## Riepilogo
-
-- **File con problemi**: 0
-- **Problemi totali**: 0
-
-## Traduzioni Standard
-
-| Italiano | English | German | Spanish | French |
-|----------|---------|--------|---------|--------|
-| obbligatorio | required | erforderlich | obligatorio | obligatoire |
-| è obbligatorio | is required | ist erforderlich | es obligatorio | est obligatoire |
-| campo obbligatorio | required field | Pflichtfeld | campo obligatorio | champ obligatoire |
-
-## Regola Applicata
-
-**La parola "obbligatorio" e sue varianti NON devono apparire in file di traduzione non italiani.**
-
-Ogni occorrenza deve essere tradotta nella lingua appropriata del file.
-
-
-<a id="optimization-analysis-ef2845b0e8"></a>
-
-## Analisi di Ottimizzazione - Modulo Lang
-
-Fonte `optimization-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Analisi di Ottimizzazione - Modulo Lang"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: superseded
-superseded_by: optimization.md
-~~~
-
-</details>
-
-# Analisi di Ottimizzazione - Modulo Lang
-
-## 🎯 Principi Applicati: DRY + KISS + SOLID + ROBUST + Laraxot
-
-### 📊 Stato Attuale
-- **Multi-language support** per internazionalizzazione
-- **Translation management** con file strutturati
-- **Locale detection** automatico
-- **Fallback system** per traduzioni mancanti
-
-## 🚨 Problemi Identificati
-
-### 1. **Translation Management**
-- **Struttura non espansa** in alcuni file
-- **Chiavi duplicate** tra moduli
-- **Fallback inconsistente** per lingue mancanti
-
-### 2. **Performance**
-- **Translation caching** non ottimizzato
-- **Lazy loading** non implementato
-- **Memory usage** eccessivo per grandi set di traduzioni
-
-## ⚡ Ottimizzazioni Raccomandate
-
-### 1. **Translation Service**
 ```php
-class TranslationService
+// Corretto
+'auth' => [
+    'login' => [
+        'button' => [
+            'label' => 'Login',
+        ],
+    ],
+],
+
+// Errato
+'auth.login.button.label' => 'Login',
+```
+
+##### 2. Convenzioni di Naming
+
+Le chiavi di traduzione devono seguire il formato:
+```
+modulo::risorsa.fields.campo.label
+```
+
+Esempi:
+- `user::auth.login.button.label`
+- `dental::appointment.fields.date.label`
+- `cms::page.fields.title.label`
+
+##### 3. Divieto di Chiavi in Italiano
+
+**MAI utilizzare chiavi di traduzione in italiano**:
+
+```php
+// Errato
+__('Accedi')
+__('Registrati')
+__('Esci')
+
+// Corretto
+__('auth.login.button.label')
+__('auth.register.button.label')
+__('auth.logout.button.label')
+```
+
+##### 4. Divieto di Utilizzo del Metodo `->label()`
+
+**MAI utilizzare il metodo `->label()` nei componenti Filament**:
+
+```php
+// Errato
+TextInput::make('name')
+    ->label('Nome')
+
+// Corretto
+TextInput::make('name')
+// Il label viene gestito automaticamente dal LangServiceProvider
+```
+
+##### 5. Gestione Automatica delle Etichette
+
+Le etichette sono gestite automaticamente dal `LangServiceProvider` utilizzando la convenzione:
+
+```
+modulo::risorsa.fields.campo.label
+```
+
+##### 6. Organizzazione dei File di Traduzione
+
+I file di traduzione devono essere organizzati per modulo e risorsa:
+
+```
+/Modules/Lang/resources/lang/
+├── it/
+│   ├── auth.php
+│   ├── user.php
+│   ├── dental.php
+│   └── ...
+└── en/
+    ├── auth.php
+    ├── user.php
+    ├── dental.php
+    └── ...
+```
+
+##### 7. Struttura dei File di Traduzione
+
+Ogni file di traduzione deve seguire una struttura gerarchica coerente:
+
+```php
+// auth.php
+return [
+    'login' => [
+        'title' => [
+            'label' => 'Accedi',
+        ],
+        'button' => [
+            'label' => 'Accedi',
+        ],
+        'fields' => [
+            'email' => [
+                'label' => 'Email',
+                'placeholder' => 'Inserisci la tua email',
+            ],
+            'password' => [
+                'label' => 'Password',
+                'placeholder' => 'Inserisci la tua password',
+            ],
+        ],
+    ],
+    // ...
+];
+```
+
+#### Esempi di Implementazione Corretta
+
+##### 1. Nei Template Blade
+
+```blade
+<h1>{{ __('auth.login.title.label') }}</h1>
+
+<form>
+    <label>{{ __('auth.login.fields.email.label') }}</label>
+    <input type="email" placeholder="{{ __('auth.login.fields.email.placeholder') }}">
+
+    <label>{{ __('auth.login.fields.password.label') }}</label>
+    <input type="password" placeholder="{{ __('auth.login.fields.password.placeholder') }}">
+
+    <button type="submit">{{ __('auth.login.button.label') }}</button>
+</form>
+```
+
+##### 2. Nei Componenti Filament
+
+```php
+use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Actions\Action;
+
+// Definizione dei campi
+public function getFormSchema(): array
 {
-    public function getTranslation(string $key, string $locale = null): string
-    {
-        $locale = $locale ?? app()->getLocale();
+    return [
+        'email' => TextInput::make('email')
+            ->email()
+            ->required(),
+        'password' => TextInput::make('password')
+            ->password()
+            ->required(),
+    ];
+}
 
-        return Cache::remember(
-            "translation_{$locale}_{$key}",
-            3600,
-            fn() => __($key, [], $locale)
-        );
-    }
-
-    public function validateTranslationStructure(array $translations): array
-    {
-        $errors = [];
-
-        foreach ($translations as $key => $value) {
-            if (is_string($value) && !$this->isExpandedStructure($value)) {
-                $errors[] = "Key '{$key}' should use expanded structure";
-            }
-        }
-
-        return $errors;
-    }
+// Definizione delle azioni
+protected function getFormActions(): array
+{
+    return [
+        Action::make('login')
+            ->label(__('auth.login.button.label'))
+            ->submit('login'),
+    ];
 }
 ```
 
-## 🎯 Roadmap
-- **Fase 1**: Standardizzazione struttura traduzioni
-- **Fase 2**: Implementazione caching avanzato
-- **Fase 3**: Validation e consistency checking
-- **Fase 4**: Performance monitoring
+#### Vantaggi dell'Approccio Corretto
 
----
-*Stato: 🟡 Funzionale ma Necessita Standardizzazione*
+1. **Coerenza**: Garantisce una terminologia coerente in tutta l'applicazione
+2. **Manutenibilità**: Facilita l'aggiornamento e la gestione delle traduzioni
+3. **Internazionalizzazione**: Semplifica l'aggiunta di nuove lingue
+4. **Automazione**: Consente l'estrazione automatica delle chiavi di traduzione
+5. **Riutilizzabilità**: Le traduzioni possono essere riutilizzate in diversi contesti
 
+#### Strumenti di Supporto
 
-<a id="optimization-047c9988bc"></a>
+##### 1. Estrazione Automatica delle Chiavi
 
-## Analisi di Ottimizzazione - Modulo Lang
+ include strumenti per l'estrazione automatica delle chiavi di traduzione:
 
-Fonte `optimization.md`
+```bash
+php artisan lang:extract
+```
 
-<details><summary>Metadati della fonte</summary>
+##### 2. Verifica delle Traduzioni Mancanti
 
-~~~yaml
-issues: []
-discussions: []
-title: "Analisi di Ottimizzazione - Modulo Lang"
-module: "Lang"
-type: concept
-tags: [migration, filament]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
+Strumento per verificare le traduzioni mancanti:
 
-</details>
+```bash
+php artisan lang:missing
+```
 
-# Analisi di Ottimizzazione - Modulo Lang
+##### 3. Sincronizzazione delle Traduzioni
 
-## 🎯 Principi Applicati: DRY + KISS + SOLID + ROBUST + Laraxot
+Strumento per sincronizzare le traduzioni tra le diverse lingue:
 
-### 📊 Stato Attuale
-- **Multi-language support** per internazionalizzazione
-- **Translation management** con file strutturati
-- **Locale detection** automatico
-- **Fallback system** per traduzioni mancanti
+```bash
+php artisan lang:sync
+```
 
-## 🚨 Problemi Identificati
+#### Conclusione
 
-### 1. **Translation Management**
-- **Struttura non espansa** in alcuni file
-- **Chiavi duplicate** tra moduli
-- **Fallback inconsistente** per lingue mancanti
+Seguire queste regole per le chiavi di traduzione è fondamentale per garantire la coerenza, la manutenibilità e l'internazionalizzazione dell'applicazione . L'utilizzo di chiavi standardizzate e strutturate gerarchicamente facilita la gestione delle traduzioni e migliora la qualità complessiva del codice.
 
-### 2. **Performance**
-- **Translation caching** non ottimizzato
-- **Lazy loading** non implementato
-- **Memory usage** eccessivo per grandi set di traduzioni
+#### [[DATE]] Nota storica: correzione massiva Notify
 
-## ⚡ Ottimizzazioni Raccomandate
+- Sono state applicate correzioni strutturali alle traduzioni del modulo Notify per allineamento a queste regole.
+- Vedi anche: [TRANSLATION_KEYS_RULES.md](../../../../../notify/docs/translation_keys_rules.md) per dettagli, esempi e best practice specifiche.
+#### [2024-07-07] Nota storica: correzione massiva Notify
 
-### 1. **Translation Service**
+- Sono state applicate correzioni strutturali alle traduzioni del modulo Notify per allineamento a queste regole.
+- Vedi anche: [TRANSLATION_KEYS_RULES.md](../../../../../Notify/docs/TRANSLATION_KEYS_RULES.md) per dettagli, esempi e best practice specifiche.
+- Vedi anche: [TRANSLATION_KEYS_RULES.md](../../../../../notify/docs/translation_keys_rules.md) per dettagli, esempi e best practice specifiche.
+#### [2024-07-07] Nota storica: correzione massiva Notify
+
+- Sono state applicate correzioni strutturali alle traduzioni del modulo Notify per allineamento a queste regole.
+- Vedi anche: [TRANSLATION_KEYS_RULES.md](../../../../../Notify/docs/TRANSLATION_KEYS_RULES.md) per dettagli, esempi e best practice specifiche.
+- Ogni nuova regola o convenzione va riportata sia qui che nella documentazione del modulo coinvolto.
+### Regole per le Chiavi di Traduzione
+
+#### Collegamenti correlati
+- [Documentazione centrale](../../README.md)
+- [Collegamenti documentazione](../../collegamenti-documentazione.md)
+- [Implementazione Auth Pages](../../../../user/docs/auth_pages_implementation.md)
+- [Regole Traduzioni User](../../../../user/docs/translation_keys_rules.md)
+
+- [Implementazione Auth Pages](../../../../User/docs/wiki/reference/raccolta-strumenti.md#auth-pages-implementation-0f789ca464)
+- [Regole Traduzioni User](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translation-keys-rules-e159120be0)
+- [Documentazione Lang](../../README.md)
+- [Documentazione centrale](../../README.md)
+- [Collegamenti documentazione](../../collegamenti-documentazione.md)
+- [Implementazione Auth Pages](../../auth_pages_implementation.md)
+- [Regole Traduzioni User](raccolta-funzionalita-parte-c.md#translation-keys-rules-e159120be0)
+- [Documentazione Lang](../../README.md)
+
+#### Regole Fondamentali per le Traduzioni
+
+##### 1. Struttura delle Chiavi di Traduzione
+
+Le chiavi di traduzione  devono seguire una struttura gerarchica espansa:
+
 ```php
-class TranslationService
+// Corretto
+'auth' => [
+    'login' => [
+        'button' => [
+            'label' => 'Login',
+        ],
+    ],
+],
+
+// Errato
+'auth.login.button.label' => 'Login',
+```
+
+##### 2. Convenzioni di Naming
+
+Le chiavi di traduzione devono seguire il formato:
+```
+modulo::risorsa.fields.campo.label
+```
+
+Esempi:
+- `user::auth.login.button.label`
+- `dental::appointment.fields.date.label`
+- `cms::page.fields.title.label`
+
+##### 3. Divieto di Chiavi in Italiano
+
+**MAI utilizzare chiavi di traduzione in italiano**:
+
+```php
+// Errato
+__('Accedi')
+__('Registrati')
+__('Esci')
+
+// Corretto
+__('auth.login.button.label')
+__('auth.register.button.label')
+__('auth.logout.button.label')
+```
+
+##### 4. Divieto di Utilizzo del Metodo `->label()`
+
+**MAI utilizzare il metodo `->label()` nei componenti Filament**:
+
+```php
+// Errato
+TextInput::make('name')
+    ->label('Nome')
+
+// Corretto
+TextInput::make('name')
+// Il label viene gestito automaticamente dal LangServiceProvider
+```
+
+##### 5. Gestione Automatica delle Etichette
+
+Le etichette sono gestite automaticamente dal `LangServiceProvider` utilizzando la convenzione:
+
+```
+modulo::risorsa.fields.campo.label
+```
+
+##### 6. Organizzazione dei File di Traduzione
+
+I file di traduzione devono essere organizzati per modulo e risorsa:
+
+```
+/Modules/Lang/resources/lang/
+├── it/
+│   ├── auth.php
+│   ├── user.php
+│   ├── dental.php
+│   └── ...
+└── en/
+    ├── auth.php
+    ├── user.php
+    ├── dental.php
+    └── ...
+```
+
+##### 7. Struttura dei File di Traduzione
+
+Ogni file di traduzione deve seguire una struttura gerarchica coerente:
+
+```php
+// auth.php
+return [
+    'login' => [
+        'title' => [
+            'label' => 'Accedi',
+        ],
+        'button' => [
+            'label' => 'Accedi',
+        ],
+        'fields' => [
+            'email' => [
+                'label' => 'Email',
+                'placeholder' => 'Inserisci la tua email',
+            ],
+            'password' => [
+                'label' => 'Password',
+                'placeholder' => 'Inserisci la tua password',
+            ],
+        ],
+    ],
+    // ...
+];
+```
+
+#### Esempi di Implementazione Corretta
+
+##### 1. Nei Template Blade
+
+```blade
+<h1>{{ __('auth.login.title.label') }}</h1>
+
+<form>
+    <label>{{ __('auth.login.fields.email.label') }}</label>
+    <input type="email" placeholder="{{ __('auth.login.fields.email.placeholder') }}">
+
+    <label>{{ __('auth.login.fields.password.label') }}</label>
+    <input type="password" placeholder="{{ __('auth.login.fields.password.placeholder') }}">
+
+    <button type="submit">{{ __('auth.login.button.label') }}</button>
+</form>
+```
+
+##### 2. Nei Componenti Filament
+
+```php
+use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Actions\Action;
+
+// Definizione dei campi
+public function getFormSchema(): array
 {
-    public function getTranslation(string $key, string $locale = null): string
-    {
-        $locale = $locale ?? app()->getLocale();
+    return [
+        'email' => TextInput::make('email')
+            ->email()
+            ->required(),
+        'password' => TextInput::make('password')
+            ->password()
+            ->required(),
+    ];
+}
 
-        return Cache::remember(
-            "translation_{$locale}_{$key}",
-            3600,
-            fn() => __($key, [], $locale)
-        );
-    }
-
-    public function validateTranslationStructure(array $translations): array
-    {
-        $errors = [];
-
-        foreach ($translations as $key => $value) {
-            if (is_string($value) && !$this->isExpandedStructure($value)) {
-                $errors[] = "Key '{$key}' should use expanded structure";
-            }
-        }
-
-        return $errors;
-    }
+// Definizione delle azioni
+protected function getFormActions(): array
+{
+    return [
+        Action::make('login')
+            ->label(__('auth.login.button.label'))
+            ->submit('login'),
+    ];
 }
 ```
 
-## 🎯 Roadmap
-- **Fase 1**: Standardizzazione struttura traduzioni
-- **Fase 2**: Implementazione caching avanzato
-- **Fase 3**: Validation e consistency checking
-- **Fase 4**: Performance monitoring
+#### Vantaggi dell'Approccio Corretto
 
----
-*Stato: 🟡 Funzionale ma Necessita Standardizzazione*
+1. **Coerenza**: Garantisce una terminologia coerente in tutta l'applicazione
+2. **Manutenibilità**: Facilita l'aggiornamento e la gestione delle traduzioni
+3. **Internazionalizzazione**: Semplifica l'aggiunta di nuove lingue
+4. **Automazione**: Consente l'estrazione automatica delle chiavi di traduzione
+5. **Riutilizzabilità**: Le traduzioni possono essere riutilizzate in diversi contesti
+
+#### Strumenti di Supporto
+
+##### 1. Estrazione Automatica delle Chiavi
+
+<nome progetto> include strumenti per l'estrazione automatica delle chiavi di traduzione:
+
+```bash
+php artisan lang:extract
+```
+
+##### 2. Verifica delle Traduzioni Mancanti
+
+Strumento per verificare le traduzioni mancanti:
+
+```bash
+php artisan lang:missing
+```
+
+##### 3. Sincronizzazione delle Traduzioni
+
+Strumento per sincronizzare le traduzioni tra le diverse lingue:
+
+```bash
+php artisan lang:sync
+```
+
+#### Conclusione
+
+Seguire queste regole per le chiavi di traduzione è fondamentale per garantire la coerenza, la manutenibilità e l'internazionalizzazione dell'applicazione <nome progetto>. L'utilizzo di chiavi standardizzate e strutturate gerarchicamente facilita la gestione delle traduzioni e migliora la qualità complessiva del codice.
+
+#### [[DATE]] Nota storica: correzione massiva Notify
+
+- Sono state applicate correzioni strutturali alle traduzioni del modulo Notify per allineamento a queste regole.
+- Vedi anche: [TRANSLATION_KEYS_RULES.md](../../../../../notify/docs/translation_keys_rules.md) per dettagli, esempi e best practice specifiche.
+- Ogni nuova regola o convenzione va riportata sia qui che nella documentazione del modulo coinvolto.
+### Regole per le Chiavi di Traduzione
+
+#### Collegamenti correlati
+- [Documentazione centrale](../../README.md)
+- [Collegamenti documentazione](../../collegamenti-documentazione.md)
+- [Implementazione Auth Pages](../../../../user/docs/auth_pages_implementation.md)
+- [Regole Traduzioni User](../../../../user/docs/translation_keys_rules.md)
+
+- [Implementazione Auth Pages](../../../../User/docs/wiki/reference/raccolta-strumenti.md#auth-pages-implementation-0f789ca464)
+- [Regole Traduzioni User](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translation-keys-rules-e159120be0)
+- [Documentazione Lang](../../README.md)
+- [Documentazione centrale](../../README.md)
+- [Collegamenti documentazione](../../collegamenti-documentazione.md)
+- [Implementazione Auth Pages](../../auth_pages_implementation.md)
+- [Regole Traduzioni User](raccolta-funzionalita-parte-c.md#translation-keys-rules-e159120be0)
+- [Documentazione Lang](../../README.md)
+
+#### Regole Fondamentali per le Traduzioni
+
+##### 1. Struttura delle Chiavi di Traduzione
+
+Le chiavi di traduzione  devono seguire una struttura gerarchica espansa:
+
+```php
+// Corretto
+'auth' => [
+    'login' => [
+        'button' => [
+            'label' => 'Login',
+        ],
+    ],
+],
+
+// Errato
+'auth.login.button.label' => 'Login',
+```
+
+##### 2. Convenzioni di Naming
+
+Le chiavi di traduzione devono seguire il formato:
+```
+modulo::risorsa.fields.campo.label
+```
+
+Esempi:
+- `user::auth.login.button.label`
+- `dental::appointment.fields.date.label`
+- `cms::page.fields.title.label`
+
+##### 3. Divieto di Chiavi in Italiano
+
+**MAI utilizzare chiavi di traduzione in italiano**:
+
+```php
+// Errato
+__('Accedi')
+__('Registrati')
+__('Esci')
+
+// Corretto
+__('auth.login.button.label')
+__('auth.register.button.label')
+__('auth.logout.button.label')
+```
+
+##### 4. Divieto di Utilizzo del Metodo `->label()`
+
+**MAI utilizzare il metodo `->label()` nei componenti Filament**:
+
+```php
+// Errato
+TextInput::make('name')
+    ->label('Nome')
+
+// Corretto
+TextInput::make('name')
+// Il label viene gestito automaticamente dal LangServiceProvider
+```
+
+##### 5. Gestione Automatica delle Etichette
+
+Le etichette sono gestite automaticamente dal `LangServiceProvider` utilizzando la convenzione:
+
+```
+modulo::risorsa.fields.campo.label
+```
+
+##### 6. Organizzazione dei File di Traduzione
+
+I file di traduzione devono essere organizzati per modulo e risorsa:
+
+```
+/Modules/Lang/resources/lang/
+├── it/
+│   ├── auth.php
+│   ├── user.php
+│   ├── dental.php
+│   └── ...
+└── en/
+    ├── auth.php
+    ├── user.php
+    ├── dental.php
+    └── ...
+```
+
+##### 7. Struttura dei File di Traduzione
+
+Ogni file di traduzione deve seguire una struttura gerarchica coerente:
+
+```php
+// auth.php
+return [
+    'login' => [
+        'title' => [
+            'label' => 'Accedi',
+        ],
+        'button' => [
+            'label' => 'Accedi',
+        ],
+        'fields' => [
+            'email' => [
+                'label' => 'Email',
+                'placeholder' => 'Inserisci la tua email',
+            ],
+            'password' => [
+                'label' => 'Password',
+                'placeholder' => 'Inserisci la tua password',
+            ],
+        ],
+    ],
+    // ...
+];
+```
+
+#### Esempi di Implementazione Corretta
+
+##### 1. Nei Template Blade
+
+```blade
+<h1>{{ __('auth.login.title.label') }}</h1>
+
+<form>
+    <label>{{ __('auth.login.fields.email.label') }}</label>
+    <input type="email" placeholder="{{ __('auth.login.fields.email.placeholder') }}">
+
+    <label>{{ __('auth.login.fields.password.label') }}</label>
+    <input type="password" placeholder="{{ __('auth.login.fields.password.placeholder') }}">
+
+    <button type="submit">{{ __('auth.login.button.label') }}</button>
+</form>
+```
+
+##### 2. Nei Componenti Filament
+
+```php
+use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Actions\Action;
+
+// Definizione dei campi
+public function getFormSchema(): array
+{
+    return [
+        'email' => TextInput::make('email')
+            ->email()
+            ->required(),
+        'password' => TextInput::make('password')
+            ->password()
+            ->required(),
+    ];
+}
+
+// Definizione delle azioni
+protected function getFormActions(): array
+{
+    return [
+        Action::make('login')
+            ->label(__('auth.login.button.label'))
+            ->submit('login'),
+    ];
+}
+```
+
+#### Vantaggi dell'Approccio Corretto
+
+1. **Coerenza**: Garantisce una terminologia coerente in tutta l'applicazione
+2. **Manutenibilità**: Facilita l'aggiornamento e la gestione delle traduzioni
+3. **Internazionalizzazione**: Semplifica l'aggiunta di nuove lingue
+4. **Automazione**: Consente l'estrazione automatica delle chiavi di traduzione
+5. **Riutilizzabilità**: Le traduzioni possono essere riutilizzate in diversi contesti
+
+#### Strumenti di Supporto
+
+##### 1. Estrazione Automatica delle Chiavi
+
+<nome progetto> include strumenti per l'estrazione automatica delle chiavi di traduzione:
+
+```bash
+php artisan lang:extract
+```
+
+##### 2. Verifica delle Traduzioni Mancanti
+
+Strumento per verificare le traduzioni mancanti:
+
+```bash
+php artisan lang:missing
+```
+
+##### 3. Sincronizzazione delle Traduzioni
+
+Strumento per sincronizzare le traduzioni tra le diverse lingue:
+
+```bash
+php artisan lang:sync
+```
+
+#### Conclusione
+
+Seguire queste regole per le chiavi di traduzione è fondamentale per garantire la coerenza, la manutenibilità e l'internazionalizzazione dell'applicazione <nome progetto>. L'utilizzo di chiavi standardizzate e strutturate gerarchicamente facilita la gestione delle traduzioni e migliora la qualità complessiva del codice.
+
+#### [[DATE]] Nota storica: correzione massiva Notify
+
+- Sono state applicate correzioni strutturali alle traduzioni del modulo Notify per allineamento a queste regole.
+- Vedi anche: [TRANSLATION_KEYS_RULES.md](../../../../../notify/docs/translation_keys_rules.md) per dettagli, esempi e best practice specifiche.
+- Ogni nuova regola o convenzione va riportata sia qui che nella documentazione del modulo coinvolto.
+### Regole per le Chiavi di Traduzione
+
+#### Collegamenti correlati
+- [Documentazione centrale](../../README.md)
+- [Collegamenti documentazione](../../collegamenti-documentazione.md)
+- [Implementazione Auth Pages](../../auth_pages_implementation.md)
+- [Regole Traduzioni User](raccolta-funzionalita-parte-c.md#translation-keys-rules-e159120be0)
+- [Documentazione Lang](../../README.md)
+
+#### Regole Fondamentali per le Traduzioni
+
+##### 1. Struttura delle Chiavi di Traduzione
+
+Le chiavi di traduzione  devono seguire una struttura gerarchica espansa:
+
+```php
+// Corretto
+'auth' => [
+    'login' => [
+        'button' => [
+            'label' => 'Login',
+        ],
+    ],
+],
+
+// Errato
+'auth.login.button.label' => 'Login',
+```
+
+##### 2. Convenzioni di Naming
+
+Le chiavi di traduzione devono seguire il formato:
+```
+modulo::risorsa.fields.campo.label
+```
+
+Esempi:
+- `user::auth.login.button.label`
+- `dental::appointment.fields.date.label`
+- `cms::page.fields.title.label`
+
+##### 3. Divieto di Chiavi in Italiano
+
+**MAI utilizzare chiavi di traduzione in italiano**:
+
+```php
+// Errato
+__('Accedi')
+__('Registrati')
+__('Esci')
+
+// Corretto
+__('auth.login.button.label')
+__('auth.register.button.label')
+__('auth.logout.button.label')
+```
+
+##### 4. Divieto di Utilizzo del Metodo `->label()`
+
+**MAI utilizzare il metodo `->label()` nei componenti Filament**:
+
+```php
+// Errato
+TextInput::make('name')
+    ->label('Nome')
+
+// Corretto
+TextInput::make('name')
+// Il label viene gestito automaticamente dal LangServiceProvider
+```
+
+##### 5. Gestione Automatica delle Etichette
+
+Le etichette sono gestite automaticamente dal `LangServiceProvider` utilizzando la convenzione:
+
+```
+modulo::risorsa.fields.campo.label
+```
+
+##### 6. Organizzazione dei File di Traduzione
+
+I file di traduzione devono essere organizzati per modulo e risorsa:
+
+```
+/Modules/Lang/resources/lang/
+├── it/
+│   ├── auth.php
+│   ├── user.php
+│   ├── dental.php
+│   └── ...
+└── en/
+    ├── auth.php
+    ├── user.php
+    ├── dental.php
+    └── ...
+```
+
+##### 7. Struttura dei File di Traduzione
+
+Ogni file di traduzione deve seguire una struttura gerarchica coerente:
+
+```php
+// auth.php
+return [
+    'login' => [
+        'title' => [
+            'label' => 'Accedi',
+        ],
+        'button' => [
+            'label' => 'Accedi',
+        ],
+        'fields' => [
+            'email' => [
+                'label' => 'Email',
+                'placeholder' => 'Inserisci la tua email',
+            ],
+            'password' => [
+                'label' => 'Password',
+                'placeholder' => 'Inserisci la tua password',
+            ],
+        ],
+    ],
+    // ...
+];
+```
+
+#### Esempi di Implementazione Corretta
+
+##### 1. Nei Template Blade
+
+```blade
+<h1>{{ __('auth.login.title.label') }}</h1>
+
+<form>
+    <label>{{ __('auth.login.fields.email.label') }}</label>
+    <input type="email" placeholder="{{ __('auth.login.fields.email.placeholder') }}">
+
+    <label>{{ __('auth.login.fields.password.label') }}</label>
+    <input type="password" placeholder="{{ __('auth.login.fields.password.placeholder') }}">
+
+    <button type="submit">{{ __('auth.login.button.label') }}</button>
+</form>
+```
+
+##### 2. Nei Componenti Filament
+
+```php
+use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Actions\Action;
+
+// Definizione dei campi
+public function getFormSchema(): array
+{
+    return [
+        'email' => TextInput::make('email')
+            ->email()
+            ->required(),
+        'password' => TextInput::make('password')
+            ->password()
+            ->required(),
+    ];
+}
+
+// Definizione delle azioni
+protected function getFormActions(): array
+{
+    return [
+        Action::make('login')
+            ->label(__('auth.login.button.label'))
+            ->submit('login'),
+    ];
+}
+```
+
+#### Vantaggi dell'Approccio Corretto
+
+1. **Coerenza**: Garantisce una terminologia coerente in tutta l'applicazione
+2. **Manutenibilità**: Facilita l'aggiornamento e la gestione delle traduzioni
+3. **Internazionalizzazione**: Semplifica l'aggiunta di nuove lingue
+4. **Automazione**: Consente l'estrazione automatica delle chiavi di traduzione
+5. **Riutilizzabilità**: Le traduzioni possono essere riutilizzate in diversi contesti
+
+#### Strumenti di Supporto
+
+##### 1. Estrazione Automatica delle Chiavi
+
+<nome progetto> include strumenti per l'estrazione automatica delle chiavi di traduzione:
+
+```bash
+php artisan lang:extract
+```
+
+##### 2. Verifica delle Traduzioni Mancanti
+
+Strumento per verificare le traduzioni mancanti:
+
+```bash
+php artisan lang:missing
+```
+
+##### 3. Sincronizzazione delle Traduzioni
+
+Strumento per sincronizzare le traduzioni tra le diverse lingue:
+
+```bash
+php artisan lang:sync
+```
+
+#### Conclusione
+
+Seguire queste regole per le chiavi di traduzione è fondamentale per garantire la coerenza, la manutenibilità e l'internazionalizzazione dell'applicazione <nome progetto>. L'utilizzo di chiavi standardizzate e strutturate gerarchicamente facilita la gestione delle traduzioni e migliora la qualità complessiva del codice.
+
+#### [2024-07-07] Nota storica: correzione massiva Notify
+
+- Sono state applicate correzioni strutturali alle traduzioni del modulo Notify per allineamento a queste regole.
+- Vedi anche: [TRANSLATION_KEYS_RULES.md](../../../../../Notify/docs/TRANSLATION_KEYS_RULES.md) per dettagli, esempi e best practice specifiche.
+- Ogni nuova regola o convenzione va riportata sia qui che nella documentazione del modulo coinvolto.
+#### [[DATE]] Nota storica: correzione massiva Notify
+
+- Sono state applicate correzioni strutturali alle traduzioni del modulo Notify per allineamento a queste regole.
+- Vedi anche: [TRANSLATION_KEYS_RULES.md](../../../../../Notify/docs/TRANSLATION_KEYS_RULES.md) per dettagli, esempi e best practice specifiche.
+- Ogni nuova regola o convenzione va riportata sia qui che nella documentazione del modulo coinvolto.
+- Vedi anche: [TRANSLATION_KEYS_RULES.md](../../../../../Notify/docs/TRANSLATION_KEYS_RULES.md) per dettagli, esempi e best practice specifiche.
+- Ogni nuova regola o convenzione va riportata sia qui che nella documentazione del modulo coinvolto.
+- Vedi anche: [TRANSLATION_KEYS_RULES.md](../../../../../Notify/docs/TRANSLATION_KEYS_RULES.md) per dettagli, esempi e best practice specifiche.
+- Ogni nuova regola o convenzione va riportata sia qui che nella documentazione del modulo coinvolto.
+- Ogni nuova regola o convenzione va riportata sia qui che nella documentazione del modulo coinvolto.
 
 
-<a id="ottimizzazioni-approfondite-modulo-lang-d98635467f"></a>
+<a id="translation-keys-a0a503acc5"></a>
 
-## Ottimizzazioni Approfondite Modulo Lang - DRY + KISS
+## Regole per le Chiavi di Traduzione
 
-Fonte `ottimizzazioni-approfondite-modulo-lang.md`
+Fonte `translation-keys.md`
+
+Testo uguale o quasi a [Regole per le Chiavi di Traduzione](#translation-keys-rules-21528f35cd). Originale: `git cat-file -p 8168d6286288680fb2fa24750b373a7bddf7fc6f`.
+
+
+<a id="translation-management-packages-eb3a672830"></a>
+
+## Translation Management Packages
+
+Fonte `translation-management-packages.md` · stato draft
+
+#### Overview
+Managing translations effectively is vital for a healthcare application like `<nome progetto>` to ensure accurate communication with users across different languages. This document explores various Laravel packages for translation management, helping choose the right tools for our needs.
+
+#### Evaluated Packages
+
+##### 1. Spatie Laravel Translation Loader
+- **Purpose**: Allows storing translations in a database instead of language files.
+- **Key Features**:
+  - Database-driven translations
+  - Fallback to language files if database entry doesn't exist
+  - Custom driver support (e.g., CSV)
+- **Use Case**: Ideal for building custom translation editor UI for administrative users.
+- **Implementation**:
+  ```bash
+  composer require spatie/laravel-translation-loader
+  php artisan vendor:publish --provider="Spatie\TranslationLoader\TranslationLoaderServiceProvider"
+  php artisan migrate
+  ```
+  Create translations:
+  ```php
+  use Spatie\TranslationLoader\LanguageLine;
+  LanguageLine::create([
+      'group' => 'validation',
+      'key' => 'required',
+      'text' => ['en' => 'This field is required', 'it' => 'Questo campo è obbligatorio'],
+  ]);
+  ```
+
+##### 2. Mcamara Laravel Localization
+- **Purpose**: Provides advanced features for route localization and URL management.
+- **Key Features**:
+  - Localized route management
+  - Middleware for automatic language detection
+  - URL generation with language prefixes
+- **Use Case**: Best for applications requiring translated URLs and SEO optimization.
+- **Implementation**:
+  ```bash
+  composer require mcamara/laravel-localization
+  php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
+  ```
+  Configure middleware and routes as per documentation.
+
+##### 3. Nikaia Translation Sheet
+- **Purpose**: Integrates with Google Sheets for collaborative translation management.
+- **Key Features**:
+  - Push/pull translations to/from Google Sheets
+  - Lock/unlock sheets for edit control
+  - Automatable via CI/CD pipelines
+- **Use Case**: Suitable for teams collaborating with external translators using Google Sheets.
+- **Implementation**:
+  ```bash
+  composer require nikaia/translation-sheet --dev
+  php artisan vendor:publish --provider="Nikaia\TranslationSheet\TranslationSheetServiceProvider"
+  php artisan translation_sheet:setup
+  php artisan translation_sheet:prepare
+  php artisan translation_sheet:push
+  ```
+  Requires Google Cloud Platform service account setup.
+
+##### 4. MohmmedAshraf Laravel Translations
+- **Purpose**: Provides a UI for managing translations directly in the browser.
+- **Key Features**:
+  - Web-based translation editor
+  - Import/export functionality
+  - Contributor accounts for translation teams
+- **Use Case**: Good for internal teams needing a user-friendly interface without building a custom UI.
+- **Implementation**:
+  ```bash
+  composer require outhebox/laravel-translations --with-all-dependencies
+  php artisan translations:install
+  php artisan migrate
+  php artisan translations:import
+  php artisan translations:contributor
+  ```
+  Access UI at `your-app.com/translations`.
+
+#### Recommendation for `<nome progetto>`
+Given the healthcare context of `<nome progetto>` where precision in translations is critical, I recommend a combination approach:
+
+- **Primary**: Use **Spatie Laravel Translation Loader** for database-driven translations. This allows for a custom UI tailored to healthcare-specific needs, ensuring sensitive terms are translated accurately.
+- **Secondary**: Implement **Mcamara Laravel Localization** for route translations and URL management, maintaining SEO benefits with language-specific URLs.
+- **Optional**: Consider **Nikaia Translation Sheet** for collaboration with external translation teams during initial setup or major updates, leveraging Google Sheets for efficiency.
+
+This combination ensures both technical flexibility and user accessibility, crucial for a healthcare application serving diverse linguistic communities.
+### Translation Management Packages
+
+#### Overview
+Managing translations effectively is vital for a healthcare application like `<nome progetto>` to ensure accurate communication with users across different languages. This document explores various Laravel packages for translation management, helping choose the right tools for our needs.
+
+#### Evaluated Packages
+
+##### 1. Spatie Laravel Translation Loader
+- **Purpose**: Allows storing translations in a database instead of language files.
+- **Key Features**:
+  - Database-driven translations
+  - Fallback to language files if database entry doesn't exist
+  - Custom driver support (e.g., CSV)
+- **Use Case**: Ideal for building custom translation editor UI for administrative users.
+- **Implementation**:
+  ```bash
+  composer require spatie/laravel-translation-loader
+  php artisan vendor:publish --provider="Spatie\TranslationLoader\TranslationLoaderServiceProvider"
+  php artisan migrate
+  ```
+  Create translations:
+  ```php
+  use Spatie\TranslationLoader\LanguageLine;
+  LanguageLine::create([
+      'group' => 'validation',
+      'key' => 'required',
+      'text' => ['en' => 'This field is required', 'it' => 'Questo campo è obbligatorio'],
+  ]);
+  ```
+
+##### 2. Mcamara Laravel Localization
+- **Purpose**: Provides advanced features for route localization and URL management.
+- **Key Features**:
+  - Localized route management
+  - Middleware for automatic language detection
+  - URL generation with language prefixes
+- **Use Case**: Best for applications requiring translated URLs and SEO optimization.
+- **Implementation**:
+  ```bash
+  composer require mcamara/laravel-localization
+  php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
+  ```
+  Configure middleware and routes as per documentation.
+
+##### 3. Nikaia Translation Sheet
+- **Purpose**: Integrates with Google Sheets for collaborative translation management.
+- **Key Features**:
+  - Push/pull translations to/from Google Sheets
+  - Lock/unlock sheets for edit control
+  - Automatable via CI/CD pipelines
+- **Use Case**: Suitable for teams collaborating with external translators using Google Sheets.
+- **Implementation**:
+  ```bash
+  composer require nikaia/translation-sheet --dev
+  php artisan vendor:publish --provider="Nikaia\TranslationSheet\TranslationSheetServiceProvider"
+  php artisan translation_sheet:setup
+  php artisan translation_sheet:prepare
+  php artisan translation_sheet:push
+  ```
+  Requires Google Cloud Platform service account setup.
+
+##### 4. MohmmedAshraf Laravel Translations
+- **Purpose**: Provides a UI for managing translations directly in the browser.
+- **Key Features**:
+  - Web-based translation editor
+  - Import/export functionality
+  - Contributor accounts for translation teams
+- **Use Case**: Good for internal teams needing a user-friendly interface without building a custom UI.
+- **Implementation**:
+  ```bash
+  composer require outhebox/laravel-translations --with-all-dependencies
+  php artisan translations:install
+  php artisan migrate
+  php artisan translations:import
+  php artisan translations:contributor
+  ```
+  Access UI at `your-app.com/translations`.
+
+#### Recommendation for `<nome progetto>`
+Given the healthcare context of `<nome progetto>` where precision in translations is critical, I recommend a combination approach:
+
+- **Primary**: Use **Spatie Laravel Translation Loader** for database-driven translations. This allows for a custom UI tailored to healthcare-specific needs, ensuring sensitive terms are translated accurately.
+- **Secondary**: Implement **Mcamara Laravel Localization** for route translations and URL management, maintaining SEO benefits with language-specific URLs.
+- **Optional**: Consider **Nikaia Translation Sheet** for collaboration with external translation teams during initial setup or major updates, leveraging Google Sheets for efficiency.
+
+This combination ensures both technical flexibility and user accessibility, crucial for a healthcare application serving diverse linguistic communities.
+
+
+<a id="translation-management-e8c2607011"></a>
+
+## Gestione Traduzioni - Regole Critiche
+
+Fonte `translation-management.md`
+
+# Gestione Traduzioni - Regole Critiche
+
+## ⚠️ REGOLA CRITICA: MAI USARE ->label() ⚠️
+
+**MAI, MAI, MAI** usare `->label()` nei componenti Filament. Le traduzioni sono gestite automaticamente dal LangServiceProvider.
+
+### ❌ ERRATO - MAI FARE QUESTO
+```php
+TextInput::make('name')->label('Nome')  // ❌ ERRORE CRITICO
+Select::make('status')->label('Stato')  // ❌ ERRORE CRITICO
+Action::make('save')->label('Salva')    // ❌ ERRORE CRITICO
+```
+
+### ✅ CORRETTO - SEMPRE FARE QUESTO
+```php
+TextInput::make('name')  // ✅ CORRETTO - Traduzione automatica
+Select::make('status')   // ✅ CORRETTO - Traduzione automatica
+Action::make('save')     // ✅ CORRETTO - Traduzione automatica
+```
+
+## Motivazione
+
+1. **Centralizzazione**: Le traduzioni sono gestite dai file di lingua
+2. **Consistenza**: Tutte le traduzioni seguono lo stesso pattern
+3. **Manutenibilità**: Cambiare traduzioni senza toccare il codice
+4. **Override**: Permette override delle traduzioni per temi/moduli
+5. **Type Safety**: Evita errori di digitazione nelle stringhe
+
+## Struttura File di Traduzione
+
+### Posizionamento
+- **Moduli**: `Modules/{ModuleName}/lang/{locale}/`
+- **Temi**: `Themes/{ThemeName}/lang/{locale}/`
+- **Root**: `lang/{locale}/`
+
+### Struttura Espansa Obbligatoria
+```php
+// Modules/ModuleName/lang/it/fields.php
+return [
+    'name' => [
+        'label' => 'Nome',
+        'placeholder' => 'Inserisci il nome',
+        'help' => 'Nome completo dell\'utente',
+    ],
+    'email' => [
+        'label' => 'Email',
+        'placeholder' => 'Inserisci l\'email',
+        'help' => 'Indirizzo email valido',
+    ],
+];
+```
+
+## Regole Fondamentali
+
+### 1. Mai Stringhe Hardcoded
+- **VIETATO**: `->label('testo')`
+- **VIETATO**: `->placeholder('testo')`
+- **VIETATO**: `->helperText('testo')`
+- **OBBLIGATORIO**: Usare solo `->make('campo')`
+
+### 2. Struttura Espansa
+- **SEMPRE** struttura espansa per tutti i campi
+- **SEMPRE** `label`, `placeholder`, `help` per ogni campo
+- **SEMPRE** `declare(strict_types=1);` nei file di traduzione
+
+### 3. Sincronizzazione Lingue
+- **SEMPRE** sincronizzare tra IT/EN/DE
+- **SEMPRE** stessa struttura in tutte le lingue
+- **SEMPRE** chiavi in inglese, valori nella lingua target
+
+## Controllo Automatico
+
+Prima di ogni commit, verificare:
+- [ ] Nessun `->label()` nei componenti
+- [ ] Nessun `->placeholder()` hardcoded
+- [ ] Tutte le stringhe nei file di traduzione
+- [ ] Struttura espansa per tutti i campi
+- [ ] Sincronizzazione tra lingue
+
+## Penalità per Violazioni
+
+- ❌ Codice non conforme
+- ❌ Difficoltà di manutenzione
+- ❌ Inconsistenza nelle traduzioni
+- ❌ Impossibilità di override
+- ❌ Errori di type safety
+
+## Collegamenti
+
+- [Regole Traduzioni](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translation-standards-dce886a952)
+- [Regole Traduzioni](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translation-standards-dce886a952)
+- [Regole Traduzioni](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translation-standards-dce886a952)
+- [Best Practices Filament](filament-widget-best-practices.md)
+- [Enum Standards](enum_standards.md)
+
+## Ultimo Aggiornamento
+2025-01-27 - Regola critica per evitare ->label()
+[DATE] - Regola critica per evitare ->label()
+[DATE] - Regola critica per evitare ->label()
+[DATE] - Regola critica per evitare ->label()
+[DATE] - Regola critica per evitare ->label()
+2025-01-27 - Regola critica per evitare ->label()
+[DATE] - Regola critica per evitare ->label()
+
+
+<a id="translation-modal-heading-standards-451b592334"></a>
+
+## Standard per Modal Heading e Description nelle Traduzioni  nome progetto
+
+Fonte `translation-modal-heading-standards.md`
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
 issues: []
 discussions: []
-title: "Ottimizzazioni Approfondite Modulo Lang - DRY + KISS"
+title: "Standard per Modal Heading e Description nelle Traduzioni <nome progetto>"
 module: "Lang"
-type: concept
+type: rule
 tags: [filament4, migration]
 created: 2026-07-14
 updated: 2026-07-14
@@ -4597,1822 +1865,3392 @@ status: draft
 
 </details>
 
-# Ottimizzazioni Approfondite Modulo Lang - DRY + KISS
+# Standard per Modal Heading e Description nelle Traduzioni <nome progetto>
 
-## Panoramica
-Questo documento identifica e propone ottimizzazioni approfondite per il modulo Lang seguendo i principi DRY (Don't Repeat Yourself) e KISS (Keep It Simple, Stupid). Include ottimizzazioni sia per la documentazione che per il codice.
+## Regola: Stringhe Dirette per Modal Properties
 
-## 🚨 Problemi Critici Identificati
+### Principio Fondamentale
+Le proprietà `modal_heading` e `modal_description` devono essere **stringhe dirette**, non array con chiave `label`.
 
-### 1. Cartelle con Naming Inconsistente
-**Problema:** Cartelle con maiuscole che violano convenzioni
-**Impatto:** MEDIO - Inconsistenza con standard progetto
+### Motivazione
+- **Coerenza con Filament**: Filament si aspetta stringhe dirette per queste proprietà
+- **Semplicità**: Evita nesting inutile di array
+- **Performance**: Accesso diretto senza lookup di chiavi
+- **Leggibilità**: Codice più pulito e intuitivo
 
-**Cartelle problematiche:**
-- `Console/` (dovrebbe essere `console/`)
-- `View/` (dovrebbe essere `view/`)
-- `Database/` (dovrebbe essere `database/`)
-- `_docs/` (dovrebbe essere `docs/` o eliminata)
+## Pattern di Implementazione
 
-**Soluzione DRY + KISS:**
-1. **Rinominare** tutte le cartelle in minuscolo
-2. **Eliminare** cartella `_docs/` se duplicata
-3. **Aggiornare** namespace nei file PHP
-4. **Verificare** autoload dopo rinominazione
-
-### 2. File di Configurazione Duplicati
-**Problema:** File di configurazione duplicati e obsoleti
-**Impatto:** MEDIO - Confusione configurazione e manutenzione
-
-**File duplicati identificati:**
-- `.php-cs-fixer.php` vs `.php-cs-fixer.dist.php`
-- `phpstan.neon.dist` vs `phpstan-baseline.neon`
-- `CHANGELOG.md` vs `changelog.md`
-
-**Soluzione DRY + KISS:**
-1. **Mantenere** solo file attivi e necessari
-2. **Eliminare** file obsoleti e duplicati
-3. **Standardizzare** naming convenzioni
-4. **Documentare** scopo di ogni file di configurazione
-
-### 3. Duplicazione Cartelle Documentazione
-**Problema:** Cartelle `docs/` e `_docs/` che creano confusione
-**Impatto:** MEDIO - Confusione struttura e possibili conflitti
-
-**Struttura problematica:**
-```
-Modules/Lang/
-├── docs/          # ❌ DUPLICAZIONE
-├── _docs/         # ❌ DUPLICAZIONE
-└── ...
+### ✅ CORRETTO - Stringhe Dirette
+```php
+'actions' => [
+    'edit' => [
+        'label' => 'Modifica',
+        'modal_heading' => 'Modifica Profilo',
+        'modal_description' => 'Aggiorna le informazioni del tuo profilo personale',
+    ],
+],
 ```
 
-**Soluzione DRY + KISS:**
-1. **Analizzare** contenuto di entrambe le cartelle
-2. **Consolidare** in una sola cartella `docs/`
-3. **Eliminare** duplicazioni di file
-4. **Aggiornare** collegamenti e riferimenti
-
-### 4. File di Configurazione Obsoleti
-**Problema:** File di configurazione per tool non utilizzati
-**Impatto:** BASSO - Confusione ma non impatto funzionale
-
-**File obsoleti identificati:**
-- `webpack.mix.js` (Laravel Mix deprecato)
-- `vite.config.js` (duplicato)
-- `grumphp.yml` (tool non utilizzato)
-- `psalm.xml` (tool non utilizzato)
-
-**Soluzione DRY + KISS:**
-1. **Eliminare** file per tool non utilizzati
-2. **Mantenere** solo configurazioni attive
-3. **Documentare** tool utilizzati
-4. **Standardizzare** configurazioni
-
-## 📚 Ottimizzazioni Documentazione
-
-### 1. Consolidamento Cartelle Documentazione
-**Azione:** Consolidare `docs/` e `_docs/` in una sola cartella
-**Priorità:** ALTA
-**Impatto:** Eliminazione confusione struttura
-
-**Processo:**
-```bash
-# 1. Analizzare contenuto cartelle
-ls -la docs/
-ls -la _docs/
-
-# 2. Spostare file unici da _docs/ a docs/
-find _docs/ -type f -exec cp {} docs/ \;
-
-# 3. Eliminare cartella _docs/
-rm -rf _docs/
-
-# 4. Verificare non duplicazioni
-find docs/ -name "*.md" | sort
+### ❌ ERRATO - Array con Label
+```php
+'actions' => [
+    'edit' => [
+        'label' => 'Modifica',
+        'modal_heading' => [
+            'label' => 'Modifica Profilo', // NON NECESSARIO
+        ],
+        'modal_description' => [
+            'label' => 'Aggiorna le informazioni del tuo profilo personale', // NON NECESSARIO
+        ],
+    ],
+],
 ```
 
-### 2. Standardizzazione Naming File
-**Azione:** Rinominare tutti i file seguendo convenzioni corrette
-**Priorità:** ALTA
-**Impatto:** Coerenza sistema
+## Utilizzo nel Codice
 
-**File da rinominare:**
-```bash
-# Esempi di rinominazione
-changelog.md → changelog.md (già corretto)
-CHANGELOG.md → changelog.md (eliminare duplicato)
+### Pattern Corretto nel Widget
+```php
+->modalHeading(static::trans('actions.edit.modal_heading'))
+->modalDescription(static::trans('actions.edit.modal_description'))
 ```
 
-### 3. Consolidamento Contenuto
-**Azione:** Unire contenuto simile in file singoli
-**Priorità:** MEDIA
-**Impatto:** Riduzione duplicazioni
-
-**Contenuto da consolidare:**
-- **Changelog:** Unire in `changelog.md`
-- **Documentazione tool:** Unire in `tools-configuration.md`
-- **Guide sviluppo:** Unire in `development-guide.md`
-
-## 💻 Ottimizzazioni Codice
-
-### 1. Standardizzazione Naming Cartelle
-**Problema:** Cartelle con maiuscole
-**Soluzione:** Rinominare in minuscolo
-
-**Processo:**
-```bash
-# Rinominare cartelle
-mv Console/ console/
-mv View/ view/
-mv Database/ database/
+### Pattern Corretto in Filament Actions
+```php
+Actions\EditAction::make()
+    ->modalHeading(__('modulename::actions.edit.modal_heading'))
+    ->modalDescription(__('modulename::actions.edit.modal_description'))
 ```
 
-### 2. Verifica Estensioni Classi
-**Problema:** Verificare estensioni corrette
-**Soluzione:** Controllare estensioni base
+## Applicazione Globale
 
-**File da controllare:**
-- `app/Models/BaseModel.php` → deve estendere `XotBaseModel`
-- `app/Providers/LangServiceProvider.php` → deve estendere `XotBaseServiceProvider`
-- `app/Filament/Resources/LangResource.php` → deve estendere `XotBaseResource`
+Questa regola si applica a:
+- **Tutti i moduli**: `Modules/*/lang/*/`
+- **Tutti i temi**: `Themes/*/lang/*/`
+- **Tutte le azioni**: `actions.*.modal_heading`, `actions.*.modal_description`
+- **Tutte le lingue**: it, en, de, etc.
 
-### 3. Consolidamento Configurazioni
-**Problema:** File di configurazione duplicati
-**Soluzione:** Eliminare duplicazioni
+## Eccezioni
 
-**File da eliminare:**
-- `.php-cs-fixer.php` (mantenere solo `.dist`)
-- `CHANGELOG.md` (mantenere solo `changelog.md`)
-- `webpack.mix.js` (obsoleto)
-- `grumphp.yml` (non utilizzato)
-- `psalm.xml` (non utilizzato)
+- **Campi form**: Mantengono la struttura espansa con `label`, `placeholder`, `help`
+- **Messaggi**: Possono mantenere struttura espansa se necessario
+- **Altri elementi**: Seguono le regole specifiche per il loro tipo
 
-## 🔧 Implementazione Ottimizzazioni
+## Checklist di Conformità
 
-### Fase 1: Consolidamento Documentazione (Priorità ALTA)
-```bash
-# Consolidare cartelle docs
-if [ -d "_docs" ]; then
-    find _docs/ -type f -exec cp {} docs/ \;
-    rm -rf _docs/
-fi
+- [ ] `modal_heading` è stringa diretta
+- [ ] `modal_description` è stringa diretta
+- [ ] Non ci sono array inutili con chiave `label`
+- [ ] Le traduzioni sono naturali e contestuali
+- [ ] Coerenza tra tutte le lingue
+- [ ] `declare(strict_types=1);` presente
+- [ ] Sintassi breve degli array `[]`
 
-# Eliminare file duplicati
-rm -f changelog.md
+## Esempi Completi
+
+### Azione di Modifica
+```php
+'actions' => [
+    'edit' => [
+        'label' => 'Modifica',
+        'modal_heading' => 'Modifica Elemento',
+        'modal_description' => 'Aggiorna le informazioni di questo elemento',
+        'success' => 'Elemento modificato con successo',
+        'error' => 'Errore durante la modifica',
+    ],
+],
 ```
 
-### Fase 2: Standardizzazione Cartelle (Priorità ALTA)
-```bash
-# Rinominare cartelle con maiuscole
-cd app/
-for dir in */; do
-    if [[ "$dir" =~ [A-Z] ]]; then
-        newname=$(echo "$dir" | tr '[:upper:]' '[:lower:]')
-        mv "$dir" "$newname"
-    fi
-done
-
-# Rinominare cartelle root
-cd ..
-mv Console/ console/
-mv View/ view/
-mv Database/ database/
+### Azione di Eliminazione
+```php
+'actions' => [
+    'delete' => [
+        'label' => 'Elimina',
+        'modal_heading' => 'Conferma Eliminazione',
+        'modal_description' => 'Sei sicuro di voler eliminare questo elemento? Questa azione è irreversibile.',
+        'success' => 'Elemento eliminato con successo',
+        'error' => 'Errore durante l\'eliminazione',
+    ],
+],
 ```
 
-### Fase 3: Pulizia File Configurazione (Priorità MEDIA)
-```bash
-# Eliminare file obsoleti
-rm -f .php-cs-fixer.php
-rm -f webpack.mix.js
-rm -f grumphp.yml
-rm -f psalm.xml
+## Collegamenti
 
-# Standardizzare naming
-mv phpstan.neon.dist phpstan.neon
+- [Regole Traduzioni <nome progetto>](#translation-helper-text-standards-b5aa1eeda1)
+- [Standard Helper Text](#translation-helper-text-standards-b5aa1eeda1)
+- [Convenzioni Filament](filament-best-practices.md)
+
+*Ultimo aggiornamento: 2025-01-06*
+*Ultimo aggiornamento: 2025-01-06*
+*Ultimo aggiornamento: [DATE]*
+*Ultimo aggiornamento: [DATE]*
+*Ultimo aggiornamento: [DATE]*
+*Ultimo aggiornamento: [DATE]*
+*Ultimo aggiornamento: 2025-01-06*
+*Ultimo aggiornamento: 2025-01-06*
+
+
+<a id="translation-notify-conversion-0f5be19d91"></a>
+
+## Standardizzazione Traduzioni Modulo Notify
+
+Fonte `translation-notify-conversion.md`
+
+# Standardizzazione Traduzioni Modulo Notify
+
+## Panoramica delle Problematiche
+
+Durante l'analisi del codice è emerso che numerosi file di traduzione nel modulo Notify non rispettano gli standard definiti per . Questo documento riassume i problemi identificati e le strategie di correzione implementate.
+
+## Standard Violati
+
+1. **Naming dei File**
+   - Alcuni file utilizzano convenzioni di naming non conformi
+   - Esempio: `send_whats_app.php` invece di `send_whatsapp.php`
+   - Regola: i termini composti come "WhatsApp" devono essere trattati come un'unica parola in snake_case
+
+2. **Struttura dei File**
+   - Numerosi file mancano della dichiarazione `declare(strict_types=1);`
+   - Manca spesso la sezione `resource` obbligatoria
+   - Le strutture gerarchiche sono incomplete rispetto agli standard richiesti
+
+3. **Messaggi da Tradurre**
+   - I messaggi utilizzano strutture incoerenti
+   - Mancano spesso elementi importanti come placeholder, helper_text, tooltip
+
+## Standardizzazione Implementata
+
+### Documenti di Riferimento
+- [Regole di Naming per i File di Traduzione](translation-file-naming-rules.md)
+- [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide.md)
+- [Progresso della Standardizzazione](translation_standards_progress.md)
+- [Regole di Naming per i File di Traduzione](translation-file-naming-rules.md)
+- [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide.md)
+- [Progresso della Standardizzazione](translation_standards_progress.md)
+- [Regole di Naming per i File di Traduzione](translation-file-naming-rules.md)
+- [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide.md)
+- [Progresso della Standardizzazione](translation_standards_progress.md)
+
+### Struttura Standard Richiesta
+
+```php
+<?php
+
+declare(strict_types=1);
+
+return [
+    'resource' => [
+        'name' => 'Nome Risorsa',
+        'plural' => 'Nome Risorse',
+    ],
+    'navigation' => [
+        'name' => 'Nome Menu',
+        'plural' => 'Nome Menu Plurale',
+        'group' => [
+            'name' => 'Gruppo Menu',
+            'description' => 'Descrizione del gruppo',
+        ],
+        'label' => 'Etichetta Menu',
+        'icon' => 'heroicon-o-icon-name',
+        'sort' => 10, // Ordine nel menu
+    ],
+    'fields' => [
+        'field_name' => [
+            'label' => 'Etichetta Campo',
+            'placeholder' => 'Testo placeholder',
+            'helper_text' => 'Testo di aiuto',
+        ],
+    ],
+    'actions' => [
+        'action_name' => [
+            'label' => 'Etichetta Azione',
+            'tooltip' => 'Descrizione tooltip',
+            'success_message' => 'Messaggio di successo',
+            'error_message' => 'Messaggio di errore',
+        ],
+    ],
+    'messages' => [
+        'success' => 'Operazione completata con successo',
+        'error' => 'Si è verificato un errore',
+        'confirmation' => 'Sei sicuro di voler continuare?',
+    ],
+];
 ```
 
-### Fase 4: Verifica Codice (Priorità MEDIA)
-```bash
-# Verificare estensioni corrette
-grep -r "extends.*ServiceProvider" app/Providers/
-grep -r "extends.*Model" app/Models/
-grep -r "extends.*Resource" app/Filament/Resources/
+## Piano di Standardizzazione
 
-# Verificare autoload
-composer dump-autoload
+1. **Fase 1: Documentazione e Mappatura**
+   - ✅ Creazione della documentazione di riferimento
+   - ✅ Identificazione di tutti i file non conformi
+   - ✅ Definizione degli standard di correzione
+
+2. **Fase 2: Implementazione Prioritaria**
+   - ✅ Correzione dei file con naming errato
+   - ✅ Standardizzazione dei file più utilizzati
+   - ⏳ Aggiornamento progressivo di tutti i file
+
+3. **Fase 3: Verifica e Validazione**
+   - ⏳ Controllo dei riferimenti nel codice
+   - ⏳ Test di funzionalità con i nuovi file
+   - ⏳ Validazione della coerenza tra le lingue
+
+## Impatto della Standardizzazione
+
+La corretta implementazione degli standard di traduzione garantisce:
+- Coerenza nell'interfaccia utente
+- Facilità di manutenzione
+- Miglior supporto per la localizzazione
+- Conformità alle best practice di Laravel e
+
+## Collegamenti alla Documentazione
+
+- [Regole Generali per le Traduzioni](#translation-keys-rules-e159120be0)
+- [Best Practices per le Traduzioni](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
+- [Regole Generali per le Traduzioni](#translation-keys-rules-e159120be0)
+- [Best Practices per le Traduzioni](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
+- [Regole Generali per le Traduzioni](#translation-keys-rules-e159120be0)
+- [Best Practices per le Traduzioni](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
+# Standardizzazione Traduzioni Modulo Notify
+
+## Panoramica delle Problematiche
+
+Durante l'analisi del codice è emerso che numerosi file di traduzione nel modulo Notify non rispettano gli standard definiti per <nome progetto>. Questo documento riassume i problemi identificati e le strategie di correzione implementate.
+
+## Standard Violati
+
+1. **Naming dei File**
+   - Alcuni file utilizzano convenzioni di naming non conformi
+   - Esempio: `send_whats_app.php` invece di `send_whatsapp.php`
+   - Regola: i termini composti come "WhatsApp" devono essere trattati come un'unica parola in snake_case
+
+2. **Struttura dei File**
+   - Numerosi file mancano della dichiarazione `declare(strict_types=1);`
+   - Manca spesso la sezione `resource` obbligatoria
+   - Le strutture gerarchiche sono incomplete rispetto agli standard richiesti
+
+3. **Messaggi da Tradurre**
+   - I messaggi utilizzano strutture incoerenti
+   - Mancano spesso elementi importanti come placeholder, helper_text, tooltip
+
+## Standardizzazione Implementata
+
+### Documenti di Riferimento
+- [Regole di Naming per i File di Traduzione](translation-file-naming-rules.md)
+- [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide.md)
+- [Progresso della Standardizzazione](translation_standards_progress.md)
+- [Regole di Naming per i File di Traduzione](translation-file-naming-rules.md)
+- [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide.md)
+- [Progresso della Standardizzazione](translation_standards_progress.md)
+- [Regole di Naming per i File di Traduzione](translation-file-naming-rules.md)
+- [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide.md)
+- [Progresso della Standardizzazione](translation_standards_progress.md)
+
+### Struttura Standard Richiesta
+
+```php
+<?php
+
+declare(strict_types=1);
+
+return [
+    'resource' => [
+        'name' => 'Nome Risorsa',
+        'plural' => 'Nome Risorse',
+    ],
+    'navigation' => [
+        'name' => 'Nome Menu',
+        'plural' => 'Nome Menu Plurale',
+        'group' => [
+            'name' => 'Gruppo Menu',
+            'description' => 'Descrizione del gruppo',
+        ],
+        'label' => 'Etichetta Menu',
+        'icon' => 'heroicon-o-icon-name',
+        'sort' => 10, // Ordine nel menu
+    ],
+    'fields' => [
+        'field_name' => [
+            'label' => 'Etichetta Campo',
+            'placeholder' => 'Testo placeholder',
+            'helper_text' => 'Testo di aiuto',
+        ],
+    ],
+    'actions' => [
+        'action_name' => [
+            'label' => 'Etichetta Azione',
+            'tooltip' => 'Descrizione tooltip',
+            'success_message' => 'Messaggio di successo',
+            'error_message' => 'Messaggio di errore',
+        ],
+    ],
+    'messages' => [
+        'success' => 'Operazione completata con successo',
+        'error' => 'Si è verificato un errore',
+        'confirmation' => 'Sei sicuro di voler continuare?',
+    ],
+];
 ```
 
-### Fase 5: Testing e Validazione (Priorità BASSA)
-```bash
-# Eseguire test
-php artisan test --testsuite=Lang
+## Piano di Standardizzazione
 
-# Verificare PHPStan
-./vendor/bin/phpstan analyse app/ --level=9
+1. **Fase 1: Documentazione e Mappatura**
+   - ✅ Creazione della documentazione di riferimento
+   - ✅ Identificazione di tutti i file non conformi
+   - ✅ Definizione degli standard di correzione
+
+2. **Fase 2: Implementazione Prioritaria**
+   - ✅ Correzione dei file con naming errato
+   - ✅ Standardizzazione dei file più utilizzati
+   - ⏳ Aggiornamento progressivo di tutti i file
+
+3. **Fase 3: Verifica e Validazione**
+   - ⏳ Controllo dei riferimenti nel codice
+   - ⏳ Test di funzionalità con i nuovi file
+   - ⏳ Validazione della coerenza tra le lingue
+
+## Impatto della Standardizzazione
+
+La corretta implementazione degli standard di traduzione garantisce:
+- Coerenza nell'interfaccia utente
+- Facilità di manutenzione
+- Miglior supporto per la localizzazione
+- Conformità alle best practice di Laravel e <nome progetto>
+
+## Collegamenti alla Documentazione
+
+- [Regole Generali per le Traduzioni](#translation-keys-rules-e159120be0)
+- [Best Practices per le Traduzioni](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
+- [Regole Generali per le Traduzioni](#translation-keys-rules-e159120be0)
+- [Best Practices per le Traduzioni](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
+- [Regole Generali per le Traduzioni](#translation-keys-rules-e159120be0)
+- [Best Practices per le Traduzioni](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
+
+
+<a id="translation-preservation-rules-9f40216418"></a>
+
+## Regole Critiche per la Preservazione delle Traduzioni
+
+Fonte `translation-preservation-rules.md` · stato superseded
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Regole Critiche per la Preservazione delle Traduzioni"
+module: "Lang"
+type: rule
+tags: [migrazione, filament, 4]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "migrazione filament 4"
+related:
+  - "./italian-text-refined-audit-report.md"
+status: superseded
+superseded_by: translation-preservation.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Regole Critiche per la Preservazione delle Traduzioni](#translation-preservation-5aa5c68e6d). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-c.md`.
+
+
+<a id="translation-preservation-5aa5c68e6d"></a>
+
+## Regole Critiche per la Preservazione delle Traduzioni
+
+Fonte `translation-preservation.md`
+
+# Regole Critiche per la Preservazione delle Traduzioni
+
+## ⚠️ REGOLA ASSOLUTA: MAI RIMUOVERE CONTENUTO
+
+**Le traduzioni sono un patrimonio del progetto che deve essere sempre preservato e mai ridotto.**
+
+## 🎯 TERMINOLOGIA CORRETTA PER LINGUA
+
+### Regola Fondamentale: Traduzioni Appropriate
+- **Italiano**: "Referto" (NON "Report") - specialmente in ambito medico/odontoiatrico
+- **Inglese**: "Report"
+- **Tedesco**: "Bericht"
+
+### Esempi di Terminologia Corretta
+
+#### ✅ CORRETTO - Italiano
+```php
+// Stati appuntamenti
+'report_pending' => [
+    'label' => 'Referto in attesa',
+    'modal_description' => 'Il referto odontoiatrico è in attesa di compilazione',
+],
+
+// Modulo <nome progetto>
+'model' => [
+    'label' => 'Referto Odontoiatrico',
+    'plural' => 'Referti Odontoiatrici',
+    'description' => 'Gestione completa dei referti odontoiatrici',
+],
 ```
 
-## 📊 Metriche di Successo
+#### ✅ CORRETTO - Inglese
+```php
+'report_pending' => [
+    'label' => 'Report Pending',
+    'modal_description' => 'The dental report is pending completion',
+],
+```
 
-### Prima dell'Ottimizzazione
-- **Cartelle duplicate:** 1 (docs/ vs _docs/)
-- **Naming inconsistente:** 60% delle cartelle
-- **File config duplicati:** 5+ file
-- **File obsoleti:** 8+ file
-- **Manutenibilità:** MEDIA
+#### ✅ CORRETTO - Tedesco
+```php
+'report_pending' => [
+    'label' => 'Bericht ausstehend',
+    'modal_description' => 'Der zahnärztliche Bericht wartet auf Vervollständigung',
+],
+```
 
-### Dopo l'Ottimizzazione
-- **Cartelle duplicate:** 0
-- **Naming consistente:** 100% delle cartelle
-- **File config duplicati:** 0
-- **File obsoleti:** 0
-- **Manutenibilità:** ALTA
+#### ❌ ERRATO - Mai usare "Report" in italiano
+```php
+// ❌ MAI FARE QUESTO
+'report_pending' => [
+    'label' => 'Report in attesa',  // ERRORE: dovrebbe essere "Referto"
+    'modal_description' => 'Il report odontoiatrico è in attesa',  // ERRORE
+],
+```
 
-## 🎯 Benefici Attesi
+## Principi Fondamentali
 
-### 1. Struttura Codice
-- **Eliminazione** confusione struttura cartelle
-- **Standardizzazione** naming convenzioni
-- **Consolidamento** cartelle duplicate
-- **Miglioramento** navigabilità codice
+1. **PRESERVAZIONE TOTALE**
+   - MAI rimuovere chiavi di traduzione esistenti
+   - MAI eliminare contenuto dalle traduzioni
+   - MAI "pulire" traduzioni apparentemente non utilizzate
 
-### 2. Configurazione
-- **Eliminazione** file obsoleti e duplicati
-- **Standardizzazione** naming file configurazione
-- **Documentazione** scopo di ogni file
-- **Facilitazione** manutenzione
+2. **SOLO AGGIUNTE E MIGLIORAMENTI**
+   - ✅ Aggiungere nuove chiavi quando necessario
+   - ✅ Migliorare traduzioni esistenti (grammatica, chiarezza)
+   - ✅ Espandere strutture incomplete
+   - ✅ Correggere terminologia (es. "report" → "referto" in italiano)
+   - ❌ MAI rimuovere o eliminare
 
-### 3. Documentazione
-- **Consolidamento** in struttura unica
-- **Eliminazione** duplicazioni contenuto
-- **Standardizzazione** formato e struttura
-- **Integrazione** con sistema centralizzato
+3. **MOTIVAZIONI**
+   - Le traduzioni riflettono l'evoluzione del sistema
+   - Contenuto "vecchio" potrebbe essere riutilizzato
+   - Mantenere compatibilità con versioni precedenti
+   - Rispettare la terminologia specifica del dominio (medico/odontoiatrico)
 
-## 📋 Checklist Implementazione
+## Terminologia Specifica per Dominio
 
-### Struttura Cartelle
-- [ ] Consolidare cartelle `docs/` e `_docs/`
-- [ ] Rinominare cartelle con maiuscole in minuscolo
-- [ ] Verificare autoload dopo rinominazione
-- [ ] Aggiornare namespace se necessario
+### Ambito Medico/Odontoiatrico
 
-### Configurazione
-- [ ] Eliminare file obsoleti e duplicati
-- [ ] Standardizzare naming file configurazione
-- [ ] Documentare scopo di ogni file
-- [ ] Verificare compatibilità
+#### Italiano
+- **Referto** (non "Report") - Documento medico
+- **Visita** (non "Appointment") - Controllo medico
+- **Paziente** (non "Patient") - Persona in cura
+- **Dottore** (non "Doctor") - Medico
+- **Studio** (non "Office") - Ambulatorio
 
-### Documentazione
-- [ ] Consolidare contenuto simile
-- [ ] Rinominare file con convenzioni corrette
-- [ ] Creare struttura logica
-- [ ] Fare riferimento al sistema centralizzato
+#### Inglese
+- **Report** - Medical document
+- **Appointment** - Medical visit
+- **Patient** - Person under care
+- **Doctor** - Medical professional
+- **Office** - Medical facility
 
-### Codice
-- [ ] Verificare estensioni corrette Service Providers
-- [ ] Standardizzare estensioni Models
-- [ ] Consolidare componenti duplicati
-- [ ] Eseguire PHPStan livello 9
+#### Tedesco
+- **Bericht** - Medizinischer Bericht
+- **Termin** - Arzttermin
+- **Patient** - Person unter Behandlung
+- **Arzt** - Medizinischer Fachmann
+- **Praxis** - Arztpraxis
 
-### Testing
-- [ ] Testare funzionalità dopo ottimizzazioni
-- [ ] Verificare non regressioni
-- [ ] Aggiornare test se necessario
-- [ ] Documentare cambiamenti
+## Checklist per Nuove Traduzioni
 
-## 🔗 Collegamenti Sistema
+Prima di aggiungere nuove traduzioni, verificare:
 
-- [**Documentazione Core Sistema**](../../../docs/core/)
-- [**PHPStan Guide**](../../../docs/core/phpstan-guide.md)
-- [**Filament Best Practices**](../../../docs/core/filament-best-practices.md)
-- [**Convenzioni Sistema**](../../../docs/core/conventions.md)
-- [**Template Moduli**](../../../docs/templates/)
-- [**Documentazione Core Sistema**](../../docs/core/)
-- [**PHPStan Guide**](../../docs/core/phpstan-guide.md)
-- [**Filament Best Practices**](../../docs/core/filament-best-practices.md)
-- [**Convenzioni Sistema**](../../docs/core/conventions.md)
-- [**Template Moduli**](../../docs/templates/)
-- [**Documentazione Core Sistema**](../../core)
-- [**PHPStan Guide**](../../../docs/core/phpstan-guide.md)
-- [**Filament Best Practices**](../../../docs/core/filament-best-practices.md)
-- [**Convenzioni Sistema**](../../../docs/core/conventions.md)
-- [**Template Moduli**](../../../../docs/templates)
-- [**Documentazione Core Sistema**](../../core)
-- [**PHPStan Guide**](../../docs/core/phpstan-guide.md)
-- [**Filament Best Practices**](../../docs/core/filament-best-practices.md)
-- [**Convenzioni Sistema**](../../docs/core/conventions.md)
-- [**Template Moduli**](../../templates)
+- [ ] **Terminologia corretta** per la lingua target
+- [ ] **Consistenza** con traduzioni esistenti
+- [ ] **Completezza** della struttura (label, placeholder, help, tooltip)
+- [ ] **Grammatica e ortografia** corrette
+- [ ] **Contesto appropriato** per il dominio (medico/odontoiatrico)
+- [ ] **Nessun contenuto rimosso** dalle traduzioni esistenti
+
+## Esempi di Correzione Terminologica
+
+### Prima (Errato)
+```php
+// ❌ ERRATO
+'navigation' => [
+    'label' => 'Report Odontoiatrici',
+    'group' => 'Gestione Report',
+    'tooltip' => 'Gestisci tutti i report odontoiatrici',
+],
+```
+
+### Dopo (Corretto)
+```php
+// ✅ CORRETTO
+'navigation' => [
+    'label' => 'Referti Odontoiatrici',
+    'group' => 'Gestione Referti',
+    'tooltip' => 'Gestisci tutti i referti odontoiatrici',
+],
+```
+
+## Documentazione delle Modifiche
+
+Ogni correzione terminologica deve essere documentata:
+
+1. **Motivazione**: Perché la correzione è necessaria
+2. **Impatto**: Quali file sono stati modificati
+3. **Verifica**: Controllo che non siano stati rimossi contenuti
+4. **Test**: Verifica che le traduzioni funzionino correttamente
+
+## Collegamenti
+
+- [Best Practice Traduzioni](translation-best-practices.md)
+- [Terminologia Medica](medical-terminology.md)
+- [Standard Localizzazione](localization-standards.md)
 
 ---
 
-**Priorità:** MEDIA (modulo utility del sistema)
-**Impatto:** Team Lang e sviluppatori correlati
-**Stato:** In attesa implementazione
-**Responsabile:** Team Lang
-**Data:** 2025-01-XX
-**Data:** 2025-01-XX
-**Data:** 2025-01-XX
-**Data:** 2025-01-XX
-**Data:** 2025-01-XX
+**Ultimo aggiornamento**: Gennaio 2025
+**Regola Critica**: MAI rimuovere contenuto dalle traduzioni, SOLO aggiungere o migliorare
+**Terminologia**: "Referto" in italiano, "Report" in inglese, "Bericht" in tedesco
 
 
-<a id="ottimizzazioni-correzioni-7ef73e62af"></a>
+<a id="translation-process-8d261ba3fa"></a>
 
-## Ottimizzazioni Correzioni
+## Processo di Traduzione: Da Sviluppatore a Traduttore
 
-Fonte `ottimizzazioni-correzioni.md`
+Fonte `translation-process.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Indice
+1. [Introduzione](#translation-process-8d261ba3fa-introduzione)
+2. [Struttura dei File di Traduzione](#translation-process-8d261ba3fa-struttura-dei-file-di-traduzione)
+3. [Preparazione per i Traduttori](#translation-process-8d261ba3fa-preparazione-per-i-traduttori)
+4. [Strumenti Consigliati](#translation-process-8d261ba3fa-strumenti-consigliati)
+5. [Integrazione con il Flusso di Lavoro](#translation-process-8d261ba3fa-integrazione-con-il-flusso-di-lavoro)
+6. [Best Practice](#translation-process-8d261ba3fa-best-practice)
+7. [Automazione](#translation-process-8d261ba3fa-automazione)
 
-~~~yaml
-issues: []
-discussions: []
-title: "Ottimizzazioni Correzioni"
-module: "Lang"
-type: concept
-tags: [ottimizzazioni, correzioni]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ottimizzazioni correzioni"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
+<a id="translation-process-8d261ba3fa-introduzione"></a>
+
+#### Introduzione
+
+Questo documento descrive il processo di gestione delle traduzioni nel progetto <nome progetto>, con particolare attenzione alla collaborazione tra sviluppatori e traduttori.
+
+<a id="translation-process-8d261ba3fa-struttura-dei-file-di-traduzione"></a>
+
+#### Struttura dei File di Traduzione
+
+##### File JSON (Traduzioni Globali)
+
+`lang/it.json`
+```json
+{
+    "Dashboard": "Pannello di Controllo",
+    "Log in": "Accedi",
+    "Register": "Registrati",
+    "You're logged in!": "Sei connesso!"
+}
+```
+
+##### File PHP (Traduzioni Categorizzate)
+
+`lang/it/auth.php`
+```php
+return [
+    'failed' => 'Credenziali non valide.',
+    'password' => 'La password non è corretta.',
+    'throttle' => 'Troppi tentativi di accesso. Riprova tra :seconds secondi.',
+    'register' => 'Registrazione',
+];
+```
+
+<a id="translation-process-8d261ba3fa-preparazione-per-i-traduttori"></a>
+
+#### Preparazione per i Traduttori
+
+##### Istruzioni per i Traduttori
+
+1. **File JSON**
+   - Tradurre SOLO il testo a destra dei due punti `:`
+   - NON modificare le chiavi a sinistra
+   - Mantenere la struttura del file
+   - Usare `\'` per gli apici singoli nel testo
+
+2. **File PHP**
+   - Tradurre SOLO il testo a destra di `=>`
+   - NON modificare le chiavi a sinistra
+   - Mantenere la struttura e la formattazione
+   - Usare `\'` per gli apici singoli nel testo
+   - I segnaposto come `:attribute` o `:count` DEVONO essere mantenuti
+
+##### Struttura Consigliata
+
+```
+lang/
+├── it/
+│   ├── auth.php
+│   ├── validation.php
+│   └── modules/
+│       └── patient.php
+└── en/
+    └── ...
+```
+
+<a id="translation-process-8d261ba3fa-strumenti-consigliati"></a>
+
+#### Strumenti Consigliati
+
+##### 1. Laravel Lang
+
+Per le traduzioni di base di Laravel:
+
+```bash
+
+# Installazione
+composer require laravel-lang/common --dev
+
+# Aggiungere una lingua
+php artisan lang:add it
+```
+
+##### 2. Traduzione Automatica con AI
+
+Esempio di utilizzo di ChatGPT per la traduzione:
+
+```
+Traduci in italiano mantenendo la struttura JSON:
+
+{
+  "Dashboard": "Dashboard",
+  "Log in": "Log in",
+  "Register": "Register"
+}
+```
+
+##### 3. Editor Online
+
+- [Lokalize](https://lokalise.com/)
+- [POEditor](https://poeditor.com/)
+- [Transifex](https://www.transifex.com/)
+
+<a id="translation-process-8d261ba3fa-integrazione-con-il-flusso-di-lavoro"></a>
+
+#### Integrazione con il Flusso di Lavoro
+
+##### 1. Branch di Traduzione
+
+```bash
+
+# Creare un branch dedicato
+git checkout -b feature/italian-translations
+
+# Aggiungere i file tradotti
+git add lang/it/
+git commit -m "Aggiunte traduzioni in italiano"
+```
+
+##### 2. Verifica delle Traduzioni
+
+```bash
+# Verificare le traduzioni mancanti
+php artisan translations:missing it
+
+# Verificare la sintassi PHP
+php -l lang/it/auth.php
+```
+
+<a id="translation-process-8d261ba3fa-best-practice"></a>
+
+#### Best Practice
+
+##### 1. Convenzioni per le Chiavi
+
+- Usare `snake_case` per le chiavi
+- Usare la notazione puntata per le gerarchie
+- Mantenere le chiavi in inglese
+- Essere descrittivi ma concisi
+
+##### 2. Gestione dei Parametri
+
+```php
+// Buono
+'welcome' => 'Benvenuto, :name!',
+
+// Utilizzo
+__('messages.welcome', ['name' => 'Mario']);
+```
+
+##### 3. Plurale/Singolare
+
+```php
+'apples' => '{0} Nessuna mela|{1} Una mela|[2,*] :count mele',
+```
+
+<a id="translation-process-8d261ba3fa-automazione"></a>
+
+#### Automazione
+
+##### 1. Comandi Personalizzati
+
+`app/Console/Commands/ExtractTranslations.php`
+```php
+class ExtractTranslations extends Command
+{
+    protected $signature = 'translations:extract {locale} {--output=} {--source=resources/views}';
+
+    public function handle()
+    {
+        // Estrai le stringhe dai file di vista
+        // e genera i file di traduzione
+    }
+}
+```
+
+##### 2. GitHub Actions
+
+`.github/workflows/translations.yml`
+```yaml
+name: Check Translations
+
+on: [push, pull_request]
+
+jobs:
+  check-translations:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v2
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+
+      - name: Install Dependencies
+        run: |
+          composer install -n --prefer-dist
+
+      - name: Check Missing Translations
+        run: php artisan translations:missing it --json > missing.json
+
+      - name: Fail if Missing Translations
+        if: ${{ !contains('0', '0') }}
+        run: |
+          if [ -s missing.json ]; then
+            echo "Missing translations found!"
+            cat missing.json
+            exit 1
+          fi
+```
+
+#### Risoluzione dei Problemi
+
+##### 1. Traduzioni Mancanti
+
+```bash
+# Verificare le chiavi mancanti
+php artisan translations:missing it
+
+# Verificare la cache delle viste
+php artisan view:clear
+php artisan config:clear
+```
+
+##### 2. Problemi di Codifica
+
+Assicurarsi che i file siano salvati in UTF-8 senza BOM:
+
+```bash
+# Convertire in UTF-8 senza BOM
+find lang -type f -name "*.php" -o -name "*.json" | xargs dos2unix
+```
+
+#### Conclusione
+
+Questo documento fornisce una guida completa per la gestione delle traduzioni nel progetto <nome progetto>. Seguendo queste linee guida, è possibile garantire un processo di traduzione fluido e coerente in tutto il team di sviluppo.
+### Processo di Traduzione: Da Sviluppatore a Traduttore
+
+#### Indice
+1. [Introduzione](#translation-process-8d261ba3fa-introduzione)
+2. [Struttura dei File di Traduzione](#translation-process-8d261ba3fa-struttura-dei-file-di-traduzione)
+3. [Preparazione per i Traduttori](#translation-process-8d261ba3fa-preparazione-per-i-traduttori)
+4. [Strumenti Consigliati](#translation-process-8d261ba3fa-strumenti-consigliati)
+5. [Integrazione con il Flusso di Lavoro](#translation-process-8d261ba3fa-integrazione-con-il-flusso-di-lavoro)
+6. [Best Practice](#translation-process-8d261ba3fa-best-practice)
+7. [Automazione](#translation-process-8d261ba3fa-automazione)
+
+#### Introduzione
+
+Questo documento descrive il processo di gestione delle traduzioni nel progetto <nome progetto>, con particolare attenzione alla collaborazione tra sviluppatori e traduttori.
+
+#### Struttura dei File di Traduzione
+
+##### File JSON (Traduzioni Globali)
+
+`lang/it.json`
+```json
+{
+    "Dashboard": "Pannello di Controllo",
+    "Log in": "Accedi",
+    "Register": "Registrati",
+    "You're logged in!": "Sei connesso!"
+}
+```
+
+##### File PHP (Traduzioni Categorizzate)
+
+`lang/it/auth.php`
+```php
+return [
+    'failed' => 'Credenziali non valide.',
+    'password' => 'La password non è corretta.',
+    'throttle' => 'Troppi tentativi di accesso. Riprova tra :seconds secondi.',
+    'register' => 'Registrazione',
+];
+```
+
+#### Preparazione per i Traduttori
+
+##### Istruzioni per i Traduttori
+
+1. **File JSON**
+   - Tradurre SOLO il testo a destra dei due punti `:`
+   - NON modificare le chiavi a sinistra
+   - Mantenere la struttura del file
+   - Usare `\'` per gli apici singoli nel testo
+
+2. **File PHP**
+   - Tradurre SOLO il testo a destra di `=>`
+   - NON modificare le chiavi a sinistra
+   - Mantenere la struttura e la formattazione
+   - Usare `\'` per gli apici singoli nel testo
+   - I segnaposto come `:attribute` o `:count` DEVONO essere mantenuti
+
+##### Struttura Consigliata
+
+```
+lang/
+├── it/
+│   ├── auth.php
+│   ├── validation.php
+│   └── modules/
+│       └── patient.php
+└── en/
+    └── ...
+```
+
+#### Strumenti Consigliati
+
+##### 1. Laravel Lang
+
+Per le traduzioni di base di Laravel:
+
+```bash
+
+# Installazione
+composer require laravel-lang/common --dev
+
+# Aggiungere una lingua
+php artisan lang:add it
+```
+
+##### 2. Traduzione Automatica con AI
+
+Esempio di utilizzo di ChatGPT per la traduzione:
+
+```
+Traduci in italiano mantenendo la struttura JSON:
+
+{
+  "Dashboard": "Dashboard",
+  "Log in": "Log in",
+  "Register": "Register"
+}
+```
+
+##### 3. Editor Online
+
+- [Lokalize](https://lokalise.com/)
+- [POEditor](https://poeditor.com/)
+- [Transifex](https://www.transifex.com/)
+
+#### Integrazione con il Flusso di Lavoro
+
+##### 1. Branch di Traduzione
+
+```bash
+
+# Creare un branch dedicato
+git checkout -b feature/italian-translations
+
+# Aggiungere i file tradotti
+git add lang/it/
+git commit -m "Aggiunte traduzioni in italiano"
+```
+
+##### 2. Verifica delle Traduzioni
+
+```bash
+# Verificare le traduzioni mancanti
+php artisan translations:missing it
+
+# Verificare la sintassi PHP
+php -l lang/it/auth.php
+```
+
+#### Best Practice
+
+##### 1. Convenzioni per le Chiavi
+
+- Usare `snake_case` per le chiavi
+- Usare la notazione puntata per le gerarchie
+- Mantenere le chiavi in inglese
+- Essere descrittivi ma concisi
+
+##### 2. Gestione dei Parametri
+
+```php
+// Buono
+'welcome' => 'Benvenuto, :name!',
+
+// Utilizzo
+__('messages.welcome', ['name' => 'Mario']);
+```
+
+##### 3. Plurale/Singolare
+
+```php
+'apples' => '{0} Nessuna mela|{1} Una mela|[2,*] :count mele',
+```
+
+#### Automazione
+
+##### 1. Comandi Personalizzati
+
+`app/Console/Commands/ExtractTranslations.php`
+```php
+class ExtractTranslations extends Command
+{
+    protected $signature = 'translations:extract {locale} {--output=} {--source=resources/views}';
+
+    public function handle()
+    {
+        // Estrai le stringhe dai file di vista
+        // e genera i file di traduzione
+    }
+}
+```
+
+##### 2. GitHub Actions
+
+`.github/workflows/translations.yml`
+```yaml
+name: Check Translations
+
+on: [push, pull_request]
+
+jobs:
+  check-translations:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v2
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+
+      - name: Install Dependencies
+        run: |
+          composer install -n --prefer-dist
+
+      - name: Check Missing Translations
+        run: php artisan translations:missing it --json > missing.json
+
+      - name: Fail if Missing Translations
+        if: ${{ !contains('0', '0') }}
+        run: |
+          if [ -s missing.json ]; then
+            echo "Missing translations found!"
+            cat missing.json
+            exit 1
+          fi
+```
+
+#### Risoluzione dei Problemi
+
+##### 1. Traduzioni Mancanti
+
+```bash
+# Verificare le chiavi mancanti
+php artisan translations:missing it
+
+# Verificare la cache delle viste
+php artisan view:clear
+php artisan config:clear
+```
+
+##### 2. Problemi di Codifica
+
+Assicurarsi che i file siano salvati in UTF-8 senza BOM:
+
+```bash
+# Convertire in UTF-8 senza BOM
+find lang -type f -name "*.php" -o -name "*.json" | xargs dos2unix
+```
+
+#### Conclusione
+
+Questo documento fornisce una guida completa per la gestione delle traduzioni nel progetto <nome progetto>. Seguendo queste linee guida, è possibile garantire un processo di traduzione fluido e coerente in tutto il team di sviluppo.
+
+
+<a id="translation-refactor-complete-summary-26763fcc04"></a>
+
+## Refactor Completo File di Traduzione - Riepilogo Finale
+
+Fonte `translation-refactor-complete-summary-.md` · stato draft
+
+Testo uguale o quasi a [Refactor Completo File di Traduzione - Riepilogo Finale](#translation-refactor-complete-summary-completo-file-traduzio-404207e6c4). Originale: `git cat-file -p 54246b352590665fe13f59420d92356249c78515`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-c.md`.
+
+Righe presenti solo qui:
+
+
+**Documentazione Centrale**
+
+- `/docs/translation-refactor-complete-summary-2025-08-08.md` - Questo documento
+
+**Documentazione Moduli**
+
+- `/Modules/User/docs/translation-city-field-refactor-2025-08-08.md` - Dettagli refactor modulo User
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+- `/Modules/User/docs/translation-city-field-refactor-modulo-user.md` - Dettagli refactor modulo User
+~~~~~~
 
 </details>
 
 
+<a id="translation-refactor-complete-summary-completo-file-traduzio-404207e6c4"></a>
 
+## Refactor Completo File di Traduzione - Riepilogo Finale
 
-<a id="ottimizzazioni-lang-e425e08d88"></a>
+Fonte `translation-refactor-complete-summary-completo-file-traduzione-riepilogo.md`
 
-## Ottimizzazioni Modulo Lang
+# Refactor Completo File di Traduzione - Riepilogo Finale
 
-Fonte `ottimizzazioni-lang.md`
+## Panoramica del Progetto
+Refactor sistematico di tutti i file di traduzione non italiani contenenti le parole chiave "Città", "Provincia", "Regione", e "Accedi" per implementare una struttura standardizzata a 7 elementi e correggere le traduzioni errate.
 
-<details><summary>Metadati della fonte</summary>
+## Obiettivi Raggiunti
 
-~~~yaml
-issues: []
-discussions: []
-title: "Ottimizzazioni Modulo Lang"
-module: "Lang"
-type: concept
-tags: [guida, migrazione, step, by]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "guida migrazione step by step"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
+### ✅ Struttura Standardizzata Implementata
+Tutti i campi di traduzione ora includono la struttura completa a 7 elementi:
+1. **label** - Etichetta del campo
+2. **placeholder** - Testo di esempio
+3. **tooltip** - Suggerimento breve
+4. **helper_text** - Testo di aiuto dettagliato
+5. **description** - Descrizione completa del campo
+6. **icon** - Icona Heroicons appropriata
+7. **color** - Colore del contesto
 
-</details>
+### ✅ Campi Geografici Standardizzati
 
-# Ottimizzazioni Modulo Lang
+#### Campo "Città/City"
+- **Icona**: `heroicon-o-map-pin`
+- **Colore**: `primary`
+- **Terminologia**:
+  - Tedesco: `Stadt`
+  - Inglese: `City`
+  - Italiano: `Città`
+
+#### Campo "Provincia/Province"
+- **Icona**: `heroicon-o-map`
+- **Colore**: `secondary`
+- **Terminologia**:
+  - Tedesco: `Provinz/Staat`
+  - Inglese: `Province/State`
+  - Italiano: `Provincia`
+
+#### Campo "Regione/Region"
+- **Icona**: `heroicon-o-globe-europe-africa`
+- **Colore**: `info`
+- **Terminologia**:
+  - Tedesco: `Region`
+  - Inglese: `Region`
+  - Italiano: `Regione`
+
+### ✅ Campi di Autenticazione Standardizzati
+
+#### Campo "Accedi/Login"
+- **Icona**: `heroicon-o-arrow-right-on-rectangle`
+- **Colore**: `success`
+- **Terminologia**:
+  - Tedesco: `Anmelden`
+  - Inglese: `Login`
+  - Italiano: `Accedi`
+
+## File Corretti
+
+### Modulo User
+1. `/Modules/User/lang/de/registration.php` - Campi 'city' e 'state' completati
+2. `/Modules/User/lang/en/registration.php` - Campi 'city' e 'province' completati
+3. `/Modules/User/lang/de/register_tenant.php` - Campo 'address' completato
+
+### Modulo Themes/One
+1. `/Themes/One/lang/de/auth.php` - Sezione login completamente refactorizzata
+
+## Documentazione Creata/Aggiornata
+
+### Documentazione Centrale
+- `/docs/translation-field-structure-complete.md` - Standard completi per tutti i campi
+- `/docs/translation-refactor-complete-summary-completo-file-traduzione-riepilogo.md` - Questo documento
+
+### Documentazione Moduli
+- `/Modules/User/docs/translation-city-field-refactor-storico.md` - Dettagli refactor modulo User
+- `/Modules/<nome progetto>/docs/translation-refactor-summary-2025-08-08.md` - Status modulo <nome progetto>
 
 ## Principi DRY + KISS Applicati
 
-### Analisi Situazione Attuale
+### DRY (Don't Repeat Yourself)
+- Struttura unificata a 7 elementi per tutti i campi
+- Template riutilizzabili per ogni lingua
+- Documentazione centralizzata con standard chiari
+- Terminologia medica standardizzata
 
-Il modulo Lang presenta un approccio **monolitico** con violazione dei principi KISS:
+### KISS (Keep It Simple, Stupid)
+- Struttura semplice e coerente
+- Icone e colori logici per tipologia di campo
+- Documentazione chiara e accessibile
+- Processo di validazione semplificato
 
-#### Situazione Attuale:
-- **README.md**: 918 righe in singolo file
-- **Monolithic structure**: Tutto concentrato in un documento
-- **Information overload**: Troppo contenuto senza separazione logica
-- **Poor navigation**: Difficile trovare informazioni specifiche
+## Validazione Completata
 
-#### Violazioni KISS Identificate:
-- **Single Responsibility Violation**: Un file fa tutto
-- **Cognitive overload**: 918 righe difficili da digerire
-- **Poor discoverability**: Informazioni specifiche sepolte nel testo
-- **Maintenance complexity**: Aggiornamenti richiedono editing di file enorme
+### ✅ Controlli Tecnici
+- Tutti i file utilizzano `declare(strict_types=1);`
+- Sintassi array moderna `[]` implementata
+- Struttura PHP corretta e validata
+- Nessun testo italiano residuo in file non italiani
 
-## Ottimizzazioni Proposte
+### ✅ Controlli Linguistici
+- Terminologia medica appropriata per ogni lingua
+- Traduzioni contestualmente corrette
+- Coerenza terminologica tra moduli
+- Differenziazione chiara tra campi geografici
 
-### 1. Scomposizione Logica (KISS)
+### ✅ Controlli di Completezza
+- Tutti i 7 elementi presenti per ogni campo principale
+- Icone e colori appropriati assegnati
+- Helper text e descrizioni complete
+- Placeholder esempi specifici per lingua
 
-#### Da Monolite a Struttura Modulare:
+## Risultati della Ricerca Finale
+
+### Ricerca Sistematica Completata
+- **"Città"**: Tutti i file non italiani corretti ✅
+- **"Provincia"**: Nessun file non italiano trovato ✅
+- **"Regione"**: Nessun file non italiano trovato ✅
+- **"Accedi"**: Tutti i file non italiani corretti ✅
+
+## Benefici Ottenuti
+
+### Per gli Sviluppatori
+- Struttura standardizzata facilita manutenzione
+- Documentazione completa riduce errori
+- Template riutilizzabili accelerano sviluppo
+- Validazione automatica possibile
+
+### Per gli Utenti
+- Interfaccia più coerente e professionale
+- Testi di aiuto completi migliorano UX
+- Traduzioni corrette per ogni lingua
+- Icone intuitive facilitano navigazione
+
+### Per il Progetto
+- Qualità del codice migliorata
+- Manutenibilità aumentata
+- Scalabilità garantita per nuove lingue
+- Compliance con standard internazionali
+
+## Prossimi Passi Raccomandati
+
+1. **Monitoraggio**: Verificare periodicamente nuovi file di traduzione
+2. **Estensione**: Applicare gli stessi standard ad altri campi
+3. **Automazione**: Implementare controlli automatici in CI/CD
+4. **Training**: Formare il team sui nuovi standard
+
+## Collegamenti alla Documentazione
+
+- [Struttura Campi Traduzione Completa](raccolta-funzionalita-parte-b.md#translation-field-structure-complete-b7dc8e5a49)
+- [Refactor Modulo User](../Modules/User/docs/translation-city-field-refactor-storico.md)
+- [Status Modulo <nome progetto>](../Modules/<nome progetto>/docs/translation-refactor-summary-2025-08-08.md)
+
+---
+
+**Data Completamento**: 8 Agosto 2025
+**Stato**: ✅ COMPLETATO
+**Validazione**: ✅ SUPERATA
+**Qualità**: ✅ CONFORME AGLI STANDARD
+
+
+<a id="translation-refactor-complete-summary-4719c0d26a"></a>
+
+## Refactor Completo File di Traduzione - Riepilogo Finale
+
+Fonte `translation-refactor-complete-summary.md` · stato draft
+
+Testo uguale o quasi a [Refactor Completo File di Traduzione - Riepilogo Finale](#translation-refactor-complete-summary-completo-file-traduzio-404207e6c4), [Refactor Completo File di Traduzione - Riepilogo Finale](#translation-refactor-complete-summary-26763fcc04). Originale: `git cat-file -p 56cd7e46381d322144deffe0eb6a2f7e1485aea8`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-c.md`.
+
+Righe presenti solo qui:
+
+
+**Documentazione Moduli**
+
+- `/Modules/<main module>/docs/translation-refactor-summary-2025-08-08.md` - Status modulo <main module>
+
+**Collegamenti alla Documentazione**
+
+- [Status Modulo <main module>](../Modules/<main module>/docs/translation-refactor-summary-2025-08-08.md)
+
+
+<a id="translation-refactor-complete-sumy-726bce6a63"></a>
+
+## Refactor Completo File di Traduzione - Riepilogo Finale
+
+Fonte `translation-refactor-complete-sumy.md` · stato superseded
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Refactor Completo File di Traduzione - Riepilogo Finale"
+module: "Lang"
+type: concept
+tags: [links01]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "links01"
+related:
+  - "./italian-text-refined-audit-report.md"
+status: superseded
+superseded_by: translation-refactor.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Refactor Completo File di Traduzione - Riepilogo Finale](#translation-refactor-complete-summary-completo-file-traduzio-404207e6c4), [Refactor Completo File di Traduzione - Riepilogo Finale](#translation-refactor-c7958580cd). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-c.md`.
+
+
+<a id="translation-refactor-c7958580cd"></a>
+
+## Refactor Completo File di Traduzione - Riepilogo Finale
+
+Fonte `translation-refactor.md`
+
+Testo uguale o quasi a [Refactor Completo File di Traduzione - Riepilogo Finale](#translation-refactor-complete-summary-completo-file-traduzio-404207e6c4). Originale: `git cat-file -p 62aad5afdc50e623c95dea7728bb9db5fda30985`.
+
+Righe presenti solo qui:
+
+
+**Documentazione Centrale**
+
+- `/docs/translation-refactor-complete-summary-[DATE].md` - Questo documento
+
+**Documentazione Moduli**
+
+- `/Modules/User/docs/translation-city-field-refactor-[DATE].md` - Dettagli refactor modulo User
+- `/Modules/<nome progetto>/docs/translation-refactor-summary-[DATE].md` - Status modulo <nome progetto>
+
+
+<a id="translation-reports-1ddda7afe3"></a>
+
+## Translation Module PDF Reports
+
+Fonte `translation-reports.md`
+
+Testo uguale o quasi a [Traduzioni nel Progetto](#translations-103e91a802). Originale: `git cat-file -p 96e9d0060b032591fc50886dbdb4bee0f91d9451`.
+
+Righe presenti solo qui:
+
+
+**📚 References**
+
+**Last Updated:** 2025-12-09
+**Last Updated:** 2025-12-09
+**Last Updated:** 2025-12-09
+**Last Updated:** 2025-12-09
+
+
+<a id="translation-standards-links-9b91dde3ec"></a>
+
+## Collegamenti agli Standard di Traduzione
+
+Fonte `translation-standards-links.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Collegamenti agli Standard di Traduzione"
+module: "Lang"
+type: rule
+tags: [migration, filament, 4]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "migration filament 4"
+related:
+  - "./italian-text-refined-audit-report.md"
+status: draft
+~~~
+
+</details>
+
+# Collegamenti agli Standard di Traduzione
+
+## Documentazione Principale
+- [Regole Generali Traduzioni](#translation-standards-507085b83e)
+- [Best Practices Filament](filament_translation_best_practices.md)
+- [Struttura File Traduzione](translation_file_structure.md)
+
+## Moduli Specifici
+- [Modulo User - Traduzioni](laravel/Modules/User/docs/translations.md)
+- [Modulo Performance - Traduzioni](laravel/Modules/Performance/docs/translation_guidelines.md)
+- [Modulo UI - Componenti](laravel/Modules/UI/docs/components.md)
+- [Modulo Xot - Regole Base](laravel/Modules/Xot/docs/translation_rules.md)
+
+## Esempi e Fix
+- [Fix Traduzioni Performance](laravel/Modules/Performance/docs/organizzativa-migration-errors.md)
+- [Fix Traduzioni Xot Base](laravel/Modules/Xot/docs/xot_base_translation_fix.md)
+- [Fix Traduzioni Notify Send Email](laravel/Modules/Notify/docs/send_email_translation_fix.md)
+- [Fix Traduzioni UI Opening Hours](laravel/Modules/UI/docs/opening_hours_translation_fix.md)
+
+## Traduzioni Temi
+- [Tema One - Opening Hours](laravel/Themes/One/lang/) - Traduzioni multilingue per il tema principale
+- [Tema One - Language Switcher](laravel/Themes/One/docs/language-switcher-implementation.md) - Implementazione completa del selettore lingua
+- **Regola**: Tutti i temi devono avere traduzioni complete in IT/EN/DE
+- **Struttura**: `laravel/Themes/{ThemeName}/lang/{locale}/navigation.php`
+
+## Regole Critiche
+- **Struttura Espansa**: Tutti i campi devono avere `label`, `placeholder`, `tooltip`, `helper_text`
+- **Sintassi Moderna**: Usare `[]` invece di `array()`
+- **Strict Types**: Sempre `declare(strict_types=1);`
+- **Sincronizzazione Lingue**: Tutti i file `lang/en/` devono avere le stesse voci di `lang/it/`
+- **Naming Convention**: Tutti i file e cartelle docs in minuscolo (eccetto README.md)
+- **Traduzioni Temi**: Tutti i temi devono supportare IT/EN/DE con struttura identica
+
+## Script di Manutenzione
+- [Fix Convenzioni Naming Docs](bashscripts/fix_docs_naming_convention.sh)
+- [Fix Traduzioni Inglesi](bashscripts/fix_all_english_translations.sh)
+- [Sincronizzazione Traduzioni](bashscripts/sync_translations.sh)
+
+## Collegamenti Correlati
+- [Convenzioni Laraxot](laraxot_conventions.md)
+- [Best Practices Filament](filament_best_practices.md)
+- [PHPStan Fixes](phpstan_fixes.md)
+
+*Ultimo aggiornamento: gennaio 2025*
+# Collegamenti alla Documentazione sugli Standard di Traduzione
+
+## Problemi Identificati e Correzioni in Corso
+
+Stiamo standardizzando i file di traduzione nel modulo Notify che presentano problemi di conformità con le convenzioni di <nome progetto>. Questo documento fornisce collegamenti rapidi a tutta la documentazione pertinente.
+
+## Documentazione nel Modulo Notify
+
+- [Progresso della Standardizzazione](translation_standards_progress.md)
+- [Regole di Naming per i File di Traduzione](translation-file-naming-rules.md)
+- [Guida alla Struttura dei File di Traduzione](translation-file-structure-guide.md)
+- [Convenzioni di Traduzione nel Modulo Notify](translation_conventions.md)
+- [Guida alla Correzione dei File di Traduzione](translation_file_correction_guide.md)
+
+## Documentazione nel Modulo Lang
+
+- [Regole Generali per le Traduzioni](#translation-keys-rules-e159120be0)
+- [Best Practices per le Traduzioni](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [Standardizzazione Traduzioni Modulo Notify](#translation-notify-conversion-45452b0050)
+
+## Riepilogo dei Problemi
+
+1. **Naming File Non Standard**
+   - Alcuni file utilizzano convenzioni di naming non conformi
+   - Esempio: `send_whats_app.php` invece di `send_whatsapp.php`
+
+2. **Struttura File Incompleta**
+   - Mancanza di `declare(strict_types=1);`
+   - Sezione `resource` assente
+   - Struttura gerarchica incompleta
+
+## Correzioni Implementate
+
+- ✅ Creazione di documentazione dettagliata sugli standard
+- ✅ Correzione del file `send_whats_app.php` → `send_whatsapp.php`
+- ✅ Correzione della struttura di `send_netfun_sms.php`
+- ✅ Identificazione di tutti i file non conformi da correggere
+
+## Prossimi Passi
+
+1. Completare la correzione dei file rimanenti
+2. Verificare la coerenza tra le versioni in italiano e inglese
+3. Testare tutte le funzionalità che utilizzano questi file di traduzione
+
+**Nota**: Questo lavoro è in corso e verrà continuato nei prossimi giorni per garantire la conformità di tutti i file di traduzione agli standard di <nome progetto>.
+**Nota**: Questo lavoro è in corso e verrà continuato nei prossimi giorni per garantire la conformità di tutti i file di traduzione agli standard di <nome progetto>.
+**Nota**: Questo lavoro è in corso e verrà continuato nei prossimi giorni per garantire la conformità di tutti i file di traduzione agli standard di <nome progetto>.
+**Nota**: Questo lavoro è in corso e verrà continuato nei prossimi giorni per garantire la conformità di tutti i file di traduzione agli standard di <nome progetto>.
+**Nota**: Questo lavoro è in corso e verrà continuato nei prossimi giorni per garantire la conformità di tutti i file di traduzione agli standard di <nome progetto>.
+**Nota**: Questo lavoro è in corso e verrà continuato nei prossimi giorni per garantire la conformità di tutti i file di traduzione agli standard di <nome progetto>.
+**Nota**: Questo lavoro è in corso e verrà continuato nei prossimi giorni per garantire la conformità di tutti i file di traduzione agli standard di <nome progetto>.
+**Nota**: Questo lavoro è in corso e verrà continuato nei prossimi giorni per garantire la conformità di tutti i file di traduzione agli standard di <nome progetto>.
+
+
+<a id="translation-standards-dce886a952"></a>
+
+## Standard per le Traduzioni nel Progetto
+
+Fonte `translation-standards.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Standard per le Traduzioni nel Progetto"
+module: "Lang"
+type: rule
+tags: [google, translate]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "google translate"
+related:
+  - "./italian-text-refined-audit-report.md"
+status: draft
+~~~
+
+</details>
+
+# Standard per le Traduzioni nel Progetto
+
+## Struttura delle Cartelle
+
+Le traduzioni vanno posizionate nella cartella `lang` di ogni modulo, organizzate per lingua:
+
 ```
-PRIMA: 1 file da 918 righe
-DOPO: 8 file focalizzati (<150 righe ciascuno)
+Modules/
+  ├── ModuleName/
+  │   └── lang/
+  │       ├── it/
+  │       │   ├── resource-name.php
+  │       │   └── ...
+  │       └── en/
+  │           ├── resource-name.php
+  │           └── ...
 ```
 
-#### Nuova Struttura:
-```
-docs/
-├── README.md (overview <100 righe)
-├── quick-start.md (setup rapido)
-├── configuration.md (configurazione completa)
-├── usage-guide.md (utilizzo base)
-├── translation-management.md (gestione traduzioni)
-├── best-practices.md (best practices)
-├── advanced-features.md (features avanzate)
-├── api-reference.md (documentazione API)
-└── troubleshooting.md (risoluzione problemi)
-```
+## Convenzione di Naming
 
-### 2. Contenuto README Ottimizzato
+1. **Chiavi di Traduzione**:
+   - Usare la notazione `snake_case`
+   - Seguire la struttura gerarchica: `tipo.entità.elemento`
+   - Esempio: `fields.patient.birth_date.label`
 
-#### Prima (918 righe):
-- Setup, configurazione, utilizzo, API, examples tutto insieme
-- Navigazione difficile
-- Information overload
+2. **Struttura Standard per le Risorse**:
+   ```php
+   return [
+       'navigation' => [
+           'label' => 'Etichetta Menu',
+           'group' => 'Gruppo Menu',
+           'icon' => 'heroicon-o-icon-name',
+       ],
+       'fields' => [
+           'field_name' => [
+               'label' => 'Etichetta Campo',
+               'placeholder' => 'Testo segnaposto',
+               'helper_text' => 'Testo di aiuto',
+               'tooltip' => 'Tooltip',
+           ],
+       ],
+       'actions' => [
+           'save' => 'Salva',
+           'cancel' => 'Annulla',
+       ],
+       'messages' => [
+           'created' => 'Record creato con successo',
+           'updated' => 'Record aggiornato',
+           'deleted' => 'Record eliminato',
+       ]
+   ];
+   ```
 
-#### Dopo (<100 righe):
-```markdown
-# Lang Module
+## Linee Guida per le Traduzioni
 
-## Overview
-Advanced translation management system for Laravel modular applications.
+1. **Mai usare chiavi di traduzione in italiano** direttamente nel codice
+2. **Non usare mai `.navigation`** come valore di traduzione
+3. **Usare sempre la struttura espansa** per i campi
+4. **Mantenere l'ordine alfabetico** delle chiavi
+5. **Tutti i testi visibili all'utente** devono essere tradotti
+6. **Usare le icone Heroicons** per le voci di menu
 
-## Quick Start
-```bash
-composer require laraxot/lang
-php artisan lang:install
-```
+## Esempi
 
-## Core Features
-- Dynamic translation loading
-- Module-specific translations
-- Multi-tenant translation support
-- Translation caching
-- Automatic fallbacks
-
-## Documentation
-- [Quick Start](quick-start.md)
-- [Configuration](configuration.md)
-- [Usage Guide](usage-guide.md)
-- [Translation Management](raccolta-funzionalita-parte-e.md#translation-management-e8c2607011)
-- [Best Practices](raccolta-conoscenza.md#best-practices-85c42c903f)
-- [API Reference](raccolta-conoscenza.md#api-reference-2cd4e8db51)
-
-## Support
-- [Troubleshooting](raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
-- Issues: GitHub Issues
-- Docs: [Full Documentation](https://laraxot.github.io/lang)
-```
-
-### 3. Estrazione Contenuto Specializzato
-
-#### `quick-start.md`:
-```markdown
-# Quick Start - Lang Module
-
-## Installation
-```bash
-composer require laraxot/lang
-php artisan lang:install
-php artisan vendor:publish --tag=lang-config
-```
-
-## Basic Setup
-1. Configure `config/lang.php`
-2. Add translations to `lang/` directories
-3. Use `trans()` helper in your code
-
-## First Translation
+### ❌ Errato:
 ```php
-// resources/lang/en/messages.php
-return ['welcome' => 'Welcome'];
-
-// In your code
-echo trans('messages.welcome'); // Welcome
+'label' => 'user.navigation',
+'group' => 'user.navigation',
+'icon' => 'user.navigation',
 ```
 
-That's it! See [Usage Guide](usage-guide.md) for more details.
+### ✅ Corretto:
+```php
+'navigation' => [
+    'label' => 'Utenti',
+    'group' => 'Amministrazione',
+    'icon' => 'heroicon-o-users',
+],
 ```
 
-#### `configuration.md`:
-```markdown
-# Configuration - Lang Module
+## Struttura Consigliata per le Risorse Filament
 
-## Environment Variables
-```env
-LANG_DEFAULT_LOCALE=en
-LANG_FALLBACK_LOCALE=en
-LANG_CACHE_ENABLED=true
+```php
+return [
+    'navigation' => [
+        'label' => 'Pazienti',
+        'group' => 'Gestione',
+        'icon' => 'heroicon-o-user-group',
+    ],
+    'fields' => [
+        'first_name' => [
+            'label' => 'Nome',
+            'placeholder' => 'Inserisci il nome',
+            'helper_text' => 'Inserisci il nome del paziente',
+        ],
+        // Altri campi...
+    ],
+    'actions' => [
+        'create' => 'Nuovo Paziente',
+        'edit' => 'Modifica',
+        'delete' => 'Elimina',
+    ]
+];
 ```
 
-## Configuration File
-Complete configuration options with examples.
-[Dettagli specifici dalla documentazione originale]
+## Best Practices
+
+1. **Mantenere la coerenza** tra le diverse lingue
+2. **Validare** che tutte le chiavi siano presenti in tutte le lingue
+3. **Documentare** le nuove chiavi aggiunte
+4. **Non duplicare** le traduzioni tra moduli diversi
+5. **Usare i gruppi** per organizzare le voci di menu correlate
+
+## Strumenti Utili
+
+1. **php artisan translation:sync** - Sincronizza le chiavi tra le lingue
+2. **php artisan translation:missing** - Trova le chiavi mancanti
+3. **php artisan translation:export** - Esporta le traduzioni per la localizzazione
+
+## Note Importanti
+
+- Le traduzioni sono gestite automaticamente dal `LangServiceProvider`
+- Non è necessario usare `->label()` nei componenti Filament
+- Le etichette vengono risolte automaticamente in base al nome del campo
+
+## [AGGIORNAMENTO 2024-06-XX] - Esempio appointment.php
+
+La struttura delle traduzioni per le risorse cliniche (es. appuntamenti) è stata aggiornata per garantire:
+- Centralizzazione delle chiavi
+- Struttura gerarchica e inglese
+- Coerenza enum/fields/actions/messages
+- Nessun lock-in, massima serenità zen
+
+### Esempio appointment.php
+
+```php
+return [
+    'navigation' => [...],
+    'model' => [...],
+    'fields' => [
+        'title' => [...],
+        'doctor_id' => [...],
+        'patient_id' => [...],
+        'studio_id' => [...],
+        'start_time' => [...],
+        'end_time' => [...],
+        'status' => [...],
+        'notes' => [...],
+        'reason' => [...],
+    ],
+    'actions' => [...],
+    'filters' => [...],
+    'calendar' => [...],
+    'notifications' => [...],
+    'messages' => [...],
+];
 ```
 
-#### `translation-management.md`:
-```markdown
-# Translation Management
+### Motivazione filosofica, logica, religiosa, politica
+- DRY: nessuna duplicazione
+- KISS: struttura semplice e leggibile
+- Centralizzazione: un solo punto di verità
+- Nessun lock-in: ogni modulo può evolvere senza dipendenze nascoste
+- Serenità zen: codice e traduzioni sempre coerenti
 
-## Adding Translations
-## Updating Translations
-## Translation Validation
-## Performance Optimization
-[Contenuto specifico estratto dal README originale]
+### Collegamenti
+- [<nome modulo>/docs/appointment-management.md](../../<nome modulo>/docs/appointment-management.md)
+- [Lang/translation-keys-best-practices.md](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+
+### Checklist aggiornata
+- Usare solo chiavi inglesi e struttura gerarchica
+- Validare la presenza di tutte le chiavi in tutte le lingue
+- Aggiornare la documentazione ogni volta che si modifica una risorsa clinica
+- Non duplicare chiavi tra moduli
+- Seguire sempre la filosofia DRY, KISS, centralizzazione
+# Standard per le Traduzioni nel Progetto <nome progetto>
+
+## Struttura delle Cartelle
+
+Le traduzioni vanno posizionate nella cartella `lang` di ogni modulo, organizzate per lingua:
+
+```
+Modules/
+  ├── ModuleName/
+  │   └── lang/
+  │       ├── it/
+  │       │   ├── resource-name.php
+  │       │   └── ...
+  │       └── en/
+  │           ├── resource-name.php
+  │           └── ...
 ```
 
-### 4. Eliminazione Ridondanze (DRY)
+## Convenzione di Naming
 
-#### Prima:
-- Esempi PHP ripetuti con variazioni minime
-- Best practices ripetute in sezioni diverse
-- Processi descritti multiple volte
+1. **Chiavi di Traduzione**:
+   - Usare la notazione `snake_case`
+   - Seguire la struttura gerarchica: `tipo.entità.elemento`
+   - Esempio: `fields.patient.birth_date.label`
 
-#### Dopo:
-- Esempi consolidati in `api-reference.md`
-- Best practices centralizzate
-- Processi documentati una volta con riferimenti
+2. **Struttura Standard per le Risorse**:
+   ```php
+   return [
+       'navigation' => [
+           'label' => 'Etichetta Menu',
+           'group' => 'Gruppo Menu',
+           'icon' => 'heroicon-o-icon-name',
+       ],
+       'fields' => [
+           'field_name' => [
+               'label' => 'Etichetta Campo',
+               'placeholder' => 'Testo segnaposto',
+               'helper_text' => 'Testo di aiuto',
+               'tooltip' => 'Tooltip',
+           ],
+       ],
+       'actions' => [
+           'save' => 'Salva',
+           'cancel' => 'Annulla',
+       ],
+       'messages' => [
+           'created' => 'Record creato con successo',
+           'updated' => 'Record aggiornato',
+           'deleted' => 'Record eliminato',
+       ]
+   ];
+   ```
 
-### 5. Template Standardizzato
+## Linee Guida per le Traduzioni
 
-#### Struttura Uniforme per Ogni File:
-```markdown
-# [Title] - Lang Module
+1. **Mai usare chiavi di traduzione in italiano** direttamente nel codice
+2. **Non usare mai `.navigation`** come valore di traduzione
+3. **Usare sempre la struttura espansa** per i campi
+4. **Mantenere l'ordine alfabetico** delle chiavi
+5. **Tutti i testi visibili all'utente** devono essere tradotti
+6. **Usare le icone Heroicons** per le voci di menu
 
-## Overview
-[Descrizione breve 2-3 righe]
+## Esempi
 
-## Prerequisites
-[Se applicabile]
-
-## Implementation
-[Contenuto principale]
-
-## Examples
-[Esempi pratici mirati]
-
-## Related
-- [Link a documentazione correlata]
-- [Cross-reference ad altri moduli se necessario]
-
-## Troubleshooting
-[Problemi specifici di questa sezione]
+### ❌ Errato:
+```php
+'label' => 'user.navigation',
+'group' => 'user.navigation',
+'icon' => 'user.navigation',
 ```
+
+### ✅ Corretto:
+```php
+'navigation' => [
+    'label' => 'Utenti',
+    'group' => 'Amministrazione',
+    'icon' => 'heroicon-o-users',
+],
+```
+
+## Struttura Consigliata per le Risorse Filament
+
+```php
+return [
+    'navigation' => [
+        'label' => 'Pazienti',
+        'group' => 'Gestione',
+        'icon' => 'heroicon-o-user-group',
+    ],
+    'fields' => [
+        'first_name' => [
+            'label' => 'Nome',
+            'placeholder' => 'Inserisci il nome',
+            'helper_text' => 'Inserisci il nome del paziente',
+        ],
+        // Altri campi...
+    ],
+    'actions' => [
+        'create' => 'Nuovo Paziente',
+        'edit' => 'Modifica',
+        'delete' => 'Elimina',
+    ]
+];
+```
+
+## Best Practices
+
+1. **Mantenere la coerenza** tra le diverse lingue
+2. **Validare** che tutte le chiavi siano presenti in tutte le lingue
+3. **Documentare** le nuove chiavi aggiunte
+4. **Non duplicare** le traduzioni tra moduli diversi
+5. **Usare i gruppi** per organizzare le voci di menu correlate
+
+## Strumenti Utili
+
+1. **php artisan translation:sync** - Sincronizza le chiavi tra le lingue
+2. **php artisan translation:missing** - Trova le chiavi mancanti
+3. **php artisan translation:export** - Esporta le traduzioni per la localizzazione
+
+## Note Importanti
+
+- Le traduzioni sono gestite automaticamente dal `LangServiceProvider`
+- Non è necessario usare `->label()` nei componenti Filament
+- Le etichette vengono risolte automaticamente in base al nome del campo
+
+## [AGGIORNAMENTO 2024-06-XX] - Esempio appointment.php
+
+La struttura delle traduzioni per le risorse cliniche (es. appuntamenti) è stata aggiornata per garantire:
+- Centralizzazione delle chiavi
+- Struttura gerarchica e inglese
+- Coerenza enum/fields/actions/messages
+- Nessun lock-in, massima serenità zen
+
+### Esempio appointment.php
+
+```php
+return [
+    'navigation' => [...],
+    'model' => [...],
+    'fields' => [
+        'title' => [...],
+        'doctor_id' => [...],
+        'patient_id' => [...],
+        'studio_id' => [...],
+        'start_time' => [...],
+        'end_time' => [...],
+        'status' => [...],
+        'notes' => [...],
+        'reason' => [...],
+    ],
+    'actions' => [...],
+    'filters' => [...],
+    'calendar' => [...],
+    'notifications' => [...],
+    'messages' => [...],
+];
+```
+
+### Motivazione filosofica, logica, religiosa, politica
+- DRY: nessuna duplicazione
+- KISS: struttura semplice e leggibile
+- Centralizzazione: un solo punto di verità
+- Nessun lock-in: ogni modulo può evolvere senza dipendenze nascoste
+- Serenità zen: codice e traduzioni sempre coerenti
+
+### Collegamenti
+- [<nome progetto>/docs/appointment-management.md](../../<nome progetto>/docs/appointment-management.md)
+- [Lang/translation-keys-best-practices.md](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+
+### Checklist aggiornata
+- Usare solo chiavi inglesi e struttura gerarchica
+- Validare la presenza di tutte le chiavi in tutte le lingue
+- Aggiornare la documentazione ogni volta che si modifica una risorsa clinica
+- Non duplicare chiavi tra moduli
+- Seguire sempre la filosofia DRY, KISS, centralizzazione
+
+
+<a id="translation-strategies-4f8e229621"></a>
+
+## Strategie di Gestione delle Traduzioni in Laravel
+
+Fonte `translation-strategies.md`
+
+# Strategie di Gestione delle Traduzioni in Laravel
+
+## Indice
+1. [Panoramica](#translation-strategies-4f8e229621-panoramica)
+2. [File PHP vs JSON](#translation-strategies-4f8e229621-file-php-vs-json)
+3. [Struttura delle Cartelle](#translation-strategies-4f8e229621-struttura-delle-cartelle)
+4. [Helper di Traduzione](#translation-strategies-4f8e229621-helper-di-traduzione)
+5. [Best Practice](#translation-strategies-4f8e229621-best-practice)
+6. [Implementazione nel Progetto](#translation-strategies-4f8e229621-implementazione-nel-progetto)
+7. [Migrazione tra Formati](#translation-strategies-4f8e229621-migrazione-tra-formati)
+8. [Processo Dev → Traduttore: Strategia Operativa](#processo-dev-→-traduttore-strategia-operativa)
+9. [Gestione Plurale/Singolare nelle Traduzioni](#gestione-plurale-singolare-nelle-traduzioni)
+
+## <a id="translation-strategies-4f8e229621-panoramica"></a>Panoramica
+
+In Laravel, esistono due approcci principali per gestire le traduzioni:
+- **File PHP**: tradizionale, con struttura ad array
+- **File JSON**: più moderno, con chiavi testuali
+
+## <a id="translation-strategies-4f8e229621-file-php-vs-json"></a>File PHP vs JSON
+
+### Vantaggi File PHP
+- Struttura ad albero con chiavi annidate
+- Organizzazione modulare (es: `auth.php`, `validation.php`)
+- Possibilità di aggiungere commenti
+- Supporto per chiavi duplicate in file diversi
+
+### Vantaggi File JSON
+- Chiavi leggibili direttamente nel codice
+- Più facili da gestire per traduttori non tecnici
+- Meno propensi a errori di percorso
+- Più facili da gestire con strumenti di localizzazione
+
+## <a id="translation-strategies-4f8e229621-struttura-delle-cartelle"></a>Struttura delle Cartelle
+
+### Struttura Consigliata
+
+```
+lang/
+├── it/
+│   ├── auth.php
+│   ├── validation.php
+│   └── modules/
+│       ├── patient.php
+│       └── doctor.php
+└── en/
+    ├── auth.php
+    ├── validation.php
+    └── modules/
+        ├── patient.php
+        └── doctor.php
+```
+
+### File di Configurazione
+
+`config/app.php`:
+```php
+'locale' => 'it',
+'fallback_locale' => 'en',
+'faker_locale' => 'it_IT',
+```
+
+## <a id="translation-strategies-4f8e229621-helper-di-traduzione"></a>Helper di Traduzione
+
+### `__()` vs `trans()`
+- `__()`: Helper per stringhe di traduzione
+  - Restituisce `null` se chiamato senza parametri
+  - Sintassi: `__('chiave.traduzione')`
+
+
+
+- `trans()`: Versione più flessibile
+  - Restituisce l'istanza del Translator se chiamato senza parametri
+  - Utile per metodi concatenati: `trans()->getLocale()`
+
+### Esempi di Utilizzo
+
+```php
+// Base
+__('Benvenuto, :name', ['name' => $user->name]);
+
+trans('messages.welcome', ['name' => $user->name]);
+
+// Con namespace
+__('auth::validation.required')
+
+
+// Nei file blade
+{{ __('Benvenuto') }}
+{!! __('<strong>Importante</strong>') !!}
+```
+
+## <a id="translation-strategies-4f8e229621-best-practice"></a>Best Practice
+
+1. **Consistenza**
+   - Scegliere un formato (PHP o JSON) e mantenerlo
+   - Usare lo stesso stile di chiavi in tutto il progetto
+
+2. **Organizzazione**
+   - Raggruppare le traduzioni per funzionalità
+   - Usare prefissi per i moduli (es: `patient.profile.title`)
+
+3. **Sicurezza**
+   - Usare `{{ }}` per evitare XSS
+   - Validare i parametri dinamici
+
+4. **Performance**
+   - Usare la cache delle traduzioni in produzione
+   ```bash
+   php artisan config:cache
+   php artisan view:cache
+   ```
+
+## <a id="translation-strategies-4f8e229621-implementazione-nel-progetto"></a>Implementazione nel Progetto
+
+### 1. Creazione Struttura Base
+
+```bash
+# Pubblicare i file di lingua Laravel
+php artisan lang:publish
+
+# Creare la struttura per i moduli
+mkdir -p lang/{it,en}/modules
+```
+
+### 2. File di Traduzione PHP
+
+`lang/it/modules/patient.php`:
+```php
+return [
+    'profile' => [
+        'title' => 'Profilo Paziente',
+        'name' => 'Nome',
+        'surname' => 'Cognome',
+    ],
+    'validation' => [
+        'required' => 'Il campo :attribute è obbligatorio',
+    ]
+];
+```
+
+### 3. File di Traduzione JSON
+
+`lang/it.json`:
+```json
+{
+    "Welcome to our application!": "Benvenuto nella nostra applicazione!",
+    "Name": "Nome",
+    "E-Mail Address": "Indirizzo Email"
+}
+```
+
+### 4. Middleware per la Lingua
+
+`app/Http/Middleware/SetLocale.php`:
+```php
+public function handle($request, Closure $next)
+{
+    if (session()->has('locale')) {
+        app()->setLocale(session('locale'));
+    }
+
+
+
+
+    return $next($request);
+}
+```
+
+## <a id="translation-strategies-4f8e229621-migrazione-tra-formati"></a>Migrazione tra Formati
+
+### Da JSON a PHP
+
+1. Creare i file PHP necessari
+2. Convertire le chiavi piatte in struttura ad albero
+3. Aggiornare i riferimenti nel codice
+
+### Da PHP a JSON
+
+1. Estrarre tutte le chiavi di traduzione
+2. Appiattire la struttura
+3. Creare i file JSON
+4. Aggiornare i riferimenti nel codice
+
+## Strumenti Utili
+
+### Comandi Artisan
+```bash
+# Pubblicare file di lingua
+php artisan lang:publish
+
+# Cercare traduzioni mancanti
+php artisan translation:show-missing
+
+# Estrai stringhe traducibili
+php artisan translation:extract
+```
+
+### Pacchetti Consigliati
+- `laravel-lang/common`: Traduzioni ufficiali Laravel
+- `mcamara/laravel-localization`: Gestione avanzata delle lingue
+- `spatie/laravel-translation-loader`: Caricamento traduzioni da DB
+
+## Processo Dev → Traduttore: Strategia Operativa
+
+1. **Preparazione**: Prepara i file PHP/JSON di riferimento in `/lang/en/` e `/lang/en.json`.
+2. **Esportazione**: Invia solo i file di riferimento ai traduttori, con istruzioni chiare (tradurre solo i valori, non le chiavi).
+3. **Istruzioni**: Fornisci una guida scritta su come tradurre (vedi esempio in README.md).
+4. **Reintegrazione**: Sostituisci i file tradotti nella lingua target, verifica la sintassi e testa l'app.
+5. **Modifiche Proposte**:
+   - Nei Blade, sostituire tutte le stringhe hardcoded con chiavi strutturate.
+   - Nei file PHP, uniformare la struttura e aggiungere commenti per i traduttori.
+   - Versionare i file di traduzione separatamente.
+
+## Gestione Plurale/Singolare nelle Traduzioni
+
+### Uso di `trans_choice()` e `@choice`
+- Per messaggi che variano in base al conteggio, usa `trans_choice()` o la direttiva Blade `@choice()`.
+- Sintassi tipica in PHP:
+  ```php
+  // lang/en/messages.php
+  return [
+      'newMessageIndicator' => '{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages',
+  ];
+  ```
+- In Blade:
+  ```blade
+  @choice('messages.newMessageIndicator', $messagesCount)
+  ```
+
+### Sintassi delle Regole Plurali
+- `{0}`: caso zero
+- `{1}`: caso singolare
+- `[2,*]`: da 2 in poi
+- Usa `:count` per il numero
+
+### Plurale in JSON
+- Supportato ma meno leggibile:
+  ```json
+  {
+    "{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages": "{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages"
+  }
+  ```
+- In Blade:
+  ```blade
+  {{ trans_choice('{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages', $messagesCount) }}
+  ```
+- **Raccomandazione**: Preferire i file PHP per le stringhe plurali.
+
+### Modifiche Proposte
+- Inserire tutte le stringhe plurali in `/lang/{locale}/messages.php`.
+- Nei Blade, sostituire blocchi condizionali con `trans_choice()` o `@choice()`.
+- Evitare l'uso del JSON per le stringhe plurali.
+
+## Conclusione
+
+La scelta tra file PHP e JSON dipende dalle esigenze del progetto:
+- **PHP**: migliore per progetti grandi con molte traduzioni
+- **JSON**: ideale per progetti più piccoli o con contenuti più fluidi
+
+Per questo progetto, si consiglia di utilizzare i file PHP per le traduzioni di sistema e i moduli, mantenendo una struttura organizzata e scalabile.
+# Strategie di Gestione delle Traduzioni in Laravel
+
+## Indice
+1. [Panoramica](#translation-strategies-4f8e229621-panoramica)
+2. [File PHP vs JSON](#translation-strategies-4f8e229621-file-php-vs-json)
+3. [Struttura delle Cartelle](#translation-strategies-4f8e229621-struttura-delle-cartelle)
+4. [Helper di Traduzione](#translation-strategies-4f8e229621-helper-di-traduzione)
+5. [Best Practice](#translation-strategies-4f8e229621-best-practice)
+6. [Implementazione nel Progetto](#translation-strategies-4f8e229621-implementazione-nel-progetto)
+7. [Migrazione tra Formati](#translation-strategies-4f8e229621-migrazione-tra-formati)
+8. [Processo Dev → Traduttore: Strategia Operativa](#processo-dev-→-traduttore-strategia-operativa)
+9. [Gestione Plurale/Singolare nelle Traduzioni](#gestione-plurale-singolare-nelle-traduzioni)
+
+## Panoramica
+
+In Laravel, esistono due approcci principali per gestire le traduzioni:
+- **File PHP**: tradizionale, con struttura ad array
+- **File JSON**: più moderno, con chiavi testuali
+
+## File PHP vs JSON
+
+### Vantaggi File PHP
+- Struttura ad albero con chiavi annidate
+- Organizzazione modulare (es: `auth.php`, `validation.php`)
+- Possibilità di aggiungere commenti
+- Supporto per chiavi duplicate in file diversi
+
+### Vantaggi File JSON
+- Chiavi leggibili direttamente nel codice
+- Più facili da gestire per traduttori non tecnici
+- Meno propensi a errori di percorso
+- Più facili da gestire con strumenti di localizzazione
+
+## Struttura delle Cartelle
+
+### Struttura Consigliata
+
+```
+lang/
+├── it/
+│   ├── auth.php
+│   ├── validation.php
+│   └── modules/
+│       ├── patient.php
+│       └── doctor.php
+└── en/
+    ├── auth.php
+    ├── validation.php
+    └── modules/
+        ├── patient.php
+        └── doctor.php
+```
+
+### File di Configurazione
+
+`config/app.php`:
+```php
+'locale' => 'it',
+'fallback_locale' => 'en',
+'faker_locale' => 'it_IT',
+```
+
+## Helper di Traduzione
+
+### `__()` vs `trans()`
+- `__()`: Helper per stringhe di traduzione
+  - Restituisce `null` se chiamato senza parametri
+  - Sintassi: `__('chiave.traduzione')`
+
+- `trans()`: Versione più flessibile
+  - Restituisce l'istanza del Translator se chiamato senza parametri
+  - Utile per metodi concatenati: `trans()->getLocale()`
+
+### Esempi di Utilizzo
+
+```php
+// Base
+__('Benvenuto, :name', ['name' => $user->name]);
+
+trans('messages.welcome', ['name' => $user->name]);
+
+// Con namespace
+__('auth::validation.required')
+
+// Nei file blade
+{{ __('Benvenuto') }}
+{!! __('<strong>Importante</strong>') !!}
+```
+
+## Best Practice
+
+1. **Consistenza**
+   - Scegliere un formato (PHP o JSON) e mantenerlo
+   - Usare lo stesso stile di chiavi in tutto il progetto
+
+2. **Organizzazione**
+   - Raggruppare le traduzioni per funzionalità
+   - Usare prefissi per i moduli (es: `patient.profile.title`)
+
+3. **Sicurezza**
+   - Usare `{{ }}` per evitare XSS
+   - Validare i parametri dinamici
+
+4. **Performance**
+   - Usare la cache delle traduzioni in produzione
+   ```bash
+   php artisan config:cache
+   php artisan view:cache
+   ```
+
+## Implementazione nel Progetto
+
+### 1. Creazione Struttura Base
+
+```bash
+# Pubblicare i file di lingua Laravel
+php artisan lang:publish
+
+# Creare la struttura per i moduli
+mkdir -p lang/{it,en}/modules
+```
+
+### 2. File di Traduzione PHP
+
+`lang/it/modules/patient.php`:
+```php
+return [
+    'profile' => [
+        'title' => 'Profilo Paziente',
+        'name' => 'Nome',
+        'surname' => 'Cognome',
+    ],
+    'validation' => [
+        'required' => 'Il campo :attribute è obbligatorio',
+    ]
+];
+```
+
+### 3. File di Traduzione JSON
+
+`lang/it.json`:
+```json
+{
+    "Welcome to our application!": "Benvenuto nella nostra applicazione!",
+    "Name": "Nome",
+    "E-Mail Address": "Indirizzo Email"
+}
+```
+
+### 4. Middleware per la Lingua
+
+`app/Http/Middleware/SetLocale.php`:
+```php
+public function handle($request, Closure $next)
+{
+    if (session()->has('locale')) {
+        app()->setLocale(session('locale'));
+    }
+
+    return $next($request);
+}
+```
+
+## Migrazione tra Formati
+
+### Da JSON a PHP
+
+1. Creare i file PHP necessari
+2. Convertire le chiavi piatte in struttura ad albero
+3. Aggiornare i riferimenti nel codice
+
+### Da PHP a JSON
+
+1. Estrarre tutte le chiavi di traduzione
+2. Appiattire la struttura
+3. Creare i file JSON
+4. Aggiornare i riferimenti nel codice
+
+## Strumenti Utili
+
+### Comandi Artisan
+```bash
+# Pubblicare file di lingua
+php artisan lang:publish
+
+# Cercare traduzioni mancanti
+php artisan translation:show-missing
+
+# Estrai stringhe traducibili
+php artisan translation:extract
+```
+
+### Pacchetti Consigliati
+- `laravel-lang/common`: Traduzioni ufficiali Laravel
+- `mcamara/laravel-localization`: Gestione avanzata delle lingue
+- `spatie/laravel-translation-loader`: Caricamento traduzioni da DB
+
+## Processo Dev → Traduttore: Strategia Operativa
+
+1. **Preparazione**: Prepara i file PHP/JSON di riferimento in `/lang/en/` e `/lang/en.json`.
+2. **Esportazione**: Invia solo i file di riferimento ai traduttori, con istruzioni chiare (tradurre solo i valori, non le chiavi).
+3. **Istruzioni**: Fornisci una guida scritta su come tradurre (vedi esempio in README.md).
+4. **Reintegrazione**: Sostituisci i file tradotti nella lingua target, verifica la sintassi e testa l'app.
+5. **Modifiche Proposte**:
+   - Nei Blade, sostituire tutte le stringhe hardcoded con chiavi strutturate.
+   - Nei file PHP, uniformare la struttura e aggiungere commenti per i traduttori.
+   - Versionare i file di traduzione separatamente.
+
+## Gestione Plurale/Singolare nelle Traduzioni
+
+### Uso di `trans_choice()` e `@choice`
+- Per messaggi che variano in base al conteggio, usa `trans_choice()` o la direttiva Blade `@choice()`.
+- Sintassi tipica in PHP:
+  ```php
+  // lang/en/messages.php
+  return [
+      'newMessageIndicator' => '{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages',
+  ];
+  ```
+- In Blade:
+  ```blade
+  @choice('messages.newMessageIndicator', $messagesCount)
+  ```
+
+### Sintassi delle Regole Plurali
+- `{0}`: caso zero
+- `{1}`: caso singolare
+- `[2,*]`: da 2 in poi
+- Usa `:count` per il numero
+
+### Plurale in JSON
+- Supportato ma meno leggibile:
+  ```json
+  {
+    "{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages": "{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages"
+  }
+  ```
+- In Blade:
+  ```blade
+  {{ trans_choice('{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages', $messagesCount) }}
+  ```
+- **Raccomandazione**: Preferire i file PHP per le stringhe plurali.
+
+### Modifiche Proposte
+- Inserire tutte le stringhe plurali in `/lang/{locale}/messages.php`.
+- Nei Blade, sostituire blocchi condizionali con `trans_choice()` o `@choice()`.
+- Evitare l'uso del JSON per le stringhe plurali.
+
+## Conclusione
+
+La scelta tra file PHP e JSON dipende dalle esigenze del progetto:
+- **PHP**: migliore per progetti grandi con molte traduzioni
+- **JSON**: ideale per progetti più piccoli o con contenuti più fluidi
+
+Per questo progetto, si consiglia di utilizzare i file PHP per le traduzioni di sistema e i moduli, mantenendo una struttura organizzata e scalabile.
+Per questo progetto, si consiglia di utilizzare i file PHP per le traduzioni di sistema e i moduli, mantenendo una struttura organizzata e scalabile.
+
+
+<a id="translation-structure-expanded-b6bd2381c9"></a>
+
+## Struttura Espansa per File di Traduzione - Progetto  nome progetto
+
+Fonte `translation-structure-expanded.md`
+
+# Struttura Espansa per File di Traduzione - Progetto <nome progetto>
+
+## Scopo
+Definizione della struttura standard espansa per tutti i file di traduzione del progetto, seguendo i principi DRY/KISS per massima usabilità e manutenibilità.
+
+## Principi DRY/KISS Applicati
+
+### DRY (Don't Repeat Yourself)
+- **Template standardizzato** per tutti i moduli
+- **Struttura coerente** tra lingue diverse
+- **Riutilizzo pattern** per campi simili
+
+### KISS (Keep It Simple, Stupid)
+- **Struttura prevedibile** e facile da navigare
+- **Naming consistente** per tutte le proprietà
+- **Documentazione chiara** per ogni elemento
+
+## Struttura Standard Espansa
+
+### Template Base per Campi
+Ogni campo deve avere la seguente struttura completa:
+
+```php
+'field_name' => [
+    'label' => 'Etichetta Visibile',
+    'tooltip' => 'Suggerimento breve al passaggio del mouse',
+    'helper_text' => 'Testo di aiuto sotto il campo',
+    'description' => 'Descrizione dettagliata del campo e del suo utilizzo',
+    'icon' => 'icon-name',
+    'color' => 'primary|secondary|success|warning|danger|info',
+    'placeholder' => 'Testo placeholder per input (opzionale)',
+    'validation' => [
+        'required' => 'Messaggio errore campo obbligatorio',
+        'invalid' => 'Messaggio errore formato non valido',
+    ],
+],
+```
+
+### Esempio Pratico - Campo "Città"
+
+#### Italiano (it)
+```php
+'city' => [
+    'label' => 'Città',
+    'tooltip' => 'Inserisci il nome della città',
+    'helper_text' => 'Seleziona o digita il nome della città di residenza',
+    'description' => 'Campo obbligatorio per identificare la località di residenza o sede',
+    'icon' => 'heroicon-o-building-office-2',
+    'color' => 'primary',
+    'placeholder' => 'Es. Milano, Roma, Napoli',
+    'validation' => [
+        'required' => 'La città è obbligatoria',
+        'invalid' => 'Nome città non valido',
+    ],
+],
+```
+
+#### Inglese (en)
+```php
+'city' => [
+    'label' => 'City',
+    'tooltip' => 'Enter the city name',
+    'helper_text' => 'Select or type the name of your city of residence',
+    'description' => 'Required field to identify the location of residence or office',
+    'icon' => 'heroicon-o-building-office-2',
+    'color' => 'primary',
+    'placeholder' => 'e.g. London, New York, Berlin',
+    'validation' => [
+        'required' => 'City is required',
+        'invalid' => 'Invalid city name',
+    ],
+],
+```
+
+#### Tedesco (de)
+```php
+'city' => [
+    'label' => 'Stadt',
+    'tooltip' => 'Geben Sie den Stadtnamen ein',
+    'helper_text' => 'Wählen Sie den Namen Ihrer Wohnstadt aus oder geben Sie ihn ein',
+    'description' => 'Pflichtfeld zur Identifizierung des Wohn- oder Bürostandorts',
+    'icon' => 'heroicon-o-building-office-2',
+    'color' => 'primary',
+    'placeholder' => 'z.B. Berlin, München, Hamburg',
+    'validation' => [
+        'required' => 'Stadt ist erforderlich',
+        'invalid' => 'Ungültiger Stadtname',
+    ],
+],
+```
+
+## Proprietà Obbligatorie
+
+### Core Properties (Sempre Richieste)
+- **label**: Etichetta principale visibile nell'interfaccia
+- **tooltip**: Suggerimento breve per l'utente
+- **helper_text**: Testo di aiuto dettagliato
+- **description**: Descrizione completa del campo
+- **icon**: Icona Heroicon per identificazione visiva
+- **color**: Colore tema per coerenza UI
+
+### Optional Properties (Quando Applicabili)
+- **placeholder**: Per campi di input
+- **validation**: Messaggi di errore specifici
+- **options**: Per campi select/radio
+- **format**: Per campi con formato specifico
+
+## Colori Standard
+
+### Palette Colori Approvata
+- **primary**: Campi principali (nome, email, città)
+- **secondary**: Campi secondari (note, descrizioni)
+- **success**: Campi di conferma (password confermata)
+- **warning**: Campi di attenzione (data scadenza)
+- **danger**: Campi critici (eliminazione)
+- **info**: Campi informativi (codici, riferimenti)
+
+## Icone Standard
+
+### Mapping Icone per Campi Comuni
+```php
+'name' => 'heroicon-o-user',
+'email' => 'heroicon-o-envelope',
+'phone' => 'heroicon-o-phone',
+'address' => 'heroicon-o-map-pin',
+'city' => 'heroicon-o-building-office-2',
+'province' => 'heroicon-o-map',
+'postal_code' => 'heroicon-o-hashtag',
+'country' => 'heroicon-o-globe-europe-africa',
+'date' => 'heroicon-o-calendar-days',
+'time' => 'heroicon-o-clock',
+'password' => 'heroicon-o-lock-closed',
+'description' => 'heroicon-o-document-text',
+```
+
+## Regole di Traduzione
+
+### Consistenza Linguistica
+- **Italiano**: Formale, chiaro, professionale
+- **Inglese**: Internazionale, conciso, user-friendly
+- **Tedesco**: Preciso, dettagliato, formale
+
+### Lunghezza Testi
+- **Label**: Max 20 caratteri
+- **Tooltip**: Max 50 caratteri
+- **Helper_text**: Max 100 caratteri
+- **Description**: Max 200 caratteri
+
+## Implementazione Graduale
+
+### Fase 1: Moduli Core
+- [x] Documentazione struttura espansa
+- [ ] Geo (location, address)
+- [ ] User (registration, profile)
+- [ ] <nome progetto> (patient, doctor, studio)
+
+### Fase 2: Moduli Secondari
+- [ ] <nome progetto>
+- [ ] Job
+- [ ] Notify
+
+### Fase 3: Validazione e Test
+- [ ] Controllo coerenza tra lingue
+- [ ] Test UI con nuova struttura
+- [ ] Validazione accessibilità
 
 ## Benefici Attesi
 
-### Quantitativi:
-- **File scomposti**: 1 → 9 file (-88% dimensione media)
-- **README semplificato**: 918 → <100 righe (-89%)
-- **Navigabilità**: +400% facilità navigazione
-- **Manutenibilità**: +200% facilità aggiornamenti
-
-### Qualitativi:
-- **KISS**: Ogni file ha responsabilità specifica
-- **DRY**: Eliminazione esempi duplicati
-- **Usabilità**: Informazioni facilmente trovabili
-- **Discoverability**: Struttura intuitiva
-
-## Piano di Implementazione
-
-### Fase 1: Estrazione Contenuto
-1. Estrarre sezioni principali da README
-2. Creare file dedicati per ogni sezione
-3. Mantenere coerenza formato e stile
-
-### Fase 2: Ottimizzazione
-1. Eliminare duplicazioni tra sezioni
-2. Standardizzare esempi
-3. Migliorare cross-reference
-
-### Fase 3: Validazione
-1. Verificare completezza contenuto
-2. Test navigazione documentazione
-3. Review team
-
-## Considerazioni Speciali
-
-### Modulo Lang come Utility:
-- **Documentazione API**: Importante per integrazione con altri moduli
-- **Best practices**: Critiche per performance traduzioni
-- **Configuration**: Deve essere chiara e completa
-- **Troubleshooting**: Essential per debugging translation issues
-
-### Cross-Module Impact:
-- Altri moduli dipendono da Lang per traduzioni
-- Documentazione deve supportare integrazione
-- Template translation patterns per altri moduli
-
-## Metriche di Successo
-
-### Quantitative:
-- [ ] README <100 righe
-- [ ] Ogni file <200 righe
-- [ ] Tempo ricerca informazioni <30 secondi
-- [ ] Zero duplicazioni contenuto
-
-### Qualitative:
-- [ ] Survey sviluppatori: usabilità >8/10
-- [ ] New developer: setup <15 minuti
-- [ ] Maintenance: aggiornamenti <30 minuti
-- [ ] Integration: altri moduli documentano translation facilmente
-
-Questa ottimizzazione trasforma il modulo Lang da **documentazione monolitica difficile da navigare** a **sistema documentale modulare e user-friendly**, rispettando completamente i principi DRY e KISS.
-
-
-<a id="ottimizzazioni-super-dry-kiss-4ca0d1a195"></a>
-
-## Ottimizzazioni Super DRY + KISS - Modulo Lang
-
-Fonte `ottimizzazioni-super-dry-kiss.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Ottimizzazioni Super DRY + KISS - Modulo Lang"
-module: "Lang"
-type: concept
-tags: [ottimizzazioni, correzioni]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ottimizzazioni correzioni"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Ottimizzazioni Super DRY + KISS - Modulo Lang
-
-## 🎯 Panoramica
-Documento completo di ottimizzazioni per il modulo Lang seguendo i principi **SUPER DRY** (Don't Repeat Yourself) e **KISS** (Keep It Simple, Stupid). Include ottimizzazioni per documentazione, codice, struttura e configurazione.
-
-## 🚨 Problemi Critici Identificati
-
-### 1. **Cartelle con Naming Inconsistente (ALTO IMPATTO)**
-**Problema:** Cartelle con maiuscole che violano convenzioni progetto
-**Impatto:** ALTO - Inconsistenza con standard e confusione sviluppatori
-
-**Cartelle problematiche:**
-- `View/` (dovrebbe essere `view/`)
-- `Datas/` (dovrebbe essere `datas/`)
-- `Models/` (dovrebbe essere `models/`)
-- `Providers/` (dovrebbe essere `providers/`)
-- `Actions/` (dovrebbe essere `actions/`)
-- `Casts/` (dovrebbe essere `casts/`)
-- `Services/` (dovrebbe essere `services/`)
-- `Http/` (dovrebbe essere `http/`)
-- `Console/` (dovrebbe essere `console/`)
-
-**Soluzione SUPER DRY + KISS:**
-1. **Rinominare** tutte le cartelle in lowercase con hyphens
-2. **Aggiornare** namespace e autoload
-3. **Standardizzare** struttura cartelle
-
-### 2. **Struttura Filament Non Standardizzata (MEDIO IMPATTO)**
-**Problema:** Struttura Filament non standardizzata
-**Impatto:** MEDIO - Confusione e manutenzione non ottimale
-
-**Soluzione SUPER DRY + KISS:**
-1. **Standardizzare** struttura cartelle Filament
-2. **Consolidare** componenti simili
-3. **Eliminare** duplicazioni
-
-### 3. **Possibili Duplicazioni Codice (MEDIO IMPATTO)**
-**Problema:** Possibili duplicazioni di codice tra cartelle diverse
-**Impatto:** MEDIO - Manutenzione duplicata e possibili errori
-
-**Soluzione SUPER DRY + KISS:**
-1. **Identificare** codice duplicato
-2. **Estrarre** in trait o classi base
-3. **Riutilizzare** invece di duplicare
-
-## 🏗️ Ottimizzazioni Strutturali
-
-### 1. **Standardizzazione Cartelle App**
-**Problema:** Struttura cartelle inconsistente e non standard
-**Soluzione SUPER DRY + KISS:**
-
-```bash
-# PRIMA (problematico)
-app/
-├── View/           # ❌ Maiuscola
-├── Datas/          # ❌ Maiuscola
-├── Models/         # ❌ Maiuscola
-├── Providers/      # ❌ Maiuscola
-├── Actions/        # ❌ Maiuscola
-├── Casts/          # ❌ Maiuscola
-├── Services/       # ❌ Maiuscola
-├── Http/           # ❌ Maiuscola
-└── Console/        # ❌ Maiuscola
-
-# DOPO (standardizzato)
-app/
-├── view/           # ✅ Lowercase
-├── datas/          # ✅ Lowercase
-├── models/         # ✅ Lowercase
-├── providers/      # ✅ Lowercase
-├── actions/        # ✅ Lowercase
-├── casts/          # ✅ Lowercase
-├── services/       # ✅ Lowercase
-├── http/           # ✅ Lowercase
-└── console/        # ✅ Lowercase
-```
-
-### 2. **Standardizzazione Struttura Filament**
-**Problema:** Struttura Filament non standardizzata
-**Soluzione SUPER DRY + KISS:**
-
-```bash
-# PRIMA (inconsistente)
-app/Filament/
-├── Resources/      # Risorse
-├── Widgets/        # Widget
-├── Actions/        # Azioni
-├── Forms/          # Form
-└── ...
-
-# DOPO (standardizzato)
-app/Filament/
-├── resources/      # ✅ Lowercase
-├── widgets/        # ✅ Lowercase
-├── actions/        # ✅ Lowercase
-├── forms/          # ✅ Lowercase
-└── ...
-```
-
-### 3. **Organizzazione Logica Cartelle**
-**Problema:** Cartelle non organizzate logicamente
-**Soluzione SUPER DRY + KISS:**
-
-```bash
-# PRIMA (disorganizzato)
-app/
-├── Models/         # Modelli
-├── Services/       # Servizi
-├── Actions/        # Azioni
-├── Casts/          # Cast
-├── Datas/          # Dati
-├── View/           # View
-├── Http/           # HTTP
-├── Console/        # Console
-└── Providers/      # Provider
-
-# DOPO (organizzato logicamente)
-app/
-├── models/         # ✅ Modelli dati
-├── services/       # ✅ Logica di business
-├── actions/        # ✅ Azioni specifiche
-├── casts/          # ✅ Cast e conversioni
-├── datas/          # ✅ DTO e oggetti dati
-├── view/           # ✅ View e componenti
-├── http/           # ✅ Controller e middleware
-├── console/        # ✅ Comandi console
-└── providers/      # ✅ Service provider
-```
-
-## 📚 Ottimizzazioni Documentazione
-
-### 1. **Eliminazione Duplicazioni Documentazione**
-**Problema:** Documentazione duplicata tra cartelle diverse
-**Soluzione SUPER DRY + KISS:**
-1. **Consolidare** documentazione in un unico posto
-2. **Eliminare** duplicazioni
-3. **Standardizzare** struttura documentazione
-
-### 2. **Standardizzazione Naming File**
-**Regola:** Tutti i file in lowercase con hyphens
-**Esempi:**
-- ✅ `language-management.md`
-- ✅ `filament-resources.md`
-- ✅ `translation-system.md`
-- ❌ `Language_Management.md`
-- ❌ `FilamentResources.md`
-
-### 3. **Struttura Documentazione Standardizzata**
-**Template standard per ogni documento:**
-```markdown
-# Titolo Documento
-
-## Panoramica
-Breve descrizione
-
-## Problemi Identificati
-- Problema 1
-- Problema 2
-
-## Soluzioni Implementate
-- Soluzione 1
-- Soluzione 2
-
-## Collegamenti
-- [Documento Correlato](../altro-documento.md)
-```
-
-## 🔧 Ottimizzazioni Codice
-
-### 1. **Standardizzazione Namespace**
-**Problema:** Namespace inconsistenti e non standard
-**Soluzione SUPER DRY + KISS:**
-
-```php
-// PRIMA (inconsistente)
-namespace Modules\Lang\View;
-namespace Modules\Lang\Datas;
-namespace Modules\Lang\Actions;
-
-// DOPO (standardizzato)
-namespace Modules\Lang\View;
-namespace Modules\Lang\Datas;
-namespace Modules\Lang\Actions;
-```
-
-### 2. **Eliminazione Duplicazioni Codice**
-**Problema:** Codice duplicato tra cartelle diverse
-**Soluzione SUPER DRY + KISS:**
-1. **Identificare** codice duplicato
-2. **Estrarre** in trait o classi base
-3. **Riutilizzare** invece di duplicare
-
-### 3. **Standardizzazione Struttura Classi**
-**Template standard per tutte le classi:**
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\Lang\App\Models;
-
-use Illuminate\Database\Eloquent\Model;
-
-/**
- * Language model description.
- */
-class Language extends Model
-{
-    /**
-     * The attributes that are mass assignable.
-     *
-     * @var array<string>
-     */
-    protected $fillable = [
-        'code',
-        'name',
-        'is_active',
-    ];
-
-    /**
-     * The attributes that should be cast.
-     *
-     * @return array<string, string>
-     */
-    protected function casts(): array
-    {
-        return [
-            'is_active' => 'boolean',
-        ];
-    }
-
-    /**
-     * Check if language is active.
-     *
-     * @return bool
-     */
-    public function isActive(): bool
-    {
-        return $this->is_active;
-    }
-}
-```
-
-## 📋 Checklist Implementazione
-
-### Fase 1: Standardizzazione Naming (Priorità ALTA)
-- [ ] Rinominare `View/` → `view/`
-- [ ] Rinominare `Datas/` → `datas/`
-- [ ] Rinominare `Models/` → `models/`
-- [ ] Rinominare `Providers/` → `providers/`
-- [ ] Rinominare `Actions/` → `actions/`
-- [ ] Rinominare `Casts/` → `casts/`
-- [ ] Rinominare `Services/` → `services/`
-- [ ] Rinominare `Http/` → `http/`
-- [ ] Rinominare `Console/` → `console/`
-
-### Fase 2: Standardizzazione Filament (Priorità MEDIA)
-- [ ] Rinominare cartelle Filament in lowercase
-- [ ] Consolidare componenti simili
-- [ ] Eliminare duplicazioni tra cartelle
-
-### Fase 3: Aggiornamento Namespace (Priorità MEDIA)
-- [ ] Aggiornare autoload composer.json
-- [ ] Aggiornare namespace in tutte le classi
-- [ ] Aggiornare import e use statements
-
-### Fase 4: Ottimizzazione Codice (Priorità MEDIA)
-- [ ] Identificare codice duplicato
-- [ ] Estrarre in trait o classi base
-- [ ] Implementare riutilizzo codice
-
-### Fase 5: Documentazione (Priorità BASSA)
-- [ ] Standardizzare naming file documentazione
-- [ ] Aggiornare collegamenti e riferimenti
-- [ ] Creare template standardizzati
-
-## 🎯 Benefici Attesi
-
-### 1. **Standardizzazione Completa**
-- **PRIMA:** Convenzioni diverse per cartelle diverse
-- **DOPO:** Convenzioni uniformi in tutto il modulo
-
-### 2. **Miglioramento Manutenibilità**
-- **PRIMA:** Difficile capire dove trovare i file
-- **DOPO:** Struttura logica e prevedibile
-
-### 3. **Riduzione Duplicazioni**
-- **PRIMA:** Codice duplicato tra cartelle diverse
-- **DOPO:** Codice riutilizzabile e centralizzato
-
-### 4. **Riduzione Errori**
-- **PRIMA:** Possibili conflitti tra convenzioni diverse
-- **DOPO:** Struttura unica e testata
-
-## 📊 Metriche di Successo
-
-### 1. **Quantitative**
-- **Cartelle rinominate:** 9 cartelle con naming inconsistente
-- **Duplicazioni eliminate:** Codice completamente consolidato
-- **Namespace aggiornati:** Tutti i namespace standardizzati
-
-### 2. **Qualitative**
-- **Chiarezza:** Struttura modulo immediatamente comprensibile
-- **Consistenza:** Naming uniforme in tutto il modulo
-- **Manutenibilità:** Facile trovare e modificare file
-
-## 🔗 Collegamenti
-
-- [Documentazione Core](../../../../docs/core/)
-- [Best Practices Filament](../../../../docs/core/filament-best-practices.md)
-- [Convenzioni Sistema](../../../../docs/core/conventions.md)
-- [Template Modulo](../../../../docs/templates/module-template.md)
-- [Documentazione Core](../../../docs/core/)
-- [Documentazione Core](../../core)
-- [Best Practices Filament](../../../../docs/core/filament-best-practices.md)
-- [Convenzioni Sistema](../../../../docs/core/conventions.md)
-- [Template Modulo](../../../../docs/templates/module-template.md)
-- [Documentazione Core](../../core)
-- [Best Practices Filament](../../../docs/core/filament-best-practices.md)
-- [Convenzioni Sistema](../../../docs/core/conventions.md)
-- [Template Modulo](../../../docs/templates/module-template.md)
+### Per Sviluppatori
+- **Struttura prevedibile** per tutti i campi
+- **Manutenzione semplificata** con template standard
+- **Debugging facilitato** con informazioni complete
+
+### Per Utenti
+- **Esperienza coerente** in tutte le lingue
+- **Informazioni complete** per ogni campo
+- **Accessibilità migliorata** con tooltip e descrizioni
+
+### Per il Progetto
+- **Qualità professionale** dell'interfaccia
+- **Scalabilità** per nuove lingue
+- **Manutenibilità** a lungo termine
+
+## Collegamenti Bidirezionali
+
+### Documentazione Correlata
+- **Modulo Geo**: `/Modules/Geo/docs/translation-structure.md`
+- **Modulo User**: `/Modules/User/docs/translation-guidelines.md`
+- **Modulo <nome progetto>**: `/Modules/<nome progetto>/docs/multilingual-support.md`
+- **Tema One**: `/Themes/One/docs/translations.md`
+
+### File di Implementazione
+- Template base: `/resources/lang-templates/`
+- Validatori: `/app/Rules/TranslationStructure.php`
+- Helper: `/app/Helpers/TranslationHelper.php`
 
 ---
 
-**Responsabile:** Team Lang
-**Data:** 2025-01-XX
-**Stato:** In Analisi
-**Priorità:** ALTA
-**Priorità:** ALTA
-**Priorità:** ALTA
-**Priorità:** ALTA
-**Priorità:** ALTA
+**Versione**: 1.0
+**Data**: 2025-08-08
+**Data**: 2025-08-08
+**Stato**: Implementazione in corso
+**Responsabile**: Sistema automatico DRY/KISS
+**Stato**: Implementazione in corso
+**Responsabile**: Sistema automatico DRY/KISS
+**Stato**: Implementazione in corso
+**Responsabile**: Sistema automatico DRY/KISS
+**Stato**: Implementazione in corso
+**Responsabile**: Sistema automatico DRY/KISS
+**Data**: 2025-08-08
+**Data**: 2025-08-08
+**Stato**: Implementazione in corso
+**Responsabile**: Sistema automatico DRY/KISS
 
 
-<a id="ottimizzazioni-superry-kiss-831707a05d"></a>
+<a id="translation-syntax-fixes-55570d1a22"></a>
 
-## Ottimizzazioni Super DRY + KISS - Modulo Lang
+## Correzione Errori di Sintassi nei File di Traduzione
 
-Fonte `ottimizzazioni-superry-kiss.md`
+Fonte `translation-syntax-fixes.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Riepilogo Intervento
 
-~~~yaml
-issues: []
-discussions: []
-title: "Ottimizzazioni Super DRY + KISS - Modulo Lang"
-module: "Lang"
-type: concept
-tags: [REDUNDANCY, ANALYSIS]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "redundancy analysis"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
+Sono stati identificati e risolti errori di sintassi PHP in 10 file di traduzione distribuiti su 6 moduli diversi. Tutti gli errori sono stati corretti seguendo le best practice Laraxot.
 
-</details>
+#### Moduli Interessati
 
-# Ottimizzazioni Super DRY + KISS - Modulo Lang
+##### Chart Module
+- **File**: `laravel/Modules/Chart/lang/it/chart.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
 
-## 🎯 Panoramica
-Documento completo di ottimizzazioni per il modulo Lang seguendo i principi **SUPER DRY** (Don't Repeat Yourself) e **KISS** (Keep It Simple, Stupid). Include ottimizzazioni per documentazione, codice, struttura e configurazione.
+- **File**: `laravel/Modules/Chart/lang/it/mixed_chart.php`
+- **Errore**: `declare(strict_types=1);` posizionato erroneamente
+- **Soluzione**: Spostato dopo `<?php`
 
-## 🚨 Problemi Critici Identificati
+##### FormBuilder Module
+- **File**: `laravel/Modules/FormBuilder/lang/it/collection_lang.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
 
-### 1. **Cartelle con Naming Inconsistente (ALTO IMPATTO)**
-**Problema:** Cartelle con maiuscole che violano convenzioni progetto
-**Impatto:** ALTO - Inconsistenza con standard e confusione sviluppatori
+- **File**: `laravel/Modules/FormBuilder/lang/it/field.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
 
-**Cartelle problematiche:**
-- `View/` (dovrebbe essere `view/`)
-- `Datas/` (dovrebbe essere `datas/`)
-- `Models/` (dovrebbe essere `models/`)
-- `Providers/` (dovrebbe essere `providers/`)
-- `Actions/` (dovrebbe essere `actions/`)
-- `Casts/` (dovrebbe essere `casts/`)
-- `Services/` (dovrebbe essere `services/`)
-- `Http/` (dovrebbe essere `http/`)
-- `Console/` (dovrebbe essere `console/`)
+- **File**: `laravel/Modules/FormBuilder/lang/it/field_option.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
 
-**Soluzione SUPER DRY + KISS:**
-1. **Rinominare** tutte le cartelle in lowercase con hyphens
-2. **Aggiornare** namespace e autoload
-3. **Standardizzare** struttura cartelle
+##### Job Module
+- **File**: `laravel/Modules/Job/lang/it/jobs_waiting.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
 
-### 2. **Struttura Filament Non Standardizzata (MEDIO IMPATTO)**
-**Problema:** Struttura Filament non standardizzata
-**Impatto:** MEDIO - Confusione e manutenzione non ottimale
+##### Lang Module
+- **File**: `laravel/Modules/Lang/lang/en/edit_translation_file.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
 
-**Soluzione SUPER DRY + KISS:**
-1. **Standardizzare** struttura cartelle Filament
-2. **Consolidare** componenti simili
-3. **Eliminare** duplicazioni
+- **File**: `laravel/Modules/Lang/lang/it/translation_file.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
 
-### 3. **Possibili Duplicazioni Codice (MEDIO IMPATTO)**
-**Problema:** Possibili duplicazioni di codice tra cartelle diverse
-**Impatto:** MEDIO - Manutenzione duplicata e possibili errori
+##### Notify Module
+- **File**: `laravel/Modules/Notify/lang/it/send_whats_app.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
 
-**Soluzione SUPER DRY + KISS:**
-1. **Identificare** codice duplicato
-2. **Estrarre** in trait o classi base
-3. **Riutilizzare** invece di duplicare
+##### UI Module
+- **File**: `laravel/Modules/UI/lang/it/s3_test.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
 
-## 🏗️ Ottimizzazioni Strutturali
+#### Pattern degli Errori
 
-### 1. **Standardizzazione Cartelle App**
-**Problema:** Struttura cartelle inconsistente e non standard
-**Soluzione SUPER DRY + KISS:**
-
-```bash
-# PRIMA (problematico)
-app/
-├── View/           # ❌ Maiuscola
-├── Datas/          # ❌ Maiuscola
-├── Models/         # ❌ Maiuscola
-├── Providers/      # ❌ Maiuscola
-├── Actions/        # ❌ Maiuscola
-├── Casts/          # ❌ Maiuscola
-├── Services/       # ❌ Maiuscola
-├── Http/           # ❌ Maiuscola
-└── Console/        # ❌ Maiuscola
-
-# DOPO (standardizzato)
-app/
-├── view/           # ✅ Lowercase
-├── datas/          # ✅ Lowercase
-├── models/         # ✅ Lowercase
-├── providers/      # ✅ Lowercase
-├── actions/        # ✅ Lowercase
-├── casts/          # ✅ Lowercase
-├── services/       # ✅ Lowercase
-├── http/           # ✅ Lowercase
-└── console/        # ✅ Lowercase
-```
-
-### 2. **Standardizzazione Struttura Filament**
-**Problema:** Struttura Filament non standardizzata
-**Soluzione SUPER DRY + KISS:**
-
-```bash
-# PRIMA (inconsistente)
-app/Filament/
-├── Resources/      # Risorse
-├── Widgets/        # Widget
-├── Actions/        # Azioni
-├── Forms/          # Form
-└── ...
-
-# DOPO (standardizzato)
-app/Filament/
-├── resources/      # ✅ Lowercase
-├── widgets/        # ✅ Lowercase
-├── actions/        # ✅ Lowercase
-├── forms/          # ✅ Lowercase
-└── ...
-```
-
-### 3. **Organizzazione Logica Cartelle**
-**Problema:** Cartelle non organizzate logicamente
-**Soluzione SUPER DRY + KISS:**
-
-```bash
-# PRIMA (disorganizzato)
-app/
-├── Models/         # Modelli
-├── Services/       # Servizi
-├── Actions/        # Azioni
-├── Casts/          # Cast
-├── Datas/          # Dati
-├── View/           # View
-├── Http/           # HTTP
-├── Console/        # Console
-└── Providers/      # Provider
-
-# DOPO (organizzato logicamente)
-app/
-├── models/         # ✅ Modelli dati
-├── services/       # ✅ Logica di business
-├── actions/        # ✅ Azioni specifiche
-├── casts/          # ✅ Cast e conversioni
-├── datas/          # ✅ DTO e oggetti dati
-├── view/           # ✅ View e componenti
-├── http/           # ✅ Controller e middleware
-├── console/        # ✅ Comandi console
-└── providers/      # ✅ Service provider
-```
-
-## 📚 Ottimizzazioni Documentazione
-
-### 1. **Eliminazione Duplicazioni Documentazione**
-**Problema:** Documentazione duplicata tra cartelle diverse
-**Soluzione SUPER DRY + KISS:**
-1. **Consolidare** documentazione in un unico posto
-2. **Eliminare** duplicazioni
-3. **Standardizzare** struttura documentazione
-
-### 2. **Standardizzazione Naming File**
-**Regola:** Tutti i file in lowercase con hyphens
-**Esempi:**
-- ✅ `language-management.md`
-- ✅ `filament-resources.md`
-- ✅ `translation-system.md`
-- ❌ `Language_Management.md`
-- ❌ `FilamentResources.md`
-
-### 3. **Struttura Documentazione Standardizzata**
-**Template standard per ogni documento:**
-```markdown
-# Titolo Documento
-
-## Panoramica
-Breve descrizione
-
-## Problemi Identificati
-- Problema 1
-- Problema 2
-
-## Soluzioni Implementate
-- Soluzione 1
-- Soluzione 2
-
-## Collegamenti
-- [Documento Correlato](../altro-documento.md)
-```
-
-## 🔧 Ottimizzazioni Codice
-
-### 1. **Standardizzazione Namespace**
-**Problema:** Namespace inconsistenti e non standard
-**Soluzione SUPER DRY + KISS:**
-
+##### 1. Parentesi Non Bilanciate
 ```php
-// PRIMA (inconsistente)
-namespace Modules\Lang\View;
-namespace Modules\Lang\Datas;
-namespace Modules\Lang\Actions;
-
-// DOPO (standardizzato)
-namespace Modules\Lang\View;
-namespace Modules\Lang\Datas;
-namespace Modules\Lang\Actions;
-```
-
-### 2. **Eliminazione Duplicazioni Codice**
-**Problema:** Codice duplicato tra cartelle diverse
-**Soluzione SUPER DRY + KISS:**
-1. **Identificare** codice duplicato
-2. **Estrarre** in trait o classi base
-3. **Riutilizzare** invece di duplicare
-
-### 3. **Standardizzazione Struttura Classi**
-**Template standard per tutte le classi:**
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\Lang\App\Models;
-
-use Illuminate\Database\Eloquent\Model;
-
-/**
- * Language model description.
- */
-class Language extends Model
-{
-    /**
-     * The attributes that are mass assignable.
-     *
-     * @var array<string>
-     */
-    protected $fillable = [
-        'code',
-        'name',
-        'is_active',
-    ];
-
-    /**
-     * The attributes that should be cast.
-     *
-     * @return array<string, string>
-     */
-    protected function casts(): array
-    {
-        return [
-            'is_active' => 'boolean',
-        ];
-    }
-
-    /**
-     * Check if language is active.
-     *
-     * @return bool
-     */
-    public function isActive(): bool
-    {
-        return $this->is_active;
-    }
-}
-```
-
-## 📋 Checklist Implementazione
-
-### Fase 1: Standardizzazione Naming (Priorità ALTA)
-- [ ] Rinominare `View/` → `view/`
-- [ ] Rinominare `Datas/` → `datas/`
-- [ ] Rinominare `Models/` → `models/`
-- [ ] Rinominare `Providers/` → `providers/`
-- [ ] Rinominare `Actions/` → `actions/`
-- [ ] Rinominare `Casts/` → `casts/`
-- [ ] Rinominare `Services/` → `services/`
-- [ ] Rinominare `Http/` → `http/`
-- [ ] Rinominare `Console/` → `console/`
-
-### Fase 2: Standardizzazione Filament (Priorità MEDIA)
-- [ ] Rinominare cartelle Filament in lowercase
-- [ ] Consolidare componenti simili
-- [ ] Eliminare duplicazioni tra cartelle
-
-### Fase 3: Aggiornamento Namespace (Priorità MEDIA)
-- [ ] Aggiornare autoload composer.json
-- [ ] Aggiornare namespace in tutte le classi
-- [ ] Aggiornare import e use statements
-
-### Fase 4: Ottimizzazione Codice (Priorità MEDIA)
-- [ ] Identificare codice duplicato
-- [ ] Estrarre in trait o classi base
-- [ ] Implementare riutilizzo codice
-
-### Fase 5: Documentazione (Priorità BASSA)
-- [ ] Standardizzare naming file documentazione
-- [ ] Aggiornare collegamenti e riferimenti
-- [ ] Creare template standardizzati
-
-## 🎯 Benefici Attesi
-
-### 1. **Standardizzazione Completa**
-- **PRIMA:** Convenzioni diverse per cartelle diverse
-- **DOPO:** Convenzioni uniformi in tutto il modulo
-
-### 2. **Miglioramento Manutenibilità**
-- **PRIMA:** Difficile capire dove trovare i file
-- **DOPO:** Struttura logica e prevedibile
-
-### 3. **Riduzione Duplicazioni**
-- **PRIMA:** Codice duplicato tra cartelle diverse
-- **DOPO:** Codice riutilizzabile e centralizzato
-
-### 4. **Riduzione Errori**
-- **PRIMA:** Possibili conflitti tra convenzioni diverse
-- **DOPO:** Struttura unica e testata
-
-## 📊 Metriche di Successo
-
-### 1. **Quantitative**
-- **Cartelle rinominate:** 9 cartelle con naming inconsistente
-- **Duplicazioni eliminate:** Codice completamente consolidato
-- **Namespace aggiornati:** Tutti i namespace standardizzati
-
-### 2. **Qualitative**
-- **Chiarezza:** Struttura modulo immediatamente comprensibile
-- **Consistenza:** Naming uniforme in tutto il modulo
-- **Manutenibilità:** Facile trovare e modificare file
-
-## 🔗 Collegamenti
-
-- [Documentazione Core](../../../../docs/core/)
-- [Documentazione Core](../../core)
-- [Best Practices Filament](../../../../docs/core/filament-best-practices.md)
-- [Convenzioni Sistema](../../../../docs/core/conventions.md)
-- [Template Modulo](../../../../docs/templates/module-template.md)
-
----
-
-**Responsabile:** Team Lang
-**Data:** 2025-01-XX
-**Stato:** In Analisi
-**Priorità:** ALTA
-
-
-<a id="readme-24a8b54a77"></a>
-
-## README
-
-Fonte `outputs/README.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# LLM Wiki Outputs
-
-Persistent answers, research reports, and generated summaries derived from this package wiki belong here.
-
-Outputs should cite the wiki or raw files they used, so later agents can audit the reasoning.
-
-
-<a id="package-dependency-chaos-map-726eb1c339"></a>
-
-## Package Dependency Chaos Map (Lang)
-
-Fonte `package-dependency-chaos-map.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Package Dependency Chaos Map (Lang)"
-module: "Lang"
-type: concept
-tags: [ottimizzazioni, correzioni]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ottimizzazioni correzioni"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Package Dependency Chaos Map (Lang)
-
-## Catalogo completo
-- [Composer Packages Full Catalog (2026-03-02)](../../Xot/docs/composer-packages-full-catalog-2026-03-02.md)
-
-## Pacchetti studiati rilevanti
-- `mcamara/laravel-localization`
-- `spatie/laravel-translatable`
-- `lara-zeus/spatie-translatable`
-- `laravel/framework`
-
-## Rischi principali
-1. Namespace traduzioni errato (`pub_theme::` vs namespace modulo).
-2. Strutture traduzione flattenate o incomplete.
-3. Fallback locale non coerente su frontoffice.
-
-## Test operativo minimo
-```bash
-php artisan test --filter=Lang --compact
-./vendor/bin/phpstan analyze Modules/Lang --level=10
-```
-
-
-<a id="localization-93a84db23a"></a>
-
-## Localizzazione
-
-Fonte `packages/localization.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Localizzazione"
-module: "Lang"
-type: concept
-tags: [migration, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Localizzazione
-
-## Pacchetti Utilizzati
-
-### Core
-- [mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
-  - Gestione lingue e traduzioni
-  - Routing multilingua
-  - Middleware per lingua
-
-## Implementazione
-
-### Configurazione
-```php
-// config/laravellocalization.php
+// ❌ ERRATO
 return [
-    'supportedLocales' => [
-        'it' => ['name' => 'Italian', 'script' => 'Latn', 'native' => 'Italiano'],
-        'en' => ['name' => 'English', 'script' => 'Latn', 'native' => 'English'],
+  'fields' => [
+    'name' => [
+      'label' => 'Name',
+    ], // Mancano parentesi di chiusura
+);
+```
+
+##### 2. declare() Posizionato Erroneamente
+```php
+// ❌ ERRATO
+<?php
+return [
+declare(strict_types=1);
+  'navigation' => [...],
+);
+```
+
+#### Soluzioni Implementate
+
+##### Struttura Corretta
+```php
+<?php
+
+declare(strict_types=1);
+
+return [
+    'fields' => [
+        'name' => [
+            'label' => 'Name',
+            'placeholder' => 'Enter name',
+            'help' => 'Enter your full name',
+        ],
     ],
-    'useAcceptLanguageHeader' => true,
-    'hideDefaultLocaleInURL' => false,
+    'navigation' => [
+        'label' => 'Navigation Label',
+        'group' => 'Module',
+        'icon' => 'heroicon-o-cog',
+        'sort' => 50,
+    ],
 ];
 ```
 
-### Routing
+#### Best Practices Applicate
+
+1. **Struttura Standard**
+   - `declare(strict_types=1);` sempre dopo `<?php`
+   - Array con sintassi breve `[]`
+   - Struttura espansa per campi con `label`, `placeholder`, `help`
+
+2. **Validazione**
+   - Controllare parentesi bilanciate
+   - Verificare virgole e sintassi
+   - Testare con PHPStan livello 9+
+
+3. **Organizzazione**
+   - Raggruppare traduzioni per contesto
+   - Mantenere coerenza tra moduli
+   - Documentare modifiche
+
+#### Documentazione Aggiornata
+
+- [Chart Module - Translation Syntax Errors](../../../../laravel/Modules/Chart/project_docs/translation_syntax_errors.md)
+- [Chart Module - Translation Syntax Errors](../../../../laravel/Modules/Chart/project_docs/translation_syntax_errors.md)
+- [Chart Module - Translation Syntax Errors](../../../../laravel/Modules/Chart/project_docs/translation_syntax_errors.md)
+- [Translation Best Practices](../../translation-best-practices.md)
+- [PHPStan Configuration](../../phpstan-configuration.md)
+
+#### Checklist di Verifica
+
+- [x] Tutti i file hanno `declare(strict_types=1);` posizionato correttamente
+- [x] Tutte le parentesi sono bilanciate
+- [x] Struttura array corretta con sintassi breve `[]`
+- [x] File testati con PHPStan
+- [x] Documentazione aggiornata in ogni modulo
+- [x] Collegamenti bidirezionali creati
+
+#### Prevenzione Futura
+
+1. **Controlli Automatici**
+   - Implementare linting PHP nei CI/CD
+   - Validazione sintassi prima del commit
+   - PHPStan livello 9+ obbligatorio
+
+2. **Template Standard**
+   - Creare template per file di traduzione
+   - Validazione automatica della struttura
+   - Documentazione delle convenzioni
+
+3. **Formazione Team**
+   - Condividere best practices
+   - Documentare pattern comuni
+   - Aggiornare guide di sviluppo
+
+#### Collegamenti
+
+- [Chart Module Documentation](../../../../laravel/Modules/Chart/project_docs/translation_syntax_errors.md)
+- [Chart Module Documentation](../../../../laravel/Modules/Chart/project_docs/translation_syntax_errors.md)
+- [Chart Module Documentation](../../../../laravel/Modules/Chart/project_docs/translation_syntax_errors.md)
+- [FormBuilder Module Documentation](../../../../laravel/Modules/FormBuilder/project_docs/)
+- [Job Module Documentation](../../../../laravel/Modules/Job/project_docs/)
+- [Lang Module Documentation](../../../../laravel/Modules/Lang/project_docs/)
+- [Notify Module Documentation](../../../../laravel/Modules/Notify/project_docs/)
+- [UI Module Documentation](../../../../laravel/Modules/UI/project_docs/)
+
+#### Ultimo Aggiornamento
+2025-01-06 - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+2025-01-06 - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+[DATE] - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+[DATE] - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+[DATE] - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+[DATE] - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+2025-01-06 - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+2025-01-06 - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+### Correzione Errori di Sintassi nei File di Traduzione
+
+#### Riepilogo Intervento
+
+Sono stati identificati e risolti errori di sintassi PHP in 10 file di traduzione distribuiti su 6 moduli diversi. Tutti gli errori sono stati corretti seguendo le best practice Laraxot.
+
+#### Moduli Interessati
+
+##### Chart Module
+- **File**: `laravel/Modules/Chart/lang/it/chart.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
+
+- **File**: `laravel/Modules/Chart/lang/it/mixed_chart.php`
+- **Errore**: `declare(strict_types=1);` posizionato erroneamente
+- **Soluzione**: Spostato dopo `<?php`
+
+##### FormBuilder Module
+- **File**: `laravel/Modules/FormBuilder/lang/it/collection_lang.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
+
+- **File**: `laravel/Modules/FormBuilder/lang/it/field.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
+
+- **File**: `laravel/Modules/FormBuilder/lang/it/field_option.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
+
+##### Job Module
+- **File**: `laravel/Modules/Job/lang/it/jobs_waiting.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
+
+##### Lang Module
+- **File**: `laravel/Modules/Lang/lang/en/edit_translation_file.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
+
+- **File**: `laravel/Modules/Lang/lang/it/translation_file.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
+
+##### Notify Module
+- **File**: `laravel/Modules/Notify/lang/it/send_whats_app.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
+
+##### UI Module
+- **File**: `laravel/Modules/UI/lang/it/s3_test.php`
+- **Errore**: Parentesi di chiusura mancante
+- **Soluzione**: Aggiunta parentesi `]` finale
+
+#### Pattern degli Errori
+
+##### 1. Parentesi Non Bilanciate
 ```php
-Route::group([
-    'prefix' => LaravelLocalization::setLocale(),
-    'middleware' => ['localeSessionRedirect', 'localizationRedirect']
-], function() {
-    Route::get('/', 'HomeController@index');
-    Route::get('/about', 'AboutController@index');
-});
+// ❌ ERRATO
+return [
+  'fields' => [
+    'name' => [
+      'label' => 'Name',
+    ], // Mancano parentesi di chiusura
+);
 ```
+
+##### 2. declare() Posizionato Erroneamente
+```php
+// ❌ ERRATO
+<?php
+return [
+declare(strict_types=1);
+  'navigation' => [...],
+);
+```
+
+#### Soluzioni Implementate
+
+##### Struttura Corretta
+```php
+<?php
+
+declare(strict_types=1);
+
+return [
+    'fields' => [
+        'name' => [
+            'label' => 'Name',
+            'placeholder' => 'Enter name',
+            'help' => 'Enter your full name',
+        ],
+    ],
+    'navigation' => [
+        'label' => 'Navigation Label',
+        'group' => 'Module',
+        'icon' => 'heroicon-o-cog',
+        'sort' => 50,
+    ],
+];
+```
+
+#### Best Practices Applicate
+
+1. **Struttura Standard**
+   - `declare(strict_types=1);` sempre dopo `<?php`
+   - Array con sintassi breve `[]`
+   - Struttura espansa per campi con `label`, `placeholder`, `help`
+
+2. **Validazione**
+   - Controllare parentesi bilanciate
+   - Verificare virgole e sintassi
+   - Testare con PHPStan livello 9+
+
+3. **Organizzazione**
+   - Raggruppare traduzioni per contesto
+   - Mantenere coerenza tra moduli
+   - Documentare modifiche
+
+#### Documentazione Aggiornata
+
+- [Chart Module - Translation Syntax Errors](../../../../laravel/Modules/Chart/docs/translation_syntax_errors.md)
+- [Chart Module - Translation Syntax Errors](../../../../laravel/Modules/Chart/docs/translation_syntax_errors.md)
+- [Chart Module - Translation Syntax Errors](../../../../laravel/Modules/Chart/docs/translation_syntax_errors.md)
+- [Translation Best Practices](../../translation-best-practices.md)
+- [PHPStan Configuration](../../phpstan-configuration.md)
+
+#### Checklist di Verifica
+
+- [x] Tutti i file hanno `declare(strict_types=1);` posizionato correttamente
+- [x] Tutte le parentesi sono bilanciate
+- [x] Struttura array corretta con sintassi breve `[]`
+- [x] File testati con PHPStan
+- [x] Documentazione aggiornata in ogni modulo
+- [x] Collegamenti bidirezionali creati
+
+#### Prevenzione Futura
+
+1. **Controlli Automatici**
+   - Implementare linting PHP nei CI/CD
+   - Validazione sintassi prima del commit
+   - PHPStan livello 9+ obbligatorio
+
+2. **Template Standard**
+   - Creare template per file di traduzione
+   - Validazione automatica della struttura
+   - Documentazione delle convenzioni
+
+3. **Formazione Team**
+   - Condividere best practices
+   - Documentare pattern comuni
+   - Aggiornare guide di sviluppo
+
+#### Collegamenti
+
+- [Chart Module Documentation](../../../../laravel/Modules/Chart/docs/translation_syntax_errors.md)
+- [Chart Module Documentation](../../../../laravel/Modules/Chart/docs/translation_syntax_errors.md)
+- [Chart Module Documentation](../../../../laravel/Modules/Chart/docs/translation_syntax_errors.md)
+- [FormBuilder Module Documentation](../../../../laravel/Modules/FormBuilder/docs/)
+- [Job Module Documentation](../../../../laravel/Modules/Job/docs/)
+- [Lang Module Documentation](../../../../laravel/Modules/Lang/docs/)
+- [Notify Module Documentation](../../../../laravel/Modules/Notify/docs/)
+- [UI Module Documentation](../../../../laravel/Modules/UI/docs/)
+
+#### Ultimo Aggiornamento
+2025-01-06 - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+2025-01-06 - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+[DATE] - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+[DATE] - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+[DATE] - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+[DATE] - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+2025-01-06 - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+2025-01-06 - Correzione completa errori sintassi file traduzione ✅ COMPLETATO
+
+
+<a id="translation-syntaxes-489f6148d5"></a>
+
+## Correzione Errori di Sintassi nei File di Traduzione
+
+Fonte `translation-syntaxes.md`
+
+Testo uguale o quasi a [Correzione Errori di Sintassi nei File di Traduzione](#translation-syntax-fixes-55570d1a22). Originale: `git cat-file -p 93c91a5685dfaf9ae7e6d9a68bd149acb8eaede4`.
+
+
+<a id="translation-system-6bb113d2e4"></a>
+
+## Sistema di Traduzione in il progetto
+
+Fonte `translation-system.md`
+
+# Sistema di Traduzione in il progetto
+
+## LangServiceProvider
+
+Il `LangServiceProvider` è il cuore del sistema di traduzione e gestisce automaticamente le label dei componenti Filament.
+
+### Funzionamento
+
+1. **Caricamento Traduzioni**
+   - Le traduzioni sono caricate dai file nella cartella `lang` di ogni modulo
+   - Supporta sia file PHP che JSON
+   - Usa il nome del modulo in minuscolo come namespace delle traduzioni
+
+2. **Gestione Automatica Label**
+   - Non si usa mai il metodo `->label()` direttamente sui componenti
+   - Le label sono gestite automaticamente dal provider
+   - Usa i file di traduzione per tutte le etichette
+
+3. **Struttura File Traduzioni**
+```php
+return [
+    'fields' => [
+        'first_name' => [
+            'label' => 'Nome',
+            'placeholder' => 'Inserisci il nome',
+            'help' => 'Inserisci il tuo nome completo',
+        ],
+    ],
+];
+```
+
+### Componenti Supportati
+
+- `Filament\Forms\Components\Field`
+- `Filament\Tables\Columns\Column`
+- `Filament\Forms\Components\Placeholder`
+- `Filament\Infolists\Components\Entry`
+- `Filament\Tables\Filters\BaseFilter`
+- `Filament\Forms\Components\Wizard\Step`
 
 ## Best Practices
 
-### Lingue
-1. Definire lingue supportate in config
-2. Implementare fallback language
-3. Gestire cambio lingua utente
+1. **Mai Usare label() Direttamente**
+   ```php
+   // ❌ Errato
+   TextInput::make('first_name')->label('Nome')
 
-### URL
-1. Utilizzare prefisso lingua in URL
-2. Implementare redirect automatici
-3. Gestire URL senza prefisso
+   // ✅ Corretto
+   TextInput::make('first_name') // Label da file traduzione
+   ```
 
-## Performance
+2. **Struttura Traduzioni**
+   - Usa array nidificati per organizzare le traduzioni
+   - Separa label, placeholder, help e altre proprietà
+   - Mantieni coerenza nella struttura tra i moduli
 
-### Ottimizzazioni
-- Implementare cache traduzioni
-- Ottimizzare query lingua
-- Utilizzare CDN per assets
+3. **Namespace Traduzioni**
+   - Usa il nome del modulo come namespace
+   - Organizza le traduzioni per entità/risorsa
+   - Mantieni una gerarchia logica
 
-### Monitoring
-- Tracciare utilizzo lingue
-- Monitorare errori traduzioni
-- Analizzare performance routing
-
-## Tools
-
-### Sviluppo
-- Laravel Localization
-- Laravel Debugbar
-- Laravel Telescope
-
-### Testing
-- Test traduzioni mancanti
-- Test routing multilingua
-- Test cambio lingua
+4. **Manutenibilità**
+   - Centralizza le traduzioni nei file lang
+   - Evita testo hardcoded nel codice
+   - Facilita il supporto multilingua
 
 ## Collegamenti
+- [Form Components](../Patient/project_docs/filament-form-components.md)
+- [Wizard Structure](../Patient/project_docs/filament-wizard-structure.md)
+- [Best Practices](../Xot/project_docs/filament-best-practices.md)
+- [Form Components](../Patient/project_docs/filament-form-components.md)
+- [Wizard Structure](../Patient/project_docs/filament-wizard-structure.md)
+- [Best Practices](../Xot/project_docs/filament-best-practices.md)
+- [Form Components](../Patient/project_docs/filament-form-components.md)
+- [Wizard Structure](../Patient/project_docs/filament-wizard-structure.md)
+- [Best Practices](../Xot/project_docs/filament-best-practices.md)
 
-- [Torna a packages.md](raccolta-funzionalita-parte-c.md#packages-e143b3a947)
-- [Traduzioni](raccolta-funzionalita-parte-c.md#translations-3b00739483)
-- [SEO](raccolta-funzionalita-parte-c.md#seo-8761a3ae58)
+## Vedi Anche
+- [Laravel Translations](https://laravel.com/project_docs/localization)
+- [Filament i18n](https://filamentphp.com/project_docs/internationalization)
+# Sistema di Traduzione in il progetto
 
+## LangServiceProvider
 
-<a id="seo-8761a3ae58"></a>
+Il `LangServiceProvider` è il cuore del sistema di traduzione e gestisce automaticamente le label dei componenti Filament.
 
-## SEO Multilingua
+### Funzionamento
 
-Fonte `packages/seo.md`
+1. **Caricamento Traduzioni**
+   - Le traduzioni sono caricate dai file nella cartella `lang` di ogni modulo
+   - Supporta sia file PHP che JSON
+   - Usa il nome del modulo in minuscolo come namespace delle traduzioni
 
-<details><summary>Metadati della fonte</summary>
+2. **Gestione Automatica Label**
+   - Non si usa mai il metodo `->label()` direttamente sui componenti
+   - Le label sono gestite automaticamente dal provider
+   - Usa i file di traduzione per tutte le etichette
 
-~~~yaml
-issues: []
-discussions: []
-title: "SEO Multilingua"
-module: "Lang"
-type: concept
-tags: [migration, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# SEO Multilingua
-
-## Pacchetti Utilizzati
-
-### Core
-- [spatie/laravel-translatable](https://github.com/spatie/laravel-translatable)
-  - SEO multilingua
-  - Meta tags tradotti
-  - URL friendly
-
-### Sitemap
-- [spatie/laravel-sitemap](https://github.com/spatie/laravel-sitemap)
-  - Sitemap multilingua
-  - Hreflang tags
-  - Priorità per lingua
-
-## Implementazione
-
-### Meta Tags
+3. **Struttura File Traduzioni**
 ```php
-use Spatie\Translatable\HasTranslations;
-
-class Page extends Model
-{
-    use HasTranslations;
-
-    public $translatable = ['title', 'meta_description', 'meta_keywords'];
-
-    public function getSeoMeta()
-    {
-        return [
-            'title' => $this->getTranslation('title', app()->getLocale()),
-            'description' => $this->getTranslation('meta_description', app()->getLocale()),
-            'keywords' => $this->getTranslation('meta_keywords', app()->getLocale()),
-        ];
-    }
-}
+return [
+    'fields' => [
+        'first_name' => [
+            'label' => 'Nome',
+            'placeholder' => 'Inserisci il nome',
+            'help' => 'Inserisci il tuo nome completo',
+        ],
+    ],
+];
 ```
 
-### Sitemap
-```php
-use Spatie\Sitemap\SitemapGenerator;
+### Componenti Supportati
 
-$sitemap = SitemapGenerator::create('https://example.com')
-    ->getSitemap();
-
-foreach (config('app.supported_locales') as $locale) {
-    $sitemap->add(Url::create("/{$locale}")
-        ->setPriority(1.0)
-        ->setChangeFrequency(Url::CHANGE_FREQUENCY_DAILY));
-}
-```
+- `Filament\Forms\Components\Field`
+- `Filament\Tables\Columns\Column`
+- `Filament\Forms\Components\Placeholder`
+- `Filament\Infolists\Components\Entry`
+- `Filament\Tables\Filters\BaseFilter`
+- `Filament\Forms\Components\Wizard\Step`
 
 ## Best Practices
 
-### Meta Tags
-1. Implementare hreflang tags
-2. Gestire canonical URLs
-3. Ottimizzare title e description
+1. **Mai Usare label() Direttamente**
+   ```php
+   // ❌ Errato
+   TextInput::make('first_name')->label('Nome')
 
-### URL
-1. Utilizzare struttura URL ottimizzata
-2. Implementare redirect 301/302
-3. Gestire URL senza prefisso lingua
+   // ✅ Corretto
+   TextInput::make('first_name') // Label da file traduzione
+   ```
 
-## Performance
+2. **Struttura Traduzioni**
+   - Usa array nidificati per organizzare le traduzioni
+   - Separa label, placeholder, help e altre proprietà
+   - Mantieni coerenza nella struttura tra i moduli
 
-### Ottimizzazioni
-- Implementare cache meta tags
-- Ottimizzare query sitemap
-- Utilizzare CDN per assets
+3. **Namespace Traduzioni**
+   - Usa il nome del modulo come namespace
+   - Organizza le traduzioni per entità/risorsa
+   - Mantieni una gerarchia logica
 
-### Monitoring
-- Monitorare ranking per lingua
-- Analizzare traffico per lingua
-- Tracciare conversioni per lingua
+4. **Manutenibilità**
+   - Centralizza le traduzioni nei file lang
+   - Evita testo hardcoded nel codice
+   - Facilita il supporto multilingua
 
-## Tools
+## Collegamenti
+- [Form Components](../Patient/docs/filament-form-components.md)
+- [Wizard Structure](../Patient/docs/filament-wizard-structure.md)
+- [Best Practices](../../../../Xot/docs/wiki/reference/raccolta-interfaccia.md#filament-best-practices-390db8a19d)
+- [Form Components](../Patient/docs/filament-form-components.md)
+- [Wizard Structure](../Patient/docs/filament-wizard-structure.md)
+- [Best Practices](../../../../Xot/docs/wiki/reference/raccolta-interfaccia.md#filament-best-practices-390db8a19d)
 
-### Analisi
-- Google Search Console
-- Google Analytics
-- SEMrush
-- Ahrefs
+## Vedi Anche
+- [Laravel Translations](https://laravel.com/docs/localization)
+- [Filament i18n](https://filamentphp.com/docs/internationalization)
+
+## Vedi Anche
+- [Laravel Translations](https://laravel.com/docs/localization)
+- [Filament i18n](https://filamentphp.com/docs/internationalization)
+- [Form Components](../Patient/docs/filament-form-components.md)
+- [Wizard Structure](../Patient/docs/filament-wizard-structure.md)
+- [Best Practices](../../../../Xot/docs/wiki/reference/raccolta-interfaccia.md#filament-best-practices-390db8a19d)
+
+## Vedi Anche
+- [Laravel Translations](https://laravel.com/docs/localization)
+- [Filament i18n](https://filamentphp.com/docs/internationalization)
+
+
+<a id="translation-validation-3ba9438637"></a>
+
+## Guida Completa alla Validazione delle Traduzioni -  nome progetto
+
+Fonte `translation-validation.md`
+
+Testo uguale o quasi a [Guida Completa alla Validazione delle Traduzioni -  nome progetto](raccolta-conoscenza-parte-c.md#translation-validation-complete-guide-130851cc87). Originale: `git cat-file -p 336fad9f028383320d53df6a0d953f0e6ce7b904`.
+
+
+<a id="translation-file-editor-cc4c94f92d"></a>
+
+## Editor File di Traduzione
+
+Fonte `translation_file_editor.md`
+
+# Editor File di Traduzione
+
+## Panoramica
+
+L'Editor File di Traduzione è un'interfaccia Filament che permette di visualizzare e modificare tutti i file di traduzione dell'applicazione in modo intuitivo e sicuro.
+
+## Accesso
+
+L'editor è accessibile tramite:
+- **Menu di navigazione**: Sistema → File di Traduzione
+- **URL diretto**: `/admin/translation-files`
+
+## Funzionalità Principali
+
+### 1. Lista File di Traduzione
+
+La pagina principale mostra:
+- **Chiave**: Identificativo univoco del file (es: `user::auth`)
+- **Nome File**: Nome del file senza estensione
+- **Percorso**: Posizione del file nel filesystem
+- **Numero Traduzioni**: Conteggio delle chiavi nel file
+- **Ultima Modifica**: Data e ora dell'ultima modifica
+- **Dimensione**: Dimensione del file in KB
+
+### 2. Visualizzazione File
+
+Cliccando su un file si apre la vista dettagliata che mostra:
+- **Informazioni File**: Metadati completi del file
+- **Traduzioni**: Chiavi e valori in formato leggibile
+- **Azioni**: Pulsanti per modificare o eliminare
+
+### 3. Modifica Traduzioni
+
+L'editor di modifica offre:
+- **Editor Key-Value**: Interfaccia intuitiva per modificare le traduzioni
+- **Validazione**: Controllo automatico della sintassi PHP
+- **Backup Automatico**: Salvataggio di backup prima delle modifiche
+- **Notifiche**: Feedback immediato su successo/errore
+
+## Utilizzo
+
+### Modificare una Traduzione
+
+1. **Accedi** alla lista dei file di traduzione
+2. **Clicca** su "Modifica" per il file desiderato
+3. **Modifica** le traduzioni nell'editor Key-Value
+4. **Salva** le modifiche
+5. **Verifica** che le modifiche siano applicate
+
+### Aggiungere una Nuova Traduzione
+
+1. **Apri** il file di traduzione in modalità modifica
+2. **Clicca** su "Aggiungi Traduzione"
+3. **Inserisci** la chiave e il valore
+4. **Salva** le modifiche
+
+### Rimuovere una Traduzione
+
+1. **Apri** il file di traduzione in modalità modifica
+2. **Clicca** sull'icona "Rimuovi" accanto alla traduzione
+3. **Salva** le modifiche
+
+## Sicurezza
+
+### Backup Automatico
+
+Prima di ogni modifica, il sistema:
+- Crea un backup del file originale
+- Salva il backup in `storage/app/backups/translations/`
+- Usa timestamp per evitare conflitti
 
 ### Validazione
-- W3C Validator
-- Google Mobile-Friendly Test
-- PageSpeed Insights
 
-## Collegamenti
+Il sistema verifica:
+- **Sintassi PHP**: Controllo automatico della validità del codice
+- **Struttura Array**: Verifica che il contenuto sia un array valido
+- **Permessi File**: Controllo dei permessi di scrittura
 
-- [Torna a packages.md](raccolta-funzionalita-parte-c.md#packages-e143b3a947)
-- [Localizzazione](raccolta-funzionalita-parte-c.md#localization-93a84db23a)
-- [Performance](raccolta-interfaccia.md#performance-4bbada0061)
+### Gestione Errori
 
-
-<a id="translations-3b00739483"></a>
-
-## Traduzioni
-
-Fonte `packages/translations.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Traduzioni"
-module: "Lang"
-type: concept
-tags: [migration, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Traduzioni
-
-## Pacchetti Utilizzati
-
-### Core
-- [spatie/laravel-translatable](https://github.com/spatie/laravel-translatable)
-  - Gestione modelli tradotti
-  - Supporto multilingua
-  - Query builder
-
-## Implementazione
-
-### Modello Tradotto
-```php
-use Spatie\Translatable\HasTranslations;
-
-class Post extends Model
-{
-    use HasTranslations;
-
-    public $translatable = ['title', 'content'];
-
-    public function toArray()
-    {
-        $attributes = parent::toArray();
-
-        foreach ($this->getTranslatableAttributes() as $field) {
-            $attributes[$field] = $this->getTranslation($field, app()->getLocale());
-        }
-
-        return $attributes;
-    }
-}
-```
-
-### Utilizzo
-```php
-$post = Post::create([
-    'title' => [
-        'en' => 'Hello World',
-        'it' => 'Ciao Mondo'
-    ],
-    'content' => [
-        'en' => 'This is a post',
-        'it' => 'Questo è un post'
-    ]
-]);
-
-echo $post->getTranslation('title', 'it'); // Ciao Mondo
-```
+In caso di errore:
+- **Rollback Automatico**: Ripristino del file originale
+- **Notifiche**: Messaggi di errore dettagliati
+- **Log**: Registrazione degli errori per debugging
 
 ## Best Practices
 
-### Database
-1. Utilizzare JSON per campi tradotti
-2. Implementare indici appropriati
-3. Gestire fallback language
+### 1. Struttura Chiavi
 
-### Cache
-1. Implementare cache traduzioni
-2. Gestire invalidazione cache
-3. Ottimizzare query
+```php
+// ✅ Corretto - Struttura gerarchica
+return [
+    'auth' => [
+        'login' => [
+            'title' => 'Accedi',
+            'email' => 'Indirizzo Email',
+        ],
+    ],
+];
 
-## Performance
+// ❌ Errato - Chiavi piatte
+return [
+    'auth_login_title' => 'Accedi',
+    'auth_login_email' => 'Indirizzo Email',
+];
+```
 
-### Ottimizzazioni
-- Utilizzare eager loading
-- Implementare cache query
-- Ottimizzare indici
+### 2. Naming Convention
 
-### Monitoring
-- Tracciare query lente
-- Monitorare utilizzo memoria
-- Analizzare performance
+- **snake_case**: Per tutte le chiavi
+- **Gerarchia logica**: Organizzare in gruppi
+- **Coerenza**: Mantenere la stessa struttura tra moduli
 
-## Tools
+### 3. Validazione Contenuto
 
-### Sviluppo
-- Laravel Debugbar
-- Laravel Telescope
-- Query Monitor
+- **Verificare sintassi**: Prima di salvare
+- **Testare modifiche**: In ambiente di sviluppo
+- **Backup manuale**: Per modifiche critiche
 
-### Testing
-- Test traduzioni mancanti
-- Test fallback language
-- Test performance
+## Troubleshooting
+
+### File Non Modificabile
+
+**Problema**: Impossibile modificare un file
+**Soluzione**:
+1. Verificare i permessi del file
+2. Controllare che il file non sia in sola lettura
+3. Verificare lo spazio su disco
+
+### Errore di Sintassi
+
+**Problema**: Errore "Sintassi PHP non valida"
+**Soluzione**:
+1. Controllare le virgole mancanti
+2. Verificare le parentesi bilanciate
+3. Controllare le virgolette
+
+### Cache Non Aggiornata
+
+**Problema**: Le modifiche non si vedono nell'applicazione
+**Soluzione**:
+1. Pulire la cache: `php artisan cache:clear`
+2. Pulire la cache delle traduzioni: `php artisan config:clear`
+3. Riavviare il server web
+
+## Comandi Artisan
+
+### Backup Manuale
+
+```bash
+php artisan lang:backup
+```
+
+### Validazione File
+
+```bash
+php artisan lang:validate
+```
+
+### Sincronizzazione
+
+```bash
+php artisan lang:sync
+```
 
 ## Collegamenti
 
-- [Torna a packages.md](raccolta-funzionalita-parte-c.md#packages-e143b3a947)
-- [Localizzazione](raccolta-funzionalita-parte-c.md#localization-93a84db23a)
-- [Performance](raccolta-interfaccia.md#performance-4bbada0061)
-### Versione HEAD
+- [Translation Standards](#translation-standards-dce886a952)
+- [Translation System](#translation-system-6bb113d2e4)
+- [Best Practices](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [File Management](raccolta-funzionalita-parte-b.md#translation-file-management-46c01bb943)
 
-## Collegamenti tra versioni di translations.md
-* [translations.md](../../../chart/docs/translations.md)
-* [translations.md](../../../reporting/docs/translations.md)
-* [translations.md](../../../gdpr/docs/translations.md)
-* [translations.md](../../../notify/docs/translations.md)
-* [translations.md](../../../xot/docs/roadmap/lang/translations.md)
-* [translations.md](../../../xot/docs/translations.md)
-* [translations.md](../../../dental/docs/translations.md)
-* [translations.md](../../../user/docs/translations.md)
-* [translations.md](../../../ui/docs/translations.md)
-* [translations.md](../../../lang/docs/packages/translations.md)
-* [translations.md](../../../lang/docs/translations.md)
-* [translations.md](../../../job/docs/translations.md)
-* [translations.md](../../../media/docs/translations.md)
-* [translations.md](../../../tenant/docs/translations.md)
-* [translations.md](../../../activity/docs/translations.md)
-* [translations.md](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802)
-* [translations.md](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
-* [translations.md](../../../xot/docs/roadmap/lang/translations.md)
-* [translations.md](../../../xot/docs/translations.md)
-* [translations.md](../../../dental/docs/translations.md)
-* [translations.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
-* [translations.md](../../../ui/docs/translations.md)
-* [translations.md](../../../lang/docs/packages/translations.md)
-* [translations.md](raccolta-funzionalita-parte-g.md#translations-103e91a802)
-* [translations.md](../../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802)
-* [translations.md](../../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#translations-103e91a802)
-* [translations.md](../../../Tenant/docs/translations.md)
-* [translations.md](../../../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-b.md#translations-103e91a802)
-* [translations.md](../../../patient/docs/translations.md)
-* [translations.md](../../../cms/docs/translations.md)
-* [translations.md](../../../Chart/docs/translations.md)
-* [translations.md](../../../Reporting/docs/translations.md)
-* [translations.md](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802)
-* [translations.md](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
-* [translations.md](../../../Xot/docs/roadmap/lang/translations.md)
-* [translations.md](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
-* [translations.md](../../../Dental/docs/translations.md)
-* [translations.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
-* [translations.md](../../../UI/docs/translations.md)
-* [translations.md](raccolta-funzionalita-parte-c.md#translations-3b00739483)
-* [translations.md](raccolta-funzionalita-parte-g.md#translations-103e91a802)
-* [translations.md](../../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802)
-* [translations.md](../../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#translations-103e91a802)
-* [translations.md](../../../Tenant/docs/translations.md)
-* [translations.md](../../../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-b.md#translations-103e91a802)
-* [translations.md](../../../Patient/docs/translations.md)
-* [translations.md](../../../Cms/docs/translations.md)
+## Note per lo Sviluppo
 
-### Versione Incoming
-
----
+1. **Performance**: I file vengono caricati on-demand
+2. **Scalabilità**: Supporto per grandi volumi di traduzioni
+3. **Manutenibilità**: Struttura modulare e estendibile
+4. **Usabilità**: Interfaccia intuitiva per i traduttori
 
 
-<a id="packages-e143b3a947"></a>
+<a id="translation-file-management-0774c7859c"></a>
 
-## Pacchetti del Modulo Lang
+## Gestione File di Traduzione
 
-Fonte `packages.md`
+Fonte `translation_file_management.md`
+
+Testo uguale o quasi a [Gestione File di Traduzione](raccolta-funzionalita-parte-b.md#translation-file-management-46c01bb943). Originale: `git cat-file -p 4270c5b6902ffdef303ceb1628925efe16ef4c69`.
+
+
+<a id="translation-file-syntax-d3fed8e197"></a>
+
+## Gestione Errori di Sintassi nei File di Traduzione PHP
+
+Fonte `translation_file_syntax.md`
+
+Testo uguale o quasi a [Gestione Errori di Sintassi nei File di Traduzione PHP](raccolta-funzionalita-parte-b.md#translation-file-syntax-fa1a451558). Originale: `git cat-file -p c6c0720092cc6ff82b8368f23f8d25172fd43447`.
+
+
+<a id="translation-files-update-b9356a2c43"></a>
+
+## Aggiornamento File di Traduzione - Gennaio 2025
+
+Fonte `translation_files_update.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
 issues: []
 discussions: []
-title: "Pacchetti del Modulo Lang"
+title: "Aggiornamento File di Traduzione - Gennaio 2025"
 module: "Lang"
 type: concept
-tags: [migration, filament, 4]
+tags: [readme.es, 1]
 created: 2026-07-14
 updated: 2026-07-14
-qmd: "migration filament 4"
+qmd: "readme.es 1"
+related:
+  - "./italian-text-refined-audit-report.md"
+status: superseded
+superseded_by: translation-files-update-2025.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Aggiornamento File di Traduzione - Gennaio 2025](#translation-files-update-bd8c95037d). Originale: `git cat-file -p 28169240c9e96337f3d1e1d7cf9e5108540c984d`.
+
+
+<a id="translation-keys-best-practices-6e9e94307a"></a>
+
+## Best Practices per le Chiavi di Traduzione
+
+Fonte `translation_keys_best_practices.md`
+
+Testo uguale o quasi a [Best Practices per le Chiavi di Traduzione](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93). Originale: `git cat-file -p 1df4e17bc210423a4f7cbd450c10775f9722a74c`.
+
+Righe presenti solo qui:
+
+
+**[AGGIORNAMENTO 2024-06-XX] - Correzione appointment.php**
+
+La traduzione appointment.php del modulo <main module> è stata riscritta secondo le regole di centralizzazione, DRY, KISS, nessun lock-in, e struttura gerarchica inglese. Tutte le chiavi sono ora coerenti con enums, actions, messages, filters, calendar, notifications. La motivazione è filosofica (un solo punto di verità), logica (manutenzione semplice), religiosa (nessuna duplicazione), politica (nessun lock-in tra moduli), zen (serenità del codice).
+Vedi esempio e motivazione in [<main module>/docs/appointment-management.md](../../<main module>/docs/appointment-management.md) e [translation-standards.md](#translation-standards-dce886a952).
+
+
+<a id="translation-keys-rules-e159120be0"></a>
+
+## Regole per le Chiavi di Traduzione
+
+Fonte `translation_keys_rules.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Regole per le Chiavi di Traduzione "
+module: "Lang"
+type: rule
+tags: [ottimizzazioni, correzioni]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "ottimizzazioni correzioni"
 related:
   - "./italian-text-refined-audit-report.md"
 status: draft
@@ -6420,129 +5258,78 @@ status: draft
 
 </details>
 
-# Pacchetti del Modulo Lang
+Testo uguale o quasi a [Regole per le Chiavi di Traduzione](#translation-keys-rules-21528f35cd). Originale: `git cat-file -p c8f4a00dcbcc6e019ac10e9f85b0aa5fc5cc2696`.
 
-## Pacchetti Utilizzati
-
-### Core
-- [laraxot/module_xot_fila3](../Xot/docs/packages.md) - Modulo base per funzionalità comuni
-- [laraxot/module_ui](../UI/docs/packages.md) - Componenti UI e temi
-- [laraxot/module_tenant_fila3](../Tenant/docs/packages.md) - Gestione multi-tenant
-- [laraxot/module_xot_fila5](../Xot/docs/packages.md) - Modulo base per funzionalità comuni
-- [laraxot/module_ui](../UI/docs/packages.md) - Componenti UI e temi
-- [laraxot/module_tenant_fila3](../Tenant/docs/packages.md) - Gestione multi-tenant
-- [laraxot/module_xot_fila5](../Xot/docs/packages.md) - Modulo base per funzionalità comuni
-- [laraxot/module_ui](../UI/docs/packages.md) - Componenti UI e temi
-- [laraxot/module_tenant_fila5](../Tenant/docs/packages.md) - Gestione multi-tenant
-- [laraxot/module_tenant_fila3](../../Tenant/docs/packages.md) - Gestione multi-tenant
-- [laraxot/module_xot_fila5](../Xot/docs/packages.md) - Modulo base per funzionalità comuni
-- [laraxot/module_ui](../UI/docs/packages.md) - Componenti UI e temi
-- [laraxot/module_tenant_fila3](../../Tenant/docs/packages.md) - Gestione multi-tenant
-- [laraxot/module_xot_fila5](../Xot/docs/packages.md) - Modulo base per funzionalità comuni
-- [laraxot/module_ui](../UI/docs/packages.md) - Componenti UI e temi
-- [laraxot/module_tenant_fila5](../../Tenant/docs/packages.md) - Gestione multi-tenant
-
-### Localizzazione
-- [mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
-  - Gestione lingue e traduzioni
-  - Routing multilingua
-  - Middleware per lingua
-- [lara-zeus/spatie-translatable](../packages/lara-zeus/spatie-translatable/docs/introduction.md)
-  - Supporto Filament per campi translatable
-  - Pacchetto locale gestito via `path` repository
-
-### Slug
-- [spatie/laravel-sluggable](https://github.com/spatie/laravel-sluggable)
-  - Generazione slug automatica
-  - Gestione URL friendly
-  - Supporto multilingua
-
-## Pacchetti di Riferimento
-
-### Localizzazione
-- [laravel-lang/lang](https://github.com/Laravel-Lang/lang) - Traduzioni ufficiali Laravel
-- [caouecs/laravel-lang](https://github.com/caouecs/Laravel-lang) - Traduzioni community
-- [spatie/laravel-translatable](https://github.com/spatie/laravel-translatable) - Gestione modelli tradotti
-
-### SEO
-- [spatie/laravel-translatable](https://github.com/spatie/laravel-translatable) - SEO multilingua
-- [spatie/laravel-sitemap](https://github.com/spatie/laravel-sitemap) - Sitemap multilingua
-
-## Pacchetti Potenziali
-
-### Traduzioni
-- [spatie/laravel-translation-loader](https://github.com/spatie/laravel-translation-loader) - Caricamento traduzioni da DB
-- [barryvdh/laravel-translation-manager](https://github.com/barryvdh/laravel-translation-manager) - Gestione interfaccia traduzioni
-
-### Cache
-- [spatie/laravel-translation-loader](https://github.com/spatie/laravel-translation-loader) - Cache traduzioni
-- [spatie/laravel-responsecache](https://github.com/spatie/laravel-responsecache) - Cache risposte per lingua
-
-## Pacchetti da Non Utilizzare
-
-### Localizzazione
-- [jenssegers/laravel-date](https://github.com/jenssegers/laravel-date) - Obsoleto, usare Carbon
-- [laravel/framework](https://github.com/laravel/framework) (solo per traduzioni) - Usare pacchetti dedicati
-
-### Slug
-- [cviebrock/eloquent-sluggable](https://github.com/cviebrock/eloquent-sluggable) - Meno mantenuto di Spatie
-
-## Documentazione Collegata
-
-- [Localizzazione](raccolta-funzionalita-parte-c.md#localization-93a84db23a)
-- [Traduzioni](raccolta-funzionalita-parte-c.md#translations-3b00739483)
-- [SEO](raccolta-funzionalita-parte-c.md#seo-8761a3ae58)
-- [Performance](raccolta-interfaccia.md#performance-4bbada0061)
-- [Composer merge plugin](raccolta-funzionalita.md#composer-merge-plugin-47f88d56b1)
-### Versione HEAD
-
-## Collegamenti tra versioni di packages.md
-* [packages.md](../../../Gdpr/docs/packages.md)
-* [packages.md](../../../Notify/docs/packages.md)
-* [packages.md](../../../Xot/docs/packages.md)
-* [packages.md](../../../User/docs/packages.md)
-* [packages.md](../../../UI/docs/packages.md)
-* [packages.md](../../../Lang/docs/packages.md)
-* [packages.md](../../../Job/docs/packages.md)
-* [packages.md](../../../Media/docs/packages.md)
-* [packages.md](../../../Tenant/docs/packages.md)
-* [packages.md](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-b.md#packages-e143b3a947)
-* [packages.md](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#packages-e143b3a947)
-* [packages.md](../../../Xot/docs/packages.md)
-* [packages.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#packages-e143b3a947)
-* [packages.md](../../../UI/docs/packages.md)
-* [packages.md](../../../Lang/docs/packages.md)
-* [packages.md](../../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-c.md#packages-e143b3a947)
-* [packages.md](../../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#packages-e143b3a947)
-* [packages.md](../../Tenant/docs/packages.md)
-
-### Versione Incoming
-
----
----
----
----
----
+Righe presenti solo qui:
 
 
-<a id="pdf-translation-79313b0930"></a>
+**1. Estrazione Automatica delle Chiavi**
 
-## PDF Translation Guide - HTML2PDF Integration
+<main module> include strumenti per l'estrazione automatica delle chiavi di traduzione:
 
-Fonte `pdf-translation.md`
+**Conclusione**
+
+Seguire queste regole per le chiavi di traduzione è fondamentale per garantire la coerenza, la manutenibilità e l'internazionalizzazione dell'applicazione <main module>. L'utilizzo di chiavi standardizzate e strutturate gerarchicamente facilita la gestione delle traduzioni e migliora la qualità complessiva del codice.
+
+
+<a id="translation-management-packages-67196ed6b0"></a>
+
+## Translation Management Packages
+
+Fonte `translation_management_packages.md`
+
+Testo uguale o quasi a [Translation Management Packages](#translation-management-packages-eb3a672830). Originale: `git cat-file -p 9bd37c42aa888453cb55c300d20eb59ee7475b18`.
+
+Righe presenti solo qui:
+
+
+**Overview**
+
+Managing translations effectively is vital for a healthcare application like `saluteora` to ensure accurate communication with users across different languages. This document explores various Laravel packages for translation management, helping choose the right tools for our needs.
+
+**Recommendation for `saluteora`**
+
+Given the healthcare context of `saluteora` where precision in translations is critical, I recommend a combination approach:
+
+
+<a id="translation-notify-conversion-45452b0050"></a>
+
+## Standardizzazione Traduzioni Modulo Notify
+
+Fonte `translation_notify_conversion.md`
+
+Testo uguale o quasi a [Standardizzazione Traduzioni Modulo Notify](#translation-notify-conversion-0f5be19d91). Originale: `git cat-file -p 299e2ec8eeab1ce41a54035d32ddc5ac4724f500`.
+
+Righe presenti solo qui:
+
+
+**Panoramica delle Problematiche**
+
+Durante l'analisi del codice è emerso che numerosi file di traduzione nel modulo Notify non rispettano gli standard definiti per <main module>. Questo documento riassume i problemi identificati e le strategie di correzione implementate.
+
+**Impatto della Standardizzazione**
+
+- Conformità alle best practice di Laravel e <main module>
+
+
+<a id="translation-standards-507085b83e"></a>
+
+## Standard per le Traduzioni nel Progetto SaluteOra
+
+Fonte `translation_standards.md`
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
 issues: []
 discussions: []
-title: "PDF Translation Guide - HTML2PDF Integration"
+title: "Standard per le Traduzioni nel Progetto SaluteOra"
 module: "Lang"
-type: concept
-tags: [migration, filament]
+type: rule
+tags: [google, translate]
 created: 2026-07-14
 updated: 2026-07-14
-qmd: "migration filament"
+qmd: "google translate"
 related:
   - "./italian-text-refined-audit-report.md"
 status: draft
@@ -6550,784 +5337,34 @@ status: draft
 
 </details>
 
-# PDF Translation Guide - HTML2PDF Integration
+Testo uguale o quasi a [Standard per le Traduzioni nel Progetto](#translation-standards-dce886a952). Originale: `git cat-file -p bbd868bfcb0d645c285f9d82d96fad26477e7ca5`.
 
-## 📋 Overview
+Righe presenti solo qui:
 
-Guida completa per generare documenti PDF multilingua utilizzando HTML2PDF con il sistema di traduzione del modulo Lang.
 
----
+**Standard per le Traduzioni nel Progetto SaluteOra**
 
-## 🎯 Funzionalità PDF Multilingua
 
-### 1. Traduzione Automatica Template
+**Collegamenti**
 
-Generazione PDF con traduzione automatica basata sulla lingua corrente:
+- [SaluteOra/docs/appointment-management.md](../../SaluteOra/docs/appointment-management.md)
+- [Lang/translation_keys_best_practices.md](#translation-keys-best-practices-6e9e94307a)
 
-```php
-use Modules\Lang\Services\PdfTranslationService;
 
-// Generate PDF with current locale
-$pdf = app(PdfTranslationService::class)->generatePdf([
-    'template' => 'invoice',
-    'data' => $invoiceData,
-    'auto_translate' => true,
-]);
-```
+<a id="translation-standards-links-2b6f3c9bfa"></a>
 
-### 2. PDF Multi-Lingua
+## Collegamenti alla Documentazione sugli Standard di Traduzione
 
-Generazione dello stesso PDF in più lingue:
-
-```php
-// Generate PDF in multiple languages
-$pdfService = app(PdfTranslationService::class);
-
-foreach (['it', 'en', 'de'] as $locale) {
-    $pdf = $pdfService->generatePdf([
-        'template' => 'contract',
-        'locale' => $locale,
-        'data' => $contractData,
-    ]);
-
-    // Save PDF with locale suffix
-    file_put_contents("contract_{$locale}.pdf", $pdf);
-}
-```
-
-### 3. PDF con Placeholder Dinamici
-
-Utilizzo di placeholder con parametri tradotti:
-
-```blade
-{{-- resources/views/pdf/dynamic-content.blade.php --}}
-<page>
-    <div>
-        <h1>{{ __('lang::pdf.welcome', ['name' => $user->name]) }}</h1>
-        <p>{{ __('lang::pdf.document_date', ['date' => now()->format('d/m/Y')]) }}</p>
-
-        @foreach($items as $item)
-        <div>
-            <strong>{{ __('lang::pdf.item') }}:</strong> {{ $item->name }}
-            <span>{{ __('lang::pdf.price') }}:</span> €{{ number_format($item->price, 2) }}
-        </div>
-        @endforeach
-    </div>
-</page>
-```
-
----
-
-## 🏗️ Architettura PDF Translation
-
-### 1. PDF Translation Service
-
-```php
-<?php
-
-namespace Modules\Lang\Services;
-
-use Spipu\Html2Pdf\Html2Pdf;
-use Spipu\Html2Pdf\Exception\Html2PdfException;
-
-class PdfTranslationService
-{
-    public function generatePdf(array $options = []): string
-    {
-        try {
-            // Set locale for translations
-            $locale = $options['locale'] ?? app()->getLocale();
-            app()->setLocale($locale);
-
-            // Prepare translated data
-            $translatedData = $this->translateData($options['data'], $locale);
-
-            // Render template with translations
-            $html = view($options['template'], [
-                'data' => $translatedData,
-                'locale' => $locale,
-                'translations' => $this->getTranslations($locale),
-            ])->render();
-
-            // Clean HTML for HTML2PDF
-            $html = $this->cleanHtmlForPdf($html);
-
-            // Generate PDF
-            $html2pdf = new Html2Pdf(
-                $options['orientation'] ?? 'P',
-                $options['format'] ?? 'A4',
-                $locale,
-                true,
-                'UTF-8',
-                $options['margins'] ?? [15, 20, 15, 20]
-            );
-
-            $html2pdf->setDefaultFont($this->getFontForLocale($locale));
-            $html2pdf->writeHTML($html);
-
-            return $html2pdf->output('', 'S');
-
-        } catch (Html2PdfException $e) {
-            $html2pdf->clean();
-            throw new PdfTranslationException('Failed to generate translated PDF: ' . $e->getMessage());
-        }
-    }
-
-    private function translateData(array $data, string $locale): array
-    {
-        $translator = app('translator');
-
-        return collect($data)->mapWithKeys(function ($value, $key) use ($translator, $locale) {
-            if (is_string($value) && str_starts_with($value, 'lang::')) {
-                return [$key => $translator->get($value, [], $locale)];
-            }
-
-            if (is_array($value)) {
-                return [$key => $this->translateData($value, $locale)];
-            }
-
-            return [$key => $value];
-        })->toArray();
-    }
-
-    private function getTranslations(string $locale): array
-    {
-        return [
-            'months' => [
-                'january' => __('lang::months.january', [], $locale),
-                'february' => __('lang::months.february', [], $locale),
-                // ... other months
-            ],
-            'formats' => [
-                'date' => __('lang::formats.date', [], $locale),
-                'datetime' => __('lang::formats.datetime', [], $locale),
-                'currency' => __('lang::formats.currency', [], $locale),
-            ],
-        ];
-    }
-
-    private function getFontForLocale(string $locale): string
-    {
-        return match($locale) {
-            'it', 'de', 'fr' => 'Helvetica',
-            'en' => 'Times-Roman',
-            default => 'Helvetica',
-        };
-    }
-
-    private function cleanHtmlForPdf(string $html): string
-    {
-        // Remove script tags
-        $html = preg_replace('/<script\b[^<]*(?:(?!<\/script>)<[^<]*)*<\/script>/mi', '', $html);
-
-        // Remove style tags (HTML2PDF doesn't support them)
-        $html = preg_replace('/<style\b[^<]*(?:(?!<\/style>)<[^<]*)*<\/style>/mi', '', $html);
-
-        // Convert special characters
-        $html = str_replace('&nbsp;', ' ', $html);
-
-        return $html;
-    }
-}
-```
-
-### 2. Multi-Lingua PDF Generator
-
-```php
-class MultiLinguaPdfGenerator
-{
-    public function generateForAllLocales(array $options): array
-    {
-        $locales = $options['locales'] ?? ['it', 'en'];
-        $results = [];
-
-        foreach ($locales as $locale) {
-            try {
-                $pdf = app(PdfTranslationService::class)->generatePdf([
-                    'template' => $options['template'],
-                    'locale' => $locale,
-                    'data' => $options['data'],
-                    'filename' => str_replace('.pdf', "_{$locale}.pdf", $options['filename'] ?? 'document.pdf'),
-                ]);
-
-                $results[$locale] = [
-                    'success' => true,
-                    'content' => $pdf,
-                    'size' => strlen($pdf),
-                ];
-
-            } catch (Exception $e) {
-                $results[$locale] = [
-                    'success' => false,
-                    'error' => $e->getMessage(),
-                ];
-            }
-        }
-
-        return $results;
-    }
-}
-```
-
----
-
-## 📄 Template PDF Multilingua
-
-### 1. Fattura Multilingua
-
-```blade
-{{-- resources/views/pdf/invoice.blade.php --}}
-<page backtop="20mm" backbottom="20mm" backleft="25mm" backright="25mm">
-    <page_header>
-        <table style="width: 100%; border-collapse: collapse;">
-            <tr>
-                <td style="width: 50%;">
-                    <h1 style="font-size: 14pt; margin: 0;">
-                        {{ __('lang::invoice.title') }}
-                    </h1>
-                    <p style="font-size: 10pt; margin: 3mm 0 0 0;">
-                        {{ __('lang::invoice.number') }}: {{ $invoice->number }}
-                    </p>
-                </td>
-                <td style="width: 50%; text-align: right; font-size: 9pt;">
-                    {{ __('lang::invoice.date') }}: {{ $invoice->date->format('d/m/Y') }}<br>
-                    {{ __('lang::invoice.due_date') }}: {{ $invoice->due_date->format('d/m/Y') }}
-                </td>
-            </tr>
-        </table>
-    </page_header>
-
-    <div style="margin: 15mm 0;">
-        <!-- Client Information -->
-        <div style="margin-bottom: 10mm;">
-            <h2 style="font-size: 12pt;">
-                {{ __('lang::invoice.billing_address') }}
-            </h2>
-            <div style="font-size: 10pt;">
-                {{ $client->name }}<br>
-                {{ $client->address }}<br>
-                {{ $client->city }}, {{ $client->postal_code }}<br>
-                {{ $client->country }}
-            </div>
-        </div>
-
-        <!-- Invoice Items -->
-        <h2 style="font-size: 12pt; margin-bottom: 5mm;">
-            {{ __('lang::invoice.items') }}
-        </h2>
-
-        <table style="width: 100%; border-collapse: collapse;">
-            <tr style="background-color: #e9ecef;">
-                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 9pt; text-align: left;">
-                    {{ __('lang::invoice.description') }}
-                </th>
-                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 9pt; text-align: center;">
-                    {{ __('lang::invoice.quantity') }}
-                </th>
-                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 9pt; text-align: right;">
-                    {{ __('lang::invoice.unit_price') }}
-                </th>
-                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 9pt; text-align: right;">
-                    {{ __('lang::invoice.total') }}
-                </th>
-            </tr>
-            @foreach($invoice->items as $item)
-            <tr>
-                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt;">
-                    {{ $item->description }}
-                </td>
-                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt; text-align: center;">
-                    {{ $item->quantity }}
-                </td>
-                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt; text-align: right;">
-                    €{{ number_format($item->unit_price, 2) }}
-                </td>
-                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt; text-align: right;">
-                    €{{ number_format($item->total, 2) }}
-                </td>
-            </tr>
-            @endforeach
-        </table>
-
-        <!-- Totals -->
-        <table style="width: 100%; border-collapse: collapse; margin-top: 10mm;">
-            <tr>
-                <td style="width: 70%; padding: 4mm; font-size: 10pt; text-align: right;">
-                    {{ __('lang::invoice.subtotal') }}:
-                </td>
-                <td style="width: 30%; padding: 4mm; font-size: 10pt; text-align: right;">
-                    €{{ number_format($invoice->subtotal, 2) }}
-                </td>
-            </tr>
-            <tr>
-                <td style="width: 70%; padding: 4mm; font-size: 10pt; text-align: right;">
-                    {{ __('lang::invoice.vat') }} ({{ $invoice->vat_rate }}%):
-                </td>
-                <td style="width: 30%; padding: 4mm; font-size: 10pt; text-align: right;">
-                    €{{ number_format($invoice->vat_amount, 2) }}
-                </td>
-            </tr>
-            <tr style="background-color: #f8f9fa; font-weight: bold;">
-                <td style="width: 70%; padding: 4mm; font-size: 11pt; text-align: right;">
-                    {{ __('lang::invoice.total') }}:
-                </td>
-                <td style="width: 30%; padding: 4mm; font-size: 11pt; text-align: right;">
-                    €{{ number_format($invoice->total, 2) }}
-                </td>
-            </tr>
-        </table>
-    </div>
-
-    <page_footer>
-        <table style="width: 100%; font-size: 8pt; color: #7f8c8d;">
-            <tr>
-                <td style="width: 50%;">
-                    {{ __('lang::invoice.footer_text') }}
-                </td>
-                <td style="width: 50%; text-align: right;">
-                    {{ __('lang::invoice.page') }} [[page_cu]] {{ __('lang::invoice.of') }} [[page_nb]]
-                </td>
-            </tr>
-        </table>
-    </page_footer>
-</page>
-```
-
-### 2. Report Analitico Multilingua
-
-```blade
-{{-- resources/views/pdf/analytics-report.blade.php --}}
-<page>
-    <page_header>
-        <h1 style="font-size: 16pt; text-align: center;">
-            {{ __('lang::reports.analytics.title') }}
-        </h1>
-        <p style="text-align: center; font-size: 10pt;">
-            {{ __('lang::reports.period') }}: {{ $startDate->format('d/m/Y') }} - {{ $endDate->format('d/m/Y') }}
-        </p>
-    </page_header>
-
-    <div style="margin: 15mm 0;">
-        <!-- Summary Cards -->
-        <table style="width: 100%; border-collapse: collapse; margin-bottom: 15mm;">
-            <tr>
-                <td style="width: 25%; padding: 8mm; background-color: #3498db; color: white;">
-                    <div style="font-size: 18pt; font-weight: bold; text-align: center;">
-                        {{ $totalUsers }}
-                    </div>
-                    <div style="font-size: 9pt; text-align: center;">
-                        {{ __('lang::reports.metrics.total_users') }}
-                    </div>
-                </td>
-                <td style="width: 25%; padding: 8mm; background-color: #27ae60; color: white;">
-                    <div style="font-size: 18pt; font-weight: bold; text-align: center;">
-                        {{ $activeUsers }}
-                    </div>
-                    <div style="font-size: 9pt; text-align: center;">
-                        {{ __('lang::reports.metrics.active_users') }}
-                    </div>
-                </td>
-                <td style="width: 25%; padding: 8mm; background-color: #f39c12; color: white;">
-                    <div style="font-size: 18pt; font-weight: bold; text-align: center;">
-                        {{ $conversionRate }}%
-                    </div>
-                    <div style="font-size: 9pt; text-align: center;">
-                        {{ __('lang::reports.metrics.conversion_rate') }}
-                    </div>
-                </td>
-                <td style="width: 25%; padding: 8mm; background-color: #e74c3c; color: white;">
-                    <div style="font-size: 18pt; font-weight: bold; text-align: center;">
-                        €{{ number_format($revenue, 0) }}
-                    </div>
-                    <div style="font-size: 9pt; text-align: center;">
-                        {{ __('lang::reports.metrics.revenue') }}
-                    </div>
-                </td>
-            </tr>
-        </table>
-
-        <!-- Charts Section -->
-        <h2 style="font-size: 14pt; margin-bottom: 8mm;">
-            {{ __('lang::reports.charts.title') }}
-        </h2>
-
-        <div style="margin-bottom: 10mm;">
-            <h3 style="font-size: 12pt;">
-                {{ __('lang::reports.charts.user_growth') }}
-            </h3>
-            <p style="font-size: 10px; color: #7f8c8d;">
-                {{ __('lang::reports.charts.description', ['period' => 'monthly']) }}
-            </p>
-
-            <!-- Simple chart representation -->
-            <table style="width: 100%; border-collapse: collapse;">
-                @foreach($monthlyData as $month => $count)
-                <tr>
-                    <td style="width: 30%; padding: 3mm; font-size: 9pt;">
-                        {{ __('lang::months.' . strtolower($month)) }}
-                    </td>
-                    <td style="width: 70%; padding: 3mm;">
-                        <div style="background-color: #ecf0f1; height: 8mm;">
-                            <div style="background-color: #3498db; height: 100%; width: {{ ($count / $maxUsers) * 100 }}%;"></div>
-                        </div>
-                    </td>
-                </tr>
-                @endforeach
-            </table>
-        </div>
-    </div>
-</page>
-```
-
----
-
-## 📚 File di Traduzione PDF
-
-### 1. Italiano (it)
-
-```php
-// Modules/Lang/lang/it/pdf.php
-return [
-    // General PDF terms
-    'page' => 'Pagina',
-    'of' => 'di',
-    'generated_at' => 'Generato il',
-    'confidential' => 'Riservato',
-
-    // Invoice translations
-    'invoice' => [
-        'title' => 'Fattura',
-        'number' => 'Numero Fattura',
-        'date' => 'Data',
-        'due_date' => 'Data Scadenza',
-        'billing_address' => 'Indirizzo di Fatturazione',
-        'items' => 'Articoli',
-        'description' => 'Descrizione',
-        'quantity' => 'Quantità',
-        'unit_price' => 'Prezzo Unitario',
-        'total' => 'Totale',
-        'subtotal' => 'Subtotale',
-        'vat' => 'IVA',
-        'vat_rate' => 'Aliquota IVA',
-        'footer_text' => 'Grazie per il vostro business',
-    ],
-
-    // Reports translations
-    'reports' => [
-        'analytics' => [
-            'title' => 'Report Analitico',
-            'period' => 'Periodo',
-        ],
-        'metrics' => [
-            'total_users' => 'Utenti Totali',
-            'active_users' => 'Utenti Attivi',
-            'conversion_rate' => 'Tasso di Conversione',
-            'revenue' => 'Fatturato',
-        ],
-        'charts' => [
-            'title' => 'Grafici',
-            'user_growth' => 'Crescita Utenti',
-            'description' => 'Andamento :period',
-        ],
-    ],
-
-    // Common terms
-    'welcome' => 'Benvenuto :name',
-    'document_date' => 'Data documento: :date',
-    'item' => 'Articolo',
-    'price' => 'Prezzo',
-];
-```
-
-### 2. English (en)
-
-```php
-// Modules/Lang/lang/en/pdf.php
-return [
-    // General PDF terms
-    'page' => 'Page',
-    'of' => 'of',
-    'generated_at' => 'Generated on',
-    'confidential' => 'Confidential',
-
-    // Invoice translations
-    'invoice' => [
-        'title' => 'Invoice',
-        'number' => 'Invoice Number',
-        'date' => 'Date',
-        'due_date' => 'Due Date',
-        'billing_address' => 'Billing Address',
-        'items' => 'Items',
-        'description' => 'Description',
-        'quantity' => 'Quantity',
-        'unit_price' => 'Unit Price',
-        'total' => 'Total',
-        'subtotal' => 'Subtotal',
-        'vat' => 'VAT',
-        'vat_rate' => 'VAT Rate',
-        'footer_text' => 'Thank you for your business',
-    ],
-
-    // Reports translations
-    'reports' => [
-        'analytics' => [
-            'title' => 'Analytics Report',
-            'period' => 'Period',
-        ],
-        'metrics' => [
-            'total_users' => 'Total Users',
-            'active_users' => 'Active Users',
-            'conversion_rate' => 'Conversion Rate',
-            'revenue' => 'Revenue',
-        ],
-        'charts' => [
-            'title' => 'Charts',
-            'user_growth' => 'User Growth',
-            'description' => ':period trend',
-        ],
-    ],
-
-    // Common terms
-    'welcome' => 'Welcome :name',
-    'document_date' => 'Document date: :date',
-    'item' => 'Item',
-    'price' => 'Price',
-];
-```
-
----
-
-## 🔧 Filament Integration
-
-### 1. PDF Export with Language Selection
-
-```php
-use Modules\Lang\Filament\Actions\ExportTranslatedPdfAction;
-
-class InvoiceResource extends XotBaseResource
-{
-    public static function getActions(): array
-    {
-        return [
-            ExportTranslatedPdfAction::make(),
-            // ... other actions
-        ];
-    }
-}
-```
-
-### 2. Multi-Language PDF Action
-
-```php
-class ExportTranslatedPdfAction extends Action
-{
-    public static function make(string $name = 'export_translated_pdf'): static
-    {
-        return parent::make($name)
-            ->label('Export PDF')
-            ->icon('heroicon-o-document-arrow-down')
-            ->color('primary')
-            ->action(function (array $data, $record) {
-                $pdfService = app(PdfTranslationService::class);
-
-                $pdf = $pdfService->generatePdf([
-                    'template' => 'invoice',
-                    'locale' => $data['locale'],
-                    'data' => [
-                        'invoice' => $record,
-                        'client' => $record->client,
-                    ],
-                ]);
-
-                $filename = "invoice_{$record->number}_{$data['locale']}.pdf";
-
-                return response()->streamDownload(function () use ($pdf) {
-                    echo $pdf;
-                }, $filename);
-            })
-            ->form([
-                Select::make('locale')
-                    ->label('Language')
-                    ->options([
-                        'it' => 'Italiano',
-                        'en' => 'English',
-                        'de' => 'Deutsch',
-                        'fr' => 'Français',
-                    ])
-                    ->required()
-                    ->default(app()->getLocale()),
-            ]);
-    }
-}
-```
-
----
-
-## 🧪 Testing
-
-### 1. Unit Tests
-
-```php
-<?php
-
-namespace Modules\Lang\Tests\Unit;
-
-use Tests\TestCase;
-use Modules\Lang\Services\PdfTranslationService;
-
-class PdfTranslationTest extends TestCase
-{
-    /** @test */
-    public function it_generates_pdf_with_italian_translations()
-    {
-        $service = app(PdfTranslationService::class);
-
-        $pdf = $service->generatePdf([
-            'template' => 'test.invoice',
-            'locale' => 'it',
-            'data' => [
-                'invoice' => [
-                    'number' => 'INV-001',
-                    'date' => now(),
-                ],
-            ],
-        ]);
-
-        $this->assertStringStartsWith('%PDF', $pdf);
-        $this->assertStringContainsString('Fattura', $pdf);
-        $this->assertStringContainsString('Numero Fattura', $pdf);
-    }
-
-    /** @test */
-    public function it_generates_pdf_with_english_translations()
-    {
-        $service = app(PdfTranslationService::class);
-
-        $pdf = $service->generatePdf([
-            'template' => 'test.invoice',
-            'locale' => 'en',
-            'data' => [
-                'invoice' => [
-                    'number' => 'INV-001',
-                    'date' => now(),
-                ],
-            ],
-        ]);
-
-        $this->assertStringStartsWith('%PDF', $pdf);
-        $this->assertStringContainsString('Invoice', $pdf);
-        $this->assertStringContainsString('Invoice Number', $pdf);
-    }
-
-    /** @test */
-    public function it_handles_missing_translations_gracefully()
-    {
-        $service = app(PdfTranslationService::class);
-
-        $pdf = $service->generatePdf([
-            'template' => 'test.invoice',
-            'locale' => 'fr', // Missing translations
-            'data' => [
-                'invoice' => [
-                    'number' => 'INV-001',
-                ],
-            ],
-        ]);
-
-        $this->assertStringStartsWith('%PDF', $pdf);
-        // Should fallback to key or default value
-    }
-}
-```
-
----
-
-## 📊 Performance Optimization
-
-### 1. Translation Caching
-
-```php
-class PdfTranslationService
-{
-    private array $translationCache = [];
-
-    private function getTranslations(string $locale): array
-    {
-        if (!isset($this->translationCache[$locale])) {
-            $this->translationCache[$locale] = [
-                'months' => $this->loadMonthTranslations($locale),
-                'formats' => $this->loadFormatTranslations($locale),
-                'common' => $this->loadCommonTranslations($locale),
-            ];
-        }
-
-        return $this->translationCache[$locale];
-    }
-}
-```
-
-### 2. Batch PDF Generation
-
-```php
-class BatchPdfGenerator
-{
-    public function generateBatch(array $documents): array
-    {
-        $results = [];
-
-        foreach ($documents as $document) {
-            try {
-                $pdf = app(PdfTranslationService::class)->generatePdf($document);
-                $results[] = [
-                    'success' => true,
-                    'filename' => $document['filename'],
-                    'content' => $pdf,
-                ];
-            } catch (Exception $e) {
-                $results[] = [
-                    'success' => false,
-                    'filename' => $document['filename'],
-                    'error' => $e->getMessage(),
-                ];
-            }
-        }
-
-        return $results;
-    }
-}
-```
-
----
-
-## 📚 References
-
-- [HTML2PDF Best Practices](../xot/docs/html2pdf-best-practices.md)
-- [Lang Module README](../../README.md)
-- [Filament Internationalization](https://filamentphp.com/docs/3.x/panels/translations)
-- [Laravel Localization](https://laravel.com/docs/localization)
-
----
-
-**
-**Version:** 1.0.0
-**HTML2PDF Version:** 5.2.x
-**PHPStan Level:** 10 ✅
-
-
-<a id="permessi-ei-filesystem-72883cedc4"></a>
-
-## Gestione Permessi e Errori Filesystem su File di Lingua (Lang)
-
-Fonte `permessi-ei-filesystem.md`
+Fonte `translation_standards_links.md`
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
 issues: []
 discussions: []
-title: "Gestione Permessi e Errori Filesystem su File di Lingua (Lang)"
+title: "Collegamenti alla Documentazione sugli Standard di Traduzione"
 module: "Lang"
-type: concept
+type: rule
 tags: [phpstan, level10, fixes, 1]
 created: 2026-07-14
 updated: 2026-07-14
@@ -7339,492 +5376,488 @@ status: draft
 
 </details>
 
-# Gestione Permessi e Errori Filesystem su File di Lingua (Lang)
-
-> **Backlink:** [Indice e collegamenti root](../../../../docs/links.md)
-
-## Problema
-
-Durante operazioni di scrittura su file come `lang_service.php` in `Modules/Lang/lang/it/`, può comparire l'errore:
-
-```
-file_put_contents(Modules/Lang/lang/it/lang_service.php): Failed to open stream: Permission denied
-```
-
-## Causa
-
-- Il file o la cartella ha permessi o proprietà non compatibili con l'utente del webserver (`www-data` su sistemi Linux tipici).
-- Spesso il file viene creato o modificato da un utente diverso (es. sviluppatore locale), causando mismatch di ownership.
-
-## Soluzione definitiva
-
-1. **Impostare la proprietà corretta:**
-   ```bash
-   sudo chown www-data:www-data Modules/Lang/lang/it/lang_service.php
-   ```
-2. **Impostare permessi sicuri e scrivibili:**
-   ```bash
-   sudo chmod 664 Modules/Lang/lang/it/lang_service.php
-   ```
-   - `664` = scrittura per owner e gruppo, lettura per tutti.
-
-3. **Best practice:**
-   - Tutti i file di lingua devono essere di proprietà `www-data:www-data` e con permessi `664`.
-   - Se si lavora in team, impostare anche la cartella `lang/it` con:
-     ```bash
-     sudo chown -R www-data:www-data Modules/Lang/lang/it
-     sudo find Modules/Lang/lang/it -type f -exec chmod 664 {} \;
-     ```
-   - Evitare permessi `777` per motivi di sicurezza.
-
-## Motivazione
-
-- Garantisce che sia il webserver che gli sviluppatori possano scrivere senza errori.
-- Evita problemi di permission denied in produzione e sviluppo.
-- Mantiene la sicurezza del filesystem.
-
-## Esempio pratico
-
-Supponiamo che il file sia stato creato da un utente locale (es. `msottana`). Per correggere:
-
-```bash
-sudo chown www-data:www-data Modules/Lang/lang/it/lang_service.php
-sudo chmod 664 Modules/Lang/lang/it/lang_service.php
-```
-
-## Collegamenti
-- [Indice e collegamenti root](../../../../docs/links.md)
-- [Documentazione MCP e gestione errori](../../../../docs/mcp_errors_and_lessons.md)
-
----
-
-**Nota:**
-La root `docs/` deve contenere solo il link a questo file, non la guida completa.
-# Gestione Permessi e Errori Filesystem su File di Lingua (Lang)
-
-> **Backlink:** [Indice e collegamenti root](../../../../docs/links.md)
-
-## Problema
-
-Durante operazioni di scrittura su file come `lang_service.php` in `Modules/Lang/lang/it/`, può comparire l'errore:
-
-```
-file_put_contents(Modules/Lang/lang/it/lang_service.php): Failed to open stream: Permission denied
-```
-
-## Causa
-
-- Il file o la cartella ha permessi o proprietà non compatibili con l'utente del webserver (`www-data` su sistemi Linux tipici).
-- Spesso il file viene creato o modificato da un utente diverso (es. sviluppatore locale), causando mismatch di ownership.
-
-## Soluzione definitiva
-
-1. **Impostare la proprietà corretta:**
-   ```bash
-   sudo chown www-data:www-data Modules/Lang/lang/it/lang_service.php
-   ```
-2. **Impostare permessi sicuri e scrivibili:**
-   ```bash
-   sudo chmod 664 Modules/Lang/lang/it/lang_service.php
-   ```
-   - `664` = scrittura per owner e gruppo, lettura per tutti.
-
-3. **Best practice:**
-   - Tutti i file di lingua devono essere di proprietà `www-data:www-data` e con permessi `664`.
-   - Se si lavora in team, impostare anche la cartella `lang/it` con:
-     ```bash
-     sudo chown -R www-data:www-data Modules/Lang/lang/it
-     sudo find Modules/Lang/lang/it -type f -exec chmod 664 {} \;
-     ```
-   - Evitare permessi `777` per motivi di sicurezza.
-
-## Motivazione
-
-- Garantisce che sia il webserver che gli sviluppatori possano scrivere senza errori.
-- Evita problemi di permission denied in produzione e sviluppo.
-- Mantiene la sicurezza del filesystem.
-
-## Esempio pratico
-
-Supponiamo che il file sia stato creato da un utente locale (es. `msottana`). Per correggere:
-
-```bash
-sudo chown www-data:www-data Modules/Lang/lang/it/lang_service.php
-sudo chmod 664 Modules/Lang/lang/it/lang_service.php
-```
-
-## Collegamenti
-- [Indice e collegamenti root](../../../../docs/links.md)
-- [Documentazione MCP e gestione errori](../../../../docs/mcp_errors_and_lessons.md)
-
----
-
-**Nota:**
-La root `docs/` deve contenere solo il link a questo file, non la guida completa.
+Testo uguale o quasi a [Collegamenti agli Standard di Traduzione](#translation-standards-links-9b91dde3ec). Originale: `git cat-file -p c1f5c6151d9b32260d602bc3f21f305e2f9c1d0b`.
 
 
-<a id="permessi-lang-9700c7062a"></a>
+<a id="translation-strategies-0de8a85b89"></a>
 
-## Gestione Permessi e Proprietà per File di Lingua (`lang/it/`)
+## Strategie di Gestione delle Traduzioni in Laravel
 
-Fonte `permessi-lang.md`
+Fonte `translation_strategies.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
 issues: []
 discussions: []
-title: "Gestione Permessi e Proprietà per File di Lingua (`lang/it/`)"
+title: "Strategie di Gestione delle Traduzioni in Laravel"
 module: "Lang"
 type: concept
-tags: [links]
+tags: [migration, filament]
 created: 2026-07-14
 updated: 2026-07-14
-qmd: "links"
+qmd: "migration filament"
 related:
   - "./italian-text-refined-audit-report.md"
-status: draft
+status: superseded
+superseded_by: wiki/integrations/_da-riconciliare/translation-strategies.md
 ~~~
 
 </details>
 
-# Gestione Permessi e Proprietà per File di Lingua (`lang/it/`)
+<a id="translation-strategies-0de8a85b89-panoramica"></a>
+<a id="translation-strategies-0de8a85b89-file-php-vs-json"></a>
+<a id="translation-strategies-0de8a85b89-struttura-delle-cartelle"></a>
+<a id="translation-strategies-0de8a85b89-helper-di-traduzione"></a>
+<a id="translation-strategies-0de8a85b89-best-practice"></a>
+<a id="translation-strategies-0de8a85b89-implementazione-nel-progetto"></a>
+<a id="translation-strategies-0de8a85b89-migrazione-tra-formati"></a>
 
-## Problema
+Testo uguale o quasi a [Strategie di Gestione delle Traduzioni in Laravel](#translation-strategies-4f8e229621). Originale: `git cat-file -p fb8fe31e5766dacc8f31777c5662f8842fe62f82`.
 
-Durante la scrittura di file di lingua tramite PHP (es. `file_put_contents(...)`), può comparire l’errore:
 
-```
-file_put_contents(Modules/Lang/lang/it/lang_service.php): Failed to open stream: Permission denied
-```
+<a id="translation-syntax-fixes-a32eae9dc9"></a>
 
-## Causa
+## Correzione Errori di Sintassi nei File di Traduzione
 
-Il file o la cartella di destinazione non è scrivibile dall’utente che esegue PHP (tipicamente `www-data`). Spesso accade perché i file sono stati creati o modificati da un utente diverso (es. `msottana`) e hanno permessi troppo restrittivi.
+Fonte `translation_syntax_fixes.md`
 
-## Soluzione Definitiva
+Testo uguale o quasi a [Correzione Errori di Sintassi nei File di Traduzione](#translation-syntax-fixes-55570d1a22). Originale: `git cat-file -p 11ec6d4ee308c1e7ac076f7da33e3cb8a82f00b7`.
 
-1. **Uniformare la proprietà** di tutti i file e cartelle di `Modules/Lang/lang/it/` a `www-data:www-data`:
-   ```bash
-   sudo chown -R www-data:www-data Modules/Lang/lang/it/
-   ```
-2. **Impostare i permessi corretti**:
-   - File: scrivibili da owner e gruppo
-     ```bash
-     sudo find Modules/Lang/lang/it/ -type f -exec chmod 664 {} +
-     ```
-   - Cartelle: navigabili e scrivibili da owner e gruppo
-     ```bash
-     sudo find Modules/Lang/lang/it/ -type d -exec chmod 775 {} +
-     ```
 
-## Best Practice
-- Tutti i file di lingua devono essere di proprietà `www-data` per garantire la scrittura da parte di PHP.
-- Evitare di editare questi file come utente diverso da `www-data` oppure ripristinare sempre owner e permessi dopo modifiche manuali.
-- Automatizzare questi comandi in fase di deploy o post-modifica massiva.
+<a id="translation-system-de89b7afd7"></a>
 
-## Troubleshooting
-- Se l’errore persiste, verificare che il filesystem non sia montato in sola lettura o che non ci siano ACL particolari.
-- Usare `ls -l` e `stat` per controllare permessi e proprietà.
+## Sistema di Traduzione in il progetto
 
-## Collegamenti
-- [Documentazione ufficiale PHP file_put_contents](https://www.php.net/manual/en/function.file-put-contents.php)
-- [Documentazione Laraxot gestione permessi](../../../../../docs/links.md)
-- [Documentazione Laraxot gestione permessi](../../../../docs/links.md)
-- [Documentazione Laraxot gestione permessi](../../../../docs/links.md)
-- [Documentazione Laraxot gestione permessi](../../../../docs/links.md)
-- [Documentazione Laraxot gestione permessi](../../../../docs/links.md)
+Fonte `translation_system.md`
 
----
+Testo uguale o quasi a [Sistema di Traduzione in il progetto](#translation-system-6bb113d2e4). Originale: `git cat-file -p e9a33ad4d54ace40731037989665b1f933f00ec5`.
 
-_Questa guida è valida per tutti i moduli Laraxot che prevedono scrittura runtime di file di lingua._
-# Gestione Permessi e Proprietà per File di Lingua (`lang/it/`)
 
-## Problema
+<a id="translationes-169eb48ea4"></a>
 
-Durante la scrittura di file di lingua tramite PHP (es. `file_put_contents(...)`), può comparire l’errore:
+## Riepilogo Correzioni Traduzioni - Gennaio 2025
 
-```
-file_put_contents(Modules/Lang/lang/it/lang_service.php): Failed to open stream: Permission denied
-```
+Fonte `translationes.md`
 
-## Causa
+Testo uguale o quasi a [Riepilogo Correzioni Traduzioni - Gennaio 2025](../argomenti/traduzioni.md#riepilogo-correzioni-traduzioni-e74b2453ac). Originale: `git cat-file -p b87bacd8553dce046a8b2c67fda66525dd7215e8`.
 
-Il file o la cartella di destinazione non è scrivibile dall’utente che esegue PHP (tipicamente `www-data`). Spesso accade perché i file sono stati creati o modificati da un utente diverso (es. `msottana`) e hanno permessi troppo restrittivi.
 
-## Soluzione Definitiva
+<a id="translationness-d3e9f7794f"></a>
 
-1. **Uniformare la proprietà** di tutti i file e cartelle di `Modules/Lang/lang/it/` a `www-data:www-data`:
-   ```bash
-   sudo chown -R www-data:www-data Modules/Lang/lang/it/
-   ```
-2. **Impostare i permessi corretti**:
-   - File: scrivibili da owner e gruppo
-     ```bash
-     sudo find Modules/Lang/lang/it/ -type f -exec chmod 664 {} +
-     ```
-   - Cartelle: navigabili e scrivibili da owner e gruppo
-     ```bash
-     sudo find Modules/Lang/lang/it/ -type d -exec chmod 775 {} +
-     ```
+## Translation Completeness Audit
 
-## Best Practice
-- Tutti i file di lingua devono essere di proprietà `www-data` per garantire la scrittura da parte di PHP.
-- Evitare di editare questi file come utente diverso da `www-data` oppure ripristinare sempre owner e permessi dopo modifiche manuali.
-- Automatizzare questi comandi in fase di deploy o post-modifica massiva.
+Fonte `translationness.md`
 
-## Troubleshooting
-- Se l’errore persiste, verificare che il filesystem non sia montato in sola lettura o che non ci siano ACL particolari.
-- Usare `ls -l` e `stat` per controllare permessi e proprietà.
+Testo uguale o quasi a [Translation Completeness Audit](raccolta-verifiche.md#translation-completeness-audit-947f5e3e15). Originale: `git cat-file -p aa34e9de3ea2e3f9c3780f18db5972021d9ee7d5`.
 
-## Collegamenti
-- [Documentazione ufficiale PHP file_put_contents](https://www.php.net/manual/en/function.file-put-contents.php)
-- [Documentazione Laraxot gestione permessi](../../../../../docs/links.md)
-- [Documentazione Laraxot gestione permessi](../../../../docs/links.md)
+
+<a id="readme-es-1ac027ea49"></a>
+
+## 🚀 Bienvenido a Laraxot PTVX
+
+Fonte `translations/README.es.md` · stato draft
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup.png" alt="Laraxot PTVX" width="350"/>
+  
+  <h1>Laraxot PTVX</h1>
+  <p><b>Plataforma Laravel Modular, Type-Safe y Multi-Tenant</b></p>
+  
+  <a href="https://laravel.com"><img src="https://img.shields.io/badge/Laravel-11.x-red?style=flat-square&logo=laravel" alt="Laravel Version"/></a>
+  <a href="https://phpstan.org/"><img src="https://img.shields.io/badge/PHPStan-Level%209-blue?style=flat-square&logo=php" alt="PHPStan Level"/></a>
+  <a href="https://filamentphp.com/"><img src="https://img.shields.io/badge/Filament-Admin-green?style=flat-square&logo=laravel" alt="Filament"/></a>
+  <a href="../README.md"><img src="https://img.shields.io/badge/🇬🇧-Read%20in%20English-blue?style=flat-square" alt="English"/></a>
+  <a href="README.it.md"><img src="https://img.shields.io/badge/🇮🇹-Leggi%20in%20Italiano-green?style=flat-square" alt="Italiano"/></a>
+</div>
 
 ---
 
-_Questa guida è valida per tutti i moduli Laraxot che prevedono scrittura runtime di file di lingua._
-- [Documentazione Laraxot gestione permessi](../../../../docs/links.md)
+> **La plataforma Laravel de nueva generación: modular, multi-tenant y type-safe para proyectos SaaS y empresariales ambiciosos.**
 
 ---
 
-_Questa guida è valida per tutti i moduli Laraxot che prevedono scrittura runtime di file di lingua._
-_Questa guida è valida per tutti i moduli Laraxot che prevedono scrittura runtime di file di lingua._
+#### ✨ ¿Por qué Laraxot PTVX?
+
+- **Claridad:** Cada decisión arquitectónica está documentada con el "por qué" y el "qué".
+- **Escalabilidad:** Diseñada para crecer con tus necesidades empresariales.
+- **Mantenibilidad:** La type-safety y la modularidad reducen los bugs y la deuda técnica.
+- **Experiencia de desarrollo:** El onboarding es rápido gracias a la documentación interconectada y viva.
+
+---
+
+#### ✨ Características Principales
+
+- **Arquitectura Modular:** Cada funcionalidad es un módulo autónomo para máxima escalabilidad y mantenibilidad.
+- **Conformidad PHPStan Nivel 9:** Rigurosa type-safety y análisis estático en todo el código.
+- **Multi-Tenancy:** Sirve a múltiples inquilinos con robusta aislación y flexibilidad.
+- **Filament Admin:** Panel de administración moderno y extensible out-of-the-box.
+- **Spatie Data Objects:** Transferencia y validación de datos con Spatie Laravel Data.
+- **Event Sourcing Ready:** Soporte integrado para arquitecturas event-driven.
+- **Internacionalización:** Soporte completo para proyectos multilingües.
+- **Documentación Automatizada:** Cada módulo tiene su propia documentación viva y está conectado con la documentación global.
+
+---
+
+#### 📚 Estructura del Proyecto
+
+- `laravel/Modules/` — Toda la lógica de negocio, agrupada por módulo
+- `laravel/Themes/` — Assets frontend tematizables
+- `laravel/project_docs/` — Documentación core y de los módulos
+- `docs/` — Documentación de proyecto, workflows y traducciones
+
+---
+
+#### 🏁 Inicio Rápido
+
+```bash
+# Clona el repositorio
+# Instala las dependencias
+# Configura tu .env
+# Ejecuta las migraciones y seeders
+# Inicia el servidor de desarrollo
+```
+
+---
+
+#### 📚 Documentación
+
+- [Índice del Proyecto](../../index.md)
+- [Workflow PHPStan](../../PHPSTAN_WORKFLOW.md)
+- [Panorama de los Módulos](../../MODULES.md)
+- [Arquitectura](../../translations/architecture.md)
+
+---
+
+<div align="center">
+  <sub>Hecho con ❤️ por el Equipo Laraxot PTVX</sub>
+</div>
+
+##### 📝 Licencia
+
+Este proyecto es de código abierto y está disponible bajo la [Licencia MIT](../../../LICENSE).
+
+---
+
+<div align="center">
+  <sub>Construido con ❤️ por el equipo Base Predict Fila3 Mono</sub>
+</div>
 
 
-<a id="permessi-lang-8e7537b12f"></a>
+<a id="readme-it-2387c182ae"></a>
 
-## Gestione Permessi e Proprietà per File di Lingua (`lang/it/`)
+## 🚀 Benvenuto in Laraxot PTVX
 
-Fonte `permessi_lang.md`
+Fonte `translations/README.it.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
 issues: []
 discussions: []
-title: "Gestione Permessi e Proprietà per File di Lingua (`lang/it/`)"
+title: "🚀 Benvenuto in Laraxot PTVX"
 module: "Lang"
 type: concept
-tags: [lang, service, helper, text]
+tags: [git, conflicts, resolution, summary]
 created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
+updated: 2026-12-24
+qmd: "git conflicts resolution summary"
 related:
   - "./italian-text-refined-audit-report.md"
-status: draft
+status: superseded
+superseded_by: readme.it.md
 ~~~
 
 </details>
 
-# Gestione Permessi e Proprietà per File di Lingua (`lang/it/`)
+Testo uguale o quasi a [🚀 Benvenuto in Laraxot PTVX](#readme-it-69a67ea69e). Originale: `git cat-file -p 15ada4a40ce178fb68a4a8a62d698ebaa56196ae`.
 
-## Problema
-
-Durante la scrittura di file di lingua tramite PHP (es. `file_put_contents(...)`), può comparire l’errore:
-
-```
-file_put_contents(/var/www/html/ptvx/laravel/Modules/Lang/lang/it/lang_service.php): Failed to open stream: Permission denied
-```
-
-## Causa
-
-Il file o la cartella di destinazione non è scrivibile dall’utente che esegue PHP (tipicamente `www-data`). Spesso accade perché i file sono stati creati o modificati da un utente diverso (es. `msottana`) e hanno permessi troppo restrittivi.
-
-## Soluzione Definitiva
-
-1. **Uniformare la proprietà** di tutti i file e cartelle di `Modules/Lang/lang/it/` a `www-data:www-data`:
-   ```bash
-   sudo chown -R www-data:www-data /var/www/html/ptvx/laravel/Modules/Lang/lang/it/
-   ```
-2. **Impostare i permessi corretti**:
-   - File: scrivibili da owner e gruppo
-     ```bash
-     sudo find /var/www/html/ptvx/laravel/Modules/Lang/lang/it/ -type f -exec chmod 664 {} +
-     ```
-   - Cartelle: navigabili e scrivibili da owner e gruppo
-     ```bash
-     sudo find /var/www/html/ptvx/laravel/Modules/Lang/lang/it/ -type d -exec chmod 775 {} +
-     ```
-
-## Best Practice
-- Tutti i file di lingua devono essere di proprietà `www-data` per garantire la scrittura da parte di PHP.
-- Evitare di editare questi file come utente diverso da `www-data` oppure ripristinare sempre owner e permessi dopo modifiche manuali.
-- Automatizzare questi comandi in fase di deploy o post-modifica massiva.
-
-## Troubleshooting
-- Se l’errore persiste, verificare che il filesystem non sia montato in sola lettura o che non ci siano ACL particolari.
-- Usare `ls -l` e `stat` per controllare permessi e proprietà.
-
-## Collegamenti
-- [Documentazione ufficiale PHP file_put_contents](https://www.php.net/manual/en/function.file-put-contents.php)
-- [Documentazione Laraxot gestione permessi](../../../../docs/links.md)
-
----
-
-_Questa guida è valida per tutti i moduli Laraxot che prevedono scrittura runtime di file di lingua._
+Righe presenti solo qui:
 
 
-<a id="permessii-filesystem-4705afc1f5"></a>
+**📝 Licenza**
 
-## Gestione Permessi e Errori Filesystem su File di Lingua (Lang)
+  <sub>Costruito con ❤️ dal team Base Predict Fila3 Mono</sub>
 
-Fonte `permessii-filesystem.md`
+
+<a id="readme-es-47878d0a1b"></a>
+
+## 🚀 Bienvenido a Laraxot PTVX
+
+Fonte `translations/readme.es.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
 issues: []
 discussions: []
-title: "Gestione Permessi e Errori Filesystem su File di Lingua (Lang)"
+title: "🚀 Bienvenido a Laraxot PTVX"
 module: "Lang"
 type: concept
-tags: [ottimizzazioni, correzioni]
+tags: [readme.es]
 created: 2026-07-14
 updated: 2026-07-14
-qmd: "ottimizzazioni correzioni"
+qmd: "readme.es"
 related:
   - "./italian-text-refined-audit-report.md"
-status: draft
+  - "../italian-text-refined-audit-report.md"
+status: superseded
+superseded_by: README.es.md
 ~~~
 
 </details>
 
-# Gestione Permessi e Errori Filesystem su File di Lingua (Lang)
+Testo uguale o quasi a [🚀 Bienvenido a Laraxot PTVX](#readme-es-1ac027ea49). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-c.md`.
 
-> **Backlink:** [Indice e collegamenti root](../../../../docs/project/links.md)
+Righe presenti solo qui:
 
-## Problema
 
-Durante operazioni di scrittura su file come `lang_service.php` in `Modules/Lang/lang/it/`, può comparire l'errore:
+**🚀 Bienvenido a Laraxot PTVX**
 
-```
-file_put_contents(Modules/Lang/lang/it/lang_service.php): Failed to open stream: Permission denied
-```
 
-## Causa
+**📝 Licencia**
 
-- Il file o la cartella ha permessi o proprietà non compatibili con l'utente del webserver (`www-data` su sistemi Linux tipici).
-- Spesso il file viene creato o modificato da un utente diverso (es. sviluppatore locale), causando mismatch di ownership.
+  <sub>Construido con ❤️ por el equipo Base forecast Fila3 Mono</sub>
 
-## Soluzione definitiva
 
-1. **Impostare la proprietà corretta:**
-   ```bash
-   sudo chown www-data:www-data Modules/Lang/lang/it/lang_service.php
-   ```
-2. **Impostare permessi sicuri e scrivibili:**
-   ```bash
-   sudo chmod 664 Modules/Lang/lang/it/lang_service.php
-   ```
-   - `664` = scrittura per owner e gruppo, lettura per tutti.
+<a id="readme-it-69a67ea69e"></a>
 
-3. **Best practice:**
-   - Tutti i file di lingua devono essere di proprietà `www-data:www-data` e con permessi `664`.
-   - Se si lavora in team, impostare anche la cartella `lang/it` con:
-     ```bash
-     sudo chown -R www-data:www-data Modules/Lang/lang/it
-     sudo find Modules/Lang/lang/it -type f -exec chmod 664 {} \;
-     ```
-   - Evitare permessi `777` per motivi di sicurezza.
+## 🚀 Benvenuto in Laraxot PTVX
 
-## Motivazione
+Fonte `translations/readme.it.md`
 
-- Garantisce che sia il webserver che gli sviluppatori possano scrivere senza errori.
-- Evita problemi di permission denied in produzione e sviluppo.
-- Mantiene la sicurezza del filesystem.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup.png" alt="Laraxot PTVX" width="350"/>
 
-## Esempio pratico
+  <h1>Laraxot PTVX</h1>
+  <p><b>Piattaforma Laravel Modulare, Type-Safe e Multi-Tenant</b></p>
 
-Supponiamo che il file sia stato creato da un utente locale (es. `msottana`). Per correggere:
-
-```bash
-sudo chown www-data:www-data Modules/Lang/lang/it/lang_service.php
-sudo chmod 664 Modules/Lang/lang/it/lang_service.php
-```
-
-## Collegamenti
-- [Indice e collegamenti root](../../../../docs/project/links.md)
-- [Documentazione MCP e gestione errori](../../../../docs/project/mcp_errors_and_lessons.md)
+  <a href="https://laravel.com"><img src="https://img.shields.io/badge/Laravel-11.x-red?style=flat-square&logo=laravel" alt="Laravel Version"/></a>
+  <a href="https://phpstan.org/"><img src="https://img.shields.io/badge/PHPStan-Level%209-blue?style=flat-square&logo=php" alt="PHPStan Level"/></a>
+  <a href="https://filamentphp.com/"><img src="https://img.shields.io/badge/Filament-Admin-green?style=flat-square&logo=laravel" alt="Filament"/></a>
+  <a href="../README.md"><img src="https://img.shields.io/badge/🇬🇧-Read%20in%20English-blue?style=flat-square" alt="English"/></a>
+  <a href="README.es.md"><img src="https://img.shields.io/badge/🇪🇸-Leer%20en%20Espa%C3%B1ol-yellow?style=flat-square" alt="Español"/></a>
+</div>
 
 ---
 
-**Nota:**
-# Gestione Permessi e Errori Filesystem su File di Lingua (Lang)
+# 🚀 Benvenuto in Laraxot PTVX
 
-> **Backlink:** [Indice e collegamenti root](../../../../docs/links.md)
-
-## Problema
-
-Durante operazioni di scrittura su file come `lang_service.php` in `Modules/Lang/lang/it/`, può comparire l'errore:
-
-```
-file_put_contents(Modules/Lang/lang/it/lang_service.php): Failed to open stream: Permission denied
-```
-
-## Causa
-
-- Il file o la cartella ha permessi o proprietà non compatibili con l'utente del webserver (`www-data` su sistemi Linux tipici).
-- Spesso il file viene creato o modificato da un utente diverso (es. sviluppatore locale), causando mismatch di ownership.
-
-## Soluzione definitiva
-
-1. **Impostare la proprietà corretta:**
-   ```bash
-   sudo chown www-data:www-data Modules/Lang/lang/it/lang_service.php
-   ```
-2. **Impostare permessi sicuri e scrivibili:**
-   ```bash
-   sudo chmod 664 Modules/Lang/lang/it/lang_service.php
-   ```
-   - `664` = scrittura per owner e gruppo, lettura per tutti.
-
-3. **Best practice:**
-   - Tutti i file di lingua devono essere di proprietà `www-data:www-data` e con permessi `664`.
-   - Se si lavora in team, impostare anche la cartella `lang/it` con:
-     ```bash
-     sudo chown -R www-data:www-data Modules/Lang/lang/it
-     sudo find Modules/Lang/lang/it -type f -exec chmod 664 {} \;
-     ```
-   - Evitare permessi `777` per motivi di sicurezza.
-
-## Motivazione
-
-- Garantisce che sia il webserver che gli sviluppatori possano scrivere senza errori.
-- Evita problemi di permission denied in produzione e sviluppo.
-- Mantiene la sicurezza del filesystem.
-
-## Esempio pratico
-
-Supponiamo che il file sia stato creato da un utente locale (es. `msottana`). Per correggere:
-
-```bash
-sudo chown www-data:www-data Modules/Lang/lang/it/lang_service.php
-sudo chmod 664 Modules/Lang/lang/it/lang_service.php
-```
-
-## Collegamenti
-- [Indice e collegamenti root](../../../../docs/links.md)
-- [Documentazione MCP e gestione errori](../../../../docs/mcp_errors_and_lessons.md)
+> **La piattaforma Laravel di nuova generazione: modulare, multi-tenant e type-safe per progetti SaaS e aziendali ambiziosi.**
 
 ---
 
-**Nota:**
+## ✨ Perché Laraxot PTVX?
+
+- **Chiarezza:** Ogni decisione architettonica è documentata con il "perché" e il "cosa".
+- **Scalabilità:** Progettata per crescere con le tue esigenze aziendali.
+- **Manutenibilità:** La type-safety e la modularità riducono i bug e il debito tecnico.
+- **Esperienza di sviluppo:** L'onboarding è rapido grazie alla documentazione interconnessa e viva.
+
+---
+
+## ✨ Caratteristiche Principali
+
+- **Architettura Modulare:** Ogni funzionalità è un modulo autonomo per massima scalabilità e manutenibilità.
+- **Conformità PHPStan Livello 9:** Rigorosa type-safety e analisi statica in tutto il codice.
+- **Multi-Tenancy:** Servi più tenant con robusta isolazione e flessibilità.
+- **Filament Admin:** Pannello di amministrazione moderno ed estensibile out-of-the-box.
+- **Spatie Data Objects:** Trasferimento e validazione dei dati con Spatie Laravel Data.
+- **Event Sourcing Ready:** Supporto integrato per architetture event-driven.
+- **Internazionalizzazione:** Supporto completo per progetti multilingua.
+- **Documentazione Automatizzata:** Ogni modulo ha la propria documentazione viva ed è collegato con la documentazione globale.
+
+---
+
+## 📚 Struttura del Progetto
+
+- `laravel/Modules/`: Tutta la logica di business, raggruppata per modulo
+- `laravel/Themes/`: Asset frontend tematizzabili
+- `laravel/project_docs/`: Documentazione core e dei moduli
+- `docs/`: Documentazione di progetto, workflow e traduzioni
+
+---
+
+## 🏁 Avvio Rapido
+
+```bash
+# Clona il repository
+# Installa le dipendenze
+# Configura il tuo .env
+# Esegui le migrazioni e i seeder
+# Avvia il server di sviluppo
+```
+
+---
+
+## 📚 Documentazione
+
+- [Indice del Progetto](../../index.md)
+- [Workflow PHPStan](../phpstan_workflow.md)
+- [Panoramica dei Moduli](../modules.md)
+- [Architettura](../argomenti/architettura.md#architecture-b82bfe7e81)
+- [Indice del Progetto](../index.md)
+- [Workflow PHPStan](../PHPSTAN_WORKFLOW.md)
+- [Panoramica dei Moduli](../MODULES.md)
+- [Architettura](architecture.md)
+
+---
+
+<div align="center">
+  <sub>Realizzato con ❤️ dal Team Laraxot PTVX</sub>
+</div>
+
+### 📝 Licenza
+
+Questo progetto è open-source e disponibile sotto la [Licenza MIT](../../../LICENSE).
+
+---
+
+<div align="center">
+  <sub>Costruito con ❤️ dal team Base <nome progetto> Fila 5</sub>
+</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup.png" alt="Laraxot PTVX" width="350"/>
+
+  <h1>Laraxot PTVX</h1>
+  <p><b>Piattaforma Laravel Modulare, Type-Safe e Multi-Tenant</b></p>
+
+  <a href="https://laravel.com"><img src="https://img.shields.io/badge/Laravel-11.x-red?style=flat-square&logo=laravel" alt="Laravel Version"/></a>
+  <a href="https://phpstan.org/"><img src="https://img.shields.io/badge/PHPStan-Level%209-blue?style=flat-square&logo=php" alt="PHPStan Level"/></a>
+  <a href="https://filamentphp.com/"><img src="https://img.shields.io/badge/Filament-Admin-green?style=flat-square&logo=laravel" alt="Filament"/></a>
+  <a href="../README.md"><img src="https://img.shields.io/badge/🇬🇧-Read%20in%20English-blue?style=flat-square" alt="English"/></a>
+  <a href="README.es.md"><img src="https://img.shields.io/badge/🇪🇸-Leer%20en%20Espa%C3%B1ol-yellow?style=flat-square" alt="Español"/></a>
+</div>
+
+---
+
+# 🚀 Benvenuto in Laraxot PTVX
+
+> **La piattaforma Laravel di nuova generazione: modulare, multi-tenant e type-safe per progetti SaaS e aziendali ambiziosi.**
+
+---
+
+## ✨ Perché Laraxot PTVX?
+
+- **Chiarezza:** Ogni decisione architettonica è documentata con il "perché" e il "cosa".
+- **Scalabilità:** Progettata per crescere con le tue esigenze aziendali.
+- **Manutenibilità:** La type-safety e la modularità riducono i bug e il debito tecnico.
+- **Esperienza di sviluppo:** L'onboarding è rapido grazie alla documentazione interconnessa e viva.
+
+---
+
+## ✨ Caratteristiche Principali
+
+- **Architettura Modulare:** Ogni funzionalità è un modulo autonomo per massima scalabilità e manutenibilità.
+- **Conformità PHPStan Livello 9:** Rigorosa type-safety e analisi statica in tutto il codice.
+- **Multi-Tenancy:** Servi più tenant con robusta isolazione e flessibilità.
+- **Filament Admin:** Pannello di amministrazione moderno ed estensibile out-of-the-box.
+- **Spatie Data Objects:** Trasferimento e validazione dei dati con Spatie Laravel Data.
+- **Event Sourcing Ready:** Supporto integrato per architetture event-driven.
+- **Internazionalizzazione:** Supporto completo per progetti multilingua.
+- **Documentazione Automatizzata:** Ogni modulo ha la propria documentazione viva ed è collegato con la documentazione globale.
+
+---
+
+## 📚 Struttura del Progetto
+
+- `laravel/Modules/`: Tutta la logica di business, raggruppata per modulo
+- `laravel/Themes/`: Asset frontend tematizzabili
+- `laravel/project_docs/`: Documentazione core e dei moduli
+- `docs/`: Documentazione di progetto, workflow e traduzioni
+
+---
+
+## 🏁 Avvio Rapido
+
+```bash
+# Clona il repository
+# Installa le dipendenze
+# Configura il tuo .env
+# Esegui le migrazioni e i seeder
+# Avvia il server di sviluppo
+```
+
+---
+
+## 📚 Documentazione
+
+- [Indice del Progetto](../../index.md)
+- [Workflow PHPStan](../phpstan_workflow.md)
+- [Panoramica dei Moduli](../modules.md)
+- [Architettura](../argomenti/architettura.md#architecture-b82bfe7e81)
+- [Indice del Progetto](../index.md)
+- [Workflow PHPStan](../PHPSTAN_WORKFLOW.md)
+- [Panoramica dei Moduli](../MODULES.md)
+- [Architettura](architecture.md)
+
+---
+
+<div align="center">
+  <sub>Realizzato con ❤️ dal Team Laraxot PTVX</sub>
+</div>
+
+### 📝 Licenza
+
+Questo progetto è open-source e disponibile sotto la [Licenza MIT](../../../LICENSE).
+
+---
+
+<div align="center">
+  <sub>Costruito con ❤️ dal team Base <nome progetto> Fila 5</sub>
+</div>
 
 
-<a id="plural-date-localization-b9734e7178"></a>
+<a id="translations-correction-043801fde6"></a>
 
-## Gestione di Forme Plurali e Localizzazione di Date/Valute in Laravel
+## Correzione Errori Traduzioni - 2025
 
-Fonte `plural-date-localization.md`
+Fonte `translations-correction.md`
+
+Testo uguale o quasi a [Correzione Errori Traduzioni - 2025](raccolta-diagnostica.md#translation-errors-correction-10baa3de96). Originale: `git cat-file -p ade21194d5122000f023fd82c8dc26c9eb2e838c`.
+
+
+<a id="translations-corrections-summary-7397b5093c"></a>
+
+## Riepilogo Correzioni Traduzioni - Gennaio 2025
+
+Fonte `translations-corrections-summary.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
 issues: []
 discussions: []
-title: "Gestione di Forme Plurali e Localizzazione di Date/Valute in Laravel"
+title: "Riepilogo Correzioni Traduzioni - Gennaio 2025"
+module: "Lang"
+type: concept
+tags: [guida, migrazione, step, by]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "guida migrazione step by step"
+related:
+  - "./italian-text-refined-audit-report.md"
+status: superseded
+superseded_by: translation-fixes-summary.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Riepilogo Correzioni Traduzioni - Gennaio 2025](../argomenti/traduzioni.md#riepilogo-correzioni-traduzioni-e74b2453ac). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-c.md`.
+
+
+<a id="translations-corrections-sumy-99dc3a4e34"></a>
+
+## Riepilogo Correzioni Traduzioni - Gennaio 2025
+
+Fonte `translations-corrections-sumy.md` · stato superseded
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Riepilogo Correzioni Traduzioni - Gennaio 2025"
 module: "Lang"
 type: concept
 tags: [lang, service, helper, text]
@@ -7833,642 +5866,2273 @@ updated: 2026-07-14
 qmd: "lang service helper text fix"
 related:
   - "./italian-text-refined-audit-report.md"
-status: draft
+status: superseded
+superseded_by: translationes.md
 ~~~
 
 </details>
 
-# Gestione di Forme Plurali e Localizzazione di Date/Valute in Laravel
+Testo uguale o quasi a [Riepilogo Correzioni Traduzioni - Gennaio 2025](../argomenti/traduzioni.md#riepilogo-correzioni-traduzioni-e74b2453ac). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-c.md`.
 
-## Indice
-1. [Introduzione](#introduzione)
-2. [Gestione delle Forme Plurali](#gestione-delle-forme-plurali)
-   - [Utilizzo di trans_choice()](#utilizzo-di-trans_choice)
-   - [Sintassi per i Plurali](#sintassi-per-i-plurali)
-   - [Esempi Pratici](#esempi-pratici)
-3. [Localizzazione di Date e Orari](#localizzazione-di-date-e-orari)
-   - [Configurazione di Carbon](#configurazione-di-carbon)
-   - [Formattazione delle Date](#formattazione-delle-date)
-   - [Differenze tra Date](#differenze-tra-date)
-4. [Localizzazione di Valute e Numeri](#localizzazione-di-valute-e-numeri)
-   - [Utilizzo di NumberFormatter](#utilizzo-di-numberformatter)
-   - [Helper Personalizzati](#helper-personalizzati)
-5. [Implementazione nel Progetto](#implementazione-nel-progetto)
-6. [Best Practice](#best-practice)
-7. [Risoluzione Problemi](#risoluzione-problemi)
+
+<a id="translations-corrections-9f4596c8c1"></a>
+
+## Riepilogo Correzioni Traduzioni - Gennaio 2025
+
+Fonte `translations-corrections.md` · stato superseded
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Riepilogo Correzioni Traduzioni - Gennaio 2025"
+module: "Lang"
+type: concept
+tags: [REDUNDANCY, ANALYSIS]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "redundancy analysis"
+related:
+  - "./italian-text-refined-audit-report.md"
+status: superseded
+superseded_by: translationes.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Riepilogo Correzioni Traduzioni - Gennaio 2025](../argomenti/traduzioni.md#riepilogo-correzioni-traduzioni-e74b2453ac). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-c.md`.
+
+
+<a id="translations-faq-2dadb1a948"></a>
+
+## FAQ e Problemi Comuni sulle Traduzioni
+
+Fonte `translations-faq.md`
+
+# FAQ e Problemi Comuni sulle Traduzioni
+
+## 1. Perché il POST non funziona su rotte localizzate?
+Se non usi URL localizzati anche nei form/action, il middleware può fare redirect e cambiare il metodo in GET. Usa sempre gli helper per generare URL localizzati nei form.
+
+## 2. Come si cache-izzano le rotte tradotte?
+Usa il comando:
+```bash
+php artisan route:trans:cache
+```
+Non usare `route:cache` standard. Per Laravel 11+ segui la doc ufficiale per il caricamento delle rotte cache.
+
+## 3. Cosa succede se una chiave manca?
+Laravel mostra la chiave stessa. Se usi PHP e hai impostato fallback_locale, cerca nella lingua di fallback. Con JSON, mostra sempre la chiave.
+
+## 4. Come gestire traduzioni per traduttori non-dev?
+Preferisci JSON solo se necessario. Altrimenti, esporta le chiavi PHP in formato gestibile (Excel, CSV) per i traduttori.
+
+## 5. Come evitare conflitti tra PHP e JSON?
+Non usare mai la stessa chiave in entrambi. Laravel dà priorità al file PHP.
+
+## 6. Come tradurre blocchi di testo lunghi?
+Usa chiavi dedicate in PHP (es. `onboarding.welcome_text`) o, solo se necessario, JSON. Documenta sempre la scelta.
+
+## 7. Come testare la localizzazione nei feature test?
+Usa la funzione `refreshApplicationWithLocale` nei test per forzare la lingua.
+
+## 8. Come impostare locale e fallback?
+In `config/app.php`:
+```php
+'locale' => 'it',
+'fallback_locale' => 'en',
+```
+
+## 9. Perché il fallback non funziona con JSON?
+Perché i file JSON non supportano fallback: se manca la chiave, viene mostrata la chiave stessa.
+
+## 10. Dove documentare le scelte?
+Aggiorna sempre la documentazione in `/Modules/Lang/docs` e spiega la strategia scelta per il progetto.
+
+## 12. Come personalizzare i messaggi di validazione?
+- Usa i metodi `attributes()` e `messages()` nelle Form Request.
+- Consulta la guida dettagliata in `/Modules/Lang/project_docs/validation-messages.md`.
+
+## 13. Come gestire plurale/singolare e localizzazione di date/valute?
+- Consulta la guida dettagliata in `/Modules/Lang/project_docs/pluralization-and-localization.md`.
+
+## FAQ
+
+### Devo registrare manualmente i comandi console?
+
+**No!** Tutti i comandi console sono autoregistrati tramite XotBaseServiceProvider. Non aggiungere mai `$this->commands([...])` nei provider. Perché? Vedi [lang-service-provider.md](raccolta-funzionalita.md#lang-service-provider-f93d9299c5) e [PHILOSOPHY.md](raccolta-conoscenza-parte-c.md#philosophy-7b0270b522)
+**No!** Tutti i comandi console sono autoregistrati tramite XotBaseServiceProvider. Non aggiungere mai `$this->commands([...])` nei provider. Perché? Vedi [lang-service-provider.md](raccolta-funzionalita.md#lang-service-provider-f93d9299c5) e [PHILOSOPHY.md](raccolta-conoscenza-parte-c.md#philosophy-7b0270b522)
+**No!** Tutti i comandi console sono autoregistrati tramite XotBaseServiceProvider. Non aggiungere mai `$this->commands([...])` nei provider. Perché? Vedi [lang-service-provider.md](raccolta-funzionalita.md#lang-service-provider-f93d9299c5) e [PHILOSOPHY.md](raccolta-conoscenza-parte-c.md#philosophy-7b0270b522)
+# FAQ e Problemi Comuni sulle Traduzioni
+
+## 1. Perché il POST non funziona su rotte localizzate?
+Se non usi URL localizzati anche nei form/action, il middleware può fare redirect e cambiare il metodo in GET. Usa sempre gli helper per generare URL localizzati nei form.
+
+## 2. Come si cache-izzano le rotte tradotte?
+Usa il comando:
+```bash
+php artisan route:trans:cache
+```
+Non usare `route:cache` standard. Per Laravel 11+ segui la doc ufficiale per il caricamento delle rotte cache.
+
+## 3. Cosa succede se una chiave manca?
+Laravel mostra la chiave stessa. Se usi PHP e hai impostato fallback_locale, cerca nella lingua di fallback. Con JSON, mostra sempre la chiave.
+
+## 4. Come gestire traduzioni per traduttori non-dev?
+Preferisci JSON solo se necessario. Altrimenti, esporta le chiavi PHP in formato gestibile (Excel, CSV) per i traduttori.
+
+## 5. Come evitare conflitti tra PHP e JSON?
+Non usare mai la stessa chiave in entrambi. Laravel dà priorità al file PHP.
+
+## 6. Come tradurre blocchi di testo lunghi?
+Usa chiavi dedicate in PHP (es. `onboarding.welcome_text`) o, solo se necessario, JSON. Documenta sempre la scelta.
+
+## 7. Come testare la localizzazione nei feature test?
+Usa la funzione `refreshApplicationWithLocale` nei test per forzare la lingua.
+
+## 8. Come impostare locale e fallback?
+In `config/app.php`:
+```php
+'locale' => 'it',
+'fallback_locale' => 'en',
+```
+
+## 9. Perché il fallback non funziona con JSON?
+Perché i file JSON non supportano fallback: se manca la chiave, viene mostrata la chiave stessa.
+
+## 10. Dove documentare le scelte?
+Aggiorna sempre la documentazione in `/Modules/Lang/docs` e spiega la strategia scelta per il progetto.
+
+## 12. Come personalizzare i messaggi di validazione?
+- Usa i metodi `attributes()` e `messages()` nelle Form Request.
+- Consulta la guida dettagliata in `/Modules/Lang/docs/validation-messages.md`.
+
+## 13. Come gestire plurale/singolare e localizzazione di date/valute?
+- Consulta la guida dettagliata in `/Modules/Lang/docs/pluralization-and-localization.md`.
+
+## FAQ
+
+### Devo registrare manualmente i comandi console?
+
+**No!** Tutti i comandi console sono autoregistrati tramite XotBaseServiceProvider. Non aggiungere mai `$this->commands([...])` nei provider. Perché? Vedi [lang-service-provider.md](raccolta-funzionalita.md#lang-service-provider-f93d9299c5) e [PHILOSOPHY.md](raccolta-conoscenza-parte-c.md#philosophy-7b0270b522)
+**No!** Tutti i comandi console sono autoregistrati tramite XotBaseServiceProvider. Non aggiungere mai `$this->commands([...])` nei provider. Perché? Vedi [lang-service-provider.md](raccolta-funzionalita.md#lang-service-provider-f93d9299c5) e [PHILOSOPHY.md](raccolta-conoscenza-parte-c.md#philosophy-7b0270b522)
+**No!** Tutti i comandi console sono autoregistrati tramite XotBaseServiceProvider. Non aggiungere mai `$this->commands([...])` nei provider. Perché? Vedi [lang-service-provider.md](raccolta-funzionalita.md#lang-service-provider-f93d9299c5) e [PHILOSOPHY.md](raccolta-conoscenza-parte-c.md#philosophy-7b0270b522)
+
+
+<a id="translations-storage-65615e04d8"></a>
+
+## Storage delle Traduzioni: PHP vs JSON
+
+Fonte `translations-storage.md`
+
+# Storage delle Traduzioni: PHP vs JSON
 
 ## Introduzione
+In Laravel puoi salvare le traduzioni in file PHP strutturati o in file JSON flat. Ogni approccio ha vantaggi, svantaggi e impatti diversi su fallback, gestione team e manutenzione.
 
-La gestione corretta delle forme plurali e la localizzazione di date e valute sono aspetti fondamentali per un'applicazione multilingua. Questo documento fornisce una guida completa per implementare queste funzionalità in Laravel.
+## Confronto tra PHP e JSON
 
-## Gestione delle Forme Plurali
+| Caratteristica         | PHP Files                        | JSON Files                      |
+|-----------------------|----------------------------------|---------------------------------|
+| **Struttura**         | Annidata, multi-livello          | Flat, chiave = frase            |
+| **Contesto**          | Sì (chiavi strutturate)          | No (tutto in un file)           |
+| **Commenti**          | Sì                               | No                              |
+| **Fallback**          | Sì (usa fallback_locale)         | No (mostra la chiave)           |
+| **Per traduttori**    | Più difficile, serve contesto    | Più facile, chiavi leggibili    |
+| **Per dev**           | Più flessibile, DRY              | Più semplice, meno controllo    |
+| **Consistenza**       | Più facile con chiavi            | Rischio duplicati/frasi simili  |
+| **Uso consigliato**   | UI, errori, messaggi brevi       | Frasi lunghe, onboarding, email |
 
-### Utilizzo di trans_choice()
+## Best Practice per
+- **Usa file PHP** per UI, errori, messaggi brevi, validazione, notifiche.
+- **Usa JSON** solo per frasi lunghe o onboarding, se serve collaborazione con traduttori non-dev.
+- **Non mischiare** chiavi tra PHP e JSON con lo stesso nome.
+- **Fallback:** solo i file PHP supportano il fallback_locale. I JSON mostrano la chiave se manca la traduzione.
+- **Mantieni la coerenza**: scegli uno stile e seguilo in tutto il progetto.
 
-Laravel fornisce la funzione `trans_choice()` per gestire le forme plurali in modo elegante:
+## Esempi
 
+### PHP
+/lang/en/auth.php
 ```php
-// Esempio base
-echo trans_choice('messages.notifications', $count, ['count' => $count]);
-```
-
-### Sintassi per i Plurali
-
-Nei file di traduzione, è possibile definire le diverse forme utilizzando la seguente sintassi:
-
-```php
-// In lang/it/messages.php
 return [
-    'notifications' => '{0} Non ci sono notifiche|{1} Hai una notifica|[2,*] Hai :count notifiche',
-];
-
-// Oppure in JSON (lang/it.json)
-{
-    "{0} Non ci sono notifiche|{1} Hai una notifica|[2,*] Hai :count notifiche": "{0} Non ci sono notifiche|{1} Hai una notifica|[2,*] Hai :count notifiche"
-}
-```
-
-### Esempi Pratici
-
-#### Esempio 1: Messaggi di Notifica
-
-```php
-// In un controller
-$unreadCount = auth()->user()->unreadNotifications()->count();
-$message = trans_choice('messages.notifications', $unreadCount, ['count' => $unreadCount]);
-```
-
-#### Esempio 2: Prodotti nel Carrello
-
-```php
-// In una vista
-{{ trans_choice('cart.items', $cart->count(), ['count' => $cart->count()]) }}
-
-// In lang/it/cart.php
-return [
-    'items' => '{0} Il carrello è vuoto|{1} 1 articolo nel carrello|[2,*] :count articoli nel carrello',
+    'register' => [
+        'name' => 'Name',
+        'email' => 'Email',
+    ],
+    'login' => [
+        'login' => 'Login',
+    ],
 ];
 ```
 
-## Localizzazione di Date e Orari
+Uso:
+```blade
+{{ __('auth.register.name') }}
+```
 
-### Configurazione di Carbon
-
-Carbon è la libreria utilizzata da Laravel per la gestione delle date. Per impostare la localizzazione corretta:
-
-```php
-// In AppServiceProvider.php
-use Carbon\Carbon;
-
-public function boot()
+### JSON
+/lang/en.json
+```json
 {
-    // Imposta la localizzazione di Carbon
-    Carbon::setLocale(config('app.locale'));
-
-    // Opzionale: imposta la localizzazione per le date in italiano
-    setlocale(LC_TIME, 'it_IT.UTF-8');
+  "Register to Join our Community": "Sign up to join our community"
 }
 ```
 
-### Formattazione delle Date
-
-```php
-// Formattazione di base
-$date = now()->isoFormat('dddd D MMMM YYYY');
-// Output: "lunedì 3 aprile 2023"
-
-// Formattazione personalizzata
-$formatted = $date->translatedFormat('j F Y');
-// Output: "3 aprile 2023"
+Uso:
+```blade
+{{ __('Register to Join our Community') }}
 ```
 
-### Differenze tra Date
+## Raccomandazioni
+- Per , **PHP è la scelta principale**. JSON solo per casi particolari.
+- Documenta sempre la scelta e spiega ai traduttori/dev come aggiungere nuove stringhe.
+- Per fallback, imposta sempre `fallback_locale` in `config/app.php`.
+- Per traduzioni lunghe, valuta se usare chiavi dedicate in PHP o, solo se necessario, JSON.
 
+## Fonti
+- [Laravel Daily: Store in PHP or JSON?](https://laraveldaily.com/lesson/multi-language-laravel/mcamara-laravel-localization)
+- [Laravel Docs](https://laravel.com/project_docs/11.x/localization)
+- [mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
+
+## Processo Dev → Traduttore: Checklist e Istruzioni
+
+1. **Preparazione**
+   - Esporta i file PHP/JSON di riferimento da `lang/en/` o `/lang/en.json`.
+   - Elimina tutte le stringhe non usate prima di inviare ai traduttori.
+2. **Istruzioni per i Traduttori**
+   - Nei file PHP: traduci solo il testo a destra di `=>`, non cambiare chiavi o struttura.
+   - Nei file JSON: traduci solo il valore, non la chiave.
+   - Non aggiungere, rimuovere o spostare chiavi.
+   - Se serve un apostrofo (`'`), anteporre `\`.
+3. **Reintegrazione**
+   - Sostituisci i file tradotti in `/lang/{locale}/` o `/lang/{locale}.json`.
+   - Verifica la sintassi e testa l'applicazione.
+
+### Modifiche Proposte
+- Uniformare la struttura delle chiavi in tutti i file PHP.
+- Usare sempre chiavi strutturate in inglese.
+- Nei Blade, sostituire stringhe hardcoded con chiavi (es. `__('auth.login.submit_button')`).
+- Documentare ogni file PHP con commenti per i traduttori.
+
+## Gestione Plurale/Singolare nelle Traduzioni
+
+### Uso di `trans_choice()` e `@choice`
+- Per messaggi che variano in base al conteggio, usa `trans_choice()` o la direttiva Blade `@choice()`.
+- Sintassi tipica in PHP:
+  ```php
+  // lang/en/messages.php
+  return [
+      'newMessageIndicator' => '{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages',
+  ];
+  ```
+- In Blade:
+  ```blade
+  @choice('messages.newMessageIndicator', $messagesCount)
+  ```
+
+### Sintassi delle Regole Plurali
+- `{0}`: caso zero
+- `{1}`: caso singolare
+- `[2,*]`: da 2 in poi
+- Usa `:count` per il numero
+
+### Plurale in JSON
+- Supportato ma meno leggibile:
+  ```json
+  {
+    "{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages": "{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages"
+  }
+  ```
+- In Blade:
+  ```blade
+  {{ trans_choice('{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages', $messagesCount) }}
+  ```
+- **Raccomandazione**: Preferire i file PHP per le stringhe plurali.
+
+### Modifiche Proposte
+- Inserire tutte le stringhe plurali in `/lang/{locale}/messages.php`.
+- Nei Blade, sostituire blocchi condizionali con `trans_choice()` o `@choice()`.
+- Evitare l'uso del JSON per le stringhe plurali.
+# Storage delle Traduzioni: PHP vs JSON
+
+## Introduzione
+In Laravel puoi salvare le traduzioni in file PHP strutturati o in file JSON flat. Ogni approccio ha vantaggi, svantaggi e impatti diversi su fallback, gestione team e manutenzione.
+
+## Confronto tra PHP e JSON
+
+| Caratteristica         | PHP Files                        | JSON Files                      |
+|-----------------------|----------------------------------|---------------------------------|
+| **Struttura**         | Annidata, multi-livello          | Flat, chiave = frase            |
+| **Contesto**          | Sì (chiavi strutturate)          | No (tutto in un file)           |
+| **Commenti**          | Sì                               | No                              |
+| **Fallback**          | Sì (usa fallback_locale)         | No (mostra la chiave)           |
+| **Per traduttori**    | Più difficile, serve contesto    | Più facile, chiavi leggibili    |
+| **Per dev**           | Più flessibile, DRY              | Più semplice, meno controllo    |
+| **Consistenza**       | Più facile con chiavi            | Rischio duplicati/frasi simili  |
+| **Uso consigliato**   | UI, errori, messaggi brevi       | Frasi lunghe, onboarding, email |
+
+## Best Practice per <nome progetto>
+- **Usa file PHP** per UI, errori, messaggi brevi, validazione, notifiche.
+- **Usa JSON** solo per frasi lunghe o onboarding, se serve collaborazione con traduttori non-dev.
+- **Non mischiare** chiavi tra PHP e JSON con lo stesso nome.
+- **Fallback:** solo i file PHP supportano il fallback_locale. I JSON mostrano la chiave se manca la traduzione.
+- **Mantieni la coerenza**: scegli uno stile e seguilo in tutto il progetto.
+
+## Esempi
+
+### PHP
+/lang/en/auth.php
 ```php
-// Differenza in formato leggibile
-$postDate = Carbon::parse('2023-01-15');
-$postDate = Carbon::parse('2023-01-15');
-$postDate = Carbon::parse('[DATE]');
-$postDate = Carbon::parse('[DATE]');
-$postDate = Carbon::parse('[DATE]');
-$postDate = Carbon::parse('[DATE]');
-$postDate = Carbon::parse('2023-01-15');
-$postDate = Carbon::parse('2023-01-15');
-$diff = $postDate->diffForHumans();
-// Output: "2 mesi fa"
-
-// Differenza dettagliata
-$diff = $postDate->longRelativeDiffForHumans(now(), 3);
-// Output: "2 mesi, 3 settimane e 4 giorni fa"
+return [
+    'register' => [
+        'name' => 'Name',
+        'email' => 'Email',
+    ],
+    'login' => [
+        'login' => 'Login',
+    ],
+];
 ```
 
-## Localizzazione di Valute e Numeri
-
-### Utilizzo di NumberFormatter
-
-PHP fornisce la classe NumberFormatter per la formattazione di valute e numeri in base alla localizzazione:
-
-```php
-// Creazione di un formattatore per la valuta
-$formatter = new NumberFormatter('it_IT', NumberFormatter::CURRENCY);
-$formatted = $formatter->formatCurrency(1234.56, 'EUR');
-// Output: "1.234,56 €"
-
-// Formattazione di numeri
-$formatter = new NumberFormatter('it_IT', NumberFormatter::DECIMAL);
-$formatted = $formatter->format(1234.5);
-// Output: "1.234,5"
+Uso:
+```blade
+{{ __('auth.register.name') }}
 ```
 
-### Helper Personalizzati
+### JSON
+/lang/en.json
+```json
+{
+  "Register to Join our Community": "Sign up to join our community"
+}
+```
 
-Per semplificare l'utilizzo, possiamo creare degli helper personalizzati:
+Uso:
+```blade
+{{ __('Register to Join our Community') }}
+```
 
+## Raccomandazioni
+- Per <nome progetto>, **PHP è la scelta principale**. JSON solo per casi particolari.
+- Documenta sempre la scelta e spiega ai traduttori/dev come aggiungere nuove stringhe.
+- Per fallback, imposta sempre `fallback_locale` in `config/app.php`.
+- Per traduzioni lunghe, valuta se usare chiavi dedicate in PHP o, solo se necessario, JSON.
+
+## Fonti
+- [Laravel Daily: Store in PHP or JSON?](https://laraveldaily.com/lesson/multi-language-laravel/mcamara-laravel-localization)
+- [Laravel Docs](https://laravel.com/docs/11.x/localization)
+- [mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
+
+## Processo Dev → Traduttore: Checklist e Istruzioni
+
+1. **Preparazione**
+   - Esporta i file PHP/JSON di riferimento da `lang/en/` o `/lang/en.json`.
+   - Elimina tutte le stringhe non usate prima di inviare ai traduttori.
+2. **Istruzioni per i Traduttori**
+   - Nei file PHP: traduci solo il testo a destra di `=>`, non cambiare chiavi o struttura.
+   - Nei file JSON: traduci solo il valore, non la chiave.
+   - Non aggiungere, rimuovere o spostare chiavi.
+   - Se serve un apostrofo (`'`), anteporre `\`.
+3. **Reintegrazione**
+   - Sostituisci i file tradotti in `/lang/{locale}/` o `/lang/{locale}.json`.
+   - Verifica la sintassi e testa l'applicazione.
+
+### Modifiche Proposte
+- Uniformare la struttura delle chiavi in tutti i file PHP.
+- Usare sempre chiavi strutturate in inglese.
+- Nei Blade, sostituire stringhe hardcoded con chiavi (es. `__('auth.login.submit_button')`).
+- Documentare ogni file PHP con commenti per i traduttori.
+
+## Gestione Plurale/Singolare nelle Traduzioni
+
+### Uso di `trans_choice()` e `@choice`
+- Per messaggi che variano in base al conteggio, usa `trans_choice()` o la direttiva Blade `@choice()`.
+- Sintassi tipica in PHP:
+  ```php
+  // lang/en/messages.php
+  return [
+      'newMessageIndicator' => '{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages',
+  ];
+  ```
+- In Blade:
+  ```blade
+  @choice('messages.newMessageIndicator', $messagesCount)
+  ```
+
+### Sintassi delle Regole Plurali
+- `{0}`: caso zero
+- `{1}`: caso singolare
+- `[2,*]`: da 2 in poi
+- Usa `:count` per il numero
+
+### Plurale in JSON
+- Supportato ma meno leggibile:
+  ```json
+  {
+    "{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages": "{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages"
+  }
+  ```
+- In Blade:
+  ```blade
+  {{ trans_choice('{0} You have no new messages|{1} You have 1 new message|[2,*] You have :count new messages', $messagesCount) }}
+  ```
+- **Raccomandazione**: Preferire i file PHP per le stringhe plurali.
+
+### Modifiche Proposte
+- Inserire tutte le stringhe plurali in `/lang/{locale}/messages.php`.
+- Nei Blade, sostituire blocchi condizionali con `trans_choice()` o `@choice()`.
+- Evitare l'uso del JSON per le stringhe plurali.
+
+
+<a id="translations-system-8c630b8497"></a>
+
+## Sistema di Traduzioni
+
+Fonte `translations-system.md`
+
+# Sistema di Traduzioni
+
+## Collegamenti Bidirezionali
+- [Modulo <nome progetto> - Regole Consolidate Traduzioni](../../<nome progetto>/docs/translation-rules-consolidated.md)
+- [Modulo <nome progetto> - Implementazione Appointment Report](../../<nome progetto>/docs/appointment_report_translations_implementation.md)
+- [Modulo User - Translation Best Practices](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translation-best-practices-3f93315056)
+- [Modulo User - Translation Best Practices](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translation-best-practices-3f93315056)
+- [Modulo User - Translation Best Practices](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translation-best-practices-3f93315056)
+
+## Panoramica
+Il sistema di traduzioni utilizza `LangServiceProvider` per gestire le traduzioni in modo centralizzato e efficiente.
+
+## LangServiceProvider
+
+### Struttura Base
 ```php
-// In app/helpers.php
-if (!function_exists('format_currency')) {
-    function format_currency($amount, $currency = 'EUR', $locale = null)
+namespace Modules\Lang\Providers;
+
+use Illuminate\Support\ServiceProvider;
+
+class LangServiceProvider extends ServiceProvider
+{
+    public function register(): void
     {
-        $locale = $locale ?: app()->getLocale();
-        $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+        $this->app->singleton('lang', function ($app) {
+            return new LangManager($app);
+        });
+    }
 
-        return $formatter->formatCurrency($amount, $currency);
+    public function boot(): void
+    {
+        $this->loadTranslations();
+        $this->publishTranslations();
+    }
+
+    protected function loadTranslations(): void
+    {
+        $this->loadTranslationsFrom(
+            module_path('Lang', 'lang'),
+            'lang'
+        );
+    }
+
+    protected function publishTranslations(): void
+    {
+        $this->publishes([
+            module_path('Lang', 'lang') => resource_path('lang/vendor/lang'),
+        ], 'lang');
     }
 }
+```
 
-if (!function_exists('format_number')) {
-    function format_number($number, $decimals = 2, $locale = null)
+## Implementazione
+
+### File di Traduzione
+```php
+// lang/it/doctor.php
+return [
+    'fields' => [
+        'name' => 'Nome',
+        'email' => 'Email',
+        'phone' => 'Telefono',
+    ],
+    'status' => [
+        'pending' => 'In attesa',
+        'approved' => 'Approvato',
+        'rejected' => 'Rifiutato',
+    ],
+    'messages' => [
+        'created' => 'Odontoiatra creato con successo',
+        'updated' => 'Odontoiatra aggiornato con successo',
+        'deleted' => 'Odontoiatra eliminato con successo',
+    ],
+];
+```
+
+### Utilizzo Traduzioni
+```php
+// ❌ NON FARE MAI
+->label('Nome')  // VIETATO: stringa hardcoded
+->label(__('doctor.fields.name'))  // VIETATO: qualsiasi ->label()
+
+// ✅ SEMPRE FARE
+TextInput::make('name'),  // Traduzione automatica tramite LangServiceProvider
+TextInput::make('email'), // Nessun ->label(), gestione centralizzata
+```
+
+### Cache
+```php
+// Cache delle traduzioni
+Cache::remember('translations', 3600, function () {
+    return Lang::get('doctor');
+});
+
+// Invalidazione cache
+Cache::forget('translations');
+```
+
+## Best Practices
+
+### Organizzazione
+- Raggruppare per modulo
+- Usare chiavi descrittive
+- Mantenere la struttura consistente
+
+### Validazione
+- Verificare chiavi mancanti
+
+## Regole Critiche Aggiornate (Gennaio 2025)
+
+### Struttura Espansa Obbligatoria
+```php
+'fields' => [
+    'field_name' => [
+        'label' => 'Etichetta Campo',
+        'placeholder' => 'Testo segnaposto',
+        'help' => 'Testo di aiuto descrittivo',
+        'description' => 'Descrizione dettagliata',
+        'tooltip' => 'Tooltip informativo',
+        'helper_text' => '', // Vuoto se uguale alla chiave
+    ],
+],
+```
+
+### Sintassi Array Moderna
+```php
+// ✅ CORRETTO
+return [
+    'field' => [
+        'label' => 'Etichetta',
+    ],
+];
+
+// ❌ ERRATO
+return array(
+    'field' => array(
+        'label' => 'Etichetta',
+    ),
+);
+```
+
+### Strict Types Obbligatorio
+```php
+<?php
+
+declare(strict_types=1);
+
+return [
+    // contenuto del file
+];
+```
+
+## Esempi di Implementazione Corretta
+
+### Modulo <nome progetto> - Appointment Report
+```php
+<?php
+
+declare(strict_types=1);
+
+return [
+    'navigation' => [
+        'label' => 'Referti Appuntamenti',
+        'icon' => 'heroicon-o-document-text',
+        'group' => 'Gestione Appuntamenti',
+        'sort' => 3,
+    ],
+    'fields' => [
+        'patient_id' => [
+            'label' => 'Paziente',
+            'placeholder' => 'Seleziona il paziente',
+            'help' => 'Scegli il paziente per questo appuntamento',
+            'description' => 'Identificativo del paziente',
+            'tooltip' => 'Paziente responsabile dell\'appuntamento',
+            'helper_text' => '',
+        ],
+    ],
+];
+```
+
+## Regole per i Sviluppatori
+
+1. **Commit**
+   - Non committare mai chiavi di traduzione vuote
+   - Aggiornare tutte le lingue supportate
+   - Usare sempre sintassi array breve `[]`
+   - Includere sempre `declare(strict_types=1);`
+
+2. **Revisione**
+   - Verificare che tutte le chiavi siano tradotte
+   - Controllare la formattazione
+   - Validare helper_text rules
+
+3. **Manutenzione**
+   - Rimuovere le chiavi non più utilizzate
+   - Aggiornare la documentazione quando si aggiungono nuove chiavi
+   - Mantenere collegamenti bidirezionali tra moduli
+
+---
+
+*Ultimo aggiornamento: Gennaio 2025*
+*Ultimo aggiornamento: Gennaio 2025*
+*Versione: 2.0*
+*Compatibilità: Laravel 13.x, Filament 4.x*
+*Versione: 2.0*
+*Compatibilità: Laravel 13.x, Filament 4.x*
+*Versione: 2.0*
+*Compatibilità: Laravel 13.x, Filament 4.x*
+*Versione: 2.0*
+*Compatibilità: Laravel 13.x, Filament 4.x*
+*Ultimo aggiornamento: Gennaio 2025*
+*Versione: 2.0*
+*Compatibilità: Laravel 13.x, Filament 4.x*
+
+
+<a id="translations-103e91a802"></a>
+
+## Traduzioni nel Progetto
+
+Fonte `translations.md` · stato draft
+
+#### Regole Fondamentali
+
+##### Regola #1: MAI utilizzare ->label() o metodi simili
+
+❌ **NON FARE MAI**:
+```php
+TextInput::make('nome')
+    ->label('Nome Utente')
+    ->placeholder('Inserisci il nome')
+    ->helperText('Il nome completo dell\'utente');
+```
+
+✅ **FARE SEMPRE**:
+```php
+TextInput::make('nome')  // Le traduzioni vengono gestite automaticamente dal LangServiceProvider
+```
+
+**Motivazione**:
+Il metodo `->label()` e simili non devono mai essere utilizzati direttamente nei componenti Filament. Le etichette vengono gestite automaticamente dal `LangServiceProvider` che intercetta la creazione dei componenti e applica le traduzioni dai file di lingua.
+
+#### Struttura delle Traduzioni
+
+##### File di Traduzione
+```php
+// resources/lang/it/module-name.php
+return [
+    'fields' => [
+        'nome' => [
+            'label' => 'Nome Utente',
+            'placeholder' => 'Inserisci il nome',
+            'helper_text' => 'Il nome completo dell\'utente',
+            'tooltip' => 'Inserisci il nome come appare sul documento',
+            'validation' => [
+                'required' => 'Il nome è obbligatorio',
+                'min' => 'Il nome deve contenere almeno :min caratteri',
+            ],
+        ],
+    ],
+    'sections' => [
+        'personal_info' => [
+            'title' => 'Informazioni Personali',
+            'description' => 'Inserisci i tuoi dati personali',
+        ],
+    ],
+    'actions' => [
+        'save' => [
+            'label' => 'Salva',
+            'tooltip' => 'Salva le modifiche',
+            'confirmation' => 'Sei sicuro di voler salvare?',
+        ],
+    ],
+];
+```
+
+#### Gestione Automatica delle Traduzioni
+
+Il `LangServiceProvider` gestisce automaticamente:
+- Label dei campi
+- Placeholder
+- Helper text
+- Tooltip
+- Messaggi di validazione
+- Titoli delle sezioni
+- Descrizioni
+- Messaggi di conferma
+
+#### Best Practices
+
+1. **Organizzazione**
+   - Un file di traduzione per modulo
+   - Struttura gerarchica chiara
+   - Separazione per tipo (fields, sections, actions)
+   - Mantenere coerenza tra le lingue
+
+2. **Naming**
+   - Usare snake_case per le chiavi
+   - Nomi descrittivi e significativi
+   - Mantenere coerenza in tutto il progetto
+   - Evitare abbreviazioni
+
+3. **Validazione**
+   - Includere tutti i messaggi di validazione
+   - Usare i placeholder per i valori dinamici
+   - Messaggi chiari e concisi
+   - Feedback utile all'utente
+
+4. **Manutenzione**
+   - Aggiornare regolarmente le traduzioni
+   - Verificare la completezza
+   - Mantenere la documentazione aggiornata
+   - Seguire le convenzioni stabilite
+
+#### Checklist di Verifica
+
+Prima di committare:
+1. [ ] Verificare di non aver usato ->label() o metodi simili
+2. [ ] Controllare che tutte le stringhe siano nei file di traduzione
+3. [ ] Verificare la coerenza delle traduzioni tra le lingue
+4. [ ] Testare la visualizzazione in tutte le lingue supportate
+
+#### Note Importanti
+
+1. **Sicurezza**
+   - Non includere dati sensibili nelle traduzioni
+   - Sanitizzare i valori dinamici
+   - Evitare XSS attraverso le traduzioni
+
+2. **Performance**
+   - Caricare solo le traduzioni necessarie
+   - Utilizzare il caching delle traduzioni
+   - Ottimizzare la struttura dei file
+
+3. **Internazionalizzazione**
+   - Supportare tutte le lingue necessarie
+   - Gestire correttamente i plurali
+   - Considerare le differenze culturali
+   - Mantenere la stessa struttura per tutte le lingue
+
+#### Documentazione Correlata
+
+- [Filament Translations](/.cursor/rules/filament-translations.rule)
+- [Laravel Localization](https://laravel.com/docs/10.x/localization)
+- [Best Practices](/.cursor/rules/translations.rule)
+### Translation Module PDF Reports
+
+#### 📋 Overview
+
+Guida completa per generare report PDF delle traduzioni utilizzando HTML2PDF con integrazione nativa nel modulo Lang.
+
+---
+
+#### 🎯 Tipi di Report Disponibili
+
+##### 1. Translation Coverage Report
+
+Report completo sulla copertura delle traduzioni:
+
+```php
+use Modules\Lang\Actions\GenerateTranslationCoverageReportAction;
+
+// Generate coverage report
+$pdf = app(GenerateTranslationCoverageReportAction::class)->execute([
+    'locales' => ['it', 'en', 'de', 'fr'],
+    'modules' => ['all'], // o ['User', 'Activity', 'Gdpr']
+    'include_sections' => [
+        'statistics' => true,
+        'missing_translations' => true,
+        'unused_translations' => true,
+        'locale_comparison' => true,
+    ],
+    'format' => 'detailed', // 'summary' or 'detailed'
+]);
+```
+
+##### 2. Translation Usage Report
+
+Report sull'utilizzo delle traduzioni nell'applicazione:
+
+```php
+// Generate usage report
+$pdf = app(GenerateTranslationUsageReportAction::class)->execute([
+    'date_range' => [
+        'start' => now()->subMonth(),
+        'end' => now(),
+    ],
+    'include_components' => [
+        'fields' => true,
+        'actions' => true,
+        'notifications' => true,
+        'validations' => true,
+    ],
+    'group_by' => 'module', // 'module', 'locale', 'type'
+]);
+```
+
+##### 3. Translation Quality Report
+
+Report sulla qualità e consistenza delle traduzioni:
+
+```php
+// Generate quality report
+$pdf = app(GenerateTranslationQualityReportAction::class)->execute([
+    'locales' => ['it', 'en'],
+    'quality_checks' => [
+        'consistency' => true,
+        'length_variance' => true,
+        'missing_placeholders' => true,
+        'formatting_issues' => true,
+    ],
+    'thresholds' => [
+        'max_length_variance' => 30, // percentage
+        'min_consistency_score' => 80,
+    ],
+]);
+```
+
+---
+
+#### 🏗️ Architettura Report PDF
+
+##### 1. Translation Report Service
+
+```php
+<?php
+
+namespace Modules\Lang\Services;
+
+use Spipu\Html2Pdf\Html2Pdf;
+use Spipu\Html2Pdf\Exception\Html2PdfException;
+use Modules\Lang\Models\Translation;
+
+class TranslationReportService
+{
+    public function generateCoverageReport(array $options = []): string
     {
-        $locale = $locale ?: app()->getLocale();
-        $formatter = new NumberFormatter($locale, NumberFormatter::DECIMAL);
-        $formatter->setAttribute(NumberFormatter::FRACTION_DIGITS, $decimals);
+        try {
+            $data = $this->prepareCoverageData($options);
 
-        return $formatter->format($number);
+            $html = view('lang::pdf.translation-coverage', [
+                'data' => $data,
+                'options' => $options,
+                'generatedAt' => now(),
+                'reportId' => $this->generateReportId(),
+            ])->render();
+
+            $html2pdf = new Html2Pdf('P', 'A4', 'it', true, 'UTF-8', [15, 20, 15, 20]);
+            $html2pdf->setDefaultFont('Helvetica');
+            $html2pdf->writeHTML($html);
+
+            return $html2pdf->output('', 'S');
+
+        } catch (Html2PdfException $e) {
+            $html2pdf->clean();
+            throw new TranslationReportException('Failed to generate coverage report: ' . $e->getMessage());
+        }
     }
-}
-```
 
-## Implementazione nel Progetto
-
-### 1. Creazione dei File di Traduzione
-
-Crea i file di traduzione per le forme plurali in tutte le lingue supportate:
-
-```
-lang/
-├── it/
-│   ├── messages.php
-│   └── cart.php
-└── en/
-    ├── messages.php
-    └── cart.php
-```
-
-### 2. Aggiornamento del Service Provider
-
-Aggiorna `AppServiceProvider` per configurare correttamente Carbon e NumberFormatter:
-
-```php
-// In AppServiceProvider.php
-use Carbon\Carbon;
-use NumberFormatter;
-
-public function boot()
-{
-    // Imposta la localizzazione di Carbon
-    Carbon::setLocale(config('app.locale'));
-
-    // Imposta la localizzazione per le date
-    setlocale(LC_TIME, config('app.locale') . '.UTF-8');
-
-    // Condivide le lingue disponibili con tutte le viste
-    view()->composer('*', function ($view) {
-        $view->with('availableLocales', config('laravellocalization.supportedLocales'));
-    });
-}
-```
-
-### 3. Creazione di un Middleware per la Lingua
-
-Crea un middleware per gestire la lingua dell'utente:
-
-```php
-// In app/Http/Middleware/SetLocale.php
-namespace App\Http\Middleware;
-
-use Closure;
-use Illuminate\Http\Request;
-use Illuminate\Support\Facades\App;
-use Illuminate\Support\Facades\Session;
-
-class SetLocale
-{
-    public function handle(Request $request, Closure $next)
+    private function prepareCoverageData(array $options): array
     {
-        // 1. Verifica la lingua nella sessione
-        if (Session::has('locale')) {
-            App::setLocale(Session::get('locale'));
+        return [
+            'coverage_statistics' => $this->getCoverageStatistics($options),
+            'missing_translations' => $this->getMissingTranslations($options),
+            'unused_translations' => $this->getUnusedTranslations($options),
+            'locale_comparison' => $this->getLocaleComparison($options),
+            'module_coverage' => $this->getModuleCoverage($options),
+            'recommendations' => $this->generateRecommendations($options),
+        ];
+    }
+
+    private function getCoverageStatistics(array $options): array
+    {
+        $locales = $options['locales'] ?? ['it', 'en'];
+        $modules = $options['modules'] ?? ['all'];
+
+        $statistics = [];
+
+        foreach ($locales as $locale) {
+            $totalKeys = $this->getTotalKeys($locale, $modules);
+            $translatedKeys = $this->getTranslatedKeys($locale, $modules);
+            $missingKeys = $totalKeys - $translatedKeys;
+
+            $statistics[$locale] = [
+                'total_keys' => $totalKeys,
+                'translated_keys' => $translatedKeys,
+                'missing_keys' => $missingKeys,
+                'coverage_rate' => $totalKeys > 0 ? round(($translatedKeys / $totalKeys) * 100, 2) : 0,
+            ];
         }
 
-        // 2. Verifica la lingua nell'URL (se usi mcamara/laravel-localization)
-        $locale = $request->segment(1);
-        if (in_array($locale, array_keys(config('laravellocalization.supportedLocales')))) {
-            App::setLocale($locale);
-            Session::put('locale', $locale);
-        }
+        return [
+            'by_locale' => $statistics,
+            'overall' => [
+                'total_keys' => array_sum(array_column($statistics, 'total_keys')),
+                'translated_keys' => array_sum(array_column($statistics, 'translated_keys')),
+                'missing_keys' => array_sum(array_column($statistics, 'missing_keys')),
+                'average_coverage' => round(array_sum(array_column($statistics, 'coverage_rate')) / count($statistics), 2),
+            ],
+        ];
+    }
 
-        // 3. Verifica l'header Accept-Language
-        if (!Session::has('locale') && $request->hasHeader('Accept-Language')) {
-            $preferredLanguage = $request->getPreferredLanguage(
-                array_keys(config('laravellocalization.supportedLocales'))
-            );
+    private function getMissingTranslations(array $options): array
+    {
+        $locales = $options['locales'] ?? ['it', 'en'];
+        $missing = [];
 
-            if ($preferredLanguage) {
-                App::setLocale($preferredLanguage);
-                Session::put('locale', $preferredLanguage);
+        foreach ($locales as $locale) {
+            $localeMissing = $this->findMissingTranslations($locale);
+
+            foreach ($localeMissing as $key => $context) {
+                $missing[] = [
+                    'key' => $key,
+                    'locale' => $locale,
+                    'context' => $context['file'] ?? 'Unknown',
+                    'type' => $context['type'] ?? 'field',
+                    'module' => $context['module'] ?? 'Unknown',
+                ];
             }
         }
 
-        // Imposta la localizzazione per Carbon
-        setlocale(LC_TIME, App::currentLocale() . '.UTF-8');
-        \Carbon\Carbon::setLocale(App::currentLocale());
-
-        return $next($request);
+        return array_slice($missing, 0, 100); // Limit to 100 for PDF
     }
-}
-```
 
-### 4. Creazione di un Helper per i Plurali
-
-Aggiungi un helper personalizzato per semplificare la gestione dei plurali:
-
-```php
-// In app/helpers.php
-if (!function_exists('trans_choice_with_count')) {
-    function trans_choice_with_count($key, $count, $replace = [], $locale = null)
+    private function getLocaleComparison(array $options): array
     {
-        $replace['count'] = $count;
-
-        return trans_choice($key, $count, $replace, $locale);
-    }
-}
-```
-
-## Best Practice
-
-1. **Consistenza**
-   - Utilizza sempre le funzioni di traduzione per i testi che verranno visualizzati all'utente
-   - Mantieni uno stile coerente per le chiavi di traduzione
-
-2. **Performance**
-   - Cache le traduzioni in produzione con `php artisan config:cache`
-   - Utilizza la cache di Laravel per le traduzioni dinamiche
-
-3. **Manutenibilità**
-   - Raggruppa le traduzioni in file logici (es: `auth.php`, `validation.php`)
-   - Documenta le chiavi di traduzione complesse con commenti
-
-4. **Accessibilità**
-   - Assicurati che le date e i numeri siano formattati correttamente per la lingua dell'utente
-   - Utilizza le funzioni di formattazione integrate per garantire la correttezza
-
-## Risoluzione Problemi
-
-### Le traduzioni non vengono caricate
-- Verifica che i file di traduzione siano nella cartella corretta
-- Assicurati che la chiave di traduzione sia corretta
-- Esegui `php artisan config:clear` e `php artisan cache:clear`
-
-### Le date non vengono formattate correttamente
-- Verifica che l'estensione `intl` di PHP sia installata e abilitata
-- Controlla che la localizzazione sia impostata correttamente in `config/app.php`
-- Assicurati che i pacchetti di localizzazione siano installati sul server
-
-### I plurali non funzionano come previsto
-- Controlla la sintassi della stringa di traduzione
-- Verifica che il conteggio passato a `trans_choice()` sia un numero
-- Assicurati che tutte le forme necessarie siano definite nella stringa di traduzione
-
-### Problemi con le valute
-- Verifica che il codice valuta sia valido (es: 'EUR', 'USD')
-- Controlla che la localizzazione supporti la valuta specificata
-- Assicurati che il server abbia i dati di localizzazione installati
-# Gestione di Forme Plurali e Localizzazione di Date/Valute in Laravel
-
-## Indice
-1. [Introduzione](#introduzione)
-2. [Gestione delle Forme Plurali](#gestione-delle-forme-plurali)
-   - [Utilizzo di trans_choice()](#utilizzo-di-trans_choice)
-   - [Sintassi per i Plurali](#sintassi-per-i-plurali)
-   - [Esempi Pratici](#esempi-pratici)
-3. [Localizzazione di Date e Orari](#localizzazione-di-date-e-orari)
-   - [Configurazione di Carbon](#configurazione-di-carbon)
-   - [Formattazione delle Date](#formattazione-delle-date)
-   - [Differenze tra Date](#differenze-tra-date)
-4. [Localizzazione di Valute e Numeri](#localizzazione-di-valute-e-numeri)
-   - [Utilizzo di NumberFormatter](#utilizzo-di-numberformatter)
-   - [Helper Personalizzati](#helper-personalizzati)
-5. [Implementazione nel Progetto](#implementazione-nel-progetto)
-6. [Best Practice](#best-practice)
-7. [Risoluzione Problemi](#risoluzione-problemi)
-
-## Introduzione
-
-La gestione corretta delle forme plurali e la localizzazione di date e valute sono aspetti fondamentali per un'applicazione multilingua. Questo documento fornisce una guida completa per implementare queste funzionalità in Laravel.
-
-## Gestione delle Forme Plurali
-
-### Utilizzo di trans_choice()
-
-Laravel fornisce la funzione `trans_choice()` per gestire le forme plurali in modo elegante:
-
-```php
-// Esempio base
-echo trans_choice('messages.notifications', $count, ['count' => $count]);
-```
-
-### Sintassi per i Plurali
-
-Nei file di traduzione, è possibile definire le diverse forme utilizzando la seguente sintassi:
-
-```php
-// In lang/it/messages.php
-return [
-    'notifications' => '{0} Non ci sono notifiche|{1} Hai una notifica|[2,*] Hai :count notifiche',
-];
-
-// Oppure in JSON (lang/it.json)
-{
-    "{0} Non ci sono notifiche|{1} Hai una notifica|[2,*] Hai :count notifiche": "{0} Non ci sono notifiche|{1} Hai una notifica|[2,*] Hai :count notifiche"
-}
-```
-
-### Esempi Pratici
-
-#### Esempio 1: Messaggi di Notifica
-
-```php
-// In un controller
-$unreadCount = auth()->user()->unreadNotifications()->count();
-$message = trans_choice('messages.notifications', $unreadCount, ['count' => $unreadCount]);
-```
-
-#### Esempio 2: Prodotti nel Carrello
-
-```php
-// In una vista
-{{ trans_choice('cart.items', $cart->count(), ['count' => $cart->count()]) }}
-
-// In lang/it/cart.php
-return [
-    'items' => '{0} Il carrello è vuoto|{1} 1 articolo nel carrello|[2,*] :count articoli nel carrello',
-];
-```
-
-## Localizzazione di Date e Orari
-
-### Configurazione di Carbon
-
-Carbon è la libreria utilizzata da Laravel per la gestione delle date. Per impostare la localizzazione corretta:
-
-```php
-// In AppServiceProvider.php
-use Carbon\Carbon;
-
-public function boot()
-{
-    // Imposta la localizzazione di Carbon
-    Carbon::setLocale(config('app.locale'));
-
-    // Opzionale: imposta la localizzazione per le date in italiano
-    setlocale(LC_TIME, 'it_IT.UTF-8');
-}
-```
-
-### Formattazione delle Date
-
-```php
-// Formattazione di base
-$date = now()->isoFormat('dddd D MMMM YYYY');
-// Output: "lunedì 3 aprile 2023"
-
-// Formattazione personalizzata
-$formatted = $date->translatedFormat('j F Y');
-// Output: "3 aprile 2023"
-```
-
-### Differenze tra Date
-
-```php
-// Differenza in formato leggibile
-$postDate = Carbon::parse('2023-01-15');
-$postDate = Carbon::parse('2023-01-15');
-$postDate = Carbon::parse('[DATE]');
-$postDate = Carbon::parse('[DATE]');
-$postDate = Carbon::parse('[DATE]');
-$postDate = Carbon::parse('[DATE]');
-$postDate = Carbon::parse('2023-01-15');
-$postDate = Carbon::parse('2023-01-15');
-$diff = $postDate->diffForHumans();
-// Output: "2 mesi fa"
-
-// Differenza dettagliata
-$diff = $postDate->longRelativeDiffForHumans(now(), 3);
-// Output: "2 mesi, 3 settimane e 4 giorni fa"
-```
-
-## Localizzazione di Valute e Numeri
-
-### Utilizzo di NumberFormatter
-
-PHP fornisce la classe NumberFormatter per la formattazione di valute e numeri in base alla localizzazione:
-
-```php
-// Creazione di un formattatore per la valuta
-$formatter = new NumberFormatter('it_IT', NumberFormatter::CURRENCY);
-$formatted = $formatter->formatCurrency(1234.56, 'EUR');
-// Output: "1.234,56 €"
-
-// Formattazione di numeri
-$formatter = new NumberFormatter('it_IT', NumberFormatter::DECIMAL);
-$formatted = $formatter->format(1234.5);
-// Output: "1.234,5"
-```
-
-### Helper Personalizzati
-
-Per semplificare l'utilizzo, possiamo creare degli helper personalizzati:
-
-```php
-// In app/helpers.php
-if (!function_exists('format_currency')) {
-    function format_currency($amount, $currency = 'EUR', $locale = null)
-    {
-        $locale = $locale ?: app()->getLocale();
-        $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
-
-        return $formatter->formatCurrency($amount, $currency);
-    }
-}
-
-if (!function_exists('format_number')) {
-    function format_number($number, $decimals = 2, $locale = null)
-    {
-        $locale = $locale ?: app()->getLocale();
-        $formatter = new NumberFormatter($locale, NumberFormatter::DECIMAL);
-        $formatter->setAttribute(NumberFormatter::FRACTION_DIGITS, $decimals);
-
-        return $formatter->format($number);
-    }
-}
-```
-
-## Implementazione nel Progetto
-
-### 1. Creazione dei File di Traduzione
-
-Crea i file di traduzione per le forme plurali in tutte le lingue supportate:
-
-```
-lang/
-├── it/
-│   ├── messages.php
-│   └── cart.php
-└── en/
-    ├── messages.php
-    └── cart.php
-```
-
-### 2. Aggiornamento del Service Provider
-
-Aggiorna `AppServiceProvider` per configurare correttamente Carbon e NumberFormatter:
-
-```php
-// In AppServiceProvider.php
-use Carbon\Carbon;
-use NumberFormatter;
-
-public function boot()
-{
-    // Imposta la localizzazione di Carbon
-    Carbon::setLocale(config('app.locale'));
-
-    // Imposta la localizzazione per le date
-    setlocale(LC_TIME, config('app.locale') . '.UTF-8');
-
-    // Condivide le lingue disponibili con tutte le viste
-    view()->composer('*', function ($view) {
-        $view->with('availableLocales', config('laravellocalization.supportedLocales'));
-    });
-}
-```
-
-### 3. Creazione di un Middleware per la Lingua
-
-Crea un middleware per gestire la lingua dell'utente:
-
-```php
-// In app/Http/Middleware/SetLocale.php
-namespace App\Http\Middleware;
-
-use Closure;
-use Illuminate\Http\Request;
-use Illuminate\Support\Facades\App;
-use Illuminate\Support\Facades\Session;
-
-class SetLocale
-{
-    public function handle(Request $request, Closure $next)
-    {
-        // 1. Verifica la lingua nella sessione
-        if (Session::has('locale')) {
-            App::setLocale(Session::get('locale'));
+        $locales = $options['locales'] ?? ['it', 'en'];
+        $comparison = [];
+
+        if (count($locales) >= 2) {
+            $baseLocale = $locales[0];
+            $compareLocale = $locales[1];
+
+            $baseKeys = $this->getAllKeys($baseLocale);
+            $compareKeys = $this->getAllKeys($compareLocale);
+
+            $comparison = [
+                'base_locale' => $baseLocale,
+                'compare_locale' => $compareLocale,
+                'only_in_base' => array_diff($baseKeys, $compareKeys),
+                'only_in_compare' => array_diff($compareKeys, $baseKeys),
+                'common_keys' => array_intersect($baseKeys, $compareKeys),
+            ];
         }
 
-        // 2. Verifica la lingua nell'URL (se usi mcamara/laravel-localization)
-        $locale = $request->segment(1);
-        if (in_array($locale, array_keys(config('laravellocalization.supportedLocales')))) {
-            App::setLocale($locale);
-            Session::put('locale', $locale);
-        }
+        return $comparison;
+    }
 
-        // 3. Verifica l'header Accept-Language
-        if (!Session::has('locale') && $request->hasHeader('Accept-Language')) {
-            $preferredLanguage = $request->getPreferredLanguage(
-                array_keys(config('laravellocalization.supportedLocales'))
-            );
+    private function generateRecommendations(array $options): array
+    {
+        $recommendations = [];
 
-            if ($preferredLanguage) {
-                App::setLocale($preferredLanguage);
-                Session::put('locale', $preferredLanguage);
+        $stats = $this->getCoverageStatistics($options);
+
+        // Coverage recommendations
+        foreach ($stats['by_locale'] as $locale => $data) {
+            if ($data['coverage_rate'] < 90) {
+                $recommendations[] = [
+                    'type' => 'coverage',
+                    'priority' => 'high',
+                    'locale' => $locale,
+                    'message' => "Locale '{$locale}' has only {$data['coverage_rate']}% coverage. {$data['missing_keys']} translations missing.",
+                    'action' => 'Complete missing translations',
+                ];
             }
         }
 
-        // Imposta la localizzazione per Carbon
-        setlocale(LC_TIME, App::currentLocale() . '.UTF-8');
-        \Carbon\Carbon::setLocale(App::currentLocale());
+        // Unused translations
+        $unused = $this->getUnusedTranslations($options);
+        if (count($unused) > 50) {
+            $recommendations[] = [
+                'type' => 'cleanup',
+                'priority' => 'medium',
+                'message' => count($unused) . ' unused translations found. Consider removing them.",
+                'action' => 'Clean up unused translations',
+            ];
+        }
 
-        return $next($request);
+        return $recommendations;
     }
 }
 ```
 
-### 4. Creazione di un Helper per i Plurali
-
-Aggiungi un helper personalizzato per semplificare la gestione dei plurali:
+##### 2. Usage Report Service
 
 ```php
-// In app/helpers.php
-if (!function_exists('trans_choice_with_count')) {
-    function trans_choice_with_count($key, $count, $replace = [], $locale = null)
+class TranslationUsageReportService
+{
+    public function generateUsageReport(array $options = []): string
     {
-        $replace['count'] = $count;
+        try {
+            $data = $this->prepareUsageData($options);
 
-        return trans_choice($key, $count, $replace, $locale);
+            $html = view('lang::pdf.translation-usage', [
+                'data' => $data,
+                'options' => $options,
+                'generatedAt' => now(),
+            ])->render();
+
+            $html2pdf = new Html2Pdf('L', 'A4', 'it', true, 'UTF-8', [15, 20, 15, 20]); // Landscape for tables
+            $html2pdf->setDefaultFont('Helvetica');
+            $html2pdf->writeHTML($html);
+
+            return $html2pdf->output('', 'S');
+
+        } catch (Html2PdfException $e) {
+            $html2pdf->clean();
+            throw new TranslationReportException('Failed to generate usage report: ' . $e->getMessage());
+        }
+    }
+
+    private function prepareUsageData(array $options): array
+    {
+        return [
+            'usage_statistics' => $this->getUsageStatistics($options),
+            'component_usage' => $this->getComponentUsage($options),
+            'module_usage' => $this->getModuleUsage($options),
+            'locale_usage' => $this->getLocaleUsage($options),
+            'trending_keys' => $this->getTrendingKeys($options),
+        ];
+    }
+
+    private function getUsageStatistics(array $options): array
+    {
+        // Analyze codebase for translation usage
+        $usage = [];
+
+        if ($options['include_components']['fields'] ?? true) {
+            $usage['fields'] = $this->analyzeFieldUsage();
+        }
+
+        if ($options['include_components']['actions'] ?? true) {
+            $usage['actions'] = $this->analyzeActionUsage();
+        }
+
+        if ($options['include_components']['notifications'] ?? true) {
+            $usage['notifications'] = $this->analyzeNotificationUsage();
+        }
+
+        if ($options['include_components']['validations'] ?? true) {
+            $usage['validations'] = $this->analyzeValidationUsage();
+        }
+
+        return $usage;
+    }
+
+    private function analyzeFieldUsage(): array
+    {
+        // Scan PHP files for Field::make() calls
+        $files = $this->findPhpFiles(base_path('modules'));
+        $fieldUsage = [];
+
+        foreach ($files as $file) {
+            $content = file_get_contents($file);
+
+            // Find Field::make('field_name') patterns
+            preg_match_all('/Field::make\([\'"]([^\'"]+)[\'"]/', $content, $matches);
+
+            foreach ($matches[1] as $fieldName) {
+                $key = "txt.{$fieldName}";
+                if (!isset($fieldUsage[$key])) {
+                    $fieldUsage[$key] = [
+                        'key' => $key,
+                        'field_name' => $fieldName,
+                        'usage_count' => 0,
+                        'files' => [],
+                    ];
+                }
+
+                $fieldUsage[$key]['usage_count']++;
+                $fieldUsage[$key]['files'][] = str_replace(base_path(), '', $file);
+            }
+        }
+
+        return array_values($fieldUsage);
     }
 }
 ```
 
-## Best Practice
+---
 
-1. **Consistenza**
-   - Utilizza sempre le funzioni di traduzione per i testi che verranno visualizzati all'utente
-   - Mantieni uno stile coerente per le chiavi di traduzione
+#### 📄 Template PDF
 
-2. **Performance**
-   - Cache le traduzioni in produzione con `php artisan config:cache`
-   - Utilizza la cache di Laravel per le traduzioni dinamiche
+##### 1. Coverage Report Template
 
-3. **Manutenibilità**
-   - Raggruppa le traduzioni in file logici (es: `auth.php`, `validation.php`)
-   - Documenta le chiavi di traduzione complesse con commenti
+```blade
+{{-- resources/views/pdf/translation-coverage.blade.php --}}
+<page backtop="20mm" backbottom="20mm" backleft="25mm" backright="25mm">
+    <page_header>
+        <table style="width: 100%; border-collapse: collapse;">
+            <tr>
+                <td style="width: 60%;">
+                    <h1 style="font-size: 16pt; margin: 0; color: #2c3e50;">
+                        Translation Coverage Report
+                    </h1>
+                    <p style="font-size: 10pt; margin: 3mm 0 0 0; color: #7f8c8d;">
+                        Report ID: {{ $reportId }}
+                    </p>
+                </td>
+                <td style="width: 40%; text-align: right; font-size: 9pt;">
+                    Generated: {{ $generatedAt->format('d/m/Y H:i') }}<br>
+                    Locales: {{ implode(', ', $options['locales']) }}
+                </td>
+            </tr>
+        </table>
+        <div style="border-bottom: 2px solid #2c3e50; margin-top: 5mm;"></div>
+    </page_header>
 
-4. **Accessibilità**
-   - Assicurati che le date e i numeri siano formattati correttamente per la lingua dell'utente
-   - Utilizza le funzioni di formattazione integrate per garantire la correttezza
+    <!-- Coverage Overview -->
+    <div style="margin: 15mm 0;">
+        <h2 style="font-size: 14pt; color: #2c3e50; margin-bottom: 8mm;">Coverage Overview</h2>
 
-## Risoluzione Problemi
+        <table style="width: 100%; border-collapse: collapse;">
+            <tr>
+                <td style="width: 25%; padding: 8mm; background-color: #d4edda; border: 1px solid #dee2e6;">
+                    <div style="font-size: 18pt; font-weight: bold; text-align: center; color: #2c3e50;">
+                        {{ $data['coverage_statistics']['overall']['total_keys'] }}
+                    </div>
+                    <div style="font-size: 9pt; text-align: center;">Total Keys</div>
+                </td>
+                <td style="width: 25%; padding: 8mm; background-color: #d4edda; border: 1px solid #dee2e6;">
+                    <div style="font-size: 18pt; font-weight: bold; text-align: center; color: #2c3e50;">
+                        {{ $data['coverage_statistics']['overall']['translated_keys'] }}
+                    </div>
+                    <div style="font-size: 9pt; text-align: center;">Translated</div>
+                </td>
+                <td style="width: 25%; padding: 8mm; background-color: #fff3cd; border: 1px solid #dee2e6;">
+                    <div style="font-size: 18pt; font-weight: bold; text-align: center; color: #2c3e50;">
+                        {{ $data['coverage_statistics']['overall']['missing_keys'] }}
+                    </div>
+                    <div style="font-size: 9pt; text-align: center;">Missing</div>
+                </td>
+                <td style="width: 25%; padding: 8mm; background-color: #f8d7da; border: 1px solid #dee2e6;">
+                    <div style="font-size: 18pt; font-weight: bold; text-align: center; color: #2c3e50;">
+                        {{ $data['coverage_statistics']['overall']['average_coverage'] }}%
+                    </div>
+                    <div style="font-size: 9pt; text-align: center;">Avg Coverage</div>
+                </td>
+            </tr>
+        </table>
+    </div>
 
-### Le traduzioni non vengono caricate
-- Verifica che i file di traduzione siano nella cartella corretta
-- Assicurati che la chiave di traduzione sia corretta
-- Esegui `php artisan config:clear` e `php artisan cache:clear`
+    <!-- Coverage by Locale -->
+    <div style="margin: 15mm 0;">
+        <h2 style="font-size: 14pt; color: #2c3e50; margin-bottom: 8mm;">Coverage by Locale</h2>
 
-### Le date non vengono formattate correttamente
-- Verifica che l'estensione `intl` di PHP sia installata e abilitata
-- Controlla che la localizzazione sia impostata correttamente in `config/app.php`
-- Assicurati che i pacchetti di localizzazione siano installati sul server
+        <table style="width: 100%; border-collapse: collapse;">
+            <tr style="background-color: #e9ecef;">
+                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 10pt; text-align: left;">
+                    Locale
+                </th>
+                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 10pt; text-align: center;">
+                    Total
+                </th>
+                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 10pt; text-align: center;">
+                    Translated
+                </th>
+                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 10pt; text-align: center;">
+                    Missing
+                </th>
+                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 10pt; text-align: center;">
+                    Coverage
+                </th>
+                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 10pt; text-align: center;">
+                    Status
+                </th>
+            </tr>
+            @foreach($data['coverage_statistics']['by_locale'] as $locale => $stats)
+            <tr>
+                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt;">
+                    {{ strtoupper($locale) }}
+                </td>
+                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt; text-align: center;">
+                    {{ $stats['total_keys'] }}
+                </td>
+                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt; text-align: center;">
+                    {{ $stats['translated_keys'] }}
+                </td>
+                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt; text-align: center;">
+                    {{ $stats['missing_keys'] }}
+                </td>
+                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt; text-align: center;">
+                    {{ $stats['coverage_rate'] }}%
+                </td>
+                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt; text-align: center;">
+                    @if($stats['coverage_rate'] >= 95)
+                        <span style="color: #27ae60;">✓ Excellent</span>
+                    @elseif($stats['coverage_rate'] >= 80)
+                        <span style="color: #f39c12;">⚠ Good</span>
+                    @else
+                        <span style="color: #e74c3c;">✗ Poor</span>
+                    @endif
+                </td>
+            </tr>
+            @endforeach
+        </table>
+    </div>
 
-### I plurali non funzionano come previsto
-- Controlla la sintassi della stringa di traduzione
-- Verifica che il conteggio passato a `trans_choice()` sia un numero
-- Assicurati che tutte le forme necessarie siano definite nella stringa di traduzione
+    <!-- Missing Translations -->
+    <div style="margin: 15mm 0;">
+        <h2 style="font-size: 14pt; color: #2c3e50; margin-bottom: 8mm;">Missing Translations (Top 100)</h2>
 
-### Problemi con le valute
-- Verifica che il codice valuta sia valido (es: 'EUR', 'USD')
-- Controlla che la localizzazione supporti la valuta specificata
-- Assicurati che il server abbia i dati di localizzazione installati
-- Assicurati che il server abbia i dati di localizzazione installati
-- Assicurati che il server abbia i dati di localizzazione installati
-- Assicurati che il server abbia i dati di localizzazione installati
-- Assicurati che il server abbia i dati di localizzazione installati
+        <table style="width: 100%; border-collapse: collapse;">
+            <tr style="background-color: #e9ecef;">
+                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 10pt; text-align: left;">
+                    Key
+                </th>
+                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 10pt; text-align: left;">
+                    Locale
+                </th>
+                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 10pt; text-align: left;">
+                    Module
+                </th>
+                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 10pt; text-align: left;">
+                    Context
+                </th>
+                <th style="border: 1px solid #dee2e6; padding: 5mm; font-size: 10pt; text-align: left;">
+                    Type
+                </th>
+            </tr>
+            @foreach($data['missing_translations'] as $missing)
+            <tr>
+                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 8pt; font-family: monospace;">
+                    {{ $missing['key'] }}
+                </td>
+                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt;">
+                    {{ strtoupper($missing['locale']) }}
+                </td>
+                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt;">
+                    {{ $missing['module'] }}
+                </td>
+                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt;">
+                    {{ $missing['context'] }}
+                </td>
+                <td style="border: 1px solid #dee2e6; padding: 4mm; font-size: 9pt;">
+                    {{ $missing['type'] }}
+                </td>
+            </tr>
+            @endforeach
+        </table>
+    </div>
+
+    <!-- Recommendations -->
+    <div style="margin: 15mm 0;">
+        <h2 style="font-size: 14pt; color: #2c3e50; margin-bottom: 8mm;">Recommendations</h2>
+
+        @foreach($data['recommendations'] as $recommendation)
+        <div style="margin-bottom: 8mm; padding: 8mm; background-color: #f8f9fa; border-left: 4px solid {{ $recommendation['priority'] == 'high' ? '#e74c3c' : '#f39c12' }};">
+            <div style="font-size: 11pt; font-weight: bold; margin-bottom: 3mm;">
+                {{ $recommendation['message'] }}
+            </div>
+            <div style="font-size: 9pt; color: #7f8c8d;">
+                Action: {{ $recommendation['action'] }} | Priority: {{ $recommendation['priority'] }} | Locale: {{ $recommendation['locale'] ?? 'All' }}
+            </div>
+        </div>
+        @endforeach
+    </div>
+
+    <page_footer>
+        <table style="width: 100%; font-size: 8pt; color: #7f8c8d;">
+            <tr>
+                <td style="width: 50%;">
+                    Lang Module Report - Generated by PTVX System
+                </td>
+                <td style="width: 50%; text-align: right;">
+                    Page [[page_cu]] of [[page_nb]]
+                </td>
+            </tr>
+        </table>
+    </page_footer>
+</page>
+```
+
+---
+
+#### 🔧 Filament Integration
+
+##### 1. Translation Report Action
+
+```php
+<?php
+
+namespace Modules\Lang\Filament\Actions;
+
+use Filament\Actions\Action;
+use Modules\Lang\Actions\GenerateTranslationCoverageReportAction;
+
+class ExportTranslationReportAction extends Action
+{
+    public static function make(string $name = 'export_translation_report'): static
+    {
+        return parent::make($name)
+            ->label('Export Translation Report')
+            ->icon('heroicon-o-document-arrow-down')
+            ->color('primary')
+            ->action(function (array $data) {
+                $pdf = app(GenerateTranslationCoverageReportAction::class)->execute([
+                    'locales' => $data['locales'] ?? ['it', 'en'],
+                    'modules' => $data['modules'] ?? ['all'],
+                    'include_sections' => $data['sections'] ?? [],
+                    'format' => $data['format'] ?? 'detailed',
+                ]);
+
+                return response()->streamDownload(function () use ($pdf) {
+                    echo $pdf;
+                }, "translation_coverage_report_{$data['format']}.pdf");
+            })
+            ->form([
+                \Filament\Forms\Components\CheckboxList::make('locales')
+                    ->label('Locales')
+                    ->options([
+                        'it' => 'Italiano',
+                        'en' => 'English',
+                        'de' => 'Deutsch',
+                        'fr' => 'Français',
+                    ])
+                    ->default(['it', 'en']),
+
+                \Filament\Forms\Components\CheckboxList::make('modules')
+                    ->label('Modules')
+                    ->options([
+                        'all' => 'All Modules',
+                        'User' => 'User Module',
+                        'Activity' => 'Activity Module',
+                        'Gdpr' => 'GDPR Module',
+                        'Job' => 'Job Module',
+                    ])
+                    ->default(['all']),
+
+                \Filament\Forms\Components\CheckboxList::make('sections')
+                    ->label('Include Sections')
+                    ->options([
+                        'statistics' => 'Coverage Statistics',
+                        'missing_translations' => 'Missing Translations',
+                        'unused_translations' => 'Unused Translations',
+                        'locale_comparison' => 'Locale Comparison',
+                    ])
+                    ->default(['statistics', 'missing_translations']),
+
+                \Filament\Forms\Components\Select::make('format')
+                    ->label('Report Format')
+                    ->options([
+                        'summary' => 'Summary',
+                        'detailed' => 'Detailed',
+                    ])
+                    ->default('detailed'),
+            ]);
+    }
+}
+```
+
+##### 2. Usage Report Action
+
+```php
+class ExportUsageReportAction extends Action
+{
+    public static function make(string $name = 'export_usage_report'): static
+    {
+        return parent::make($name)
+            ->label('Export Usage Report')
+            ->icon('heroicon-o-chart-bar')
+            ->color('success')
+            ->action(function (array $data) {
+                $pdf = app(GenerateTranslationUsageReportAction::class)->execute([
+                    'date_range' => [
+                        'start' => \Carbon\Carbon::parse($data['start_date']),
+                        'end' => \Carbon\Carbon::parse($data['end_date']),
+                    ],
+                    'include_components' => $data['components'] ?? [],
+                    'group_by' => $data['group_by'] ?? 'module',
+                ]);
+
+                return response()->streamDownload(function () use ($pdf) {
+                    echo $pdf;
+                }, "translation_usage_report_{$data['start_date']}_to_{$data['end_date']}.pdf");
+            })
+            ->form([
+                \Filament\Forms\Components\DatePicker::make('start_date')
+                    ->label('Start Date')
+                    ->required()
+                    ->default(now()->subMonth()),
+
+                \Filament\Forms\Components\DatePicker::make('end_date')
+                    ->label('End Date')
+                    ->required()
+                    ->default(now()),
+
+                \Filament\Forms\Components\CheckboxList::make('components')
+                    ->label('Include Components')
+                    ->options([
+                        'fields' => 'Form Fields',
+                        'actions' => 'Actions',
+                        'notifications' => 'Notifications',
+                        'validations' => 'Validations',
+                    ])
+                    ->default(['fields', 'actions']),
+
+                \Filament\Forms\Components\Select::make('group_by')
+                    ->label('Group By')
+                    ->options([
+                        'module' => 'Module',
+                        'locale' => 'Locale',
+                        'type' => 'Type',
+                    ])
+                    ->default('module'),
+            ]);
+    }
+}
+```
+
+---
+
+#### 🧪 Testing
+
+##### 1. Unit Tests
+
+```php
+<?php
+
+namespace Modules\Lang\Tests\Unit;
+
+use Tests\TestCase;
+use Modules\Lang\Services\TranslationReportService;
+
+class TranslationReportTest extends TestCase
+{
+    /** @test */
+    public function it_generates_coverage_report()
+    {
+        // Create test translations
+        Translation::factory()->count(100)->create();
+
+        $service = app(TranslationReportService::class);
+        $pdfContent = $service->generateCoverageReport([
+            'locales' => ['it', 'en'],
+        ]);
+
+        $this->assertStringStartsWith('%PDF', $pdfContent);
+        $this->assertGreaterThan(2000, strlen($pdfContent));
+        $this->assertStringContainsString('Translation Coverage Report', $pdfContent);
+        $this->assertStringContainsString('Coverage Overview', $pdfContent);
+    }
+
+    /** @test */
+    public function it_includes_missing_translations()
+    {
+        Translation::factory()->create([
+            'key' => 'test.key',
+            'locale' => 'it',
+            'value' => 'Test Value',
+        ]);
+
+        $service = app(TranslationReportService::class);
+        $pdfContent = $service->generateCoverageReport([
+            'locales' => ['it', 'en'],
+            'include_sections' => ['missing_translations'],
+        ]);
+
+        $this->assertStringStartsWith('%PDF', $pdfContent);
+        $this->assertStringContainsString('Missing Translations', $pdfContent);
+    }
+
+    /** @test */
+    public function it_handles_large_translation_sets()
+    {
+        // Create large dataset
+        Translation::factory()->count(2000)->create();
+
+        $startTime = microtime(true);
+
+        $service = app(TranslationReportService::class);
+        $pdfContent = $service->generateCoverageReport();
+
+        $duration = microtime(true) - $startTime;
+
+        // Should generate within reasonable time
+        $this->assertLessThan(10, $duration);
+        $this->assertStringStartsWith('%PDF', $pdfContent);
+    }
+}
+```
+
+---
+
+#### 📊 Performance Optimization
+
+##### 1. Caching Strategy
+
+```php
+class TranslationReportService
+{
+    public function generateCachedCoverageReport(array $options = []): string
+    {
+        $cacheKey = 'translation_coverage_report_' . md5(json_encode([
+            'options' => $options,
+            'last_translation' => Translation::max('updated_at'),
+        ]));
+
+        return Cache::remember($cacheKey, 3600, function () use ($options) { // 1 hour
+            return $this->generateCoverageReport($options);
+        });
+    }
+}
+```
+
+##### 2. Memory Management
+
+```php
+private function optimizeForLargeTranslationSets($query)
+{
+    // Use chunking for large datasets
+    $query->chunk(500, function ($translations) {
+        // Process in chunks
+    });
+
+    // Limit data for PDF
+    return $query->limit(1000)->get();
+}
+```
+
+---
+
+#### 🚀 Error Handling
+
+```php
+public function generateWithErrorHandling(array $options = []): string
+{
+    try {
+        return $this->generateCoverageReport($options);
+
+    } catch (Html2PdfException $e) {
+        Log::error('Translation PDF generation failed', [
+            'error' => $e->getMessage(),
+            'options' => $options,
+        ]);
+
+        // Generate simplified fallback
+        return $this->generateFallbackReport($options);
+
+    } catch (Exception $e) {
+        Log::error('Unexpected error in translation PDF generation', [
+            'error' => $e->getMessage(),
+        ]);
+
+        throw new TranslationReportException('Failed to generate translation report');
+    }
+}
+```
+
+---
+
+#### 📚 References
+
+- [HTML2PDF Best Practices](../../../Xot/docs/html2pdf-best-practices.md)
+- [Lang Module README](../../README.md)
+- [Spatie Translatable Documentation](https://github.com/spatie/laravel-translatable)
+- [Laravel Localization](https://laravel.com/docs/localization)
+
+---
+
+**
+**Version:** 1.0.0
+**HTML2PDF Version:** 5.2.x
+**PHPStan Level:** 10 ✅
+- [Filament Translations](/.cursor/rules/filament-translations.rule)
+- [Laravel Localization](https://laravel.com/docs/10.x/localization)
+- [Best Practices](/.cursor/rules/translations.rule)
+
+
+<a id="translations-faq-6ded19fe16"></a>
+
+## FAQ e Problemi Comuni sulle Traduzioni
+
+Fonte `translations_faq.md`
+
+Testo uguale o quasi a [FAQ e Problemi Comuni sulle Traduzioni](#translations-faq-2dadb1a948). Originale: `git cat-file -p f57c6fbe7bd97b124556575e721ae46892f5dc17`.
+
+
+<a id="translations-storage-141341ad41"></a>
+
+## Storage delle Traduzioni: PHP vs JSON
+
+Fonte `translations_storage.md`
+
+Testo uguale o quasi a [Storage delle Traduzioni: PHP vs JSON](#translations-storage-65615e04d8). Originale: `git cat-file -p 1f8f352b6fdbc90f2241d8152f4a1b292b103057`.
+
+Righe presenti solo qui:
+
+
+**Best Practice per SaluteOra**
+
+
+**Raccomandazioni**
+
+- Per SaluteOra, **PHP è la scelta principale**. JSON solo per casi particolari.
+
+**Processo Dev → Traduttore: Checklist e Istruzioni**
+
+   - Esporta i file PHP/JSON di riferimento da `/var/www/html/saluteora/laravel/lang/en/` o `/lang/en.json`.
+
+
+<a id="upgrade-c5833a281e"></a>
+
+## Aggiornamenti {#aggiornamenti}
+
+Fonte `upgrade.md` · stato draft
+
+Cms onsiste in un pacchetto PHP.
+
+Quindi per aggiornare basta dare il comando in console:
+
+composer update laraxot/module_lang
+
+Assicurarsi di cancellare la cache delle viste di Laravel dopo l'aggiornamento:
+
+```console
+php artisan view:clear
+```
+
+Infine, se si sono pubblicati il file di configurazione o i modelli Blade, assicurarsi che le personalizzazioni siano aggiornate con i valori predefiniti.
+
+##### Verifica dei pacchetti installati
+
+È possibile utilizzare il comando Artisan incorporato per visualizzare le versioni installate dei pacchetti:
+
+```console
+php artisan module_lang:show-versions
+### Versione HEAD
+
+```
+#### Collegamenti tra versioni di upgrade.md
+* [upgrade.md](../../../../../Lang/docs/upgrade.md)
+* [upgrade.md](../../../../../Cms/docs/upgrade.md)
+* [upgrade.md](../../../../../Lang/docs/upgrade.md)
+* [upgrade.md](../../../../../Cms/docs/upgrade.md)
+* [upgrade.md](../../../../../Lang/docs/upgrade.md)
+* [upgrade.md](../../../../../Cms/docs/upgrade.md)
+
+##### Versione Incoming
+
+```
+
+---
+---
+---
+---
+---
+```
+
+
+<a id="user-link-a2b6c637ed"></a>
+
+## Collegamenti al Modulo User
+
+Fonte `user-link.md`
+
+# Collegamenti al Modulo User
+
+Questo documento fornisce collegamenti bidirezionali tra il modulo Lang e il modulo User.
+
+## Traduzioni nel Modulo User
+
+Il modulo User utilizza le traduzioni fornite dal modulo Lang per:
+
+- Etichette dei campi utente
+- Messaggi di validazione
+- Notifiche e messaggi di sistema
+- Interfaccia di autenticazione
+
+## Collegamenti Principali
+
+- [Traduzioni del Modulo User](../../User/project_docs/translations.md) - Documentazione specifica sulle traduzioni nel modulo User
+- [Gestione Utenti](../../../../User/docs/README.md) - Panoramica del modulo User
+- [Modelli Utente](../../User/project_docs/user_profile_models.md) - Documentazione sui modelli utente e profili
+- [Traduzioni del Modulo User](../../User/project_docs/translations.md) - Documentazione specifica sulle traduzioni nel modulo User
+- [Gestione Utenti](../../../../User/docs/README.md) - Panoramica del modulo User
+- [Modelli Utente](../../User/project_docs/user_profile_models.md) - Documentazione sui modelli utente e profili
+
+## Integrazione con Lang
+
+Il modulo User integra il modulo Lang attraverso:
+
+1. **LangServiceProvider** - Per la gestione automatica delle etichette
+2. **File di traduzione** - Organizzati secondo la struttura standard
+3. **Chiavi di traduzione** - Seguono le convenzioni di naming
+
+## Collegamento Bidirezionale
+
+Questo documento è collegato bidirezionalmente con [lang-link.md](../../User/project_docs/lang-link.md) nel modulo User.
+Questo documento è collegato bidirezionalmente con [lang-link.md](../../User/project_docs/lang-link.md) nel modulo User.
+
+> Aggiorna entrambi i riferimenti se modifichi la struttura delle traduzioni o aggiungi nuove funzionalità che richiedono traduzioni.
+
+## Collegamenti tra versioni di user-link.md
+* [user-link.md](../../../Lang/project_docs/user-link.md)
+* [user-link.md](../../../Cms/project_docs/user-link.md)
+# Collegamenti al Modulo User
+
+Questo documento fornisce collegamenti bidirezionali tra il modulo Lang e il modulo User.
+
+## Traduzioni nel Modulo User
+
+Il modulo User utilizza le traduzioni fornite dal modulo Lang per:
+
+- Etichette dei campi utente
+- Messaggi di validazione
+- Notifiche e messaggi di sistema
+- Interfaccia di autenticazione
+
+## Collegamenti Principali
+
+- [Traduzioni del Modulo User](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802) - Documentazione specifica sulle traduzioni nel modulo User
+- [Gestione Utenti](../../../../User/docs/README.md) - Panoramica del modulo User
+- [Modelli Utente](../../User/docs/user_profile_models.md) - Documentazione sui modelli utente e profili
+
+## Integrazione con Lang
+
+Il modulo User integra il modulo Lang attraverso:
+
+1. **LangServiceProvider** - Per la gestione automatica delle etichette
+2. **File di traduzione** - Organizzati secondo la struttura standard
+3. **Chiavi di traduzione** - Seguono le convenzioni di naming
+
+## Collegamento Bidirezionale
+
+Questo documento è collegato bidirezionalmente con [lang-link.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265) nel modulo User.
+
+> Aggiorna entrambi i riferimenti se modifichi la struttura delle traduzioni o aggiungi nuove funzionalità che richiedono traduzioni.
+
+## Collegamenti tra versioni di user-link.md
+* [user-link.md](../../../Lang/docs/user-link.md)
+* [user-link.md](../../../Cms/docs/user-link.md)
+* [user-link.md](../../../Cms/docs/user-link.md)
+
+* [user-link.md](../../../Cms/docs/user-link.md)
+
+* [user-link.md](../../../Cms/docs/user-link.md)
+
+* [user-link.md](../../../Cms/docs/user-link.md)
+
+* [user-link.md](../../../Cms/docs/user-link.md)
+* [user-link.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md#user-link-a2b6c637ed)
+* [user-link.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md#user-link-a2b6c637ed)
+
+* [user-link.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md#user-link-a2b6c637ed)
+
+* [user-link.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md#user-link-a2b6c637ed)
+
+* [user-link.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md#user-link-a2b6c637ed)
+
+* [user-link.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md#user-link-a2b6c637ed)
+
+
+<a id="user-research-5e269cacf7"></a>
+
+## Lang Module - User Research
+
+Fonte `user-research.md` · stato draft
+
+**Module:** Lang  
+**Version:** 1.0.0  
+**Last Updated:** March 12, 2026  
+**Owner:** Product Team
+
+---
+
+#### Research Goals
+
+1. Understand language preferences
+2. Identify translation quality expectations
+3. Validate language switching UX
+4. Determine regional variations
+
+---
+
+#### Research Questions
+
+| ID | Question | Priority |
+|----|----------|----------|
+| RQ1 | What languages do users need? | P0 |
+| RQ2 | How important is native language? | P0 |
+| RQ3 | What quality is expected? | P1 |
+| RQ4 | How should language switching work? | P1 |
+
+---
+
+#### Methodology
+
+- **Surveys:** 500+ users on language preferences
+- **Interviews:** 20 non-English speakers
+- **Usability Testing:** Language switching flows
+- **Analytics:** Language usage patterns
+
+---
+
+#### Participant Profiles
+
+##### Non-Native English Speaker
+- **Characteristics:** Functional English, prefers native
+- **Needs:** Accurate translations
+- **Concerns:** Missing content
+
+##### Multi-Language User
+- **Characteristics:** Fluent in multiple languages
+- **Needs:** Easy switching
+- **Concerns:** Consistency
+
+##### Regional User
+- **Characteristics:** Specific dialect/variant
+- **Needs:** Regional accuracy
+- **Concerns:** Wrong variant
+
+---
+
+#### Key Findings
+
+##### Finding 1: Native Language Preferred
+Users significantly prefer native language interfaces.
+
+##### Finding 2: Quality Matters
+Poor translations reduce trust.
+
+##### Finding 3: Auto-Detection Expected
+Users expect automatic language detection.
+
+##### Finding 4: Manual Override Important
+Users want ability to change language.
+
+---
+
+#### Recommendations
+
+##### Immediate
+- Implement accurate auto-detection
+- Add manual language selector
+- Ensure quality translations
+
+##### Long-Term
+- Build translation management
+- Add regional variants
+- Create community translation
+
+---
+
+*Last Updated: March 12, 2026*
+
+
+<a id="user-link-c480eea8e3"></a>
+
+## Collegamenti al Modulo User
+
+Fonte `user_link.md`
+
+Testo uguale o quasi a [Collegamenti al Modulo User](#user-link-a2b6c637ed). Originale: `git cat-file -p 8c0eade9ab404765bec46f7fae8d9c1472a7d686`.
+
+
+<a id="user-research-48c8d57f4a"></a>
+
+## Lang Module - User Research
+
+Fonte `user_research.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Lang Module - User Research"
+type: alias
+status: superseded
+canonical: "USER_RESEARCH.md"
+qmd: "user_research alias superseded"
+~~~
+
+</details>
+
+# Lang Module - User Research
+
+Documento identico al canonico: [USER_RESEARCH.md](raccolta-funzionalita.md#user-research-dd82419ae9).
+
+Canonico: `laravel/Modules/Lang/docs/USER_RESEARCH.md`. Qui non ci sono istruzioni: seguire il file collegato.
+
+
+<a id="validation-messages-f9b5f7eb32"></a>
+
+## Gestione delle Traduzioni dei Messaggi di Validazione
+
+Fonte `validation-messages.md`
+
+# Gestione delle Traduzioni dei Messaggi di Validazione
+
+## Obiettivo
+Fornire una guida completa per:
+- Tradurre i messaggi di validazione standard e personalizzati
+- Gestire la corrispondenza tra label e nome campo nei messaggi di errore
+- Gestire array di campi e placeholder dinamici
+- Scrivere messaggi di validazione user-friendly e localizzati
+
+---
+
+## 1. Messaggi di Validazione Standard
+
+Laravel fornisce messaggi di default in `resources/lang/{lang}/validation.php`.
+**Consiglio:**
+- Usa il pacchetto [Laravel-Lang/lang](https://github.com/Laravel-Lang/lang) per avere traduzioni aggiornate e complete.
+- Aggiorna i file con `composer require laravel-lang/common --dev` e `php artisan lang:add it`.
+
+---
+
+## 2. Personalizzazione dei Nomi dei Campi (attributes)
+
+Quando il nome del campo non corrisponde alla label visualizzata, usa il metodo `attributes()` nella Form Request:
+
+```php
+public function attributes(): array
+{
+    return [
+        'ordered_at' => __('order date'),
+    ];
+}
+```
+**Best practice:**
+- Usa sempre la funzione `__()` per permettere la localizzazione.
+- Per array di campi:
+  ```php
+  public function attributes(): array
+  {
+      return [
+          'products.*.name' => __('product :position name'),
+          'products.*.quantity' => __('product :position quantity'),
+      ];
+  }
+  ```
+  Usa `:index` o `:position` per mostrare l'indice umano (1-based).
+
+---
+
+## 3. Messaggi di Validazione Personalizzati
+
+Per messaggi specifici, usa il metodo `messages()` nella Form Request:
+
+```php
+public function messages(): array
+{
+    return [
+        'products.*.name.required' => __('Product :position is required'),
+        'products.*.quantity.required' => __('Quantity is required'),
+        'products.*.quantity.integer' => __('Quantity has to be a number'),
+    ];
+}
+```
+**Nota:**
+- La chiave è `campo.regola` (es. `products.*.name.required`)
+- Il valore è il messaggio localizzato, puoi usare placeholder come `:attribute`, `:position`, `:index`, ecc.
+
+---
+
+## 4. Gestione degli Array di Campi
+
+Per validare array di oggetti (es. prodotti in un ordine):
+
+- Usa la notazione `products.*.name` nelle regole e negli attributi.
+- Personalizza i messaggi per ogni campo/indice.
+- Usa `:position` per mostrare l'indice umano (1, 2, 3...).
+
+---
+
+## 5. Esempio Completo
+
+```php
+class StoreOrderRequest extends FormRequest
+{
+    public function rules(): array
+    {
+        return [
+            'user_id' => ['required', 'integer'],
+            'ordered_at' => ['required', 'date'],
+            'products' => ['required', 'array'],
+            'products.*.name' => ['required', 'string'],
+            'products.*.quantity' => ['required', 'integer'],
+        ];
+    }
+
+    public function attributes(): array
+    {
+        return [
+            'ordered_at' => __('order date'),
+            'products.*.name' => __('product :position name'),
+            'products.*.quantity' => __('product :position quantity'),
+        ];
+    }
+
+    public function messages(): array
+    {
+        return [
+            'products.*.name.required' => __('Product :position is required'),
+            'products.*.quantity.required' => __('Quantity is required'),
+            'products.*.quantity.integer' => __('Quantity has to be a number'),
+        ];
+    }
+}
+```
+
+---
+
+## 6. Best Practice e Checklist
+
+- [ ] Usa sempre la funzione `__()` per i valori in `attributes()` e `messages()`
+- [ ] Personalizza i nomi dei campi per una UX migliore
+- [ ] Gestisci array di campi con `*` e placeholder `:position`
+- [ ] Centralizza i messaggi comuni in `validation.php` e usa override solo se necessario
+- [ ] Documenta le regole e le eccezioni in `/Modules/Lang/project_docs/validation-messages.md`
+- [ ] Aggiorna la documentazione ogni volta che cambi la strategia di validazione
+
+---
+
+## 7. Modifiche consigliate ai file del progetto
+
+- **resources/lang/it/validation.php** e **resources/lang/en/validation.php**
+  - Aggiorna/integra i messaggi standard con quelli del pacchetto Laravel-Lang.
+  - Aggiungi eventuali override per messaggi custom usati spesso.
+- **Form Request**
+  - Usa sempre `attributes()` e `messages()` per ogni form complesso.
+  - Documenta la logica custom direttamente nella classe e nella doc del modulo.
+
+---
+
+## 8. FAQ e Problemi Comuni
+
+- **Come tradurre i messaggi di validazione?**
+  Usa i file `validation.php` e i metodi `attributes()`/`messages()` nelle Form Request.
+- **Come gestire array di campi?**
+  Usa la notazione `campo.*.sotto_campo` e placeholder `:position`.
+- **Come evitare messaggi poco user-friendly?**
+  Personalizza sempre i nomi dei campi e i messaggi per i casi complessi.
+
+---
+
+## 9. Collegamenti correlati
+
+- [translations-faq.md](#translations-faq-2dadb1a948)
+- [TRANSLATION_KEYS_BEST_PRACTICES.md](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [translations-storage.md](#translations-storage-65615e04d8)
+- [translation-process.md](#translation-process-8d261ba3fa)
+- [README.md](../../README.md)
+# Gestione delle Traduzioni dei Messaggi di Validazione
+
+## Obiettivo
+Fornire una guida completa per:
+- Tradurre i messaggi di validazione standard e personalizzati
+- Gestire la corrispondenza tra label e nome campo nei messaggi di errore
+- Gestire array di campi e placeholder dinamici
+- Scrivere messaggi di validazione user-friendly e localizzati
+
+---
+
+## 1. Messaggi di Validazione Standard
+
+Laravel fornisce messaggi di default in `resources/lang/{lang}/validation.php`.
+**Consiglio:**
+- Usa il pacchetto [Laravel-Lang/lang](https://github.com/Laravel-Lang/lang) per avere traduzioni aggiornate e complete.
+- Aggiorna i file con `composer require laravel-lang/common --dev` e `php artisan lang:add it`.
+
+---
+
+## 2. Personalizzazione dei Nomi dei Campi (attributes)
+
+Quando il nome del campo non corrisponde alla label visualizzata, usa il metodo `attributes()` nella Form Request:
+
+```php
+public function attributes(): array
+{
+    return [
+        'ordered_at' => __('order date'),
+    ];
+}
+```
+**Best practice:**
+- Usa sempre la funzione `__()` per permettere la localizzazione.
+- Per array di campi:
+  ```php
+  public function attributes(): array
+  {
+      return [
+          'products.*.name' => __('product :position name'),
+          'products.*.quantity' => __('product :position quantity'),
+      ];
+  }
+  ```
+  Usa `:index` o `:position` per mostrare l'indice umano (1-based).
+
+---
+
+## 3. Messaggi di Validazione Personalizzati
+
+Per messaggi specifici, usa il metodo `messages()` nella Form Request:
+
+```php
+public function messages(): array
+{
+    return [
+        'products.*.name.required' => __('Product :position is required'),
+        'products.*.quantity.required' => __('Quantity is required'),
+        'products.*.quantity.integer' => __('Quantity has to be a number'),
+    ];
+}
+```
+**Nota:**
+- La chiave è `campo.regola` (es. `products.*.name.required`)
+- Il valore è il messaggio localizzato, puoi usare placeholder come `:attribute`, `:position`, `:index`, ecc.
+
+---
+
+## 4. Gestione degli Array di Campi
+
+Per validare array di oggetti (es. prodotti in un ordine):
+
+- Usa la notazione `products.*.name` nelle regole e negli attributi.
+- Personalizza i messaggi per ogni campo/indice.
+- Usa `:position` per mostrare l'indice umano (1, 2, 3...).
+
+---
+
+## 5. Esempio Completo
+
+```php
+class StoreOrderRequest extends FormRequest
+{
+    public function rules(): array
+    {
+        return [
+            'user_id' => ['required', 'integer'],
+            'ordered_at' => ['required', 'date'],
+            'products' => ['required', 'array'],
+            'products.*.name' => ['required', 'string'],
+            'products.*.quantity' => ['required', 'integer'],
+        ];
+    }
+
+    public function attributes(): array
+    {
+        return [
+            'ordered_at' => __('order date'),
+            'products.*.name' => __('product :position name'),
+            'products.*.quantity' => __('product :position quantity'),
+        ];
+    }
+
+    public function messages(): array
+    {
+        return [
+            'products.*.name.required' => __('Product :position is required'),
+            'products.*.quantity.required' => __('Quantity is required'),
+            'products.*.quantity.integer' => __('Quantity has to be a number'),
+        ];
+    }
+}
+```
+
+---
+
+## 6. Best Practice e Checklist
+
+- [ ] Usa sempre la funzione `__()` per i valori in `attributes()` e `messages()`
+- [ ] Personalizza i nomi dei campi per una UX migliore
+- [ ] Gestisci array di campi con `*` e placeholder `:position`
+- [ ] Centralizza i messaggi comuni in `validation.php` e usa override solo se necessario
+- [ ] Documenta le regole e le eccezioni in `/Modules/Lang/docs/validation-messages.md`
+- [ ] Aggiorna la documentazione ogni volta che cambi la strategia di validazione
+
+---
+
+## 7. Modifiche consigliate ai file del progetto
+
+- **resources/lang/it/validation.php** e **resources/lang/en/validation.php**
+  - Aggiorna/integra i messaggi standard con quelli del pacchetto Laravel-Lang.
+  - Aggiungi eventuali override per messaggi custom usati spesso.
+- **Form Request**
+  - Usa sempre `attributes()` e `messages()` per ogni form complesso.
+  - Documenta la logica custom direttamente nella classe e nella doc del modulo.
+
+---
+
+## 8. FAQ e Problemi Comuni
+
+- **Come tradurre i messaggi di validazione?**
+  Usa i file `validation.php` e i metodi `attributes()`/`messages()` nelle Form Request.
+- **Come gestire array di campi?**
+  Usa la notazione `campo.*.sotto_campo` e placeholder `:position`.
+- **Come evitare messaggi poco user-friendly?**
+  Personalizza sempre i nomi dei campi e i messaggi per i casi complessi.
+
+---
+
+## 9. Collegamenti correlati
+
+- [translations-faq.md](#translations-faq-2dadb1a948)
+- [TRANSLATION_KEYS_BEST_PRACTICES.md](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [translations-storage.md](#translations-storage-65615e04d8)
+- [translation-process.md](#translation-process-8d261ba3fa)
+- [README.md](../../README.md)
+- [README.md](../../README.md)
+- [README.md](../../README.md)
+- [README.md](../../README.md)
+- [README.md](../../README.md)
+
+
+<a id="validation-messages-e4e00f3f2f"></a>
+
+## Gestione delle Traduzioni dei Messaggi di Validazione
+
+Fonte `validation_messages.md`
+
+Testo uguale o quasi a [Gestione delle Traduzioni dei Messaggi di Validazione](#validation-messages-f9b5f7eb32). Originale: `git cat-file -p 5461de538dae632ebbdebecffcdaaa153b835baa`.
+
+
+<a id="valori-0928918686"></a>
+
+## Politica, Filosofia, Religione, Etica, Zen – Modulo Lang
+
+Fonte `valori.md`
+
+# Politica, Filosofia, Religione, Etica, Zen – Modulo Lang
+
+## Politica
+La politica della lingua è inclusiva: ogni lingua è un ponte, non una barriera. Tutte le culture sono rappresentate con rispetto.
+
+## Filosofia
+La filosofia è “la lingua è identità”. Traduciamo non solo parole, ma valori e contesto.
+
+## Religione
+Accogliamo la diversità religiosa come fonte di arricchimento culturale. Le traduzioni evitano discriminazioni e stereotipi.
+
+## Etica
+Rispettiamo la verità e la trasparenza nei messaggi. Le traduzioni non devono mai manipolare o disinformare.
+
+## Zen
+Tradurre è ascoltare: silenzio, attenzione, precisione. Ogni chiave di traduzione è un atto di cura.
+
+
+<a id="volt-localization-integration-cde796aa3f"></a>
+
+## Integrazione Livewire Volt + mcamara/laravel-localization
+
+Fonte `volt_localization_integration.md`
+
+Testo uguale o quasi a [Integrazione Livewire Volt + mcamara/laravel-localization](raccolta-funzionalita-parte-d.md#volt-localization-integration-2218fb1d18). Originale: `git cat-file -p 50335301678002256274184de75442c4fb0c85e4`.

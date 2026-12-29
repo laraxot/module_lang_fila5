@@ -4,13 +4,14 @@ declare(strict_types=1);
 
 namespace Modules\Lang\Filament\Resources\TranslationFileResource\Tables;
 
-use Filament\Actions\Action;
-use Filament\Actions\ActionGroup;
+use Filament\Actions\BulkAction;
 use Filament\Tables\Columns\Column;
 use Filament\Tables\Columns\TextColumn;
-use Modules\Lang\Filament\Actions\LocaleSwitcherRefresh;
+use Filament\Tables\Table;
+use Modules\Lang\Filament\Resources\TranslationFileResource;
 use Modules\Lang\Models\TranslationFile;
 use Modules\Xot\Filament\Resources\Tables\XotBaseResourceTable;
+use Override;
 
 class TranslationFilesTable extends XotBaseResourceTable
 {
@@ -20,24 +21,16 @@ class TranslationFilesTable extends XotBaseResourceTable
     protected static string $model = TranslationFile::class;
 
     /**
-     * @return array<string, Action|ActionGroup>
+     * Nessuna azione di massa: l'unica di base e' l'eliminazione, che qui non elimina niente.
+     *
+     * @see TranslationFileResource::canDelete()
+     *
+     * @return array<string, BulkAction>
      */
-    public function getTableHeaderActions(): array
+    #[Override]
+    public function getTableBulkActions(): array
     {
-        $parentActions = parent::getTableHeaderActions();
-
-        // Assicurarsi che tutte le azioni abbiano chiavi stringa
-        /** @var array<string, Action|ActionGroup> $actions */
-        $actions = [
-            'locale_switcher' => LocaleSwitcherRefresh::make('lang'),
-        ];
-
-        // Aggiungere le azioni parent con chiavi stringa
-        foreach ($parentActions as $key => $action) {
-            $actions['parent_'.(is_string($key) ? $key : ((string) $key))] = $action;
-        }
-
-        return $actions;
+        return [];
     }
 
     /**
@@ -50,5 +43,14 @@ class TranslationFilesTable extends XotBaseResourceTable
             'key' => TextColumn::make('key')->searchable()->sortable()->wrap(),
             'path' => TextColumn::make('path')->searchable()->sortable()->wrap()->toggleable(isToggledHiddenByDefault: true),
         ];
+    }
+
+    #[Override]
+    public function table(Table $table): Table
+    {
+        return parent::table($table)
+            ->emptyStateHeading(__('lang::translation_files.table.empty_heading'))
+            ->emptyStateDescription(__('lang::translation_files.table.empty_description'))
+            ->emptyStateIcon('heroicon-o-inbox');
     }
 }

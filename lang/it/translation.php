@@ -11,20 +11,20 @@ return [
         ],
     ],
     'pages' => [
-        'create' => 'Nuovo Tecnico',
-        'edit' => 'Modifica Tecnico',
+        'create' => 'Nuovo tecnico',
+        'edit' => 'Modifica tecnico',
         'view' => 'Tecnico',
         'list_technicians' => [
             'navigation' => [
                 'name' => 'Tecnici',
                 'plural' => 'Tecnici',
                 'group' => [
-                    'name' => 'Gestione Utenti',
+                    'name' => 'Gestione utenti',
                 ],
             ],
             'fields' => [
-                'user_name' => 'Nome Utente',
-                'name' => 'Nome Utente',
+                'user_name' => 'Nome utente',
+                'name' => 'Nome utente',
                 'first_name' => 'Nome',
                 'last_name' => 'Cognome',
                 'email' => 'Email',
@@ -80,7 +80,7 @@ return [
             'description' => '',
         ],
         'name' => [
-            'label' => 'Nome Utente',
+            'label' => 'Nome utente',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

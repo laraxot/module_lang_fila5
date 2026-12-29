@@ -32,7 +32,7 @@ Questo ADR e [0004](0004-filament-labels-from-module-translation-files.md) descr
 
 ## Decisione
 
-Scelta: **`configureUsing` globale dei componenti Filament in `LangServiceProvider::registerFilamentLabel()`**, che chiama `AutoLabelAction` per `Field`, `Entry`, `Section` (intestazione), `BaseFilter`, `Column`, `Step` e `Action` (`app/Providers/LangServiceProvider.php:48-145`). L'Action individua la classe chiamante da `debug_backtrace()` (`app/Actions/Filament/AutoLabelAction.php:73`, in `findCallerFrame()`), ne ricava la chiave con `GetTransKeyAction` e, se la traduzione manca, la salva con `SaveTransAction` (solo in locale, `:216-218`). Senza classe chiamante riconoscibile restituisce il componente invariato invece di sollevare un'eccezione (`:132-157`).
+Scelta: **`configureUsing` globale dei componenti Filament in `LangServiceProvider::registerFilamentLabel()`**, che chiama `AutoLabelAction` per `Field`, `Entry`, `Section` (intestazione), `BaseFilter`, `Column`, `Step` e `Action` (`app/Providers/LangServiceProvider.php:48-145`). L'Action individua la classe chiamante da `debug_backtrace()` (`app/Actions/Filament/AutoLabelAction.php:73`, in `findCallerFrame()`), ne ricava la chiave con `GetTransKeyAction` e, se la traduzione manca, la passa a `SaveTransAction`, che scrive solo con l'interruttore acceso ([ADR 0010](0010-chiavi-mancanti-mai-scritte-da-una-visita.md)). Senza classe chiamante riconoscibile restituisce il componente invariato invece di sollevare un'eccezione (`:132-157`).
 
 ## Conseguenze
 
@@ -43,7 +43,7 @@ Scelta: **`configureUsing` globale dei componenti Filament in `LangServiceProvid
 
 ## Conferma
 
-- `cd laravel && vendor/bin/pest Modules/Lang/tests/Feature/AutoLabelActionContractTest.php`: etichetta presa dal file del modulo chiamante (`LANG-AUTOLABEL-INV-1`), salvataggio solo delle etichette mancanti (`-INV-2`), testo ausiliario uguale al nome non applicato (`-INV-3`). Contratto: [auto-label-action](../contracts/auto-label-action.md).
+- `cd laravel && vendor/bin/pest Modules/Lang/tests/Feature/AutoLabelActionContractTest.php`: etichetta presa dal file del modulo chiamante (`LANG-AUTOLABEL-INV-1`), salvataggio solo delle etichette mancanti (`-INV-2`), testo ausiliario uguale al nome non applicato (`-INV-3`). Contratto: [auto-label-action](../contracts/operazioni-generali.md#auto-label-action-09ce570b50).
 - `cd laravel && vendor/bin/pest Modules/Lang/tests/Feature/SaveTransActionRespectsSwitchTest.php`: il salvataggio rispetta l'interruttore.
 - Non confermati da un test: il ramo «chiamante non identificabile» e le invarianti `LANG-AUTOLABEL-INV-4`, `-5` e `-6` del contratto. I test che esercitano quei rami (`tests/Unit/LangFinalGapsTest.php:321` e `:357`, `LangCoverageGapsTest.php:359`) asseriscono solo che `execute()` restituisca lo stesso componente, cosa vera in ogni ramo. Proposta: asserire l'etichetta `FIX:<chiave>` e l'assenza di `SaveTransAction::execute` nei due casi.
-- Documento descrittivo: [filament-label](../filament-label.md).
+- Documento descrittivo: [filament-label](../wiki/reference/raccolta-interfaccia.md#filament-label-8555a40e33).

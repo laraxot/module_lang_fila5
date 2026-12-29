@@ -11,6 +11,10 @@ use Modules\Lang\Actions\GetTranslatableLocalesAction;
 use Modules\Lang\Actions\ListLocaleOptionsAction;
 use Modules\Xot\Filament\Actions\XotBaseAction;
 
+/**
+ * Pulsante «Lingua: IT» delle pagine delle traduzioni: sceglie la lingua del pannello, quindi anche i file di lingua che
+ * si vedono, e ricarica la pagina.
+ */
 class LocaleSwitcherRefresh extends XotBaseAction
 {
     public string $fullUrl = '#';
@@ -28,10 +32,11 @@ class LocaleSwitcherRefresh extends XotBaseAction
         app()->setLocale($lang);
         $this->lang = app()->getLocale();
         $this->fullUrl = request()->fullUrl();
-        $this->label($this->lang)
+        $this->label(__('lang::hardcoded_ui.panel_language', ['locale' => mb_strtoupper($this->lang)]))
+            ->icon('heroicon-o-language')
             ->schema([
                 Select::make('locale')
-                    ->label('Select language')
+                    ->label(__('lang::hardcoded_ui.select_language'))
                     ->options($languageOptions)
                     ->default($this->lang)
                     ->live()
@@ -42,8 +47,7 @@ class LocaleSwitcherRefresh extends XotBaseAction
 
                 return redirect(request()->header('Referer'));
             })
-            ->modalHeading('Cambia lingua')
-            // ->icon('heroicon-o-language')
+            ->modalHeading(__('lang::hardcoded_ui.change_language'))
             ->color('gray');
     }
 

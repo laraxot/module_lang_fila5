@@ -9,8 +9,8 @@ return [
         'helper_text' => 'File di traduzione per la gestione delle lingue',
     ],
     'navigation' => [
-        'label' => 'Navigation Label',
-        'group' => 'Lang',
+        'label' => 'Translation files',
+        'group' => 'Translations',
         'icon' => 'heroicon-o-cog',
         'sort' => '23',
     ],

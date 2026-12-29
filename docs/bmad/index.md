@@ -12,20 +12,20 @@ qmd: "Lang indice BMAD documentazione"
 
 ## Canonico
 
-- [Entry point audit 2026-11-16](./00-index.md): [purpose](./purpose.md), [architecture](./architecture.md), [decision-log](./decision-log.md), [epics](./epics.md), [brainstorming](./brainstorming.md), [audit](./audit.md), [piano](./piano-miglioramento.md), [story](../stories/0087-module-bmad-audit.story.md)
+- [Entry point audit 2026-11-16](../wiki/reference/raccolta-storie-e-requisiti.md#00-index-0e6117235f): [purpose](../wiki/argomenti/documentazione-e-agenti.md#purpose-b767d8ef75), [architecture](../wiki/reference/raccolta-storie-e-requisiti.md#architecture-93fb08bfac), [decision-log](../wiki/reference/raccolta-storie-e-requisiti.md#decision-log-844831935a), [epics](../wiki/reference/raccolta-storie-e-requisiti.md#epics-b7fd8ae987), [brainstorming](../wiki/reference/raccolta-storie-e-requisiti.md#brainstorming-7630b6d385), [audit](../wiki/argomenti/documentazione-e-agenti.md#audit-47e20ca7c9), [piano](../wiki/argomenti/prodotto-e-roadmap.md#piano-miglioramento-de30e1ee26), [story](../wiki/argomenti/storie-aperte.md#0087-module-bmad-audit-c5be213cf7)
 - [README BMAD](./README.md)
-- [Architettura](./architecture/)
-- [Brainstorming](./brainstorming/)
-- [Epiche](./epics/)
+- [Architettura](../wiki/reference/raccolta-storie-e-requisiti.md)
+- [Brainstorming](../wiki/reference/raccolta-storie-e-requisiti.md)
+- [Epiche](../wiki/reference/raccolta-storie-e-requisiti.md)
 - [Stories](../stories/)
 - [Wiki del modulo](../wiki/)
 
 ## Legacy da consultare, non da estendere
 
-- [Integration](../integration/)
-- [Integration storiche](../_integration/)
+- [Integration](../wiki/reference/raccolta-funzionalita.md)
+- [Integration storiche](../wiki/reference/raccolta-funzionalita.md)
 - [Raw/import](../raw/)
-- [Roadmap](../roadmap/)
+- [Roadmap](../wiki/reference/raccolta-storie-e-requisiti.md)
 - [Chat](../chat/)
 - [Traduzioni archiviate](../translations/archive/)
 - [Traduzioni legacy](../translations/legacy/)

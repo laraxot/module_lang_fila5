@@ -9,9 +9,9 @@ use Modules\Xot\Actions\Module\GetModulePathByGeneratorAction;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * @see docs/contracts/get-trans-path-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/get-trans-path-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class GetTransPathAction
 {

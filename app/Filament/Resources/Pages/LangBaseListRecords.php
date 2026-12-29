@@ -6,8 +6,8 @@ namespace Modules\Lang\Filament\Resources\Pages;
 
 use Filament\Actions\Action;
 use Filament\Actions\ActionGroup;
-use LaraZeus\SpatieTranslatable\Actions\LocaleSwitcher;
 use LaraZeus\SpatieTranslatable\Resources\Pages\ListRecords\Concerns\Translatable;
+use Modules\Lang\Filament\Actions\ActiveLocaleSelect;
 use Modules\Xot\Filament\Resources\Pages\XotBaseListRecords;
 
 abstract class LangBaseListRecords extends XotBaseListRecords
@@ -27,7 +27,7 @@ abstract class LangBaseListRecords extends XotBaseListRecords
         // Assicurarsi che tutte le azioni abbiano chiavi stringa
         /** @var array<string, Action|ActionGroup> $actions */
         $actions = [
-            'locale_switcher' => LocaleSwitcher::make(),
+            'locale_switcher' => ActiveLocaleSelect::make(),
         ];
 
         // Aggiungere le azioni parent con chiavi stringa

@@ -14,9 +14,9 @@ use Spatie\QueueableAction\QueueableAction;
  * notifyMissingKey(). The translator adapter (Modules\Lang\Adapters\TranslatorAdapter)
  * delegates to it so the framework-bound singleton stays thin.
  *
- * @see docs/contracts/record-missing-translation-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/record-missing-translation-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class RecordMissingTranslationAction
 {

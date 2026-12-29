@@ -147,7 +147,11 @@ describe('Lang coverage gaps closeout', function (): void {
         Assert::assertSame('<?php throw new Exception("x");', file_get_contents($file));
 
         file_put_contents($file, "<?php\nreturn 'scalar';\n");
+        // Una visita non sostituisce quello che c'e': il file puo' essere a meta' di un'altra scrittura, e rifarlo con la
+        // sola chiave nuova cancellerebbe le altre. Il salvataggio dal pannello, voluto, si'.
         app(SaveTransAction::class)->execute('lang::x.y', 'v');
+        Assert::assertSame("<?php\nreturn 'scalar';\n", file_get_contents($file));
+        app(SaveTransAction::class)->persist('lang::x.y', 'v');
         /** @var array<string, mixed> $loaded */
         $loaded = require $file;
         Assert::assertSame('v', $loaded['y']);

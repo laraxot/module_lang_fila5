@@ -131,12 +131,12 @@ return [
     ],
     'category' => [
         'name' => [
-            'label' => 'Nome Categoria',
+            'label' => 'Nome categoria',
             'placeholder' => 'Inserisci nome categoria',
         ],
     ],
     'test_date' => [
-        'label' => 'Data Test',
+        'label' => 'Data test',
         'placeholder' => 'Seleziona data test',
         'help' => 'Data per il test del sistema',
     ],
@@ -160,13 +160,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Fields',
+            'label' => 'Crea fields',
         ],
         'edit' => [
-            'label' => 'Modifica Fields',
+            'label' => 'Modifica fields',
         ],
         'delete' => [
-            'label' => 'Elimina Fields',
+            'label' => 'Elimina fields',
         ],
     ],
 ];

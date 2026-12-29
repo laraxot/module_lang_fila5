@@ -35,4 +35,4 @@ Il selettore funziona nelle pagine pubbliche Folio/Blade e resta compatibile con
   e `getLanguageUrl()` con fallback.
 - `Modules/Lang/tests/Unit/LangHundredPercentCoverageTest.php` copre gli URL e i dati di vista del widget
   (test «covers changeLanguage urls and view data»).
-- Contratto della vista: [language-switcher-component](../contracts/language-switcher-component.md).
+- Contratto della vista: [language-switcher-component](../contracts/operazioni-generali.md#language-switcher-component-be06a715a4).

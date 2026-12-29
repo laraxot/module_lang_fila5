@@ -3,6273 +3,86 @@ title: "Lang · Funzionalita parte a"
 type: reference
 qmd: "Lang Funzionalita parte a indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Lang · Funzionalita parte a
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [Report: Metodi con nome duplicato nei moduli e nei temi](#duplicate-methods-report-d6ff6cdb6d) · `duplicate-methods-report.md`
-- [Analisi Metodi Duplicati - Modulo Lang](#duplicate-methods-dbc530d328) · `duplicate-methods.md`
-- [Metodi duplicati: Lang](#duplicate-methods-c6d1b33d8d) · `duplicate_methods.md`
-- [Report: Metodi con nome duplicato nei moduli e nei temi](#duplicate-methods-report-df117a1fe3) · `duplicate_methods_report.md`
-- [Audit Traduzioni Inglesi -  nome progetto](#english-translation-4690cceec2) · `english-translation.md`
-- [Enum Translation Pattern - Implementazione Regola Critica](#enum-translation-implementation-8f1370a312) · `enum-translation-implementation.md`
-- [Enum Translation Pattern - Regola Critica](#enum-translation-78804b69e5) · `enum-translation.md`
-- [💡 **Esempi Pratici Modulo Lang - Laraxot**](#examples-cfb2db6f15) · `examples.md`
-- [Regole di Naming per File](#file-naming-rules-775b95674a) · `file-naming-rules.md`
-- [Regole di Naming per File](#file-naming-34b7a23add) · `file-naming.md`
-- [Analisi Approfondita del Modulo Lang](#filosofia-modulo-lang-fe9b8bb27b) · `filosofia-modulo-lang.md`
-- [Lang Service Helper Text Fix](#lang-service-helper-text-fix-c3f8a006de) · `fixes/lang-service-helper-text-fix.md`
-- [Correzioni Errori Sintassi File Traduzione - Gennaio 2025](#fixes-syntaxs-57a1202546) · `fixes-syntaxs.md`
-- [Correzioni Errori Sintassi File Traduzione - Gennaio 2025](#fixesi-sintassi-877f1d7b28) · `fixesi-sintassi.md`
-- [frameworks](#frameworks-9f77f3c979) · `frameworks.md`
-- [Google Translate](#google-translate-83c4fd3120) · `google-translate.md`
-- [html2pdf advanced: puntatore](#advanced-6832084d7e) · `html2pdf/advanced.md`
-- [html2pdf index: puntatore](#index-186cf443ba) · `html2pdf/index.md`
-- [html2pdf laravel: puntatore](#laravel-fcf9868e36) · `html2pdf/laravel.md`
-- [html2pdf styling: puntatore](#styling-b6f1fd2379) · `html2pdf/styling.md`
-- [html2pdf usage: puntatore](#usage-d586d31a41) · `html2pdf/usage.md`
-- [README](#readme-a3d303ad5b) · `integration/README.md`
-- [google_translate](#google-translate-ac6a5fe817) · `integration/google-translate.md`
-- [links](#links-48bae44648) · `integration/links.md`
-- [links01](#links01-4326c6ffef) · `integration/links01.md`
-- [Integrazione di mcamara/laravel-localization](#integration-mc-laravel-localization-42210c7399) · `integration-mc-laravel-localization.md`
-- [Integrazione di mcamara/laravel-localization](#integration-mc-laravel-localization-e3fad37e09) · `integration_mc_laravel_localization.md`
-- [Introducendo Lang](#introduction-f90b081e51) · `introduction.md`
-- [Investigation Translation Pipeline](#investigation-0eabc71487) · `investigation/investigation.md`
-- [Refined Italian Text Audit Report](#italian-text-refined-17eb34b470) · `italian-text-refined.md`
-- [Italian Text in Non-Italian Translation Files - Audit Report](#italian-text-1e9b8423da) · `italian-text.md`
-- [Collegamento alle Traduzioni del Modulo Chart](#lang-link-321cd99265) · `lang-link.md`
-- [Lang Service Helper Text Fix](#lang-service-helper-text-fix-c5594a33fc) · `lang-service-helper-text-fix.md`
-- [Lang Service Helper Text](#lang-service-helper-text-3da2961f8a) · `lang-service-helper-text.md`
-- [LangServiceProvider](#lang-service-provider-backlink-b71f3c990b) · `lang-service-provider-backlink.md`
-- [Miglioramenti LangServiceProvider](#lang-service-provider-improvements-11c10aa31b) · `lang-service-provider-improvements.md`
-- [LangServiceProvider: Analisi e Proposte di Miglioramento](#lang-service-provider-f93d9299c5) · `lang-service-provider.md`
 - [Aggiornamento File di Traduzione Lang Service - 2025-01-06](#lang-service-translation-updates-b6326145ff) · `lang-service-translation-updates-.md`
 - [Aggiornamento File di Traduzione Lang Service - 2025-01-06](#lang-service-translation-updates-aggiornamento-file-traduzio-c8c1af199d) · `lang-service-translation-updates-aggiornamento-file-traduzione.md`
-- [Aggiornamento File di Traduzione Lang Service - 2025-01-06](#lang-service-translation-updates-91be044479) · `lang-service-translation-updates.md`
-- [Collegamento alle Traduzioni del Modulo Chart](#lang-link-26a01fd54d) · `lang_link.md`
-- [Lang Service Helper Text Fix](#lang-service-helper-text-fix-b29f1a1096) · `lang_service_helper_text_fix.md`
+- [Aggiornamento File di Traduzione Lang Service - 2025-01-06](#lang-service-translation-updates-91be044479) · `lang-service-translation-updates.md` · stato draft
 - [LangServiceProvider: Analisi e Proposte di Miglioramento](#lang-service-provider-e886722ddf) · `lang_service_provider.md`
 - [Miglioramenti LangServiceProvider](#lang-service-provider-improvements-f2156f4cdb) · `lang_service_provider_improvements.md`
 - [LangBase Classes - Requisiti e Pattern](#langbase-classes-requirements-942e546081) · `langbase-classes-requirements.md`
-
-<a id="duplicate-methods-report-d6ff6cdb6d"></a>
-
-## Report: Metodi con nome duplicato nei moduli e nei temi
-
-Fonte `duplicate-methods-report.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Report: Metodi con nome duplicato nei moduli e nei temi"
-module: "Lang"
-type: concept
-tags: [REDUNDANCY, ANALYSIS]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "redundancy analysis"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Report: Metodi con nome duplicato nei moduli e nei temi
-
-## Introduzione
-Questo documento elenca i metodi PHP presenti nei sotto‑directory `laravel/Modules` e `laravel/Themes` che compaiono più di una volta nel codicebase.
-L’analisi è stata effettuata mediante **grep** ricorsivo sui file `.php` e il conteggio delle occorrenze è mostrato per ciascun metodo.
-
-## Metodologia
-```bash
-grep -rhE "function\s+[a-zA-Z_][a-zA-Z0-9_]*\s*\(\)" laravel/Modules --include="*.php" | \
-  grep -oE "[a-zA-Z_][a-zA-Z0-9_]*\s*\(\)" | \
-  sed 's/($//' | \
-  sort | \
-  uniq -c | \
-  sort -rn
-```
-
-Il comando restituisce il numero di occorrenze di ogni firma di metodo (`function nome()`).
-Sono stati considerati tutti i metodi pubblici, protetti e privati dichiarati all’interno dei file PHP dei moduli e dei temi.
-
-## Risultati
-Di seguito la classifica dei metodi più frequenti (solo quelli con più di una occorrenza).
-
-| Conteggio | Nome metodo |
-|---------|-------------|
-| 500 | `up` |
-| 467 | `definition` |
-| 463 | `execute` |
-| 320 | `down` |
-| 257 | `getFormSchema` |
-| 208 | `__construct` |
-| 146 | `getHeaderActions` |
-| 144 | `setUp` |
-| 130 | `casts` |
-| 124 | `update` |
-| 117 | `getInfolistSchema` |
-| 116 | `getPages` |
-| 115 | `delete` |
-| 113 | `create` |
-| 107 | `viewAny` |
-| 105 | `view` |
-|  94 | `handle` |
-|  87 | `toArray` |
-|  86 | `mount` |
-|  79 | `restore` |
-|  74 | `getDefaultName` |
-|  71 | `getTableFilters` |
-|  69 | `make` |
-|  68 | `run` |
-|  64 | `fromArray` |
-|  54 | `render` |
-|  53 | `getEloquentQuery` |
-|  34 | `configureEmailVerification` |
-|  30 | `table` |
-|  29 | `getForms` |
-|  25 | `getModel` |
-|  23 | `getLabel` |
-|  22 | `getTableHeaderActions` |
-|  22 | `fillForms` |
-|  22 | `boot` |
-|  21 | `save` |
-
-### Osservazioni
-1. **Metodi di ciclo di vita diEloquent/Doctrine** (`up`, `down`, `boot`, `__construct`) sono presenti in quasi tutti i modelli e le classi di migrazione; la loro abbondanza è prevista dal design del framework Laravel.
-2. **Metodi di query e risposta** (`getFormSchema`, `getTableSchema`, `getRelations`) compaiono frequentemente nelle classi di repository e dei controller, riflettendo un modello di “*builder*” riutilizzabile.
-3. Alcuni metodi come `definition`, `execute` e `handle` sono usati internamente da Laravel per definire comandi Artisan e per la gestione di eventi; la loro presenza multipla è intenzionale.
-4. Metodi più specifici del dominio (es. `up`, `down` nelle migrazioni, `mount` nei componenti Livewire, `restore` nelle classi di recupero) mostrano una distribuzione regolare ma non emergono duplicati *inaspettati* al di fuori della struttura di Laravel.
-
-## Conclusioni
-- Non sono emersi **metodi con nome duplicato** che violino le convenzioni di Laravel; tutti i nomi ricorrenti sono parte integrante dell’architettura del framework.
-- La presenza multipla di metodi come `up`, `definition` e `execute` è **prevista** e non indica errori di progettazione.
-- Per future revisioni del codice, potrebbe essere utile:
-  1. **Documentare** le classi che sovrascrivono metodi Laravel con intenti specifici, aggiungendo commenti esplicativi.
-  2. **Rinominare** eventuali metodi custom che coincidentalmente condividono nomi generici di Laravel per evitare ambiguità (es.: `up` potrebbe essere stato scelto come nome custom in qualche modulo; verificare se necessario).
-  3. **Implementare** un piccolo script di linting che evidenzi override non documentati di metodi del nucleo.
-
-## Allegati
-- `docs/duplicate_methods_report.md` (questo file)
-- Script di ricerca (`find_duplicate_methods.sh`) disponibile in `bashscripts/` per replicare l’analisi.
-
-
-<a id="duplicate-methods-dbc530d328"></a>
-
-## Analisi Metodi Duplicati - Modulo Lang
-
-Fonte `duplicate-methods.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Analisi Metodi Duplicati - Modulo Lang"
-module: "Lang"
-type: concept
-tags: [migrazione, filament]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migrazione filament"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Analisi Metodi Duplicati - Modulo Lang
-
-**Totale Gruppi di Duplicati**:
-
-## Sommario Esecutivo
-
-Questo documento identifica i metodi duplicati nel modulo **Lang** che potrebbero beneficiare di refactoring.
-
-### Statistiche
-
-| Tipo Refactoring | Conteggio |
-|------------------|----------:|
-| **Trait** | 0 |
-| **Base Class** | 0 |
-| **Interface** | 6 |
-| **Altro** | 1 |
-
-## Dettaglio Metodi Duplicati
-
-### 1. Metodo: `linkable`
-
-**Tipo Refactoring**: `Interface` | **Complessità**: 🟢 Low | **Confidenza**: ✅ 100%
-
-**Trovato in  file2 file**:
-
-- `Post::linkable` - [Modules/Lang/app/Models/Post.php:183](Modules/Lang/app/Models/Post.php)
-- `NotifyTheme::linkable` - [Modules/Notify/app/Models/NotifyTheme.php:179](Modules/Notify/app/Models/NotifyTheme.php) (Modulo: Notify)
-
-**Signature**:
-```php
-public function linkable(): void
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (2 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Contratto chiaro tra moduli
-- Flessibilità implementativa
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Procedere con refactoring** - Alta confidenza e bassa complessità rendono questa ottimizzazione sicura.
-
----
-
-### 2. Metodo: `trans`
-
-**Tipo Refactoring**: `Interface` | **Complessità**: 🟢 Low | **Confidenza**: ⚠️ 66%
-
-**Trovato in  file3 file**:
-
-- `TransArrayAction::trans` - [Modules/Lang/app/Actions/TransArrayAction.php:44](Modules/Lang/app/Actions/TransArrayAction.php)
-- `TransCollectionAction::trans` - [Modules/Lang/app/Actions/TransCollectionAction.php:43](Modules/Lang/app/Actions/TransCollectionAction.php)
-- `TenantService::trans` - [Modules/Tenant/app/Services/TenantService.php:347](Modules/Tenant/app/Services/TenantService.php) (Modulo: Tenant)
-
-**Signature**:
-```php
-public function trans(mixed $item): string
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (3 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Contratto chiaro tra moduli
-- Flessibilità implementativa
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Valutare attentamente** - Analizzare le implementazioni specifiche prima di procedere.
-
----
-
-### 3. Metodo: `getSlugOptions`
-
-**Tipo Refactoring**: `Pattern` | **Complessità**: 🔴 High | **Confidenza**: ⚠️ 50%
-
-**Trovato in  file4 file**:
-
-- `Ticket::getSlugOptions` - [Modules/Project/app/Models/Ticket.php:234](Modules/Project/app/Models/Ticket.php) (Modulo: progetto corrente)
-- `Post::getSlugOptions` - [Modules/Lang/app/Models/Post.php:174](Modules/Lang/app/Models/Post.php)
-- `MailTemplate::getSlugOptions` - [Modules/Notify/app/Models/MailTemplate.php:112](Modules/Notify/app/Models/MailTemplate.php) (Modulo: Notify)
-- `BaseTenant::getSlugOptions` - [Modules/User/app/Models/BaseTenant.php:59](Modules/User/app/Models/BaseTenant.php) (Modulo: User)
-
-**Signature**:
-```php
-public function getSlugOptions(): SlugOptions
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (4 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-
-##### ⚠️ Rischi e Considerazioni
-
-- Complessità elevata del refactoring
-- Possibili breaking changes
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Valutare attentamente** - Analizzare le implementazioni specifiche prima di procedere.
-
----
-
-### 4. Metodo: `getRows`
-
-**Tipo Refactoring**: `Interface` | **Complessità**: 🟢 Low | **Confidenza**: ❌ 38%
-
-**Trovato in  file18 file**:
-
-- `Attachment::getRows` - [Modules/Cms/app/Models/Attachment.php:132](Modules/Cms/app/Models/Attachment.php) (Modulo: Cms)
-- `Conf::getRows` - [Modules/Cms/app/Models/Conf.php:37](Modules/Cms/app/Models/Conf.php) (Modulo: Cms)
-- `Menu::getRows` - [Modules/Cms/app/Models/Menu.php:177](Modules/Cms/app/Models/Menu.php) (Modulo: Cms)
-- `Module::getRows` - [Modules/Cms/app/Models/Module.php:45](Modules/Cms/app/Models/Module.php) (Modulo: Cms)
-- `Page::getRows` - [Modules/Cms/app/Models/Page.php:113](Modules/Cms/app/Models/Page.php) (Modulo: Cms)
-- `PageContent::getRows` - [Modules/Cms/app/Models/PageContent.php:82](Modules/Cms/app/Models/PageContent.php) (Modulo: Cms)
-- `Section::getRows` - [Modules/Cms/app/Models/Section.php:99](Modules/Cms/app/Models/Section.php) (Modulo: Cms)
-- `Comune::getRows` - [Modules/Geo/app/Models/Comune.php:124](Modules/Geo/app/Models/Comune.php) (Modulo: Geo)
-- `Locality::getRows` - [Modules/Geo/app/Models/Locality.php:70](Modules/Geo/app/Models/Locality.php) (Modulo: Geo)
-- `Province::getRows` - [Modules/Geo/app/Models/Province.php:51](Modules/Geo/app/Models/Province.php) (Modulo: Geo)
-- `Region::getRows` - [Modules/Geo/app/Models/Region.php:63](Modules/Geo/app/Models/Region.php) (Modulo: Geo)
-- `TranslationFile::getRows` - [Modules/Lang/app/Models/TranslationFile.php:100](Modules/Lang/app/Models/TranslationFile.php)
-- `Domain::getRows` - [Modules/Tenant/app/Models/Domain.php:41](Modules/Tenant/app/Models/Domain.php) (Modulo: Tenant)
-- `TestSushiModel::getRows` - [Modules/Tenant/app/Models/TestSushiModel.php:98](Modules/Tenant/app/Models/TestSushiModel.php) (Modulo: Tenant)
-- `SocialProvider::getRows` - [Modules/User/app/Models/SocialProvider.php:98](Modules/User/app/Models/SocialProvider.php) (Modulo: User)
-- `InformationSchemaTable::getRows` - [Modules/Xot/app/Models/InformationSchemaTable.php:137](Modules/Xot/app/Models/InformationSchemaTable.php) (Modulo: Xot)
-- `Log::getRows` - [Modules/Xot/app/Models/Log.php:66](Modules/Xot/app/Models/Log.php) (Modulo: Xot)
-- `Module::getRows` - [Modules/Xot/app/Models/Module.php:56](Modules/Xot/app/Models/Module.php) (Modulo: Xot)
-
-**Signature**:
-```php
-public function getRows(): array
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (18 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Contratto chiaro tra moduli
-- Flessibilità implementativa
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Analisi manuale richiesta** - Le differenze tra le implementazioni potrebbero essere significative.
-
----
-
-### 5. Metodo: `casts`
-
-**Tipo Refactoring**: `Interface` | **Complessità**: 🟢 Low | **Confidenza**: ❌ 33%
-
-**Trovato in  file105 file**:
-
-- `BaseModel::casts` - [Modules/Activity/app/Models/BaseModel.php:56](Modules/Activity/app/Models/BaseModel.php) (Modulo: Activity)
-- `Article::casts` - [Modules/Blog/app/Models/Article.php:273](Modules/Blog/app/Models/Article.php) (Modulo: Blog)
-- `Banner::casts` - [Modules/Blog/app/Models/Banner.php:196](Modules/Blog/app/Models/Banner.php) (Modulo: Blog)
-- `BaseModel::casts` - [Modules/Blog/app/Models/BaseModel.php:65](Modules/Blog/app/Models/BaseModel.php) (Modulo: Blog)
-- `BaseMorphPivot::casts` - [Modules/Blog/app/Models/BaseMorphPivot.php:57](Modules/Blog/app/Models/BaseMorphPivot.php) (Modulo: Blog)
-- `BasePivot::casts` - [Modules/Blog/app/Models/BasePivot.php:51](Modules/Blog/app/Models/BasePivot.php) (Modulo: Blog)
-- `BaseTreeModel::casts` - [Modules/Blog/app/Models/BaseTreeModel.php:55](Modules/Blog/app/Models/BaseTreeModel.php) (Modulo: Blog)
-- `Category::casts` - [Modules/Blog/app/Models/Category.php:200](Modules/Blog/app/Models/Category.php) (Modulo: Blog)
-- `Menu::casts` - [Modules/Blog/app/Models/Menu.php:148](Modules/Blog/app/Models/Menu.php) (Modulo: Blog)
-- `Taggable::casts` - [Modules/Blog/app/Models/Taggable.php:135](Modules/Blog/app/Models/Taggable.php) (Modulo: Blog)
-- `Attachment::casts` - [Modules/Cms/app/Models/Attachment.php:144](Modules/Cms/app/Models/Attachment.php) (Modulo: Cms)
-- `BaseModel::casts` - [Modules/Cms/app/Models/BaseModel.php:60](Modules/Cms/app/Models/BaseModel.php) (Modulo: Cms)
-- `BaseModelLang::casts` - [Modules/Cms/app/Models/BaseModelLang.php:58](Modules/Cms/app/Models/BaseModelLang.php) (Modulo: Cms)
-- `BaseMorphPivot::casts` - [Modules/Cms/app/Models/BaseMorphPivot.php:56](Modules/Cms/app/Models/BaseMorphPivot.php) (Modulo: Cms)
-- `BasePivot::casts` - [Modules/Cms/app/Models/BasePivot.php:52](Modules/Cms/app/Models/BasePivot.php) (Modulo: Cms)
-- `BaseTreeModel::casts` - [Modules/Cms/app/Models/BaseTreeModel.php:163](Modules/Cms/app/Models/BaseTreeModel.php) (Modulo: Cms)
-- `Menu::casts` - [Modules/Cms/app/Models/Menu.php:190](Modules/Cms/app/Models/Menu.php) (Modulo: Cms)
-- `Page::casts` - [Modules/Cms/app/Models/Page.php:123](Modules/Cms/app/Models/Page.php) (Modulo: Cms)
-- `PageContent::casts` - [Modules/Cms/app/Models/PageContent.php:104](Modules/Cms/app/Models/PageContent.php) (Modulo: Cms)
-- `Section::casts` - [Modules/Cms/app/Models/Section.php:84](Modules/Cms/app/Models/Section.php) (Modulo: Cms)
-- `BaseModel::casts` - [Modules/Comment/app/Models/BaseModel.php:44](Modules/Comment/app/Models/BaseModel.php) (Modulo: Comment)
-- `BaseMorphPivot::casts` - [Modules/Comment/app/Models/BaseMorphPivot.php:54](Modules/Comment/app/Models/BaseMorphPivot.php) (Modulo: Comment)
-- `BasePivot::casts` - [Modules/Comment/app/Models/BasePivot.php:41](Modules/Comment/app/Models/BasePivot.php) (Modulo: Comment)
-- `Activity::casts` - [Modules/Project/app/Models/Activity.php:50](Modules/Project/app/Models/Activity.php) (Modulo: progetto corrente)
-- `BaseModel::casts` - [Modules/Project/app/Models/BaseModel.php:47](Modules/Project/app/Models/BaseModel.php) (Modulo: progetto corrente)
-- `BasePivot::casts` - [Modules/Project/app/Models/BasePivot.php:49](Modules/Project/app/Models/BasePivot.php) (Modulo: progetto corrente)
-- `Category::casts` - [Modules/Project/app/Models/Category.php:117](Modules/Project/app/Models/Category.php) (Modulo: progetto corrente)
-- `Faq::casts` - [Modules/Project/app/Models/Faq.php:63](Modules/Project/app/Models/Faq.php) (Modulo: progetto corrente)
-- `FaqCategory::casts` - [Modules/Project/app/Models/FaqCategory.php:67](Modules/Project/app/Models/FaqCategory.php) (Modulo: progetto corrente)
-- `PushSubscription::casts` - [Modules/Project/app/Models/PushSubscription.php:58](Modules/Project/app/Models/PushSubscription.php) (Modulo: progetto corrente)
-- `Ticket::casts` - [Modules/Project/app/Models/Ticket.php:188](Modules/Project/app/Models/Ticket.php) (Modulo: progetto corrente)
-- `TicketCategory::casts` - [Modules/Project/app/Models/TicketCategory.php:51](Modules/Project/app/Models/TicketCategory.php) (Modulo: progetto corrente)
-- `BaseModel::casts` - [Modules/Gdpr/app/Models/BaseModel.php:58](Modules/Gdpr/app/Models/BaseModel.php) (Modulo: Gdpr)
-- `BaseMorphPivot::casts` - [Modules/Gdpr/app/Models/BaseMorphPivot.php:67](Modules/Gdpr/app/Models/BaseMorphPivot.php) (Modulo: Gdpr)
-- `BasePivot::casts` - [Modules/Gdpr/app/Models/BasePivot.php:47](Modules/Gdpr/app/Models/BasePivot.php) (Modulo: Gdpr)
-- `Address::casts` - [Modules/Geo/app/Models/Address.php:190](Modules/Geo/app/Models/Address.php) (Modulo: Geo)
-- `BaseModel::casts` - [Modules/Geo/app/Models/BaseModel.php:59](Modules/Geo/app/Models/BaseModel.php) (Modulo: Geo)
-- `BaseMorphPivot::casts` - [Modules/Geo/app/Models/BaseMorphPivot.php:59](Modules/Geo/app/Models/BaseMorphPivot.php) (Modulo: Geo)
-- `BasePivot::casts` - [Modules/Geo/app/Models/BasePivot.php:45](Modules/Geo/app/Models/BasePivot.php) (Modulo: Geo)
-- `Comune::casts` - [Modules/Geo/app/Models/Comune.php:131](Modules/Geo/app/Models/Comune.php) (Modulo: Geo)
-- `Locality::casts` - [Modules/Geo/app/Models/Locality.php:53](Modules/Geo/app/Models/Locality.php) (Modulo: Geo)
-- `Location::casts` - [Modules/Geo/app/Models/Location.php:89](Modules/Geo/app/Models/Location.php) (Modulo: Geo)
-- `Place::casts` - [Modules/Geo/app/Models/Place.php:117](Modules/Geo/app/Models/Place.php) (Modulo: Geo)
-- `BaseModel::casts` - [Modules/Job/app/Models/BaseModel.php:74](Modules/Job/app/Models/BaseModel.php) (Modulo: Job)
-- `BaseMorphPivot::casts` - [Modules/Job/app/Models/BaseMorphPivot.php:56](Modules/Job/app/Models/BaseMorphPivot.php) (Modulo: Job)
-- `Export::casts` - [Modules/Job/app/Models/Export.php:77](Modules/Job/app/Models/Export.php) (Modulo: Job)
-- `FailedImportRow::casts` - [Modules/Job/app/Models/FailedImportRow.php:81](Modules/Job/app/Models/FailedImportRow.php) (Modulo: Job)
-- `FailedJob::casts` - [Modules/Job/app/Models/FailedJob.php:81](Modules/Job/app/Models/FailedJob.php) (Modulo: Job)
-- `Import::casts` - [Modules/Job/app/Models/Import.php:120](Modules/Job/app/Models/Import.php) (Modulo: Job)
-- `Job::casts` - [Modules/Job/app/Models/Job.php:134](Modules/Job/app/Models/Job.php) (Modulo: Job)
-- `JobBatch::casts` - [Modules/Job/app/Models/JobBatch.php:182](Modules/Job/app/Models/JobBatch.php) (Modulo: Job)
-- `JobManager::casts` - [Modules/Job/app/Models/JobManager.php:163](Modules/Job/app/Models/JobManager.php) (Modulo: Job)
-- `Result::casts` - [Modules/Job/app/Models/Result.php:111](Modules/Job/app/Models/Result.php) (Modulo: Job)
-- `Schedule::casts` - [Modules/Job/app/Models/Schedule.php:209](Modules/Job/app/Models/Schedule.php) (Modulo: Job)
-- `ScheduleHistory::casts` - [Modules/Job/app/Models/ScheduleHistory.php:129](Modules/Job/app/Models/ScheduleHistory.php) (Modulo: Job)
-- `Task::casts` - [Modules/Job/app/Models/Task.php:355](Modules/Job/app/Models/Task.php) (Modulo: Job)
-- `TaskComment::casts` - [Modules/Job/app/Models/TaskComment.php:57](Modules/Job/app/Models/TaskComment.php) (Modulo: Job)
-- `BaseModel::casts` - [Modules/Lang/app/Models/BaseModel.php:63](Modules/Lang/app/Models/BaseModel.php)
-- `BaseModelLang::casts` - [Modules/Lang/app/Models/BaseModelLang.php:71](Modules/Lang/app/Models/BaseModelLang.php)
-- `BaseMorphPivot::casts` - [Modules/Lang/app/Models/BaseMorphPivot.php:55](Modules/Lang/app/Models/BaseMorphPivot.php)
-- `Post::casts` - [Modules/Lang/app/Models/Post.php:292](Modules/Lang/app/Models/Post.php)
-- `TranslationFile::casts` - [Modules/Lang/app/Models/TranslationFile.php:90](Modules/Lang/app/Models/TranslationFile.php)
-- `BaseModel::casts` - [Modules/Media/app/Models/BaseModel.php:61](Modules/Media/app/Models/BaseModel.php) (Modulo: Media)
-- `Media::casts` - [Modules/Media/app/Models/Media.php:340](Modules/Media/app/Models/Media.php) (Modulo: Media)
-- `BaseModel::casts` - [Modules/Notify/app/Models/BaseModel.php:60](Modules/Notify/app/Models/BaseModel.php) (Modulo: Notify)
-- `BaseMorphPivot::casts` - [Modules/Notify/app/Models/BaseMorphPivot.php:56](Modules/Notify/app/Models/BaseMorphPivot.php) (Modulo: Notify)
-- `BasePivot::casts` - [Modules/Notify/app/Models/BasePivot.php:52](Modules/Notify/app/Models/BasePivot.php) (Modulo: Notify)
-- `Contact::casts` - [Modules/Notify/app/Models/Contact.php:179](Modules/Notify/app/Models/Contact.php) (Modulo: Notify)
-- `MailTemplate::casts` - [Modules/Notify/app/Models/MailTemplate.php:100](Modules/Notify/app/Models/MailTemplate.php) (Modulo: Notify)
-- `MailTemplateLog::casts` - [Modules/Notify/app/Models/MailTemplateLog.php:68](Modules/Notify/app/Models/MailTemplateLog.php) (Modulo: Notify)
-- `MailTemplateVersion::casts` - [Modules/Notify/app/Models/MailTemplateVersion.php:132](Modules/Notify/app/Models/MailTemplateVersion.php) (Modulo: Notify)
-- `Notification::casts` - [Modules/Notify/app/Models/Notification.php:114](Modules/Notify/app/Models/Notification.php) (Modulo: Notify)
-- `NotificationLog::casts` - [Modules/Notify/app/Models/NotificationLog.php:83](Modules/Notify/app/Models/NotificationLog.php) (Modulo: Notify)
-- `NotificationTemplate::casts` - [Modules/Notify/app/Models/NotificationTemplate.php:120](Modules/Notify/app/Models/NotificationTemplate.php) (Modulo: Notify)
-- `NotificationTemplateVersion::casts` - [Modules/Notify/app/Models/NotificationTemplateVersion.php:67](Modules/Notify/app/Models/NotificationTemplateVersion.php) (Modulo: Notify)
-- `NotifyTheme::casts` - [Modules/Notify/app/Models/NotifyTheme.php:186](Modules/Notify/app/Models/NotifyTheme.php) (Modulo: Notify)
-- `BaseModel::casts` - [Modules/Rating/app/Models/BaseModel.php:55](Modules/Rating/app/Models/BaseModel.php) (Modulo: Rating)
-- `BaseMorphPivot::casts` - [Modules/Rating/app/Models/BaseMorphPivot.php:59](Modules/Rating/app/Models/BaseMorphPivot.php) (Modulo: Rating)
-- `Rating::casts` - [Modules/Rating/app/Models/Rating.php:132](Modules/Rating/app/Models/Rating.php) (Modulo: Rating)
-- `BaseModel::casts` - [Modules/Tenant/app/Models/BaseModel.php:61](Modules/Tenant/app/Models/BaseModel.php) (Modulo: Tenant)
-- `Tenant::casts` - [Modules/Tenant/app/Models/Tenant.php:93](Modules/Tenant/app/Models/Tenant.php) (Modulo: Tenant)
-- `TestSushiModel::casts` - [Modules/Tenant/app/Models/TestSushiModel.php:127](Modules/Tenant/app/Models/TestSushiModel.php) (Modulo: Tenant)
-- `name::casts` - [Modules/User/app/Models/Authentication.php:74](Modules/User/app/Models/Authentication.php) (Modulo: User)
-- `AuthenticationLog::casts` - [Modules/User/app/Models/AuthenticationLog.php:62](Modules/User/app/Models/AuthenticationLog.php) (Modulo: User)
-- `BaseModel::casts` - [Modules/User/app/Models/BaseModel.php:58](Modules/User/app/Models/BaseModel.php) (Modulo: User)
-- `BaseMorphPivot::casts` - [Modules/User/app/Models/BaseMorphPivot.php:65](Modules/User/app/Models/BaseMorphPivot.php) (Modulo: User)
-- `BasePivot::casts` - [Modules/User/app/Models/BasePivot.php:49](Modules/User/app/Models/BasePivot.php) (Modulo: User)
-- `BaseProfile::casts` - [Modules/User/app/Models/BaseProfile.php:169](Modules/User/app/Models/BaseProfile.php) (Modulo: User)
-- `BaseUser::casts` - [Modules/User/app/Models/BaseUser.php:85](Modules/User/app/Models/BaseUser.php) (Modulo: User)
-- `BaseUuidModel::casts` - [Modules/User/app/Models/BaseUuidModel.php:59](Modules/User/app/Models/BaseUuidModel.php) (Modulo: User)
-- `Device::casts` - [Modules/User/app/Models/Device.php:60](Modules/User/app/Models/Device.php) (Modulo: User)
-- `DeviceUser::casts` - [Modules/User/app/Models/DeviceUser.php:100](Modules/User/app/Models/DeviceUser.php) (Modulo: User)
-- `ModelHasRole::casts` - [Modules/User/app/Models/ModelHasRole.php:75](Modules/User/app/Models/ModelHasRole.php) (Modulo: User)
-- `Notification::casts` - [Modules/User/app/Models/Notification.php:80](Modules/User/app/Models/Notification.php) (Modulo: User)
-- `OauthAccessToken::casts` - [Modules/User/app/Models/OauthAccessToken.php:57](Modules/User/app/Models/OauthAccessToken.php) (Modulo: User)
-- `OauthClient::casts` - [Modules/User/app/Models/OauthClient.php:62](Modules/User/app/Models/OauthClient.php) (Modulo: User)
-- `PermissionRole::casts` - [Modules/User/app/Models/PermissionRole.php:53](Modules/User/app/Models/PermissionRole.php) (Modulo: User)
-- `SocialProvider::casts` - [Modules/User/app/Models/SocialProvider.php:105](Modules/User/app/Models/SocialProvider.php) (Modulo: User)
-- `Team::casts` - [Modules/User/app/Models/Team.php:34](Modules/User/app/Models/Team.php) (Modulo: User)
-- `Tenant::casts` - [Modules/User/app/Models/Tenant.php:45](Modules/User/app/Models/Tenant.php) (Modulo: User)
-- `BaseExtra::casts` - [Modules/Xot/app/Models/BaseExtra.php:80](Modules/Xot/app/Models/BaseExtra.php) (Modulo: Xot)
-- `BaseModel::casts` - [Modules/Xot/app/Models/BaseModel.php:55](Modules/Xot/app/Models/BaseModel.php) (Modulo: Xot)
-- `BaseMorphPivot::casts` - [Modules/Xot/app/Models/BaseMorphPivot.php:99](Modules/Xot/app/Models/BaseMorphPivot.php) (Modulo: Xot)
-- `Log::casts` - [Modules/Xot/app/Models/Log.php:91](Modules/Xot/app/Models/Log.php) (Modulo: Xot)
-- `Module::casts` - [Modules/Xot/app/Models/Module.php:81](Modules/Xot/app/Models/Module.php) (Modulo: Xot)
-
-**Signature**:
-```php
-protected function casts(): array
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (105 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Contratto chiaro tra moduli
-- Flessibilità implementativa
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Analisi manuale richiesta** - Le differenze tra le implementazioni potrebbero essere significative.
-
----
-
-### 6. Metodo: `get`
-
-**Tipo Refactoring**: `Interface` | **Complessità**: 🟢 Low | **Confidenza**: ❌ 33%
-
-**Trovato in  file3 file**:
-
-- `TranslatorService::get` - [Modules/Lang/app/Services/TranslatorService.php:28](Modules/Lang/app/Services/TranslatorService.php)
-- `SubtitleService::get` - [Modules/Media/app/Services/SubtitleService.php:105](Modules/Media/app/Services/SubtitleService.php) (Modulo: Media)
-- `MetatagService::get` - [Modules/Seo/app/Services/MetatagService.php:30](Modules/Seo/app/Services/MetatagService.php) (Modulo: Seo)
-
-**Signature**:
-```php
-public function get($key, array $replace = [], $locale = null, $fallback = true): void
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (3 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Contratto chiaro tra moduli
-- Flessibilità implementativa
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Analisi manuale richiesta** - Le differenze tra le implementazioni potrebbero essere significative.
-
----
-
-### 7. Metodo: `execute`
-
-**Tipo Refactoring**: `Interface` | **Complessità**: 🟢 Low | **Confidenza**: ❌ 9%
-
-**Trovato in  file62 file**:
-
-- `CompletionAction::execute` - [Modules/AI/app/Actions/CompletionAction.php:18](Modules/AI/app/Actions/CompletionAction.php) (Modulo: AI)
-- `BasicSentimentAnalyzer::execute` - [Modules/AI/app/Actions/SentimentAction.php:91](Modules/AI/app/Actions/SentimentAction.php) (Modulo: AI)
-- `LogActivityAction::execute` - [Modules/Activity/app/Actions/LogActivityAction.php:31](Modules/Activity/app/Actions/LogActivityAction.php) (Modulo: Activity)
-- `LogModelCreatedAction::execute` - [Modules/Activity/app/Actions/LogModelCreatedAction.php:28](Modules/Activity/app/Actions/LogModelCreatedAction.php) (Modulo: Activity)
-- `LogModelDeletedAction::execute` - [Modules/Activity/app/Actions/LogModelDeletedAction.php:28](Modules/Activity/app/Actions/LogModelDeletedAction.php) (Modulo: Activity)
-- `LogModelUpdatedAction::execute` - [Modules/Activity/app/Actions/LogModelUpdatedAction.php:28](Modules/Activity/app/Actions/LogModelUpdatedAction.php) (Modulo: Activity)
-- `LogUserLoginAction::execute` - [Modules/Activity/app/Actions/LogUserLoginAction.php:26](Modules/Activity/app/Actions/LogUserLoginAction.php) (Modulo: Activity)
-- `LogUserLogoutAction::execute` - [Modules/Activity/app/Actions/LogUserLogoutAction.php:26](Modules/Activity/app/Actions/LogUserLogoutAction.php) (Modulo: Activity)
-- `ImportFromNewsApi::execute` - [Modules/Blog/app/Actions/ImportFromNewsApi.php:20](Modules/Blog/app/Actions/ImportFromNewsApi.php) (Modulo: Blog)
-- `GetStyleClassAction::execute` - [Modules/Cms/app/Actions/GetStyleClassAction.php:15](Modules/Cms/app/Actions/GetStyleClassAction.php) (Modulo: Cms)
-- `GetViewThemeByViewAction::execute` - [Modules/Cms/app/Actions/GetViewThemeByViewAction.php:13](Modules/Cms/app/Actions/GetViewThemeByViewAction.php) (Modulo: Cms)
-- `SaveFooterConfigAction::execute` - [Modules/Cms/app/Actions/SaveFooterConfigAction.php:14](Modules/Cms/app/Actions/SaveFooterConfigAction.php) (Modulo: Cms)
-- `SaveHeadernavConfigAction::execute` - [Modules/Cms/app/Actions/SaveHeadernavConfigAction.php:12](Modules/Cms/app/Actions/SaveHeadernavConfigAction.php) (Modulo: Cms)
-- `ChangeStatus::execute` - [Modules/Project/app/Actions/ChangeStatus.php:12](Modules/Project/app/Actions/ChangeStatus.php) (Modulo: progetto corrente)
-- `GenerateTicketsAction::execute` - [Modules/Project/app/Actions/GenerateTicketsAction.php:24](Modules/Project/app/Actions/GenerateTicketsAction.php) (Modulo: progetto corrente)
-- `CalculateDistanceAction::execute` - [Modules/Geo/app/Actions/CalculateDistanceAction.php:47](Modules/Geo/app/Actions/CalculateDistanceAction.php) (Modulo: Geo)
-- `ClusterLocationsAction::execute` - [Modules/Geo/app/Actions/ClusterLocationsAction.php:25](Modules/Geo/app/Actions/ClusterLocationsAction.php) (Modulo: Geo)
-- `FilterCoordinatesAction::execute` - [Modules/Geo/app/Actions/FilterCoordinatesAction.php:29](Modules/Geo/app/Actions/FilterCoordinatesAction.php) (Modulo: Geo)
-- `FilterCoordinatesInRadius::execute` - [Modules/Geo/app/Actions/FilterCoordinatesInRadius.php:15](Modules/Geo/app/Actions/FilterCoordinatesInRadius.php) (Modulo: Geo)
-- `FilterCoordinatesInRadiusAction::execute` - [Modules/Geo/app/Actions/FilterCoordinatesInRadiusAction.php:31](Modules/Geo/app/Actions/FilterCoordinatesInRadiusAction.php) (Modulo: Geo)
-- `FormatCoordinatesAction::execute` - [Modules/Geo/app/Actions/FormatCoordinatesAction.php:11](Modules/Geo/app/Actions/FormatCoordinatesAction.php) (Modulo: Geo)
-- `GetAddressDataFromFullAddressAction::execute` - [Modules/Geo/app/Actions/GetAddressDataFromFullAddressAction.php:36](Modules/Geo/app/Actions/GetAddressDataFromFullAddressAction.php) (Modulo: Geo)
-- `GetBoundingBoxAction::execute` - [Modules/Geo/app/Actions/GetBoundingBoxAction.php:12](Modules/Geo/app/Actions/GetBoundingBoxAction.php) (Modulo: Geo)
-- `GetCoordinatesAction::execute` - [Modules/Geo/app/Actions/GetCoordinatesAction.php:23](Modules/Geo/app/Actions/GetCoordinatesAction.php) (Modulo: Geo)
-- `GetCoordinatesByAddressAction::execute` - [Modules/Geo/app/Actions/GetCoordinatesByAddressAction.php:13](Modules/Geo/app/Actions/GetCoordinatesByAddressAction.php) (Modulo: Geo)
-- `OptimizeRouteAction::execute` - [Modules/Geo/app/Actions/OptimizeRouteAction.php:25](Modules/Geo/app/Actions/OptimizeRouteAction.php) (Modulo: Geo)
-- `UpdateCoordinatesAction::execute` - [Modules/Geo/app/Actions/UpdateCoordinatesAction.php:24](Modules/Geo/app/Actions/UpdateCoordinatesAction.php) (Modulo: Geo)
-- `ValidateCoordinatesAction::execute` - [Modules/Geo/app/Actions/ValidateCoordinatesAction.php:9](Modules/Geo/app/Actions/ValidateCoordinatesAction.php) (Modulo: Geo)
-- `DummyAction::execute` - [Modules/Job/app/Actions/DummyAction.php:16](Modules/Job/app/Actions/DummyAction.php) (Modulo: Job)
-- `ExecuteTaskAction::execute` - [Modules/Job/app/Actions/ExecuteTaskAction.php:12](Modules/Job/app/Actions/ExecuteTaskAction.php) (Modulo: Job)
-- `GetTaskCommandsAction::execute` - [Modules/Job/app/Actions/GetTaskCommandsAction.php:16](Modules/Job/app/Actions/GetTaskCommandsAction.php) (Modulo: Job)
-- `GetTaskFrequenciesAction::execute` - [Modules/Job/app/Actions/GetTaskFrequenciesAction.php:17](Modules/Job/app/Actions/GetTaskFrequenciesAction.php) (Modulo: Job)
-- `GetAllModuleTranslationAction::execute` - [Modules/Lang/app/Actions/GetAllModuleTranslationAction.php:20](Modules/Lang/app/Actions/GetAllModuleTranslationAction.php)
-- `GetAllTranslationAction::execute` - [Modules/Lang/app/Actions/GetAllTranslationAction.php:20](Modules/Lang/app/Actions/GetAllTranslationAction.php)
-- `GetTransPathAction::execute` - [Modules/Lang/app/Actions/GetTransPathAction.php:20](Modules/Lang/app/Actions/GetTransPathAction.php)
-- `PublishTranslationAction::execute` - [Modules/Lang/app/Actions/PublishTranslationAction.php:21](Modules/Lang/app/Actions/PublishTranslationAction.php)
-- `ReadTranslationFileAction::execute` - [Modules/Lang/app/Actions/ReadTranslationFileAction.php:22](Modules/Lang/app/Actions/ReadTranslationFileAction.php)
-- `SaveTransAction::execute` - [Modules/Lang/app/Actions/SaveTransAction.php:21](Modules/Lang/app/Actions/SaveTransAction.php)
-- `SyncTranslationsAction::execute` - [Modules/Lang/app/Actions/SyncTranslationsAction.php:23](Modules/Lang/app/Actions/SyncTranslationsAction.php)
-- `TransArrayAction::execute` - [Modules/Lang/app/Actions/TransArrayAction.php:25](Modules/Lang/app/Actions/TransArrayAction.php)
-- `TransCollectionAction::execute` - [Modules/Lang/app/Actions/TransCollectionAction.php:26](Modules/Lang/app/Actions/TransCollectionAction.php)
-- `WriteTranslationFileAction::execute` - [Modules/Lang/app/Actions/WriteTranslationFileAction.php:29](Modules/Lang/app/Actions/WriteTranslationFileAction.php)
-- `GetAttachmentsSchemaAction::execute` - [Modules/Media/app/Actions/GetAttachmentsSchemaAction.php:36](Modules/Media/app/Actions/GetAttachmentsSchemaAction.php) (Modulo: Media)
-- `SaveAttachmentsAction::execute` - [Modules/Media/app/Actions/SaveAttachmentsAction.php:17](Modules/Media/app/Actions/SaveAttachmentsAction.php) (Modulo: Media)
-- `BuildMailMessageAction::execute` - [Modules/Notify/app/Actions/BuildMailMessageAction.php:21](Modules/Notify/app/Actions/BuildMailMessageAction.php) (Modulo: Notify)
-- `EsendexSendAction::execute` - [Modules/Notify/app/Actions/EsendexSendAction.php:31](Modules/Notify/app/Actions/EsendexSendAction.php) (Modulo: Notify)
-- `NetfunSendAction::execute` - [Modules/Notify/app/Actions/NetfunSendAction.php:40](Modules/Notify/app/Actions/NetfunSendAction.php) (Modulo: Notify)
-- `SendAppointmentNotificationAction::execute` - [Modules/Notify/app/Actions/SendAppointmentNotificationAction.php:31](Modules/Notify/app/Actions/SendAppointmentNotificationAction.php) (Modulo: Notify)
-- `SendNotificationAction::execute` - [Modules/Notify/app/Actions/SendNotificationAction.php:34](Modules/Notify/app/Actions/SendNotificationAction.php) (Modulo: Notify)
-- `SmtpMailSendAction::execute` - [Modules/Notify/app/Actions/SmtpMailSendAction.php:16](Modules/Notify/app/Actions/SmtpMailSendAction.php) (Modulo: Notify)
-- `GetTenantNameAction::execute` - [Modules/Tenant/app/Actions/GetTenantNameAction.php:23](Modules/Tenant/app/Actions/GetTenantNameAction.php) (Modulo: Tenant)
-- `GetUserDataAction::execute` - [Modules/UI/app/Actions/GetUserDataAction.php:14](Modules/UI/app/Actions/GetUserDataAction.php) (Modulo: UI)
-- `GetCurrentDeviceAction::execute` - [Modules/User/app/Actions/GetCurrentDeviceAction.php:25](Modules/User/app/Actions/GetCurrentDeviceAction.php) (Modulo: User)
-- `ExecuteArtisanCommandAction::execute` - [Modules/Xot/app/Actions/ExecuteArtisanCommandAction.php:50](Modules/Xot/app/Actions/ExecuteArtisanCommandAction.php) (Modulo: Xot)
-- `GeneratePdfAction::execute` - [Modules/Xot/app/Actions/GeneratePdfAction.php:14](Modules/Xot/app/Actions/GeneratePdfAction.php) (Modulo: Xot)
-- `GetModelByModelTypeAction::execute` - [Modules/Xot/app/Actions/GetModelByModelTypeAction.php:23](Modules/Xot/app/Actions/GetModelByModelTypeAction.php) (Modulo: Xot)
-- `GetModelClassByModelTypeAction::execute` - [Modules/Xot/app/Actions/GetModelClassByModelTypeAction.php:22](Modules/Xot/app/Actions/GetModelClassByModelTypeAction.php) (Modulo: Xot)
-- `GetModelTypeByModelAction::execute` - [Modules/Xot/app/Actions/GetModelTypeByModelAction.php:22](Modules/Xot/app/Actions/GetModelTypeByModelAction.php) (Modulo: Xot)
-- `GetTransKeyAction::execute` - [Modules/Xot/app/Actions/GetTransKeyAction.php:20](Modules/Xot/app/Actions/GetTransKeyAction.php) (Modulo: Xot)
-- `GetViewAction::execute` - [Modules/Xot/app/Actions/GetViewAction.php:25](Modules/Xot/app/Actions/GetViewAction.php) (Modulo: Xot)
-- `GetViewByClassAction::execute` - [Modules/Xot/app/Actions/GetViewByClassAction.php:27](Modules/Xot/app/Actions/GetViewByClassAction.php) (Modulo: Xot)
-- `ParsePrintPageStringAction::execute` - [Modules/Xot/app/Actions/ParsePrintPageStringAction.php:28](Modules/Xot/app/Actions/ParsePrintPageStringAction.php) (Modulo: Xot)
-
-**Signature**:
-```php
-public function execute(string $prompt): CompletionData
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (62 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Contratto chiaro tra moduli
-- Flessibilità implementativa
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Analisi manuale richiesta** - Le differenze tra le implementazioni potrebbero essere significative.
-
----
-
----
-
-## Legenda
-
-### Tipo di Refactoring
-
-- **Trait**: Metodi con implementazione identica o molto simile
-- **Base Class**: Metodi con logica comune ma implementazioni variabili
-- **Interface**: Metodi con stessa signature ma implementazioni diverse
-- **Pattern**: Metodi che seguono pattern simili ma richiedono analisi più approfondita
-
-### Complessità di Refactoring
-
-- **Low**: Refactoring semplice, basso rischio
-- **Medium**: Refactoring moderato, richiede test accurati
-- **High**: Refactoring complesso, richiede analisi approfondita
-
-### Percentuale di Confidenza
-
-Indica quanto è probabile che il refactoring sia vantaggioso:
-- **90-100%**: Altamente raccomandato
-- **70-89%**: Raccomandato
-- **50-69%**: Valutare caso per caso
-- **< 50%**: Richiede analisi dettagliata
-
-
-<a id="duplicate-methods-c6d1b33d8d"></a>
-
-## Metodi duplicati: Lang
-
-Fonte `duplicate_methods.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Metodi duplicati: Lang"
-module: "Lang"
-type: concept
-tags: [google, translate]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "google translate"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Metodi duplicati: Lang
-
-Analisi sintetica dei metodi PHP con lo stesso nome all’interno di questo ambito.
-
-- File PHP analizzati: **87**
-- Metodi duplicati trovati: **32**
-
-## Metodi duplicati
-
-| Metodo | Occorrenze | Note |
-|--------|----------|------|
-| `execute` | 11 | candidato a trait/helper |
-| `getHeaderActions` | 6 | candidato a trait/helper |
-| `casts` | 5 | candidato a trait/helper |
-| `getFormSchema` | 4 | candidato a trait/helper |
-| `render` | 4 | candidato a trait/helper |
-| `run` | 4 | candidato a trait/helper |
-| `up` | 4 | candidato a trait/helper |
-| `changeLanguage` | 3 | candidato a trait/helper |
-| `create` | 3 | candidato a trait/helper |
-| `definition` | 3 | candidato a trait/helper |
-| `delete` | 3 | candidato a trait/helper |
-| `forceDelete` | 3 | candidato a trait/helper |
-| `getLanguageFromPath` | 3 | candidato a trait/helper |
-| `getLanguageUrl` | 3 | candidato a trait/helper |
-| `getTranslatableLocales` | 3 | candidato a trait/helper |
-| `restore` | 3 | candidato a trait/helper |
-| `setUp` | 3 | candidato a trait/helper |
-| `update` | 3 | candidato a trait/helper |
-| `view` | 3 | candidato a trait/helper |
-| `viewAny` | 3 | candidato a trait/helper |
-
-... altri 12 metodi duplicati non elencati per sintesi.
-
-## Riflessioni
-
-- I duplicati con nomi generici (`__construct`, `up`, `down`, `definition`) sono spesso inevitabili, ma vanno monitorati.
-- Quando un metodo compare in più classi con firme simili, conviene valutare un trait o una classe base condivisa.
-- Se il metodo ha firme diverse, meglio evitare l’ereditarietà implicita e preferire un service/helper dedicato.
-- Per i metodi di tipo accessor/mutator, la duplicazione è spesso legata a pattern Eloquent ricorrenti.
-
-> Documento generato il 2026-06-15 da Claude Code.
-
-
-<a id="duplicate-methods-report-df117a1fe3"></a>
-
-## Report: Metodi con nome duplicato nei moduli e nei temi
-
-Fonte `duplicate_methods_report.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Report: Metodi con nome duplicato nei moduli e nei temi"
-module: "Lang"
-type: concept
-tags: [REDUNDANCY, ANALYSIS]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "redundancy analysis"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: superseded
-superseded_by: duplicate-methods-report.md
-~~~
-
-</details>
-
-# Report: Metodi con nome duplicato nei moduli e nei temi
-
-## Introduzione
-Questo documento elenca i metodi PHP presenti nei sotto‑directory `laravel/Modules` e `laravel/Themes` che compaiono più di una volta nel codicebase.
-L’analisi è stata effettuata mediante **grep** ricorsivo sui file `.php` e il conteggio delle occorrenze è mostrato per ciascun metodo.
-
-## Metodologia
-```bash
-grep -rhE "function\s+[a-zA-Z_][a-zA-Z0-9_]*\s*\(\)" laravel/Modules --include="*.php" | \
-  grep -oE "[a-zA-Z_][a-zA-Z0-9_]*\s*\(\)" | \
-  sed 's/($//' | \
-  sort | \
-  uniq -c | \
-  sort -rn
-```
-
-Il comando restituisce il numero di occorrenze di ogni firma di metodo (`function nome()`).
-Sono stati considerati tutti i metodi pubblici, protetti e privati dichiarati all’interno dei file PHP dei moduli e dei temi.
-
-## Risultati
-Di seguito la classifica dei metodi più frequenti (solo quelli con più di una occorrenza).
-
-| Conteggio | Nome metodo |
-|---------|-------------|
-| 500 | `up` |
-| 467 | `definition` |
-| 463 | `execute` |
-| 320 | `down` |
-| 257 | `getFormSchema` |
-| 208 | `__construct` |
-| 146 | `getHeaderActions` |
-| 144 | `setUp` |
-| 130 | `casts` |
-| 124 | `update` |
-| 117 | `getInfolistSchema` |
-| 116 | `getPages` |
-| 115 | `delete` |
-| 113 | `create` |
-| 107 | `viewAny` |
-| 105 | `view` |
-|  94 | `handle` |
-|  87 | `toArray` |
-|  86 | `mount` |
-|  79 | `restore` |
-|  74 | `getDefaultName` |
-|  71 | `getTableFilters` |
-|  69 | `make` |
-|  68 | `run` |
-|  64 | `fromArray` |
-|  54 | `render` |
-|  53 | `getEloquentQuery` |
-|  34 | `configureEmailVerification` |
-|  30 | `table` |
-|  29 | `getForms` |
-|  25 | `getModel` |
-|  23 | `getLabel` |
-|  22 | `getTableHeaderActions` |
-|  22 | `fillForms` |
-|  22 | `boot` |
-|  21 | `save` |
-
-### Osservazioni
-1. **Metodi di ciclo di vita diEloquent/Doctrine** (`up`, `down`, `boot`, `__construct`) sono presenti in quasi tutti i modelli e le classi di migrazione; la loro abbondanza è prevista dal design del framework Laravel.
-2. **Metodi di query e risposta** (`getFormSchema`, `getTableSchema`, `getRelations`) compaiono frequentemente nelle classi di repository e dei controller, riflettendo un modello di “*builder*” riutilizzabile.
-3. Alcuni metodi come `definition`, `execute` e `handle` sono usati internamente da Laravel per definire comandi Artisan e per la gestione di eventi; la loro presenza multipla è intenzionale.
-4. Metodi più specifici del dominio (es. `up`, `down` nelle migrazioni, `mount` nei componenti Livewire, `restore` nelle classi di recupero) mostrano una distribuzione regolare ma non emergono duplicati *inaspettati* al di fuori della struttura di Laravel.
-
-## Conclusioni
-- Non sono emersi **metodi con nome duplicato** che violino le convenzioni di Laravel; tutti i nomi ricorrenti sono parte integrante dell’architettura del framework.
-- La presenza multipla di metodi come `up`, `definition` e `execute` è **prevista** e non indica errori di progettazione.
-- Per future revisioni del codice, potrebbe essere utile:
-  1. **Documentare** le classi che sovrascrivono metodi Laravel con intenti specifici, aggiungendo commenti esplicativi.
-  2. **Rinominare** eventuali metodi custom che coincidentalmente condividono nomi generici di Laravel per evitare ambiguità (es.: `up` potrebbe essere stato scelto come nome custom in qualche modulo; verificare se necessario).
-  3. **Implementare** un piccolo script di linting che evidenzi override non documentati di metodi del nucleo.
-
-## Allegati
-- `docs/duplicate_methods_report.md` (questo file)
-- Script di ricerca (`find_duplicate_methods.sh`) disponibile in `bashscripts/` per replicare l’analisi.
-
-
-<a id="english-translation-4690cceec2"></a>
-
-## Audit Traduzioni Inglesi -  nome progetto
-
-Fonte `english-translation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Audit Traduzioni Inglesi - <nome progetto>"
-module: "Lang"
-type: concept
-tags: [migration, filament]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Audit Traduzioni Inglesi - <nome progetto>
-
-## Panoramica
-
-Questo documento traccia l'audit e la correzione delle traduzioni inglesi nei file di lingua del progetto <nome progetto>. Molti file nelle cartelle `lang/en/` contengono ancora testo in italiano che deve essere tradotto.
-
-## Problemi Identificati
-
-### File Completamente in Italiano
-
-1. **Modules/UI/lang/en/opening_hours.php** ✅ CORRETTO
-   - Status: Tradotto completamente
-   - Conteneva: Tutto il testo in italiano
-   - Risolto: [DATE]
-
-2. **Modules/Notify/lang/en/test_smtp.php** ✅ CORRETTO
-   - Status: Tradotto completamente
-   - Conteneva: Tutto il testo in italiano
-   - Risolto: [DATE]
-
-3. **Modules/Notify/lang/en/send_email.php** ✅ CORRETTO
-   - Status: Tradotto completamente
-   - Conteneva: Tutto il testo in italiano
-   - Risolto: [DATE]
-
-### File con Mix Italiano/Inglese
-
-1. **Modules/<nome progetto>/lang/en/find_doctor_widget.php** ✅ CORRETTO
-   - Status: Tradotto completamente
-   - Conteneva: Placeholder in italiano
-   - Risolto: [DATE]
-
-2. **Modules/UI/lang/en/opening_hours_field.php** ✅ CORRETTO
-   - Status: Aggiornato completamente
-   - Problemi: Mancavano molte voci presenti in italiano + sintassi array() invece di []
-   - Risolto: [DATE]
-   - Aggiunte: Tutte le voci mancanti (morning, afternoon, morning_label, afternoon_label, etc.)
-   - Convertito: Sintassi short array []
-
-3. **Modules/<nome progetto>/lang/en/doctor.php** ✅ CORRETTO
-   - Status: Aggiornato completamente
-   - Problemi: Sintassi array() invece di [] + molte voci mancanti dalla versione italiana
-   - Risolto: [DATE]
-   - Aggiunte: Tutte le voci mancanti (steps, fields, filters, actions, messages, sections, validation, empty_state, specialties)
-   - Convertito: Sintassi short array []
-   - Struttura: Allineata completamente con la versione italiana
-
-4. **Modules/<nome progetto>/lang/de/doctor.php** ✅ CORRETTO
-   - Status: Aggiornato completamente
-   - Problemi: Era completamente in italiano invece che in tedesco + sintassi array() invece di []
-   - Risolto: [DATE]
-   - Tradotto: Tutto il contenuto in tedesco appropriato
-   - Aggiunte: Tutte le voci mancanti dalla versione italiana
-   - Convertito: Sintassi short array []
-
-5. **Modules/<nome progetto>/lang/en/user_type_enum.php** ✅ CORRETTO
-   - Status: Aggiornato completamente
-   - Problemi: Testo in italiano + sintassi array() invece di [] + mancava declare(strict_types=1)
-   - Risolto: [DATE]
-   - Traduzioni: Complete in inglese (Doctor, Patient, Administrator)
-   - Convertito: Sintassi short array [] + declare(strict_types=1)
-
-6. **Modules/<nome progetto>/lang/de/user_type_enum.php** ✅ CORRETTO
-   - Status: Aggiornato completamente
-   - Problemi: Testo in italiano + sintassi array() invece di [] + mancava declare(strict_types=1)
-   - Risolto: [DATE]
-   - Traduzioni: Complete in tedesco (Arzt, Patient, Administrator)
-   - Convertito: Sintassi short array [] + declare(strict_types=1)
-
-## File da Verificare
-
-### Modulo <nome progetto> - File con Testo Italiano in Cartelle EN/DE
-
-I seguenti file contengono ancora testo in italiano nelle cartelle `en/` e `de/` e necessitano di correzione:
-
-#### Cartella EN (21 file)
-- `Modules/<nome progetto>/lang/en/admin.php`
-- `Modules/<nome progetto>/lang/en/doctor-resource.php`
-- `Modules/<nome progetto>/lang/en/find_doctor_and_appointment_widget.php`
-- `Modules/<nome progetto>/lang/en/studio.php`
-- `Modules/<nome progetto>/lang/en/doctor_availability.php`
-- `Modules/<nome progetto>/lang/en/patient.php`
-- `Modules/<nome progetto>/lang/en/medical_history.php`
-- `Modules/<nome progetto>/lang/en/doctor_calendar.php`
-- `Modules/<nome progetto>/lang/en/user-resource.php`
-- `Modules/<nome progetto>/lang/en/filament.php`
-- `Modules/<nome progetto>/lang/en/relation-managers.php`
-- `Modules/<nome progetto>/lang/en/<nome progetto>.php`
-- `Modules/<nome progetto>/lang/en/doctor_availability_calendar.php`
-- `Modules/<nome progetto>/lang/en/widgets.php`
-- `Modules/<nome progetto>/lang/en/appointment_workflow.php`
-- `Modules/<nome progetto>/lang/en/studio-resource.php`
-- `Modules/<nome progetto>/lang/en/fields.php`
-- `Modules/<nome progetto>/lang/en/patient-resource.php`
-- `Modules/<nome progetto>/lang/en/user.php`
-
-#### Cartella DE (25 file)
-- `Modules/<nome progetto>/lang/de/clinical_stats.php`
-- `Modules/<nome progetto>/lang/de/admin.php`
-- `Modules/<nome progetto>/lang/de/doctor_availabilities.php`
-- `Modules/<nome progetto>/lang/de/actions.php`
-- `Modules/<nome progetto>/lang/de/find_doctor_widget.php`
-- `Modules/<nome progetto>/lang/de/doctor-resource.php`
-- `Modules/<nome progetto>/lang/de/find-doctor-widget.php`
-- `Modules/<nome progetto>/lang/de/find_doctor_and_appointment_widget.php`
-- `Modules/<nome progetto>/lang/de/notifications.php`
-- `Modules/<nome progetto>/lang/de/studio.php`
-- `Modules/<nome progetto>/lang/de/doctor_availability.php`
-- `Modules/<nome progetto>/lang/de/patient.php`
-- `Modules/<nome progetto>/lang/de/doctor_calendar.php`
-- `Modules/<nome progetto>/lang/de/user-resource.php`
-- `Modules/<nome progetto>/lang/de/filament.php`
-- `Modules/<nome progetto>/lang/de/success.php`
-- `Modules/<nome progetto>/lang/de/appointment.php`
-- `Modules/<nome progetto>/lang/de/relation-managers.php`
-- `Modules/<nome progetto>/lang/de/<nome progetto>.php`
-- `Modules/<nome progetto>/lang/de/doctor_availability_manager.php`
-- `Modules/<nome progetto>/lang/de/doctor_availability_calendar.php`
-- `Modules/<nome progetto>/lang/de/opening_hours.php`
-- `Modules/<nome progetto>/lang/de/widgets.php`
-- `Modules/<nome progetto>/lang/de/appointment_workflow.php`
-- `Modules/<nome progetto>/lang/de/studio-resource.php`
-- `Modules/<nome progetto>/lang/de/fields.php`
-- `Modules/<nome progetto>/lang/de/patient-resource.php`
-- `Modules/<nome progetto>/lang/de/user.php`
-
-### Altri Moduli - File da Verificare
-
-I seguenti file sono stati identificati come contenenti testo in italiano e necessitano di traduzione:
-
-### Modulo Notify
-- `Modules/Notify/lang/en/send_aws_email.php`
-- `Modules/Notify/lang/en/channel.php`
-- `Modules/Notify/lang/en/send_telegram.php`
-- `Modules/Notify/lang/en/notify.php`
-- `Modules/Notify/lang/en/dashboard.php`
-- `Modules/Notify/lang/en/telegram.php`
-
-### Modulo <nome progetto>
-- `Modules/<nome progetto>/lang/en/find_doctor_and_appointment_widget.php`
-- `Modules/<nome progetto>/lang/en/doctor_availability.php`
-- `Modules/<nome progetto>/lang/en/doctor_calendar.php`
-- `Modules/<nome progetto>/lang/en/doctor_availability_calendar.php`
-
-### Altri Moduli
-- `Modules/Geo/lang/en/setting.php`
-- `Modules/Cms/lang/en/calendar.php`
-- `Modules/Cms/lang/en/txt.php`
-- `Modules/<nome progetto>/lang/en/patient.php`
-- `Modules/<nome progetto>/lang/en/doctor.php`
-- `Modules/Xot/lang/en/panel.php`
-- `Modules/Xot/lang/en/artisan-commands-manager.php`
-- `Modules/Xot/lang/en/extra.php`
-- `Modules/UI/lang/en/user_calendar.php`
-- `Modules/User/lang/en/validation.php`
-- `Modules/User/lang/en/registration.php`
-- `Modules/Activity/lang/en/log.php`
-- `Modules/Job/lang/en/import.php`
-- `Modules/Job/lang/en/schedule.php`
-- `Modules/Job/lang/en/export.php`
-
-## Regole di Traduzione
-
-### 1. Struttura File
-- Utilizzare `declare(strict_types=1);` all'inizio
-- Utilizzare sintassi breve degli array `[]`
-- Mantenere la struttura gerarchica esistente
-
-### 2. Terminologia
-- **Patient**: Paziente → Patient
-- **Doctor**: Dottore → Doctor
-- **Appointment**: Appuntamento → Appointment
-- **Schedule**: Programma → Schedule
-- **Configuration**: Configurazione → Configuration
-- **Settings**: Impostazioni → Settings
-- **Validation**: Validazione → Validation
-- **Required**: Obbligatorio → Required
-- **Optional**: Opzionale → Optional
-
-### 3. Placeholder
-- **Seleziona**: Select
-- **Inserisci**: Enter
-- **Scegli**: Choose
-- **Seleziona una**: Select a
-- **Inserisci il**: Enter the
-
-### 4. Messaggi di Errore
-- **Errore**: Error
-- **Si è verificato un errore**: An error occurred
-- **Verifica**: Check
-- **Configurazione**: Configuration
-- **Parametri**: Parameters
-
-### 5. Azioni
-- **Invia**: Send
-- **Salva**: Save
-- **Modifica**: Edit
-- **Elimina**: Delete
-- **Visualizza**: View
-- **Crea**: Create
-- **Aggiorna**: Update
-
-## Processo di Traduzione
-
-### Fase 1: Analisi
-1. Identificare il file da tradurre
-2. Analizzare la struttura esistente
-3. Identificare tutti i testi in italiano
-
-### Fase 2: Traduzione
-1. Tradurre mantenendo la struttura
-2. Verificare la coerenza terminologica
-3. Controllare la grammatica inglese
-
-### Fase 3: Verifica
-1. Testare la sintassi PHP
-2. Verificare che non ci siano errori
-3. Controllare la coerenza con altri file
-
-## Comandi Utili
-
-### Trova File con Testo Italiano
-```bash
-find ./Modules -path "*/lang/en/*.php" -exec grep -l "Configurazione\|Giorno\|Mattina\|Pomeriggio\|Aperto\|Chiuso\|Lunedì\|Martedì\|Mercoledì\|Giovedì\|Venerdì\|Sabato\|Domenica\|Dalle\|Alle\|Utilizzare\|Lasciare\|Formato\|orario\|precedente\|successivo\|sovrapporsi" {} \;
-```
-
-### Verifica Sintassi PHP
-```bash
-php -l path/to/file.php
-```
-
-### Trova Parole Chiave Italiane
-```bash
-grep -r "Inserisci\|Seleziona\|Configurazione\|Errore\|Verifica" ./Modules/*/lang/en/
-```
-
-## Checklist Traduzione
-
-- [ ] File identificato e analizzato
-- [ ] Struttura mantenuta
-- [ ] Tutti i testi tradotti
-- [ ] Terminologia coerente
-- [ ] Sintassi PHP verificata
-- [ ] Documentazione aggiornata
-- [ ] Test funzionale eseguito
-
-## Note Importanti
-
-1. **Mai tradurre**:
-   - Nomi di file
-   - Chiavi degli array
-   - Nomi di classi/funzioni
-   - Codici di errore tecnici
-
-2. **Sempre tradurre**:
-   - Label per l'utente
-   - Placeholder
-   - Messaggi di errore
-   - Descrizioni
-   - Help text
-
-3. **Verificare**:
-   - Coerenza terminologica
-   - Grammatica inglese
-   - Contesto appropriato
-
-## Sintassi Array
-
-### ✅ CORRETTO - Sintassi Short Array
-```php
-return [
-    'field' => [
-        'label' => 'Label',
-        'placeholder' => 'Placeholder',
-        'help' => 'Help text',
-    ],
-];
-```
-
-### ❌ ERRATO - Sintassi Array Tradizionale
-```php
-return array(
-    'field' => array(
-        'label' => 'Label',
-        'placeholder' => 'Placeholder',
-        'help' => 'Help text',
-    ),
-);
-```
-
-**Regola**: Utilizzare SEMPRE la sintassi short array `[]` invece di `array()` in tutti i file di traduzione.
-
-## Collegamenti
-
-- [Regole Traduzioni](raccolta-funzionalita-parte-f.md#translation-standards-dce886a952)
-- [Regole Traduzioni](../../../../docs/translation-standards.md)
-- [Best Practices Filament](../../../docs/filament-best-practices.md)
-- [Convenzioni Laraxot](../../../docs/laraxot_conventions.md)
-
----
-
-**Ultimo aggiornamento**: [DATE]
-**Status**: In corso
-# Audit Traduzioni Inglesi - <nome progetto>
-
-## Panoramica
-
-Questo documento traccia l'audit e la correzione delle traduzioni inglesi nei file di lingua del progetto <nome progetto>. Molti file nelle cartelle `lang/en/` contengono ancora testo in italiano che deve essere tradotto.
-
-## Problemi Identificati
-
-### File Completamente in Italiano
-
-1. **Modules/UI/lang/en/opening_hours.php** ✅ CORRETTO
-   - Status: Tradotto completamente
-   - Conteneva: Tutto il testo in italiano
-   - Risolto: [DATE]
-
-2. **Modules/Notify/lang/en/test_smtp.php** ✅ CORRETTO
-   - Status: Tradotto completamente
-   - Conteneva: Tutto il testo in italiano
-   - Risolto: [DATE]
-
-3. **Modules/Notify/lang/en/send_email.php** ✅ CORRETTO
-   - Status: Tradotto completamente
-   - Conteneva: Tutto il testo in italiano
-   - Risolto: [DATE]
-
-### File con Mix Italiano/Inglese
-
-1. **Modules/<nome progetto>/lang/en/find_doctor_widget.php** ✅ CORRETTO
-   - Status: Tradotto completamente
-   - Conteneva: Placeholder in italiano
-   - Risolto: [DATE]
-
-2. **Modules/UI/lang/en/opening_hours_field.php** ✅ CORRETTO
-   - Status: Aggiornato completamente
-   - Problemi: Mancavano molte voci presenti in italiano + sintassi array() invece di []
-   - Risolto: [DATE]
-   - Aggiunte: Tutte le voci mancanti (morning, afternoon, morning_label, afternoon_label, etc.)
-   - Convertito: Sintassi short array []
-
-3. **Modules/<nome progetto>/lang/en/doctor.php** ✅ CORRETTO
-   - Status: Aggiornato completamente
-   - Problemi: Sintassi array() invece di [] + molte voci mancanti dalla versione italiana
-   - Risolto: [DATE]
-   - Aggiunte: Tutte le voci mancanti (steps, fields, filters, actions, messages, sections, validation, empty_state, specialties)
-   - Convertito: Sintassi short array []
-   - Struttura: Allineata completamente con la versione italiana
-
-4. **Modules/<nome progetto>/lang/de/doctor.php** ✅ CORRETTO
-   - Status: Aggiornato completamente
-   - Problemi: Era completamente in italiano invece che in tedesco + sintassi array() invece di []
-   - Risolto: [DATE]
-   - Tradotto: Tutto il contenuto in tedesco appropriato
-   - Aggiunte: Tutte le voci mancanti dalla versione italiana
-   - Convertito: Sintassi short array []
-
-5. **Modules/<nome progetto>/lang/en/user_type_enum.php** ✅ CORRETTO
-   - Status: Aggiornato completamente
-   - Problemi: Testo in italiano + sintassi array() invece di [] + mancava declare(strict_types=1)
-   - Risolto: [DATE]
-   - Traduzioni: Complete in inglese (Doctor, Patient, Administrator)
-   - Convertito: Sintassi short array [] + declare(strict_types=1)
-
-6. **Modules/<nome progetto>/lang/de/user_type_enum.php** ✅ CORRETTO
-   - Status: Aggiornato completamente
-   - Problemi: Testo in italiano + sintassi array() invece di [] + mancava declare(strict_types=1)
-   - Risolto: [DATE]
-   - Traduzioni: Complete in tedesco (Arzt, Patient, Administrator)
-   - Convertito: Sintassi short array [] + declare(strict_types=1)
-
-## File da Verificare
-
-### Modulo <nome progetto> - File con Testo Italiano in Cartelle EN/DE
-
-I seguenti file contengono ancora testo in italiano nelle cartelle `en/` e `de/` e necessitano di correzione:
-
-#### Cartella EN (21 file)
-- `Modules/<nome progetto>/lang/en/admin.php`
-- `Modules/<nome progetto>/lang/en/doctor-resource.php`
-- `Modules/<nome progetto>/lang/en/find_doctor_and_appointment_widget.php`
-- `Modules/<nome progetto>/lang/en/studio.php`
-- `Modules/<nome progetto>/lang/en/doctor_availability.php`
-- `Modules/<nome progetto>/lang/en/patient.php`
-- `Modules/<nome progetto>/lang/en/medical_history.php`
-- `Modules/<nome progetto>/lang/en/doctor_calendar.php`
-- `Modules/<nome progetto>/lang/en/user-resource.php`
-- `Modules/<nome progetto>/lang/en/filament.php`
-- `Modules/<nome progetto>/lang/en/relation-managers.php`
-- `Modules/<nome progetto>/lang/en/<nome progetto>.php`
-- `Modules/<nome progetto>/lang/en/doctor_availability_calendar.php`
-- `Modules/<nome progetto>/lang/en/widgets.php`
-- `Modules/<nome progetto>/lang/en/appointment_workflow.php`
-- `Modules/<nome progetto>/lang/en/studio-resource.php`
-- `Modules/<nome progetto>/lang/en/fields.php`
-- `Modules/<nome progetto>/lang/en/patient-resource.php`
-- `Modules/<nome progetto>/lang/en/user.php`
-
-#### Cartella DE (25 file)
-- `Modules/<nome progetto>/lang/de/clinical_stats.php`
-- `Modules/<nome progetto>/lang/de/admin.php`
-- `Modules/<nome progetto>/lang/de/doctor_availabilities.php`
-- `Modules/<nome progetto>/lang/de/actions.php`
-- `Modules/<nome progetto>/lang/de/find_doctor_widget.php`
-- `Modules/<nome progetto>/lang/de/doctor-resource.php`
-- `Modules/<nome progetto>/lang/de/find-doctor-widget.php`
-- `Modules/<nome progetto>/lang/de/find_doctor_and_appointment_widget.php`
-- `Modules/<nome progetto>/lang/de/notifications.php`
-- `Modules/<nome progetto>/lang/de/studio.php`
-- `Modules/<nome progetto>/lang/de/doctor_availability.php`
-- `Modules/<nome progetto>/lang/de/patient.php`
-- `Modules/<nome progetto>/lang/de/doctor_calendar.php`
-- `Modules/<nome progetto>/lang/de/user-resource.php`
-- `Modules/<nome progetto>/lang/de/filament.php`
-- `Modules/<nome progetto>/lang/de/success.php`
-- `Modules/<nome progetto>/lang/de/appointment.php`
-- `Modules/<nome progetto>/lang/de/relation-managers.php`
-- `Modules/<nome progetto>/lang/de/<nome progetto>.php`
-- `Modules/<nome progetto>/lang/de/doctor_availability_manager.php`
-- `Modules/<nome progetto>/lang/de/doctor_availability_calendar.php`
-- `Modules/<nome progetto>/lang/de/opening_hours.php`
-- `Modules/<nome progetto>/lang/de/widgets.php`
-- `Modules/<nome progetto>/lang/de/appointment_workflow.php`
-- `Modules/<nome progetto>/lang/de/studio-resource.php`
-- `Modules/<nome progetto>/lang/de/fields.php`
-- `Modules/<nome progetto>/lang/de/patient-resource.php`
-- `Modules/<nome progetto>/lang/de/user.php`
-
-### Altri Moduli - File da Verificare
-
-I seguenti file sono stati identificati come contenenti testo in italiano e necessitano di traduzione:
-
-### Modulo Notify
-- `Modules/Notify/lang/en/send_aws_email.php`
-- `Modules/Notify/lang/en/channel.php`
-- `Modules/Notify/lang/en/send_telegram.php`
-- `Modules/Notify/lang/en/notify.php`
-- `Modules/Notify/lang/en/dashboard.php`
-- `Modules/Notify/lang/en/telegram.php`
-
-### Modulo <nome progetto>
-- `Modules/<nome progetto>/lang/en/find_doctor_and_appointment_widget.php`
-- `Modules/<nome progetto>/lang/en/doctor_availability.php`
-- `Modules/<nome progetto>/lang/en/doctor_calendar.php`
-- `Modules/<nome progetto>/lang/en/doctor_availability_calendar.php`
-
-### Altri Moduli
-- `Modules/Geo/lang/en/setting.php`
-- `Modules/Cms/lang/en/calendar.php`
-- `Modules/Cms/lang/en/txt.php`
-- `Modules/<nome progetto>/lang/en/patient.php`
-- `Modules/<nome progetto>/lang/en/doctor.php`
-- `Modules/Xot/lang/en/panel.php`
-- `Modules/Xot/lang/en/artisan-commands-manager.php`
-- `Modules/Xot/lang/en/extra.php`
-- `Modules/UI/lang/en/user_calendar.php`
-- `Modules/User/lang/en/validation.php`
-- `Modules/User/lang/en/registration.php`
-- `Modules/Activity/lang/en/log.php`
-- `Modules/Job/lang/en/import.php`
-- `Modules/Job/lang/en/schedule.php`
-- `Modules/Job/lang/en/export.php`
-
-## Regole di Traduzione
-
-### 1. Struttura File
-- Utilizzare `declare(strict_types=1);` all'inizio
-- Utilizzare sintassi breve degli array `[]`
-- Mantenere la struttura gerarchica esistente
-
-### 2. Terminologia
-- **Patient**: Paziente → Patient
-- **Doctor**: Dottore → Doctor
-- **Appointment**: Appuntamento → Appointment
-- **Schedule**: Programma → Schedule
-- **Configuration**: Configurazione → Configuration
-- **Settings**: Impostazioni → Settings
-- **Validation**: Validazione → Validation
-- **Required**: Obbligatorio → Required
-- **Optional**: Opzionale → Optional
-
-### 3. Placeholder
-- **Seleziona**: Select
-- **Inserisci**: Enter
-- **Scegli**: Choose
-- **Seleziona una**: Select a
-- **Inserisci il**: Enter the
-
-### 4. Messaggi di Errore
-- **Errore**: Error
-- **Si è verificato un errore**: An error occurred
-- **Verifica**: Check
-- **Configurazione**: Configuration
-- **Parametri**: Parameters
-
-### 5. Azioni
-- **Invia**: Send
-- **Salva**: Save
-- **Modifica**: Edit
-- **Elimina**: Delete
-- **Visualizza**: View
-- **Crea**: Create
-- **Aggiorna**: Update
-
-## Processo di Traduzione
-
-### Fase 1: Analisi
-1. Identificare il file da tradurre
-2. Analizzare la struttura esistente
-3. Identificare tutti i testi in italiano
-
-### Fase 2: Traduzione
-1. Tradurre mantenendo la struttura
-2. Verificare la coerenza terminologica
-3. Controllare la grammatica inglese
-
-### Fase 3: Verifica
-1. Testare la sintassi PHP
-2. Verificare che non ci siano errori
-3. Controllare la coerenza con altri file
-
-## Comandi Utili
-
-### Trova File con Testo Italiano
-```bash
-find ./Modules -path "*/lang/en/*.php" -exec grep -l "Configurazione\|Giorno\|Mattina\|Pomeriggio\|Aperto\|Chiuso\|Lunedì\|Martedì\|Mercoledì\|Giovedì\|Venerdì\|Sabato\|Domenica\|Dalle\|Alle\|Utilizzare\|Lasciare\|Formato\|orario\|precedente\|successivo\|sovrapporsi" {} \;
-```
-
-### Verifica Sintassi PHP
-```bash
-php -l path/to/file.php
-```
-
-### Trova Parole Chiave Italiane
-```bash
-grep -r "Inserisci\|Seleziona\|Configurazione\|Errore\|Verifica" ./Modules/*/lang/en/
-```
-
-## Checklist Traduzione
-
-- [ ] File identificato e analizzato
-- [ ] Struttura mantenuta
-- [ ] Tutti i testi tradotti
-- [ ] Terminologia coerente
-- [ ] Sintassi PHP verificata
-- [ ] Documentazione aggiornata
-- [ ] Test funzionale eseguito
-
-## Note Importanti
-
-1. **Mai tradurre**:
-   - Nomi di file
-   - Chiavi degli array
-   - Nomi di classi/funzioni
-   - Codici di errore tecnici
-
-2. **Sempre tradurre**:
-   - Label per l'utente
-   - Placeholder
-   - Messaggi di errore
-   - Descrizioni
-   - Help text
-
-3. **Verificare**:
-   - Coerenza terminologica
-   - Grammatica inglese
-   - Contesto appropriato
-
-## Sintassi Array
-
-### ✅ CORRETTO - Sintassi Short Array
-```php
-return [
-    'field' => [
-        'label' => 'Label',
-        'placeholder' => 'Placeholder',
-        'help' => 'Help text',
-    ],
-];
-```
-
-### ❌ ERRATO - Sintassi Array Tradizionale
-```php
-return array(
-    'field' => array(
-        'label' => 'Label',
-        'placeholder' => 'Placeholder',
-        'help' => 'Help text',
-    ),
-);
-```
-
-**Regola**: Utilizzare SEMPRE la sintassi short array `[]` invece di `array()` in tutti i file di traduzione.
-
-## Collegamenti
-
-- [Regole Traduzioni](raccolta-funzionalita-parte-f.md#translation-standards-dce886a952)
-- [Regole Traduzioni](../../../../docs/translation-standards.md)
-- [Best Practices Filament](../../../docs/filament-best-practices.md)
-- [Convenzioni Laraxot](../../../docs/laraxot_conventions.md)
-
----
-
-**Ultimo aggiornamento**: [DATE]
-**Status**: In corso
-
-
-<a id="enum-translation-implementation-8f1370a312"></a>
-
-## Enum Translation Pattern - Implementazione Regola Critica
-
-Fonte `enum-translation-implementation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Enum Translation Pattern - Implementazione Regola Critica"
-module: "Lang"
-type: concept
-tags: [ottimizzazioni, correzioni]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ottimizzazioni correzioni"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Enum Translation Pattern - Implementazione Regola Critica
-
-## Data: 27 Gennaio 2025
-
-## Panoramica del Lavoro
-
-Ho implementato e documentato la regola critica per le traduzioni degli enum usando `transClass()`, creando un sistema completo di regole, memorie e documentazione per garantire la conformità del progetto.
-
-## Regola Critica Implementata
-
-### ⚠️ REGOLA ASSOLUTA PER ENUM ⚠️
-
-**SEMPRE** usare `transClass()` negli enum per le traduzioni. MAI usare `__()` o `trans()` direttamente.
-
-### Pattern Corretto
-```php
-use Modules\Xot\Filament\Traits\TransTrait;
-
-enum MyEnum: string implements HasColor, HasIcon, HasLabel
-{
-    use TransTrait;
-
-    case VALUE1 = 'value1';
-    case VALUE2 = 'value2';
-
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class, $this->value.'.label');
-    }
-
-    public function getColor(): string
-    {
-        return $this->transClass(self::class, $this->value.'.color');
-    }
-
-    public function getIcon(): string
-    {
-        return $this->transClass(self::class, $this->value.'.icon');
-    }
-}
-```
-
-### Pattern Errato
-```php
-// ❌ ERRATO - MAI USARE __() O trans() DIRETTAMENTE
-public function getLabel(): string
-{
-    return __('ui::enum.'.$this->value.'.label');  // ❌ ERRORE CRITICO
-}
-```
-
-## File Creati/Aggiornati
-
-### 1. Regole Cursor
-- **`.cursor/rules/enum-translation-pattern.mdc`** - Regola critica per enum translation
-- **`.cursor/memories/enum-translation-pattern.mdc`** - Memoria permanente per enum translation
-
-### 2. Documentazione Root
-- **`docs/enum-translation-pattern.md`** - Guida completa per enum translation pattern
-- **`docs/indice_documentazione.md`** - Aggiornato con nuovo collegamento
-
-### 3. Documentazione Modulo UI
-- **`laravel/Modules/UI/docs/table-layout-enum-complete-guide.md`** - Aggiornato con best practices
-
-## Motivazione della Regola
-
-### 1. Type Safety
-- `transClass()` è tipizzato e sicuro
-- Evita errori di runtime
-- Migliore supporto IDE
-
-### 2. Namespace Automatico
-- Usa automaticamente il namespace della classe
-- Non serve specificare manualmente il modulo
-- Riduce errori di digitazione
-
-### 3. Consistenza
-- Pattern uniforme in tutto il progetto
-- Facile da mantenere e debuggare
-- Standardizzazione delle traduzioni
-
-### 4. Manutenibilità
-- Facile da testare
-- Override per temi/moduli specifici
-- Struttura gerarchica chiara
-
-### 5. Override
-- Permette override delle traduzioni
-- Supporto per temi personalizzati
-- Flessibilità per moduli specifici
-
-## Struttura File di Traduzione
-
-### Posizionamento
-- **Moduli**: `Modules/{ModuleName}/lang/{locale}/enum-name.php`
-- **Temi**: `Themes/{ThemeName}/lang/{locale}/enum-name.php`
-
-### Struttura Espansa Obbligatoria
-```php
-// laravel/Modules/UI/lang/it/table-layout.php
-return [
-    'list' => [
-        'label' => 'Lista',
-        'color' => 'primary',
-        'icon' => 'heroicon-o-list-bullet',
-        'description' => 'Visualizzazione tradizionale in formato tabella',
-        'tooltip' => 'Mostra i dati in righe di tabella',
-        'helper_text' => 'Layout ottimizzato per dati strutturati',
-    ],
-    'grid' => [
-        'label' => 'Griglia',
-        'color' => 'success',
-        'icon' => 'heroicon-o-squares-2x2',
-        'description' => 'Visualizzazione a griglia responsive',
-        'tooltip' => 'Mostra i dati in formato griglia con carte',
-        'helper_text' => 'Layout ottimizzato per contenuti multimediali',
-    ],
-];
-```
-
-## Regole Fondamentali
-
-### 1. TransTrait Obbligatorio
-- **SEMPRE** `use TransTrait;` negli enum
-- **SEMPRE** `declare(strict_types=1);`
-- **SEMPRE** interfacce Filament appropriate
-
-### 2. Pattern transClass()
-- **SEMPRE** `$this->transClass(self::class, $this->value.'.chiave')`
-- **MAI** `__()` o `trans()` direttamente
-- **MAI** concatenazione manuale di stringhe
-
-### 3. Struttura Traduzioni
-- **SEMPRE** struttura espansa per tutti i valori
-- **SEMPRE** `label`, `color`, `icon` per ogni valore
-- **SEMPRE** chiavi in inglese, valori nella lingua target
-
-### 4. Naming Convention
-- **SEMPRE** file di traduzione con nome dell'enum
-- **SEMPRE** valori enum in minuscolo
-- **SEMPRE** chiavi di traduzione coerenti
-
-## Controllo Automatico
-
-Prima di ogni commit, verificare:
-- [ ] `use TransTrait;` presente negli enum
-- [ ] `transClass()` usato in tutti i metodi di traduzione
-- [ ] Nessun `__()` o `trans()` diretto negli enum
-- [ ] Struttura espansa nei file di traduzione
-- [ ] Sincronizzazione tra lingue
-
-## Penalità per Violazioni
-
-- ❌ Codice non conforme
-- ❌ Difficoltà di manutenzione
-- ❌ Inconsistenza nelle traduzioni
-- ❌ Impossibilità di override
-- ❌ Errori di type safety
-
-## Esempi di Implementazione
-
-### Enum Status
-```php
-enum StatusEnum: string implements HasColor, HasIcon, HasLabel
-{
-    use TransTrait;
-
-    case ACTIVE = 'active';
-    case INACTIVE = 'inactive';
-    case PENDING = 'pending';
-
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class, $this->value.'.label');
-    }
-
-    public function getColor(): string
-    {
-        return $this->transClass(self::class, $this->value.'.color');
-    }
-
-    public function getIcon(): string
-    {
-        return $this->transClass(self::class, $this->value.'.icon');
-    }
-}
-```
-
-### File di Traduzione Status
-```php
-// laravel/Modules/ModuleName/lang/it/status-enum.php
-return [
-    'active' => [
-        'label' => 'Attivo',
-        'color' => 'success',
-        'icon' => 'heroicon-o-check-circle',
-    ],
-    'inactive' => [
-        'label' => 'Inattivo',
-        'color' => 'danger',
-        'icon' => 'heroicon-o-x-circle',
-    ],
-    'pending' => [
-        'label' => 'In Attesa',
-        'color' => 'warning',
-        'icon' => 'heroicon-o-clock',
-    ],
-];
-```
-
-## Collegamenti
-
-- [Enum Translation Pattern](raccolta-architettura.md#enum-translation-pattern-8ff930a277)
-- [TableLayoutEnum Guide](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-f.md#table-layout-enum-complete-guide-5871580dd2)
-- [Translation Management](raccolta-funzionalita-parte-e.md#translation-management-e8c2607011)
-
-## Ultimo Aggiornamento
-[DATE] - Implementazione completa regola critica enum translation pattern
-
-
-<a id="enum-translation-78804b69e5"></a>
-
-## Enum Translation Pattern - Regola Critica
-
-Fonte `enum-translation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Enum Translation Pattern - Regola Critica"
-module: "Lang"
-type: concept
-tags: [ottimizzazioni, correzioni]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ottimizzazioni correzioni"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Enum Translation Pattern - Regola Critica
-
-## ⚠️ REGOLA CRITICA: SEMPRE USARE transClass() NEGLI ENUM ⚠️
-
-**SEMPRE** usare `transClass()` negli enum per le traduzioni. MAI usare `__()` o `trans()` direttamente.
-
-## Pattern Corretto
-
-### ✅ CORRETTO - SEMPRE USARE QUESTO PATTERN
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\UI\Enums;
-
-use Filament\Support\Contracts\HasIcon;
-use Filament\Support\Contracts\HasColor;
-use Filament\Support\Contracts\HasLabel;
-use Modules\Xot\Filament\Traits\TransTrait;
-
-enum TableLayoutEnum: string implements HasColor, HasIcon, HasLabel
-{
-    use TransTrait;
-
-    case LIST = 'list';
-    case GRID = 'grid';
-
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class, $this->value.'.label');
-    }
-
-    public function getColor(): string
-    {
-        return $this->transClass(self::class, $this->value.'.color');
-    }
-
-    public function getIcon(): string
-    {
-        return $this->transClass(self::class, $this->value.'.icon');
-    }
-
-    public function getDescription(): string
-    {
-        return $this->transClass(self::class, $this->value.'.description');
-    }
-
-    public function getTooltip(): string
-    {
-        return $this->transClass(self::class, $this->value.'.tooltip');
-    }
-
-    public function getHelperText(): string
-    {
-        return $this->transClass(self::class, $this->value.'.helper_text');
-    }
-}
-```
-
-### ❌ ERRATO - MAI FARE QUESTO
-
-```php
-// ❌ ERRATO - MAI USARE __() O trans() DIRETTAMENTE
-public function getLabel(): string
-{
-    return __('ui::table-layout.'.$this->value.'.label');  // ❌ ERRORE CRITICO
-}
-
-public function getColor(): string
-{
-    return trans('ui::table-layout.'.$this->value.'.color');  // ❌ ERRORE CRITICO
-}
-```
-
-## Struttura File di Traduzione
-
-### Posizionamento
-- **Moduli**: `Modules/{ModuleName}/lang/{locale}/enum-name.php`
-- **Temi**: `Themes/{ThemeName}/lang/{locale}/enum-name.php`
-
-### Struttura Espansa Obbligatoria
-```php
-// laravel/Modules/UI/lang/it/table-layout.php
-return [
-    'list' => [
-        'label' => 'Lista',
-        'color' => 'primary',
-        'icon' => 'heroicon-o-list-bullet',
-        'description' => 'Visualizzazione tradizionale in formato tabella',
-        'tooltip' => 'Mostra i dati in righe di tabella',
-        'helper_text' => 'Layout ottimizzato per dati strutturati',
-    ],
-    'grid' => [
-        'label' => 'Griglia',
-        'color' => 'success',
-        'icon' => 'heroicon-o-squares-2x2',
-        'description' => 'Visualizzazione a griglia responsive',
-        'tooltip' => 'Mostra i dati in formato griglia con carte',
-        'helper_text' => 'Layout ottimizzato per contenuti multimediali',
-    ],
-];
-```
-
-## Motivazione
-
-### 1. Type Safety
-- `transClass()` è tipizzato e sicuro
-- Evita errori di runtime
-- Migliore supporto IDE
-
-### 2. Namespace Automatico
-- Usa automaticamente il namespace della classe
-- Non serve specificare manualmente il modulo
-- Riduce errori di digitazione
-
-### 3. Consistenza
-- Pattern uniforme in tutto il progetto
-- Facile da mantenere e debuggare
-- Standardizzazione delle traduzioni
-
-### 4. Manutenibilità
-- Facile da testare
-- Override per temi/moduli specifici
-- Struttura gerarchica chiara
-
-### 5. Override
-- Permette override delle traduzioni
-- Supporto per temi personalizzati
-- Flessibilità per moduli specifici
-
-## Regole Fondamentali
-
-### 1. TransTrait Obbligatorio
-- **SEMPRE** `use TransTrait;` negli enum
-- **SEMPRE** `declare(strict_types=1);`
-- **SEMPRE** interfacce Filament appropriate
-
-### 2. Pattern transClass()
-- **SEMPRE** `$this->transClass(self::class, $this->value.'.chiave')`
-- **MAI** `__()` o `trans()` direttamente
-- **MAI** concatenazione manuale di stringhe
-
-### 3. Struttura Traduzioni
-- **SEMPRE** struttura espansa per tutti i valori
-- **SEMPRE** `label`, `color`, `icon` per ogni valore
-- **SEMPRE** chiavi in inglese, valori nella lingua target
-
-### 4. Naming Convention
-- **SEMPRE** file di traduzione con nome dell'enum
-- **SEMPRE** valori enum in minuscolo
-- **SEMPRE** chiavi di traduzione coerenti
-
-## Esempi di Implementazione
-
-### Enum Status
-```php
-enum StatusEnum: string implements HasColor, HasIcon, HasLabel
-{
-    use TransTrait;
-
-    case ACTIVE = 'active';
-    case INACTIVE = 'inactive';
-    case PENDING = 'pending';
-
-    public function getLabel(): string
-    {
-        return $this->transClass(self::class, $this->value.'.label');
-    }
-
-    public function getColor(): string
-    {
-        return $this->transClass(self::class, $this->value.'.color');
-    }
-
-    public function getIcon(): string
-    {
-        return $this->transClass(self::class, $this->value.'.icon');
-    }
-}
-```
-
-### File di Traduzione Status
-```php
-// laravel/Modules/ModuleName/lang/it/status-enum.php
-return [
-    'active' => [
-        'label' => 'Attivo',
-        'color' => 'success',
-        'icon' => 'heroicon-o-check-circle',
-    ],
-    'inactive' => [
-        'label' => 'Inattivo',
-        'color' => 'danger',
-        'icon' => 'heroicon-o-x-circle',
-    ],
-    'pending' => [
-        'label' => 'In Attesa',
-        'color' => 'warning',
-        'icon' => 'heroicon-o-clock',
-    ],
-];
-```
-
-## Controllo Automatico
-
-Prima di ogni commit, verificare:
-- [ ] `use TransTrait;` presente negli enum
-- [ ] `transClass()` usato in tutti i metodi di traduzione
-- [ ] Nessun `__()` o `trans()` diretto negli enum
-- [ ] Struttura espansa nei file di traduzione
-- [ ] Sincronizzazione tra lingue
-
-## Penalità per Violazioni
-
-- ❌ Codice non conforme
-- ❌ Difficoltà di manutenzione
-- ❌ Inconsistenza nelle traduzioni
-- ❌ Impossibilità di override
-- ❌ Errori di type safety
-
-## Collegamenti
-
-- [Enum Standards](enum_standards.md)
-- [Translation Management](raccolta-funzionalita-parte-e.md#translation-management-e8c2607011)
-- [TableLayoutEnum Guide](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-f.md#table-layout-enum-complete-guide-5871580dd2)
-
-## Ultimo Aggiornamento
-[DATE] - Regola critica per enum translation pattern
-
-
-<a id="examples-cfb2db6f15"></a>
-
-## 💡 **Esempi Pratici Modulo Lang - Laraxot**
-
-Fonte `examples.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "💡 **Esempi Pratici Modulo Lang - Laraxot**"
-module: "Lang"
-type: concept
-tags: [git, conflicts, resolution, summary]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "git conflicts resolution summary"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# 💡 **Esempi Pratici Modulo Lang - Laraxot**
-
-## 🎯 **Panoramica**
-
-Questo documento fornisce esempi pratici e casi d'uso reali per il modulo Lang, seguendo i principi **DRY**, **KISS**, **SOLID**, **Robust** e **Laraxot**. Ogni esempio è testato e validato.
-
----
-
-## 🏗️ **Struttura File Traduzioni**
-
-### **1. File Base - fields.php**
-
-#### **Struttura Completa**
-```php
-<?php
-
-declare(strict_types=1);
-
-/**
- * Traduzioni per i campi del modulo User.
- *
- * @return array<string, array<string, string>>
- */
-return [
-    'name' => [
-        'label' => 'Nome',
-        'placeholder' => 'Inserisci il nome completo',
-        'help' => 'Il nome verrà utilizzato per identificare l\'utente nel sistema',
-        'validation' => [
-            'required' => 'Il nome è obbligatorio',
-            'string' => 'Il nome deve essere una stringa',
-            'min' => 'Il nome deve essere di almeno :min caratteri',
-            'max' => 'Il nome non può superare :max caratteri'
-        ]
-    ],
-
-    'email' => [
-        'label' => 'Indirizzo Email',
-        'placeholder' => 'esempio@dominio.com',
-        'help' => 'L\'email verrà utilizzata per l\'accesso al sistema',
-        'validation' => [
-            'required' => 'L\'email è obbligatoria',
-            'email' => 'L\'email deve essere valida',
-            'unique' => 'Questa email è già in uso',
-            'max' => 'L\'email non può superare :max caratteri'
-        ]
-    ],
-
-    'role' => [
-        'label' => 'Ruolo',
-        'placeholder' => 'Seleziona un ruolo',
-        'help' => 'Il ruolo determina i permessi dell\'utente nel sistema',
-        'options' => [
-            'admin' => 'Amministratore',
-            'manager' => 'Manager',
-            'user' => 'Utente',
-            'guest' => 'Ospite'
-        ],
-        'validation' => [
-            'required' => 'Il ruolo è obbligatorio',
-            'in' => 'Il ruolo selezionato non è valido'
-        ]
-    ],
-
-    'password' => [
-        'label' => 'Password',
-        'placeholder' => 'Inserisci la password',
-        'help' => 'La password deve contenere almeno 8 caratteri',
-        'validation' => [
-            'required' => 'La password è obbligatoria',
-            'min' => 'La password deve essere di almeno :min caratteri',
-            'confirmed' => 'La conferma password non corrisponde'
-        ]
-    ],
-
-    'password_confirmation' => [
-        'label' => 'Conferma Password',
-        'placeholder' => 'Conferma la password inserita',
-        'help' => 'Ripeti la password per confermare'
-    ]
-];
-```
-
-#### **Struttura Semplificata per Campi Semplici**
-```php
-<?php
-
-declare(strict_types=1);
-
-/**
- * Traduzioni per campi semplici.
- *
- * @return array<string, array<string, string>>
- */
-return [
-    'id' => [
-        'label' => 'ID',
-        'help' => 'Identificativo univoco'
-    ],
-
-    'created_at' => [
-        'label' => 'Data Creazione',
-        'help' => 'Data e ora di creazione del record'
-    ],
-
-    'updated_at' => [
-        'label' => 'Data Aggiornamento',
-        'help' => 'Data e ora dell\'ultimo aggiornamento'
-    ]
-];
-```
-
----
-
-### **2. File Azioni - actions.php**
-
-#### **Azioni CRUD Standard**
-```php
-<?php
-
-declare(strict_types=1);
-
-/**
- * Traduzioni per le azioni del modulo User.
- *
- * @return array<string, array<string, string>>
- */
-return [
-    'create' => [
-        'label' => 'Nuovo Utente',
-        'icon' => 'heroicon-o-plus',
-        'color' => 'primary',
-        'tooltip' => 'Crea un nuovo utente nel sistema',
-        'modal' => [
-            'heading' => 'Crea Nuovo Utente',
-            'description' => 'Inserisci i dati per creare un nuovo utente',
-            'confirm' => 'Crea Utente',
-            'cancel' => 'Annulla'
-        ],
-        'messages' => [
-            'success' => 'Utente creato con successo',
-            'error' => 'Si è verificato un errore durante la creazione dell\'utente'
-        ]
-    ],
-
-    'edit' => [
-        'label' => 'Modifica',
-        'icon' => 'heroicon-o-pencil',
-        'color' => 'warning',
-        'tooltip' => 'Modifica i dati dell\'utente selezionato',
-        'modal' => [
-            'heading' => 'Modifica Utente',
-            'description' => 'Modifica i dati dell\'utente selezionato',
-            'confirm' => 'Salva Modifiche',
-            'cancel' => 'Annulla'
-        ],
-        'messages' => [
-            'success' => 'Utente modificato con successo',
-            'error' => 'Si è verificato un errore durante la modifica dell\'utente'
-        ]
-    ],
-
-    'delete' => [
-        'label' => 'Elimina',
-        'icon' => 'heroicon-o-trash',
-        'color' => 'danger',
-        'tooltip' => 'Elimina l\'utente selezionato',
-        'modal' => [
-            'heading' => 'Elimina Utente',
-            'description' => 'Sei sicuro di voler eliminare questo utente? Questa azione è irreversibile.',
-            'confirm' => 'Elimina Utente',
-            'cancel' => 'Annulla'
-        ],
-        'messages' => [
-            'success' => 'Utente eliminato con successo',
-            'error' => 'Si è verificato un errore durante l\'eliminazione dell\'utente'
-        ]
-    ],
-
-    'view' => [
-        'label' => 'Visualizza',
-        'icon' => 'heroicon-o-eye',
-        'color' => 'info',
-        'tooltip' => 'Visualizza i dettagli dell\'utente',
-        'modal' => [
-            'heading' => 'Dettagli Utente',
-            'description' => 'Visualizza le informazioni complete dell\'utente'
-        ]
-    ]
-];
-```
-
-#### **Azioni Personalizzate**
-```php
-<?php
-
-declare(strict_types=1);
-
-/**
- * Azioni personalizzate per il modulo User.
- *
- * @return array<string, array<string, string>>
- */
-return [
-    'approve' => [
-        'label' => 'Approva Utente',
-        'icon' => 'heroicon-o-check-circle',
-        'color' => 'success',
-        'tooltip' => 'Approva l\'utente per l\'accesso al sistema',
-        'modal' => [
-            'heading' => 'Approva Utente',
-            'description' => 'Stai per approvare questo utente. Confermi?',
-            'confirm' => 'Approva',
-            'cancel' => 'Annulla'
-        ],
-        'messages' => [
-            'success' => 'Utente approvato con successo',
-            'error' => 'Si è verificato un errore durante l\'approvazione'
-        ]
-    ],
-
-    'suspend' => [
-        'label' => 'Sospendi Utente',
-        'icon' => 'heroicon-o-pause-circle',
-        'color' => 'warning',
-        'tooltip' => 'Sospendi temporaneamente l\'utente',
-        'modal' => [
-            'heading' => 'Sospendi Utente',
-            'description' => 'Stai per sospendere questo utente. Inserisci il motivo:',
-            'confirm' => 'Sospendi',
-            'cancel' => 'Annulla'
-        ],
-        'fields' => [
-            'reason' => [
-                'label' => 'Motivo Sospensione',
-                'placeholder' => 'Inserisci il motivo della sospensione',
-                'help' => 'Questo motivo verrà comunicato all\'utente'
-            ],
-            'duration' => [
-                'label' => 'Durata Sospensione',
-                'placeholder' => 'Seleziona la durata',
-                'help' => 'Periodo di sospensione',
-                'options' => [
-                    '1_day' => '1 giorno',
-                    '1_week' => '1 settimana',
-                    '1_month' => '1 mese',
-                    'permanent' => 'Permanente'
-                ]
-            ]
-        ],
-        'messages' => [
-            'success' => 'Utente sospeso con successo',
-            'error' => 'Si è verificato un errore durante la sospensione'
-        ]
-    ],
-
-    'export' => [
-        'label' => 'Esporta Utenti',
-        'icon' => 'heroicon-o-document-download',
-        'color' => 'info',
-        'tooltip' => 'Esporta la lista degli utenti in formato CSV',
-        'modal' => [
-            'heading' => 'Esporta Utenti',
-            'description' => 'Seleziona le opzioni di esportazione:',
-            'confirm' => 'Esporta',
-            'cancel' => 'Annulla'
-        ],
-        'fields' => [
-            'format' => [
-                'label' => 'Formato Esportazione',
-                'options' => [
-                    'csv' => 'CSV',
-                    'xlsx' => 'Excel',
-                    'pdf' => 'PDF'
-                ]
-            ],
-            'filters' => [
-                'label' => 'Filtri Applicati',
-                'help' => 'I filtri attualmente applicati verranno inclusi nell\'esportazione'
-            ]
-        ],
-        'messages' => [
-            'success' => 'Esportazione completata con successo',
-            'error' => 'Si è verificato un errore durante l\'esportazione'
-        ]
-    ]
-];
-```
-
----
-
-### **3. File Messaggi - messages.php**
-
-#### **Messaggi Generali**
-```php
-<?php
-
-declare(strict_types=1);
-
-/**
- * Messaggi generali del modulo User.
- *
- * @return array<string, string|array<string, string>>
- */
-return [
-    'welcome' => 'Benvenuto nel sistema di gestione utenti',
-
-    'errors' => [
-        'general' => 'Si è verificato un errore. Riprova più tardi.',
-        'not_found' => 'L\'utente richiesto non è stato trovato.',
-        'unauthorized' => 'Non sei autorizzato ad accedere a questa risorsa.',
-        'validation' => 'Si sono verificati errori di validazione.',
-        'database' => 'Errore di connessione al database.',
-        'permission' => 'Non hai i permessi necessari per eseguire questa azione.'
-    ],
-
-    'notifications' => [
-        'success' => 'Operazione completata con successo',
-        'info' => 'Informazione importante',
-        'warning' => 'Attenzione',
-        'error' => 'Errore'
-    ],
-
-    'confirmations' => [
-        'delete' => 'Sei sicuro di voler eliminare questo elemento?',
-        'cancel' => 'Sei sicuro di voler annullare? Le modifiche non salvate andranno perse.',
-        'discard' => 'Le modifiche non salvate andranno perse. Continuare?',
-        'logout' => 'Sei sicuro di voler uscire dal sistema?'
-    ],
-
-    'empty_states' => [
-        'default' => 'Nessun elemento trovato',
-        'users' => 'Nessun utente trovato',
-        'search' => 'Nessun risultato trovato per la ricerca',
-        'filtered' => 'Nessun elemento corrisponde ai filtri applicati',
-        'no_permissions' => 'Non hai i permessi per visualizzare questi elementi'
-    ],
-
-    'counts' => [
-        'users' => '{0} Nessun utente|{1} Un utente|[2,*] :count utenti',
-        'active_users' => '{0} Nessun utente attivo|{1} Un utente attivo|[2,*] :count utenti attivi',
-        'inactive_users' => '{0} Nessun utente inattivo|{1} Un utente inattivo|[2,*] :count utenti inattivi'
-    ]
-];
-```
-
----
-
-### **4. File Validazione - validation.php**
-
-#### **Messaggi di Validazione**
-```php
-<?php
-
-declare(strict_types=1);
-
-/**
- * Messaggi di validazione per il modulo User.
- *
- * @return array<string, array<string, string>>
- */
-return [
-    'attributes' => [
-        'name' => 'nome',
-        'email' => 'email',
-        'password' => 'password',
-        'password_confirmation' => 'conferma password',
-        'role' => 'ruolo',
-        'status' => 'stato'
-    ],
-
-    'custom' => [
-        'email' => [
-            'unique' => 'Questa email è già registrata nel sistema.',
-            'regex' => 'L\'email deve essere in un formato valido.'
-        ],
-        'password' => [
-            'strong' => 'La password deve contenere almeno una lettera maiuscola, una minuscola, un numero e un carattere speciale.'
-        ],
-        'role' => [
-            'valid_role' => 'Il ruolo selezionato non è valido per il tuo account.'
-        ]
-    ],
-
-    'values' => [
-        'accepted' => 'deve essere accettato',
-        'accepted_if' => 'deve essere accettato quando :other è :value',
-        'active_url' => 'non è un URL valido',
-        'after' => 'deve essere una data successiva al :date',
-        'after_or_equal' => 'deve essere una data successiva o uguale al :date',
-        'alpha' => 'può contenere solo lettere',
-        'alpha_dash' => 'può contenere solo lettere, numeri, trattini e underscore',
-        'alpha_num' => 'può contenere solo lettere e numeri',
-        'array' => 'deve essere un array',
-        'before' => 'deve essere una data precedente al :date',
-        'before_or_equal' => 'deve essere una data precedente o uguale al :date',
-        'between' => [
-            'numeric' => 'deve essere compreso tra :min e :max',
-            'file' => 'deve essere compreso tra :min e :max kilobyte',
-            'string' => 'deve essere compreso tra :min e :max caratteri',
-            'array' => 'deve avere tra :min e :max elementi'
-        ],
-        'boolean' => 'deve essere vero o falso',
-        'confirmed' => 'la conferma non corrisponde',
-        'current_password' => 'la password non è corretta',
-        'date' => 'non è una data valida',
-        'date_equals' => 'deve essere una data uguale a :date',
-        'date_format' => 'non corrisponde al formato :format',
-        'declined' => 'deve essere rifiutato',
-        'declined_if' => 'deve essere rifiutato quando :other è :value',
-        'different' => ':attribute e :other devono essere diversi',
-        'digits' => 'deve essere di :digits cifre',
-        'digits_between' => 'deve essere tra :min e :max cifre',
-        'dimensions' => 'le dimensioni dell\'immagine non sono valide',
-        'distinct' => 'ha un valore duplicato',
-        'doesnt_end_with' => 'non può terminare con uno dei seguenti: :values',
-        'doesnt_start_with' => 'non può iniziare con uno dei seguenti: :values',
-        'email' => 'deve essere un indirizzo email valido',
-        'ends_with' => 'deve terminare con uno dei seguenti: :values',
-        'enum' => 'il valore selezionato non è valido',
-        'exists' => 'il valore selezionato non è valido',
-        'extensions' => 'deve avere una delle seguenti estensioni: :values',
-        'file' => 'deve essere un file',
-        'filled' => 'deve avere un valore',
-        'gt' => [
-            'numeric' => 'deve essere maggiore di :value',
-            'file' => 'deve essere maggiore di :value kilobyte',
-            'string' => 'deve essere maggiore di :value caratteri',
-            'array' => 'deve avere più di :value elementi'
-        ],
-        'gte' => [
-            'numeric' => 'deve essere maggiore o uguale a :value',
-            'file' => 'deve essere maggiore o uguale a :value kilobyte',
-            'string' => 'deve essere maggiore o uguale a :value caratteri',
-            'array' => 'deve avere :value o più elementi'
-        ],
-        'image' => 'deve essere un\'immagine',
-        'in' => 'il valore selezionato non è valido',
-        'in_array' => 'non esiste in :other',
-        'integer' => 'deve essere un numero intero',
-        'ip' => 'deve essere un indirizzo IP valido',
-        'ipv4' => 'deve essere un indirizzo IPv4 valido',
-        'ipv6' => 'deve essere un indirizzo IPv6 valido',
-        'json' => 'deve essere una stringa JSON valida',
-        'lowercase' => 'deve essere minuscolo',
-        'lt' => [
-            'numeric' => 'deve essere minore di :value',
-            'file' => 'deve essere minore di :value kilobyte',
-            'string' => 'deve essere minore di :value caratteri',
-            'array' => 'deve avere meno di :value elementi'
-        ],
-        'lte' => [
-            'numeric' => 'deve essere minore o uguale a :value',
-            'file' => 'deve essere minore o uguale a :value kilobyte',
-            'string' => 'deve essere minore o uguale a :value caratteri',
-            'array' => 'non deve avere più di :value elementi'
-        ],
-        'mac_address' => 'deve essere un indirizzo MAC valido',
-        'max' => [
-            'numeric' => 'non può essere maggiore di :max',
-            'file' => 'non può essere maggiore di :max kilobyte',
-            'string' => 'non può essere maggiore di :max caratteri',
-            'array' => 'non può avere più di :max elementi'
-        ],
-        'max_digits' => 'non può avere più di :max cifre',
-        'mimes' => 'deve essere un file di tipo: :values',
-        'mimetypes' => 'deve essere un file di tipo: :values',
-        'min' => [
-            'numeric' => 'deve essere almeno :min',
-            'file' => 'deve essere almeno :min kilobyte',
-            'string' => 'deve essere almeno :min caratteri',
-            'array' => 'deve avere almeno :min elementi'
-        ],
-        'min_digits' => 'deve avere almeno :min cifre',
-        'missing' => 'deve essere mancante',
-        'missing_if' => 'deve essere mancante quando :other è :value',
-        'missing_unless' => 'deve essere mancante a meno che :other non sia :value',
-        'missing_with' => 'deve essere mancante quando :values è presente',
-        'missing_with_all' => 'deve essere mancante quando :values sono presenti',
-        'multiple_of' => 'deve essere un multiplo di :value',
-        'not_in' => 'il valore selezionato non è valido',
-        'not_regex' => 'il formato non è valido',
-        'numeric' => 'deve essere un numero',
-        'password' => [
-            'letters' => 'deve contenere almeno una lettera',
-            'mixed' => 'deve contenere almeno una lettera maiuscola e una minuscola',
-            'numbers' => 'deve contenere almeno un numero',
-            'symbols' => 'deve contenere almeno un simbolo',
-            'uncompromised' => 'il valore :attribute è apparso in una perdita di dati. Cambia :attribute.'
-        ],
-        'present' => 'deve essere presente',
-        'present_if' => 'deve essere presente quando :other è :value',
-        'present_unless' => 'deve essere presente a meno che :other non sia :value',
-        'present_with' => 'deve essere presente quando :values è presente',
-        'present_with_all' => 'deve essere presente quando :values sono presenti',
-        'prohibited' => 'è proibito',
-        'prohibited_if' => 'è proibito quando :other è :value',
-        'prohibited_unless' => 'è proibito a meno che :other non sia in :values',
-        'prohibits' => 'proibisce :other di essere presente',
-        'regex' => 'il formato non è valido',
-        'required' => 'è obbligatorio',
-        'required_array_keys' => 'deve contenere voci per: :values',
-        'required_if' => 'è obbligatorio quando :other è :value',
-        'required_if_accepted' => 'è obbligatorio quando :other è accettato',
-        'required_unless' => 'è obbligatorio a meno che :other non sia in :values',
-        'required_with' => 'è obbligatorio quando :values è presente',
-        'required_with_all' => 'è obbligatorio quando :values sono presenti',
-        'required_without' => 'è obbligatorio quando :values non è presente',
-        'required_without_all' => 'è obbligatorio quando nessuno di :values è presente',
-        'same' => ':attribute e :other devono corrispondere',
-        'size' => [
-            'numeric' => 'deve essere :size',
-            'file' => 'deve essere :size kilobyte',
-            'string' => 'deve essere :size caratteri',
-            'array' => 'deve contenere :size elementi'
-        ],
-        'starts_with' => 'deve iniziare con uno dei seguenti: :values',
-        'string' => 'deve essere una stringa',
-        'timezone' => 'deve essere un fuso orario valido',
-        'unique' => 'è già stato preso',
-        'uploaded' => 'il caricamento è fallito',
-        'uppercase' => 'deve essere maiuscolo',
-        'url' => 'il formato non è valido',
-        'ulid' => 'deve essere un ULID valido',
-        'uuid' => 'deve essere un UUID valido'
-    ]
-];
-```
-
----
-
-## 🎨 **Integrazione Filament**
-
-### **1. Resource Base**
-
-#### **UserResource.php**
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\User\Filament\Resources;
-
-use Filament\Forms;
-use Filament\Tables;
-use Modules\Xot\Filament\Resources\XotBaseResource;
-
-class UserResource extends XotBaseResource
-{
-    protected static ?string $model = \Modules\User\Models\User::class;
-
-    protected static ?string $navigationIcon = 'heroicon-o-users';
-
-    protected static ?string $navigationGroup = 'Gestione Utenti';
-
-    protected static ?int $navigationSort = 1;
-
-    /**
-     * @return array<int, \Filament\Forms\Components\Component>
-     */
-    public function getFormSchema(): array
-    {
-        return [
-            Forms\Components\Section::make()
-                ->schema([
-                    Forms\Components\TextInput::make('name')
-                        ->required()
-                        ->maxLength(255),
-
-                    Forms\Components\TextInput::make('email')
-                        ->email()
-                        ->required()
-                        ->maxLength(255)
-                        ->unique(ignoreRecord: true),
-
-                    Forms\Components\Select::make('role')
-                        ->options([
-                            'admin' => __('fields.role.options.admin'),
-                            'manager' => __('fields.role.options.manager'),
-                            'user' => __('fields.role.options.user'),
-                            'guest' => __('fields.role.options.guest')
-                        ])
-                        ->required(),
-
-                    Forms\Components\TextInput::make('password')
-                        ->password()
-                        ->required(fn (string $context): bool => $context === 'create')
-                        ->minLength(8)
-                        ->confirmed(),
-
-                    Forms\Components\TextInput::make('password_confirmation')
-                        ->password()
-                        ->required(fn (string $context): bool => $context === 'create')
-                ])
-        ];
-    }
-
-    /**
-     * @return array<int, \Filament\Tables\Columns\Column>
-     */
-    public static function getTableColumns(): array
-    {
-        return [
-            Tables\Columns\TextColumn::make('name')
-                ->searchable()
-                ->sortable(),
-
-            Tables\Columns\TextColumn::make('email')
-                ->searchable()
-                ->sortable(),
-
-            Tables\Columns\TextColumn::make('role')
-                ->formatStateUsing(fn (string $state): string => __("fields.role.options.{$state}"))
-                ->sortable(),
-
-            Tables\Columns\IconColumn::make('email_verified_at')
-                ->boolean()
-                ->sortable(),
-
-            Tables\Columns\TextColumn::make('created_at')
-                ->dateTime()
-                ->sortable()
-                ->toggleable(isToggledHiddenByDefault: true),
-        ];
-    }
-
-    /**
-     * @return array<string, \Filament\Tables\Actions\Action>
-     */
-    public static function getTableActions(): array
-    {
-        return [
-            Tables\Actions\ViewAction::make(),
-            Tables\Actions\EditAction::make(),
-            Tables\Actions\DeleteAction::make(),
-        ];
-    }
-
-    /**
-     * @return array<string, \Filament\Tables\Actions\BulkAction>
-     */
-    public static function getTableBulkActions(): array
-    {
-        return [
-            Tables\Actions\BulkActionGroup::make([
-                Tables\Actions\DeleteBulkAction::make(),
-            ]),
-        ];
-    }
-}
-```
-
-### **2. Actions Personalizzate**
-
-#### **ApproveUserAction.php**
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\User\Filament\Actions;
-
-use Filament\Actions\Action;
-use Filament\Support\Colors\Color;
-
-class ApproveUserAction extends Action
-{
-    protected function setUp(): void
-    {
-        parent::setUp();
-
-        $this->label(__('actions.approve.label'))
-            ->icon(__('actions.approve.icon'))
-            ->color(Color::from(__('actions.approve.color')))
-            ->requiresConfirmation()
-            ->modalHeading(__('actions.approve.modal.heading'))
-            ->modalDescription(__('actions.approve.modal.description'))
-            ->modalSubmitActionLabel(__('actions.approve.modal.confirm'))
-            ->modalCancelActionLabel(__('actions.approve.modal.cancel'))
-            ->action(function ($record): void {
-                $record->update(['status' => 'approved']);
-
-                // Notifica successo
-                $this->successNotificationTitle(__('actions.approve.messages.success'));
-            });
-    }
-}
-```
-
----
-
-## 🔧 **Utilizzo nei Controller**
-
-### **1. Controller Base**
-
-#### **UserController.php**
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\User\Http\Controllers;
-
-use Illuminate\Http\Request;
-use Illuminate\Http\JsonResponse;
-use Modules\User\Models\User;
-use Modules\User\Services\UserService;
-
-class UserController extends Controller
-{
-    public function __construct(
-        private UserService $userService
-    ) {}
-
-    /**
-     * Display a listing of the resource.
-     */
-    public function index(Request $request): JsonResponse
-    {
-        $users = $this->userService->getPaginatedUsers($request);
-
-        return response()->json([
-            'success' => true,
-            'data' => $users,
-            'message' => __('messages.success.retrieved', ['resource' => __('messages.counts.users', ['count' => $users->count()])])
-        ]);
-    }
-
-    /**
-     * Store a newly created resource in storage.
-     */
-    public function store(Request $request): JsonResponse
-    {
-        $validated = $request->validate([
-            'name' => 'required|string|max:255',
-            'email' => 'required|email|unique:users,email',
-            'password' => 'required|string|min:8|confirmed',
-            'role' => 'required|in:admin,manager,user,guest'
-        ]);
-
-        $user = $this->userService->createUser($validated);
-
-        return response()->json([
-            'success' => true,
-            'data' => $user,
-            'message' => __('messages.success.created', ['resource' => __('fields.name.label')])
-        ], 201);
-    }
-
-    /**
-     * Display the specified resource.
-     */
-    public function show(User $user): JsonResponse
-    {
-        return response()->json([
-            'success' => true,
-            'data' => $user,
-            'message' => __('messages.success.retrieved', ['resource' => __('fields.name.label')])
-        ]);
-    }
-
-    /**
-     * Update the specified resource in storage.
-     */
-    public function update(Request $request, User $user): JsonResponse
-    {
-        $validated = $request->validate([
-            'name' => 'sometimes|string|max:255',
-            'email' => 'sometimes|email|unique:users,email,' . $user->id,
-            'role' => 'sometimes|in:admin,manager,user,guest'
-        ]);
-
-        $user = $this->userService->updateUser($user, $validated);
-
-        return response()->json([
-            'success' => true,
-            'data' => $user,
-            'message' => __('messages.success.updated', ['resource' => __('fields.name.label')])
-        ]);
-    }
-
-    /**
-     * Remove the specified resource from storage.
-     */
-    public function destroy(User $user): JsonResponse
-    {
-        $this->userService->deleteUser($user);
-
-        return response()->json([
-            'success' => true,
-            'message' => __('messages.success.deleted', ['resource' => __('fields.name.label')])
-        ]);
-    }
-}
-```
-
----
-
-## 🧪 **Testing**
-
-### **1. Test Unitari**
-
-#### **UserTranslationTest.php**
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\User\Tests\Unit;
-
-use Tests\TestCase;
-use Illuminate\Foundation\Testing\RefreshDatabase;
-
-class UserTranslationTest extends TestCase
-{
-    use RefreshDatabase;
-
-    /** @test */
-    public function it_loads_user_field_translations(): void
-    {
-        $this->app->setLocale('it');
-
-        $this->assertEquals('Nome', __('fields.name.label'));
-        $this->assertEquals('Inserisci il nome completo', __('fields.name.placeholder'));
-        $this->assertEquals('Il nome verrà utilizzato per identificare l\'utente nel sistema', __('fields.name.help'));
-    }
-
-    /** @test */
-    public function it_loads_user_action_translations(): void
-    {
-        $this->app->setLocale('it');
-
-        $this->assertEquals('Nuovo Utente', __('actions.create.label'));
-        $this->assertEquals('Crea Nuovo Utente', __('actions.create.modal.heading'));
-        $this->assertEquals('Utente creato con successo', __('actions.create.messages.success'));
-    }
-
-    /** @test */
-    public function it_loads_user_validation_translations(): void
-    {
-        $this->app->setLocale('it');
-
-        $this->assertEquals('Il nome è obbligatorio', __('validation.custom.name.required'));
-        $this->assertEquals('L\'email deve essere valida', __('validation.custom.email.email'));
-    }
-
-    /** @test */
-    public function it_handles_pluralization_correctly(): void
-    {
-        $this->app->setLocale('it');
-
-        $this->assertEquals('Nessun utente', trans_choice('messages.counts.users', 0));
-        $this->assertEquals('Un utente', trans_choice('messages.counts.users', 1));
-        $this->assertEquals('5 utenti', trans_choice('messages.counts.users', 5, ['count' => 5]));
-    }
-}
-```
-
-### **2. Test Feature**
-
-#### **UserResourceTest.php**
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\User\Tests\Feature;
-
-use Tests\TestCase;
-use Modules\User\Models\User;
-use Illuminate\Foundation\Testing\RefreshDatabase;
-
-class UserResourceTest extends TestCase
-{
-    use RefreshDatabase;
-
-    protected function setUp(): void
-    {
-        parent::setUp();
-
-        $this->actingAs(User::factory()->create(['role' => 'admin']));
-    }
-
-    /** @test */
-    public function it_displays_user_list_with_correct_translations(): void
-    {
-        $response = $this->get('/admin/users');
-
-        $response->assertStatus(200);
-        $response->assertSee(__('actions.create.label'));
-        $response->assertSee(__('fields.name.label'));
-        $response->assertSee(__('fields.email.label'));
-    }
-
-    /** @test */
-    public function it_creates_user_with_correct_validation_messages(): void
-    {
-        $response = $this->post('/admin/users', []);
-
-        $response->assertSessionHasErrors([
-            'name' => __('validation.custom.name.required'),
-            'email' => __('validation.custom.email.required'),
-            'password' => __('validation.custom.password.required')
-        ]);
-    }
-}
-```
-
----
-
-## 🔗 **Riferimenti e Collegamenti**
-
-### **1. Documentazione**
-- [README.md](../../README.md) - Documentazione principale
-- [BEST_PRACTICES.md](best_practices.md) - Best practices
-- [API_REFERENCE.md](api_reference.md) - Riferimento API
-- [TROUBLESHOOTING.md](raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Troubleshooting
-- [README.md](../../README.md) - Documentazione principale
-- [BEST_PRACTICES.md](BEST_PRACTICES.md) - Best practices
-- [API_REFERENCE.md](API_REFERENCE.md) - Riferimento API
-- [TROUBLESHOOTING.md](raccolta-diagnostica.md#troubleshooting-4fdfa57f3f) - Troubleshooting
-
-### **2. Configurazione**
-- [config/lang.php](../../../config/lang.php) - Configurazione centralizzata
-
----
-
-**Ultimo aggiornamento**: Gennaio 2025
-**Versione**: 2.0.0
-**Autore**: Team Laraxot
-**Mantenuto da**: Community Laraxot
-**Mantenuto da**: Community Laraxot
-**Mantenuto da**: Community Laraxot
-**Mantenuto da**: Community Laraxot
-**Mantenuto da**: Community Laraxot
-
-
-<a id="file-naming-rules-775b95674a"></a>
-
-## Regole di Naming per File
-
-Fonte `file-naming-rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Regole di Naming per File"
-module: "Lang"
-type: rule
-tags: [migration, filament]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: superseded
-superseded_by: file-naming.md
-~~~
-
-</details>
-
-# Regole di Naming per File
-
-## 🎯 Regola Fondamentale: NO Duplicati Case-Insensitive
-
-### Problema
-
-Su filesystem case-insensitive (Windows, macOS default), file con nomi che differiscono solo per maiuscole/minuscole causano conflitti:
-
-```
-❌ ERRATO - Duplicati case-insensitive:
-- readme.md e README.md
-- Activity.php e activity.php
-- ListRecords.md e listrecords.md
-```
-
-### Soluzione
-
-**Mantenere SOLO la versione con naming corretto secondo le convenzioni:**
-
-## 📋 Convenzioni di Naming
-
-### File PHP
-
-```
-✅ CORRETTO:
-- Models: PascalCase → Activity.php, User.php
-- Controllers: PascalCase → ActivityController.php
-- Tests: PascalCase → ActivityTest.php, ActivityTest.pest.php
-- Factories: PascalCase → ActivityFactory.php
-- Migrations: snake_case → 2024_01_01_000000_create_activities_table.php
-```
-
-### File Markdown
-
-```
-✅ CORRETTO:
-- README.md (maiuscolo - convenzione universale)
-- ROADMAP.md (maiuscolo - convenzione universale)
-- changelog.md (maiuscolo - convenzione universale)
-- LICENSE.md (maiuscolo - convenzione universale)
-- CONTRIBUTING.md (maiuscolo - convenzione universale)
-- SECURITY.md (maiuscolo - convenzione universale)
-
-- Tutti gli altri: kebab-case minuscolo
-  → file-naming-rules.md
-  → phpstan-fixes.md
-  → api-integration.md
-```
-
-### File Blade
-
-```
-✅ CORRETTO:
-- Views: kebab-case minuscolo
-  → content-start.blade.php
-  → wide-image.blade.php
-  → footer.blade.php
-```
-
-### File Config
-
-```
-✅ CORRETTO:
-- Config: kebab-case minuscolo
-  → database.php
-  → filesystems.php
-  → app-config.php
-```
-
-## 🔧 Come Identificare Duplicati
-
-```bash
-# Script per trovare duplicati case-insensitive
-find Modules -type f \( -name "*.php" -o -name "*.md" \) -exec bash -c '
-    dir=$(dirname "{}")
-    base=$(basename "{}")
-    find "$dir" -maxdepth 1 -iname "$base" ! -name "$base" 2>/dev/null
-' \; | grep -v "^$"
-```
-
-## 🗑️ Quale File Eliminare
-
-### Regola Generale
-
-**Elimina il file che NON rispetta le convenzioni:**
-
-1. **README.md vs readme.md** → Elimina `readme.md`
-2. **Activity.php vs activity.php** → Elimina `activity.php`
-3. **ListRecords.md vs listrecords.md** → Elimina `listrecords.md`
-4. **ROADMAP.md vs roadmap.md** → Elimina `roadmap.md` (tranne se contiene info diverse)
-
-### Eccezioni
-
-Se entrambi i file contengono contenuto diverso:
-1. Unisci il contenuto nel file con naming corretto
-2. Elimina il duplicato
-3. Committa con messaggio chiaro
-
-## ✅ Checklist Pre-Commit
-
-- [ ] Nessun file con nome duplicato case-insensitive
-- [ ] File PHP in PascalCase (tranne migrations)
-- [ ] File .md documentazione in kebab-case minuscolo
-- [ ] File .md standard (README, LICENSE, etc.) in MAIUSCOLO
-- [ ] File blade in kebab-case minuscolo
-- [ ] Nessun carattere speciale nei nomi file (solo a-z, 0-9, -, _)
-
-## 🚀 Script di Pulizia
-
-```bash
-# Rimuovi duplicati automaticamente (ATTENZIONE: verifica prima!)
-./bashscripts/cleanup-duplicate-files.sh --dry-run
-```
-
-## 📚 Riferimenti
-
-- PSR-4: Autoloading Standard
-- Laravel Naming Conventions
-- Filament Best Practices
-- Git Case Sensitivity Issues
-
-
-<a id="file-naming-34b7a23add"></a>
-
-## Regole di Naming per File
-
-Fonte `file-naming.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Regole di Naming per File"
-module: "Lang"
-type: concept
-tags: [migrazione, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migrazione filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Regole di Naming per File
-
-## 🎯 Regola Fondamentale: NO Duplicati Case-Insensitive
-
-### Problema
-
-Su filesystem case-insensitive (Windows, macOS default), file con nomi che differiscono solo per maiuscole/minuscole causano conflitti:
-
-```
-❌ ERRATO - Duplicati case-insensitive:
-- readme.md e README.md
-- Activity.php e activity.php
-- ListRecords.md e listrecords.md
-```
-
-### Soluzione
-
-**Mantenere SOLO la versione con naming corretto secondo le convenzioni:**
-
-## 📋 Convenzioni di Naming
-
-### File PHP
-
-```
-✅ CORRETTO:
-- Models: PascalCase → Activity.php, User.php
-- Controllers: PascalCase → ActivityController.php
-- Tests: PascalCase → ActivityTest.php, ActivityTest.pest.php
-- Factories: PascalCase → ActivityFactory.php
-- Migrations: snake_case → 2024_01_01_000000_create_activities_table.php
-```
-
-### File Markdown
-
-```
-✅ CORRETTO:
-- README.md (maiuscolo - convenzione universale)
-- ROADMAP.md (maiuscolo - convenzione universale)
-- changelog.md (maiuscolo - convenzione universale)
-- LICENSE.md (maiuscolo - convenzione universale)
-- CONTRIBUTING.md (maiuscolo - convenzione universale)
-- SECURITY.md (maiuscolo - convenzione universale)
-
-- Tutti gli altri: kebab-case minuscolo
-  → file-naming-rules.md
-  → phpstan-fixes.md
-  → api-integration.md
-```
-
-### File Blade
-
-```
-✅ CORRETTO:
-- Views: kebab-case minuscolo
-  → content-start.blade.php
-  → wide-image.blade.php
-  → footer.blade.php
-```
-
-### File Config
-
-```
-✅ CORRETTO:
-- Config: kebab-case minuscolo
-  → database.php
-  → filesystems.php
-  → app-config.php
-```
-
-## 🔧 Come Identificare Duplicati
-
-```bash
-# Script per trovare duplicati case-insensitive
-find Modules -type f \( -name "*.php" -o -name "*.md" \) -exec bash -c '
-    dir=$(dirname "{}")
-    base=$(basename "{}")
-    find "$dir" -maxdepth 1 -iname "$base" ! -name "$base" 2>/dev/null
-' \; | grep -v "^$"
-```
-
-## 🗑️ Quale File Eliminare
-
-### Regola Generale
-
-**Elimina il file che NON rispetta le convenzioni:**
-
-1. **README.md vs readme.md** → Elimina `readme.md`
-2. **Activity.php vs activity.php** → Elimina `activity.php`
-3. **ListRecords.md vs listrecords.md** → Elimina `listrecords.md`
-4. **ROADMAP.md vs roadmap.md** → Elimina `roadmap.md` (tranne se contiene info diverse)
-
-### Eccezioni
-
-Se entrambi i file contengono contenuto diverso:
-1. Unisci il contenuto nel file con naming corretto
-2. Elimina il duplicato
-3. Committa con messaggio chiaro
-
-## ✅ Checklist Pre-Commit
-
-- [ ] Nessun file con nome duplicato case-insensitive
-- [ ] File PHP in PascalCase (tranne migrations)
-- [ ] File .md documentazione in kebab-case minuscolo
-- [ ] File .md standard (README, LICENSE, etc.) in MAIUSCOLO
-- [ ] File blade in kebab-case minuscolo
-- [ ] Nessun carattere speciale nei nomi file (solo a-z, 0-9, -, _)
-
-## 🚀 Script di Pulizia
-
-```bash
-# Rimuovi duplicati automaticamente (ATTENZIONE: verifica prima!)
-./bashscripts/cleanup-duplicate-files.sh --dry-run
-```
-
-## 📚 Riferimenti
-
-- PSR-4: Autoloading Standard
-- Laravel Naming Conventions
-- Filament Best Practices
-- Git Case Sensitivity Issues
-
-
-<a id="filosofia-modulo-lang-fe9b8bb27b"></a>
-
-## Analisi Approfondita del Modulo Lang
-
-Fonte `filosofia-modulo-lang.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Analisi Approfondita del Modulo Lang"
-module: "Lang"
-type: concept
-tags: [google, translate]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "google translate"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Analisi Approfondita del Modulo Lang
-
-> **Generato**: 2025-12-24
-> **Generato**: 2025-12-24
-> **Generato**: [DATE]
-> **Generato**: [DATE]
-> **Generato**: [DATE]
-> **Generato**: [DATE]
-> **Generato**: 2025-12-24
-> **Generato**: 2025-12-24
-> **Scopo**: Documentare la filosofia, logica e architettura del modulo Lang
-
----
-
-## ANALISI MODULO LANG: SISTEMA DI TRADUZIONI AUTOMATIZZATO
-
-### 1. LOGICA CORE - Auto-Discovery Traduzioni
-
-Il sistema Lang implementa un **auto-discovery bidirezionale** delle traduzioni:
-
-**Pattern:** Quando un componente Filament (Form, Table, Action) è renderizzato, `AutoLabelAction` intercetta automaticamente:
-- Estrae il backtrace per identificare la classe che ha creato il componente
-- Determina il translation key formato come: `ModuleNamespace::file.type.fieldname.label` (es: `cms::pages.fields.title.label`)
-- Se il key non esiste nel file di traduzione, lo **salva automaticamente** via `SaveTransAction`
-- Applica la traduzione al componente oppure fallback al key stesso (per debugging)
-
-**Code flow:**
-```
-LangServiceProvider.boot()
-  → Field::configureUsing() intercetta tutti i Field
-  → AutoLabelAction.execute()
-    → GetTransKeyAction (backtrace analysis)
-    → trans() lookup oppure SaveTransAction
-```
-
----
-
-### 2. FILOSOFIA I18N - Struttura Gerarchica
-
-**Naming Convention Rigoroso:**
-```
-Modules/ModuleName/lang/{locale}/
-├── fields.php          # Campi form (trad. field.fieldname.label)
-├── actions.php         # Bottoni/azioni (trad. actions.name.label)
-├── validation.php      # Messaggi validazione
-├── messages.php        # Messaggi generici
-└── sections.php        # Sezioni/wizard steps
-```
-
-**Key Pattern:** `namespace::type.parent.name.attribute`
-- `cms::fields.title.label` → Campo "title" nella sezione Fields
-- `cms::actions.create.label` → Azione "create" con label
-- `cms::sections.content.heading` → Sezione "content" con heading
-
----
-
-### 3. BUSINESS LOGIC - LangBase Classes
-
-Moduli multilingua (Cms, Notify, Lang stesso) usano **LangBase** instead of **XotBase**:
-
-**LangBaseResource** (extends `XotBaseResource` + Spatie Translatable)
-- Aggiunge trait `Translatable` che integra `spatie/laravel-translatable`
-- Supporta multiple locales: `['it', 'en']` (configurabile)
-- Record model deve implementare `HasTranslations` (Spatie)
-
-**LangBaseListRecords** (extends `XotBaseListRecords`)
-- Aggiunge `LocaleSwitcher` action negli header
-- Permette switching lingua durante navigation
-- Mantiene compatibilità con parent actions
-
-**LangBaseCreateRecord/EditRecord**
-- Stesso pattern con locale switcher
-- Supporta form fields multilingue con Spatie
-
-**HasStrictTranslations Trait**
-- Type-safe wrapper su Spatie `HasTranslations`
-- Strict return types: `string|array|int|null`
-- Conversione automatica di bool/float
-
----
-
-### 4. RELIGIONE - Dogmi Architetturali
-
-1. **MAI hardcode labels**: `AutoLabelAction` deve trovare il file `lang/locale/file.php`
-2. **Nomenclatura rigorosa**: `fields`, `actions`, `sections` obbligatori
-3. **Translation Memory**: `Translation` model traccia all keys usate (DB)
-4. **Fallback Chain**: `it → en → de` (configurabile in `lang.php`)
-5. **Config-driven**: Tutto in `Modules/Lang/config/lang.php` (cache, validation, auto-translate)
-
----
-
-### 5. SCOPO - Sistema Completo
-
-**Tre livelli di traduzione:**
-1. **File-based** (`lang/it/fields.php`) - Core tradizioni, versionate
-2. **DB-backed** (`Translation` model) - Runtime tracking, admin UI management
-3. **Auto-discovery** (`SaveTransAction`) - Cattura keys mancanti, auto-crea entries
-
-**Spatie Translatable Integration:**
-```php
-// Modelli multilingua salvano traduzioni come JSON
-$post = Post::factory()->create([
-    'title' => ['it' => 'Titolo', 'en' => 'Title'],  // JSON
-    'content' => ['it' => '...', 'en' => '...']
-]);
-
-// Get automatico della locale corrente
-$post->getTranslation('title', 'it')  // 'Titolo'
-```
-
----
-
-### 6. ZEN - Essenza Arquitectturale
-
-**Filosofia:** "Translation follows component creation, not component follows translation"
-
-- Quando sviluppatore crea `TextInput::make('title')` in Cms PageResource, Lang automaticamente:
-  1. Intercetta via `AutoLabelAction`
-  2. Legge file `cms::fields.title.label`
-  3. Se missing, lo salva in `Translation` table + file
-  4. Applica label al component
-
-- Zero boilerplate: niente `->label(__('cms::...'))`, solo il component itself
-
-- **MultiLanguage Transparency**: Moduli multilingua (Cms, Notify) estendono `LangBaseResource` che include locale switcher + Spatie integration automatica
-
----
-
-## SUMMARY IN NUMERI
-
-| Aspetto | Dato |
-|---------|------|
-| Moduli che usano LangBase | 3 (Cms, Notify, Lang) |
-| File di traduzione per locale | 8+ file obbligatori/opzionali |
-| Locales supportate | 3+ (IT, EN, DE configurabili) |
-| Translation source | 2 (File + Database) |
-| Auto-discovery triggers | 4 (Field, Column, Action, Step) |
-| Cache TTL default | 3600s (1 ora) |
-
----
-
-## DIFFERENZA CRITICA: LangBase vs XotBase
-
-**Quando usare LangBase:**
-- Modulo ha contenuti multilingua (Cms, Blog, News)
-- Models implementano `Spatie\Translatable\HasTranslations`
-- Form fields salvano JSON multilingua
-
-**Quando usare XotBase:**
-- Modulo NON ha contenuti multilingua (User, modulo operativo, UI)
-- Standard Laravel/Filament workflow
-- Traduzioni solo per UI, non per contenuti
-
----
-
-**CONCLUSIONE**: Il modulo Lang è il **cuore invisibile** del sistema multilingua, fornendo auto-discovery, Spatie integration e LangBase classes per moduli multilingua.
-**CONCLUSIONE**: Il modulo Lang è il **cuore invisibile** del sistema multilingua, fornendo auto-discovery, Spatie integration e LangBase classes per moduli multilingua.
-**CONCLUSIONE**: Il modulo Lang è il **cuore invisibile** del sistema multilingua, fornendo auto-discovery, Spatie integration e LangBase classes per moduli multilingua.
-**CONCLUSIONE**: Il modulo Lang è il **cuore invisibile** del sistema multilingua, fornendo auto-discovery, Spatie integration e LangBase classes per moduli multilingua.
-**CONCLUSIONE**: Il modulo Lang è il **cuore invisibile** del sistema multilingua, fornendo auto-discovery, Spatie integration e LangBase classes per moduli multilingua.
-
-
-<a id="lang-service-helper-text-fix-c3f8a006de"></a>
-
-## Lang Service Helper Text Fix
-
-Fonte `fixes/lang-service-helper-text-fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Lang Service Helper Text Fix"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-
-
-
-<a id="fixes-syntaxs-57a1202546"></a>
-
-## Correzioni Errori Sintassi File Traduzione - Gennaio 2025
-
-Fonte `fixes-syntaxs.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Correzioni Errori Sintassi File Traduzione - Gennaio 2025"
-module: "Lang"
-type: concept
-tags: [filament4, migration]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "filament4 migration"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Correzioni Errori Sintassi File Traduzione - Gennaio 2025
-
-## Riepilogo Problemi Risolti
-
-### Errori Critici Identificati
-
-1. **Dichiarazione `declare(strict_types=1)` posizionata erroneamente**
-   - **File**: `laravel/Modules/Chart/lang/it/mixed_chart.php`
-   - **Problema**: `declare(strict_types=1);` posizionato dopo `return`
-   - **Soluzione**: Spostato prima di `return`
-
-2. **Traduzioni non tradotte (chiavi inglesi)**
-   - **File**: Tutti i file corretti
-   - **Problema**: Valori impostati a chiavi non tradotte (es. `'label' => 'id'`)
-   - **Soluzione**: Sostituite con traduzioni appropriate in italiano
-
-3. **Struttura array non conforme**
-   - **Problema**: Indentazione inconsistente e struttura non standard
-   - **Soluzione**: Standardizzata struttura con indentazione coerente
-
-## File Corretti
-
-### 1. Chart/lang/it/chart.php
-**Problemi risolti**:
-- ✅ Rimosse traduzioni non tradotte (`'label' => 'id'` → `'label' => 'ID'`)
-- ✅ Aggiunta struttura espansa completa per tutti i campi
-- ✅ Migliorata indentazione e organizzazione
-- ✅ Aggiunte traduzioni appropriate per contesto grafici
-
-**Campi corretti**:
-- `id`, `type`, `group_by`, `sort_by`, `width`, `height`
-- `font_family`, `font_style`, `font_size`, `show_box`
-- `list_color`, `transparency`
-
-### 2. Chart/lang/it/mixed_chart.php
-**Problemi risolti**:
-- ✅ **CRITICO**: Corretto posizionamento `declare(strict_types=1);`
-- ✅ Rimosso `declare` dopo `return`
-- ✅ Aggiunta struttura completa con campi appropriati
-- ✅ Migliorate traduzioni per contesto grafici misti
-
-### 3. FormBuilder/lang/it/collection_lang.php
-**Problemi risolti**:
-- ✅ Rimosse traduzioni non tradotte (`'label' => 'itemIsDefault'` → `'label' => 'Elemento Predefinito'`)
-- ✅ Aggiunta struttura espansa per tutti i campi
-- ✅ Impostato `helper_text` a stringa vuota quando appropriato
-- ✅ Migliorate traduzioni per contesto collezioni
-
-### 4. FormBuilder/lang/it/field.php
-**Problemi risolti**:
-- ✅ Rimosse traduzioni non tradotte
-- ✅ Aggiunta struttura completa per campi form
-- ✅ Migliorate traduzioni per contesto FormBuilder
-- ✅ Aggiunte traduzioni per validazione e tipi campo
-
-### 5. FormBuilder/lang/it/field_option.php
-**Problemi risolti**:
-- ✅ Rimosse traduzioni non tradotte
-- ✅ Aggiunta struttura completa per opzioni campi
-- ✅ Migliorate traduzioni per contesto opzioni
-- ✅ Aggiunte traduzioni per ordinamento e predefiniti
-
-### 6. Lang/lang/it/translation_file.php
-**Problemi risolti**:
-- ✅ Rimosse traduzioni non tradotte (`'label' => 'create'` → `'label' => 'Crea'`)
-- ✅ Aggiunta struttura espansa per azioni e campi
-- ✅ Migliorate traduzioni per contesto gestione traduzioni
-- ✅ Aggiunte traduzioni per filtri e azioni tabella
-
-### 7. Notify/lang/it/send_whats_app.php
-**Problemi risolti**:
-- ✅ Aggiunta struttura completa per WhatsApp
-- ✅ Migliorate traduzioni per contesto notifiche
-- ✅ Aggiunte traduzioni per template e messaggi
-- ✅ Aggiunta icona appropriata per WhatsApp
-
-### 8. UI/lang/it/s3_test.php
-**Problemi risolti**:
-- ✅ Rimosse traduzioni non tradotte
-- ✅ Aggiunta struttura completa per test S3
-- ✅ Migliorate traduzioni per contesto AWS/S3
-- ✅ Aggiunte traduzioni per tutti i test disponibili
-
-## Pattern di Correzione Implementati
-
-### 1. Struttura File Standard
-```php
-<?php
-
-declare(strict_types=1);
-
-return [
-    'navigation' => [
-        'label' => 'Traduzione Appropriata',
-        'group' => 'Modulo',
-        'icon' => 'heroicon-o-icon',
-        'sort' => 50,
-    ],
-    'fields' => [
-        'field_name' => [
-            'label' => 'Etichetta Tradotta',
-            'placeholder' => 'Placeholder appropriato',
-            'help' => 'Testo di aiuto specifico',
-            'helper_text' => '', // Vuoto quando appropriato
-        ],
-    ],
-];
-```
-
-### 2. Regole Applicate
-- ✅ **SEMPRE** `declare(strict_types=1);` prima di `return`
-- ✅ **SEMPRE** struttura espansa per campi
-- ✅ **SEMPRE** traduzioni semantiche appropriate
-- ✅ **SEMPRE** `helper_text` vuoto quando ridondante
-- ✅ **SEMPRE** indentazione coerente
-
-### 3. Contesti Specifici
-- **Chart**: Contesto grafici e visualizzazioni
-- **FormBuilder**: Contesto form e campi
-- **Lang**: Contesto gestione traduzioni
-- **Notify**: Contesto notifiche e messaggi
-- **UI**: Contesto test e debug
-
-## Validazione Post-Correzione
-
-### Controlli Eseguiti
-1. ✅ Sintassi PHP valida per tutti i file
-2. ✅ `declare(strict_types=1);` posizionato correttamente
-3. ✅ Nessuna traduzione non tradotta rimasta
-4. ✅ Struttura espansa completa
-5. ✅ Indentazione coerente
-
-### Comandi di Verifica
-```bash
-# Verifica sintassi PHP
-php -l laravel/Modules/Chart/lang/it/chart.php
-php -l laravel/Modules/Chart/lang/it/mixed_chart.php
-# ... per tutti i file corretti
-
-# Verifica assenza array()
-grep -r "array(" laravel/Modules/*/lang/ --include="*.php"
-```
-
-## Prevenzione Futura
-
-### Regole da Seguire
-1. **MAI** posizionare `declare(strict_types=1);` dopo `return`
-2. **MAI** usare chiavi non tradotte come valori
-3. **SEMPRE** struttura espansa per campi
-4. **SEMPRE** `helper_text` vuoto quando ridondante
-5. **SEMPRE** indentazione coerente
-
-### Script di Controllo Automatico
-```bash
-#!/bin/bash
-# Controllo posizione declare
-find Modules/*/lang/ -name "*.php" -exec grep -L "declare(strict_types=1);" {} \;
-
-# Controllo traduzioni non tradotte
-grep -r "'label' => '[a-z_]\+'" Modules/*/lang/it/ --include="*.php"
-```
-
-## Collegamenti Documentazione
-
-- [Errori comuni traduzione](raccolta-diagnostica.md#errori-comuni-traduzione-ec1d317150)
-- [Regole sintassi array breve](/.cursor/rules/translation_files_array_syntax.mdc)
-- [Best practices traduzioni](./translation_rules.md)
-
-
-<a id="fixesi-sintassi-877f1d7b28"></a>
-
-## Correzioni Errori Sintassi File Traduzione - Gennaio 2025
-
-Fonte `fixesi-sintassi.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Correzioni Errori Sintassi File Traduzione - Gennaio 2025"
-module: "Lang"
-type: concept
-tags: [migration, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: superseded
-superseded_by: fixes-syntaxs.md
-~~~
-
-</details>
-
-# Correzioni Errori Sintassi File Traduzione - Gennaio 2025
-
-## Riepilogo Problemi Risolti
-
-### Errori Critici Identificati
-
-1. **Dichiarazione `declare(strict_types=1)` posizionata erroneamente**
-   - **File**: `laravel/Modules/Chart/lang/it/mixed_chart.php`
-   - **Problema**: `declare(strict_types=1);` posizionato dopo `return`
-   - **Soluzione**: Spostato prima di `return`
-
-2. **Traduzioni non tradotte (chiavi inglesi)**
-   - **File**: Tutti i file corretti
-   - **Problema**: Valori impostati a chiavi non tradotte (es. `'label' => 'id'`)
-   - **Soluzione**: Sostituite con traduzioni appropriate in italiano
-
-3. **Struttura array non conforme**
-   - **Problema**: Indentazione inconsistente e struttura non standard
-   - **Soluzione**: Standardizzata struttura con indentazione coerente
-
-## File Corretti
-
-### 1. Chart/lang/it/chart.php
-**Problemi risolti**:
-- ✅ Rimosse traduzioni non tradotte (`'label' => 'id'` → `'label' => 'ID'`)
-- ✅ Aggiunta struttura espansa completa per tutti i campi
-- ✅ Migliorata indentazione e organizzazione
-- ✅ Aggiunte traduzioni appropriate per contesto grafici
-
-**Campi corretti**:
-- `id`, `type`, `group_by`, `sort_by`, `width`, `height`
-- `font_family`, `font_style`, `font_size`, `show_box`
-- `list_color`, `transparency`
-
-### 2. Chart/lang/it/mixed_chart.php
-**Problemi risolti**:
-- ✅ **CRITICO**: Corretto posizionamento `declare(strict_types=1);`
-- ✅ Rimosso `declare` dopo `return`
-- ✅ Aggiunta struttura completa con campi appropriati
-- ✅ Migliorate traduzioni per contesto grafici misti
-
-### 3. FormBuilder/lang/it/collection_lang.php
-**Problemi risolti**:
-- ✅ Rimosse traduzioni non tradotte (`'label' => 'itemIsDefault'` → `'label' => 'Elemento Predefinito'`)
-- ✅ Aggiunta struttura espansa per tutti i campi
-- ✅ Impostato `helper_text` a stringa vuota quando appropriato
-- ✅ Migliorate traduzioni per contesto collezioni
-
-### 4. FormBuilder/lang/it/field.php
-**Problemi risolti**:
-- ✅ Rimosse traduzioni non tradotte
-- ✅ Aggiunta struttura completa per campi form
-- ✅ Migliorate traduzioni per contesto FormBuilder
-- ✅ Aggiunte traduzioni per validazione e tipi campo
-
-### 5. FormBuilder/lang/it/field_option.php
-**Problemi risolti**:
-- ✅ Rimosse traduzioni non tradotte
-- ✅ Aggiunta struttura completa per opzioni campi
-- ✅ Migliorate traduzioni per contesto opzioni
-- ✅ Aggiunte traduzioni per ordinamento e predefiniti
-
-### 6. Lang/lang/it/translation_file.php
-**Problemi risolti**:
-- ✅ Rimosse traduzioni non tradotte (`'label' => 'create'` → `'label' => 'Crea'`)
-- ✅ Aggiunta struttura espansa per azioni e campi
-- ✅ Migliorate traduzioni per contesto gestione traduzioni
-- ✅ Aggiunte traduzioni per filtri e azioni tabella
-
-### 7. Notify/lang/it/send_whats_app.php
-**Problemi risolti**:
-- ✅ Aggiunta struttura completa per WhatsApp
-- ✅ Migliorate traduzioni per contesto notifiche
-- ✅ Aggiunte traduzioni per template e messaggi
-- ✅ Aggiunta icona appropriata per WhatsApp
-
-### 8. UI/lang/it/s3_test.php
-**Problemi risolti**:
-- ✅ Rimosse traduzioni non tradotte
-- ✅ Aggiunta struttura completa per test S3
-- ✅ Migliorate traduzioni per contesto AWS/S3
-- ✅ Aggiunte traduzioni per tutti i test disponibili
-
-## Pattern di Correzione Implementati
-
-### 1. Struttura File Standard
-```php
-<?php
-
-declare(strict_types=1);
-
-return [
-    'navigation' => [
-        'label' => 'Traduzione Appropriata',
-        'group' => 'Modulo',
-        'icon' => 'heroicon-o-icon',
-        'sort' => 50,
-    ],
-    'fields' => [
-        'field_name' => [
-            'label' => 'Etichetta Tradotta',
-            'placeholder' => 'Placeholder appropriato',
-            'help' => 'Testo di aiuto specifico',
-            'helper_text' => '', // Vuoto quando appropriato
-        ],
-    ],
-];
-```
-
-### 2. Regole Applicate
-- ✅ **SEMPRE** `declare(strict_types=1);` prima di `return`
-- ✅ **SEMPRE** struttura espansa per campi
-- ✅ **SEMPRE** traduzioni semantiche appropriate
-- ✅ **SEMPRE** `helper_text` vuoto quando ridondante
-- ✅ **SEMPRE** indentazione coerente
-
-### 3. Contesti Specifici
-- **Chart**: Contesto grafici e visualizzazioni
-- **FormBuilder**: Contesto form e campi
-- **Lang**: Contesto gestione traduzioni
-- **Notify**: Contesto notifiche e messaggi
-- **UI**: Contesto test e debug
-
-## Validazione Post-Correzione
-
-### Controlli Eseguiti
-1. ✅ Sintassi PHP valida per tutti i file
-2. ✅ `declare(strict_types=1);` posizionato correttamente
-3. ✅ Nessuna traduzione non tradotta rimasta
-4. ✅ Struttura espansa completa
-5. ✅ Indentazione coerente
-
-### Comandi di Verifica
-```bash
-# Verifica sintassi PHP
-php -l laravel/Modules/Chart/lang/it/chart.php
-php -l laravel/Modules/Chart/lang/it/mixed_chart.php
-# ... per tutti i file corretti
-
-# Verifica assenza array()
-grep -r "array(" laravel/Modules/*/lang/ --include="*.php"
-```
-
-## Prevenzione Futura
-
-### Regole da Seguire
-1. **MAI** posizionare `declare(strict_types=1);` dopo `return`
-2. **MAI** usare chiavi non tradotte come valori
-3. **SEMPRE** struttura espansa per campi
-4. **SEMPRE** `helper_text` vuoto quando ridondante
-5. **SEMPRE** indentazione coerente
-
-### Script di Controllo Automatico
-```bash
-#!/bin/bash
-# Controllo posizione declare
-find Modules/*/lang/ -name "*.php" -exec grep -L "declare(strict_types=1);" {} \;
-
-# Controllo traduzioni non tradotte
-grep -r "'label' => '[a-z_]\+'" Modules/*/lang/it/ --include="*.php"
-```
-
-## Collegamenti Documentazione
-
-- [Errori comuni traduzione](raccolta-diagnostica.md#errori-comuni-traduzione-ec1d317150)
-- [Regole sintassi array breve](/.cursor/rules/translation_files_array_syntax.mdc)
-- [Best practices traduzioni](./translation_rules.md)
-
-
-<a id="frameworks-9f77f3c979"></a>
-
-## frameworks
-
-Fonte `frameworks.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "frameworks"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "frameworks"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Lang: Framework Integration Notes
-
-Integration guidelines for caveman, graphify, bmad-method, headroom, ponytail.
-
-**Status:** Awaiting Phase 3 framework research results
-
-## Code Review (caveman)
-
-Surgical editing patterns:
-- Single-file edits encouraged
-- Multi-file refactors discouraged
-- Mechanical renames via caveman agent
-
-## Architecture (graphify)
-
-Dependency analysis:
-- Module dependencies: [TBD: graphify analysis]
-- Circular deps: [TBD]
-- Cross-theme usage: [TBD]
-
-## Planning (bmad-method + headroom)
-
-Feature planning:
-- Epic scoping template: [TBD]
-- Story breakdown: [TBD]
-- Capacity allocation: [TBD]
-
-## Code Quality (ponytail)
-
-Efficiency principles:
-- YAGNI violations: [TBD]
-- Abstraction cleanup: [TBD]
-- Simplification opportunities: [TBD]
-
----
-*Generated: 2026-08-04*
-
-
-<a id="google-translate-83c4fd3120"></a>
-
-## Google Translate
-
-Fonte `google-translate.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Google Translate"
-module: "Lang"
-type: concept
-tags: [google, translate]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "google translate"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-https://medium.com/@mwaqasiu/translating-text-in-laravel-made-easy-with-translatetexthelper-and-google-translate-library-214c7c76d655
-
-
-<a id="advanced-6832084d7e"></a>
-
-## html2pdf advanced: puntatore
-
-Fonte `html2pdf/advanced.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-qmd: "advanced"
-issues: []
-discussions: []
-title: "html2pdf advanced: puntatore"
-type: reference
-updated: 2026-05-21
-related:
-  - "../../../Media/docs/html2pdf/advanced.md"
-status: draft
-~~~
-
-</details>
-
-# Html2Pdf: advanced
-
-Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
-
-→ [advanced.md](../../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#advanced-6832084d7e)
-
-
-<a id="index-186cf443ba"></a>
-
-## html2pdf index: puntatore
-
-Fonte `html2pdf/index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-qmd: "index"
-issues: []
-discussions: []
-title: "html2pdf index: puntatore"
-type: reference
-updated: 2026-05-21
-related:
-  - "../../../Media/docs/html2pdf/index.md"
-status: draft
-~~~
-
-</details>
-
-# Html2Pdf: index
-
-Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
-
-→ [index.md](../../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#index-186cf443ba)
-
-
-<a id="laravel-fcf9868e36"></a>
-
-## html2pdf laravel: puntatore
-
-Fonte `html2pdf/laravel.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-qmd: "laravel"
-issues: []
-discussions: []
-title: "html2pdf laravel: puntatore"
-type: reference
-updated: 2026-05-21
-related:
-  - "../../../Media/docs/html2pdf/laravel.md"
-status: draft
-~~~
-
-</details>
-
-# Html2Pdf: laravel
-
-Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
-
-→ [laravel.md](../../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#laravel-fcf9868e36)
-
-
-<a id="styling-b6f1fd2379"></a>
-
-## html2pdf styling: puntatore
-
-Fonte `html2pdf/styling.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-qmd: "styling"
-issues: []
-discussions: []
-title: "html2pdf styling: puntatore"
-type: reference
-updated: 2026-05-21
-related:
-  - "../../../Media/docs/html2pdf/styling.md"
-status: draft
-~~~
-
-</details>
-
-# Html2Pdf: styling
-
-Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
-
-→ [styling.md](../../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#styling-b6f1fd2379)
-
-
-<a id="usage-d586d31a41"></a>
-
-## html2pdf usage: puntatore
-
-Fonte `html2pdf/usage.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-qmd: "usage"
-issues: []
-discussions: []
-title: "html2pdf usage: puntatore"
-type: reference
-updated: 2026-05-21
-related:
-  - "../../../Media/docs/html2pdf/usage.md"
-status: draft
-~~~
-
-</details>
-
-# Html2Pdf: usage
-
-Stub **DRY**. Documentazione canonica nel modulo **Media** (issue [#124](https://github.com/provtv/base_ptv_fila5_mono/issues/124)).
-
-→ [usage.md](../../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#usage-d586d31a41)
-
-
-<a id="readme-a3d303ad5b"></a>
-
-## README
-
-Fonte `integration/README.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# readme
-
-<!-- Contenuto migrato da _docs/readme.txt -->
-
-https://github.com/dimsav/laravel-translatable
-
-https://github.com/Astrotomic/laravel-translatable !!
-
-https://github.com/spatie/laravel-translatable
-
-https://blog.quickadminpanel.com/10-best-laravel-packages-for-multi-language-translations/
-
-
-<a id="google-translate-ac6a5fe817"></a>
-
-## google_translate
-
-Fonte `integration/google-translate.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "google_translate"
-module: "Lang"
-type: concept
-tags: [phpstan, level10, fixes, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "phpstan level10 fixes 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# google_translate
-
-<!-- Contenuto migrato da _docs/google_translate.txt -->
-
-https://medium.com/@mwaqasiu/translating-text-in-laravel-made-easy-with-translatetexthelper-and-google-translate-library-214c7c76d655
-
-
-<a id="links-48bae44648"></a>
-
-## links
-
-Fonte `integration/links.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "links"
-module: "Lang"
-type: concept
-tags: [phpstan, level10, fixes, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "phpstan level10 fixes 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# links
-
-<!-- Contenuto migrato da _docs/links.txt -->
-
-///---
-https://freek.dev/593-a-laravel-package-to-store-language-lines-in-the-database
-https://github.com/spatie/laravel-translation-loader
-//----
-
-https://github.com/statikbe/laravel-filament-chained-translation-manager
-
------------------
-
-https://github.com/barryvdh/laravel-translation-manager
-
----
-
-https://github.com/tanmuhittin/laravel-google-translate
-
-----
-
-https://github.com/Astrotomic/laravel-translatable
-
-https://github.com/dimsav/laravel-translatable#step-1-install-package
-
-
-<a id="links01-4326c6ffef"></a>
-
-## links01
-
-Fonte `integration/links01.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "links01"
-module: "Lang"
-type: concept
-tags: [phpstan, level10, fixes, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "phpstan level10 fixes 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-  - "../italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# links01
-
-<!-- Contenuto migrato da _docs/links01.txt -->
-
-https://github.com/JoggApp/laravel-google-translate
-
-https://github.com/tanmuhittin/laravel-google-translate
-
-//--------------
-https://github.com/Stichoza/google-translate-php   1700 stars
-https://medium.com/@mwaqasiu/translating-text-in-laravel-made-easy-with-translatetexthelper-and-google-translate-library-214c7c76d655#id_token=eyJhbGciOiJSUzI1NiIsImtpZCI6IjZjZTExYWVjZjllYjE0MDI0YTQ0YmJmZDFiY2Y4YjMyYTEyMjg3ZmEiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL2FjY291bnRzLmdvb2dsZS5jb20iLCJhenAiOiIyMTYyOTYwMzU4MzQtazFrNnFlMDYwczJ0cDJhMmphbTRsamRjbXMwMHN0dGcuYXBwcy5nb29nbGV1c2VyY29udGVudC5jb20iLCJhdWQiOiIyMTYyOTYwMzU4MzQtazFrNnFlMDYwczJ0cDJhMmphbTRsamRjbXMwMHN0dGcuYXBwcy5nb29nbGV1c2VyY29udGVudC5jb20iLCJzdWIiOiIxMTU5MDIwMjQzMjQ3MDkwMzIyMDkiLCJlbWFpbCI6Im1hcmNvLnNvdHRhbmFAZ21haWwuY29tIiwiZW1haWxfdmVyaWZpZWQiOnRydWUsIm5iZiI6MTcxMzg2NzM3NCwibmFtZSI6Ik1hcmNvIFNvdHRhbmEiLCJwaWN0dXJlIjoiaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUYxbWNZSmp0S0lfazl5TUlfMFlTVlprMmxlWTdJMlBwV3ljNk1MR0I5N2h2MHA1dzI9czk2LWMiLCJnaXZlbl9uYW1lIjoiTWFyY28iLCJmYW1pbHlfbmFtZSI6IlNvdHRhbmEiLCJpYXQiOjE3MTM4Njc2NzQsImV4cCI6MTcxMzg3MTI3NCwianRpIjoiN2UyMDUwMzRkOGI4M2EyY2UwNTIxMDk4NzNlNGExZGVkY2UzM2ZjNiJ9.BtohJ20fBpglGUpSbml1uMai4RoNtyHeHTDR60vqOzDFpS7uIy_rTNpMo-ksdHvSo60a7MCXuaTRKNA1JLtSLSxvtXBetozC6puVbczuvYqzkWkgkGpdLaQjEz08cFEb0KeZxcv_e9W--HjmTgFZROUA-OSV22rhp5t0w-QaByEcpAXhP-u2wiYVCvCb5-2rXaW8z30c3t9dXmJD51opX6TGTVEfdkkM42Ye5JbYNA3Op1dGZDfEVRHqT_97_0DDqRz480eP8EqfB1k42mzjTHQnC0N0szFfeW7W4IToaHlim8gB_3TfarBWe6LSyBsjUJZ4VD_T4JM8J8L55jZK-A
-
-//----------------
-
-
-<a id="integration-mc-laravel-localization-42210c7399"></a>
-
-## Integrazione di mcamara/laravel-localization
-
-Fonte `integration-mc-laravel-localization.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Integrazione di mcamara/laravel-localization"
-module: "Lang"
-type: concept
-tags: [phpstan, level10, fixes, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "phpstan level10 fixes 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Integrazione di mcamara/laravel-localization
-
-Questo documento descrive come integrare e configurare il pacchetto `mcamara/laravel-localization` nel progetto <nome progetto>.
-
-## Panoramica
-
-Il pacchetto `mcamara/laravel-localization` fornisce un sistema avanzato per la gestione delle lingue in applicazioni Laravel, con supporto a:
-
-- Gestione delle route localizzate
-- Middleware per il rilevamento della lingua
-- Supporto a domini personalizzati per lingua
-- Generazione di URL localizzati
-- Supporto a sessioni e cookie per la persistenza della lingua
-
-## Configurazione Richiesta
-
-### 1. Installazione
-
-```bash
-composer require mcamara/laravel-localization
-```
-
-### 2. Pubblicare i file di configurazione
-
-```bash
-php artisan vendor:publish --provider="Mcamara\\LaravelLocalization\\LaravelLocalizationServiceProvider"
-```
-
-### 3. Aggiornare la configurazione
-
-Aggiornare `config/laravellocalization.php` con le seguenti impostazioni:
-
-```php
-return [
-    'supportedLocales' => [
-        'it' => [
-            'name' => 'Italiano',
-            'script' => 'Latn',
-            'native' => 'Italiano',
-            'regional' => 'it_IT',
-        ],
-        'en' => [
-            'name' => 'English',
-            'script' => 'Latn',
-            'native' => 'English',
-            'regional' => 'en_GB',
-        ],
-    ],
-    'hideDefaultLocaleInURL' => false,
-    'useAcceptLanguageHeader' => true,
-    'httpMethodsIgnored' => ['POST', 'PUT', 'PATCH', 'DELETE'],
-];
-```
-
-## Integrazione con il Modulo Lang
-
-### 1. Aggiornamento del Service Provider
-
-Aggiornare `LangServiceProvider` per integrare la gestione delle lingue:
-
-```php
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-
-public function boot()
-{
-    // ...
-
-    // Aggiungere middleware per la gestione delle lingue
-    $this->app->singleton('localization.redirect', function ($app) {
-        return new \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter($app['router']);
-    });
-
-    $this->app->singleton('localization.view-path', function ($app) {
-        return new \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath($app['router']);
-    });
-}
-```
-
-### 2. Middleware
-
-Aggiungere i middleware al kernel HTTP in `app/Http/Kernel.php`:
-
-```php
-protected $middlewareGroups = [
-    'web' => [
-        // ...
-        \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRoutes::class,
-        \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter::class,
-        \Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect::class,
-        \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath::class,
-    ],
-];
-```
-
-## Utilizzo nelle Viste
-
-### Generazione di URL Localizzati
-
-```php
-// URL nella lingua corrente
-{{ LaravelLocalization::getLocalizedURL() }}
-
-// URL in una lingua specifica
-{{ LaravelLocalization::getLocalizedURL('en') }}
-
-// Link per il cambio lingua
-@foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
-    <a rel="alternate" hreflang="{{ $localeCode }}" href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}">
-        {{ $properties['native'] }}
-    </a>
-@endforeach
-```
-
-## Best Practices
-
-1. **Struttura delle Cartelle**
-   - Organizzare le traduzioni in `resources/lang/{locale}`
-   - Utilizzare sottocartelle per i moduli (es: `resources/lang/it/patient/`)
-
-2. **Gestione delle Route**
-   ```php
-   Route::group([
-       'prefix' => LaravelLocalization::setLocale(),
-       'middleware' => ['localeSessionRedirect', 'localizationRedirect', 'localeViewPath']
-   ], function() {
-       // Le tue route qui
-   });
-   ```
-
-3. **Middleware Personalizzati**
-   Creare middleware personalizzati per gestire la logica specifica del dominio.
-
-## Monitoraggio e Manutenzione
-
-- Monitorare le traduzioni mancanti con `php artisan translation:show`
-- Utilizzare i comandi Artisan per la gestione delle traduzioni
-- Implementare test automatici per verificare la presenza di chiavi di traduzione mancanti
-
-## Risoluzione dei Problemi
-
-### Problemi Comuni
-
-1. **Route non Trovate**
-   - Verificare che il middleware di localizzazione sia correttamente configurato
-   - Controllare che il prefisso delle route corrisponda alla configurazione
-
-2. **Lingua non Cambia**
-   - Verificare la presenza del cookie di sessione
-   - Controllare che il middleware di sessione sia abilitato
-
-3. **Prestazioni**
-   - Abilitare la cache delle traduzioni in produzione
-   - Utilizzare Redis per la gestione della sessione
-
-## Riferimenti
-
-- [Documentazione Ufficiale](https://github.com/mcamara/laravel-localization)
-- [Laravel Localization su Laravel News](https://laravel-news.com/package/mcamara-laravel-localization)
-- [Guida all'Implementazione](https://laraveldaily.com/lesson/multi-language-laravel/mcamara-laravel-localization)
-# Integrazione di mcamara/laravel-localization
-
-Questo documento descrive come integrare e configurare il pacchetto `mcamara/laravel-localization` nel progetto <nome progetto>.
-
-## Panoramica
-
-Il pacchetto `mcamara/laravel-localization` fornisce un sistema avanzato per la gestione delle lingue in applicazioni Laravel, con supporto a:
-
-- Gestione delle route localizzate
-- Middleware per il rilevamento della lingua
-- Supporto a domini personalizzati per lingua
-- Generazione di URL localizzati
-- Supporto a sessioni e cookie per la persistenza della lingua
-
-## Configurazione Richiesta
-
-### 1. Installazione
-
-```bash
-composer require mcamara/laravel-localization
-```
-
-### 2. Pubblicare i file di configurazione
-
-```bash
-php artisan vendor:publish --provider="Mcamara\\LaravelLocalization\\LaravelLocalizationServiceProvider"
-```
-
-### 3. Aggiornare la configurazione
-
-Aggiornare `config/laravellocalization.php` con le seguenti impostazioni:
-
-```php
-return [
-    'supportedLocales' => [
-        'it' => [
-            'name' => 'Italiano',
-            'script' => 'Latn',
-            'native' => 'Italiano',
-            'regional' => 'it_IT',
-        ],
-        'en' => [
-            'name' => 'English',
-            'script' => 'Latn',
-            'native' => 'English',
-            'regional' => 'en_GB',
-        ],
-    ],
-    'hideDefaultLocaleInURL' => false,
-    'useAcceptLanguageHeader' => true,
-    'httpMethodsIgnored' => ['POST', 'PUT', 'PATCH', 'DELETE'],
-];
-```
-
-## Integrazione con il Modulo Lang
-
-### 1. Aggiornamento del Service Provider
-
-Aggiornare `LangServiceProvider` per integrare la gestione delle lingue:
-
-```php
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-
-public function boot()
-{
-    // ...
-
-    // Aggiungere middleware per la gestione delle lingue
-    $this->app->singleton('localization.redirect', function ($app) {
-        return new \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter($app['router']);
-    });
-
-    $this->app->singleton('localization.view-path', function ($app) {
-        return new \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath($app['router']);
-    });
-}
-```
-
-### 2. Middleware
-
-Aggiungere i middleware al kernel HTTP in `app/Http/Kernel.php`:
-
-```php
-protected $middlewareGroups = [
-    'web' => [
-        // ...
-        \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRoutes::class,
-        \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter::class,
-        \Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect::class,
-        \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath::class,
-    ],
-];
-```
-
-## Utilizzo nelle Viste
-
-### Generazione di URL Localizzati
-
-```php
-// URL nella lingua corrente
-{{ LaravelLocalization::getLocalizedURL() }}
-
-// URL in una lingua specifica
-{{ LaravelLocalization::getLocalizedURL('en') }}
-
-// Link per il cambio lingua
-@foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
-    <a rel="alternate" hreflang="{{ $localeCode }}" href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}">
-        {{ $properties['native'] }}
-    </a>
-@endforeach
-```
-
-## Best Practices
-
-1. **Struttura delle Cartelle**
-   - Organizzare le traduzioni in `resources/lang/{locale}`
-   - Utilizzare sottocartelle per i moduli (es: `resources/lang/it/patient/`)
-
-2. **Gestione delle Route**
-   ```php
-   Route::group([
-       'prefix' => LaravelLocalization::setLocale(),
-       'middleware' => ['localeSessionRedirect', 'localizationRedirect', 'localeViewPath']
-   ], function() {
-       // Le tue route qui
-   });
-   ```
-
-3. **Middleware Personalizzati**
-   Creare middleware personalizzati per gestire la logica specifica del dominio.
-
-## Monitoraggio e Manutenzione
-
-- Monitorare le traduzioni mancanti con `php artisan translation:show`
-- Utilizzare i comandi Artisan per la gestione delle traduzioni
-- Implementare test automatici per verificare la presenza di chiavi di traduzione mancanti
-
-## Risoluzione dei Problemi
-
-### Problemi Comuni
-
-1. **Route non Trovate**
-   - Verificare che il middleware di localizzazione sia correttamente configurato
-   - Controllare che il prefisso delle route corrisponda alla configurazione
-
-2. **Lingua non Cambia**
-   - Verificare la presenza del cookie di sessione
-   - Controllare che il middleware di sessione sia abilitato
-
-3. **Prestazioni**
-   - Abilitare la cache delle traduzioni in produzione
-   - Utilizzare Redis per la gestione della sessione
-
-## Riferimenti
-
-- [Documentazione Ufficiale](https://github.com/mcamara/laravel-localization)
-- [Laravel Localization su Laravel News](https://laravel-news.com/package/mcamara-laravel-localization)
-- [Guida all'Implementazione](https://laraveldaily.com/lesson/multi-language-laravel/mcamara-laravel-localization)
-
-
-<a id="integration-mc-laravel-localization-e3fad37e09"></a>
-
-## Integrazione di mcamara/laravel-localization
-
-Fonte `integration_mc_laravel_localization.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Integrazione di mcamara/laravel-localization"
-module: "Lang"
-type: concept
-tags: [links]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "links"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Integrazione di mcamara/laravel-localization
-
-Questo documento descrive come integrare e configurare il pacchetto `mcamara/laravel-localization` nel progetto <main module>.
-
-## Panoramica
-
-Il pacchetto `mcamara/laravel-localization` fornisce un sistema avanzato per la gestione delle lingue in applicazioni Laravel, con supporto a:
-
-- Gestione delle route localizzate
-- Middleware per il rilevamento della lingua
-- Supporto a domini personalizzati per lingua
-- Generazione di URL localizzati
-- Supporto a sessioni e cookie per la persistenza della lingua
-
-## Configurazione Richiesta
-
-### 1. Installazione
-
-```bash
-composer require mcamara/laravel-localization
-```
-
-### 2. Pubblicare i file di configurazione
-
-```bash
-php artisan vendor:publish --provider="Mcamara\\LaravelLocalization\\LaravelLocalizationServiceProvider"
-```
-
-### 3. Aggiornare la configurazione
-
-Aggiornare `config/laravellocalization.php` con le seguenti impostazioni:
-
-```php
-return [
-    'supportedLocales' => [
-        'it' => [
-            'name' => 'Italiano',
-            'script' => 'Latn',
-            'native' => 'Italiano',
-            'regional' => 'it_IT',
-        ],
-        'en' => [
-            'name' => 'English',
-            'script' => 'Latn',
-            'native' => 'English',
-            'regional' => 'en_GB',
-        ],
-    ],
-    'hideDefaultLocaleInURL' => false,
-    'useAcceptLanguageHeader' => true,
-    'httpMethodsIgnored' => ['POST', 'PUT', 'PATCH', 'DELETE'],
-];
-```
-
-## Integrazione con il Modulo Lang
-
-### 1. Aggiornamento del Service Provider
-
-Aggiornare `LangServiceProvider` per integrare la gestione delle lingue:
-
-```php
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
-
-public function boot()
-{
-    // ...
-
-    // Aggiungere middleware per la gestione delle lingue
-    $this->app->singleton('localization.redirect', function ($app) {
-        return new \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter($app['router']);
-    });
-
-    $this->app->singleton('localization.view-path', function ($app) {
-        return new \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath($app['router']);
-    });
-}
-```
-
-### 2. Middleware
-
-Aggiungere i middleware al kernel HTTP in `app/Http/Kernel.php`:
-
-```php
-protected $middlewareGroups = [
-    'web' => [
-        // ...
-        \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRoutes::class,
-        \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter::class,
-        \Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect::class,
-        \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath::class,
-    ],
-];
-```
-
-## Utilizzo nelle Viste
-
-### Generazione di URL Localizzati
-
-```php
-// URL nella lingua corrente
-{{ LaravelLocalization::getLocalizedURL() }}
-
-// URL in una lingua specifica
-{{ LaravelLocalization::getLocalizedURL('en') }}
-
-// Link per il cambio lingua
-@foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
-    <a rel="alternate" hreflang="{{ $localeCode }}" href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}">
-        {{ $properties['native'] }}
-    </a>
-@endforeach
-```
-
-## Best Practices
-
-1. **Struttura delle Cartelle**
-   - Organizzare le traduzioni in `resources/lang/{locale}`
-   - Utilizzare sottocartelle per i moduli (es: `resources/lang/it/patient/`)
-
-2. **Gestione delle Route**
-   ```php
-   Route::group([
-       'prefix' => LaravelLocalization::setLocale(),
-       'middleware' => ['localeSessionRedirect', 'localizationRedirect', 'localeViewPath']
-   ], function() {
-       // Le tue route qui
-   });
-   ```
-
-3. **Middleware Personalizzati**
-   Creare middleware personalizzati per gestire la logica specifica del dominio.
-
-## Monitoraggio e Manutenzione
-
-- Monitorare le traduzioni mancanti con `php artisan translation:show`
-- Utilizzare i comandi Artisan per la gestione delle traduzioni
-- Implementare test automatici per verificare la presenza di chiavi di traduzione mancanti
-
-## Risoluzione dei Problemi
-
-### Problemi Comuni
-
-1. **Route non Trovate**
-   - Verificare che il middleware di localizzazione sia correttamente configurato
-   - Controllare che il prefisso delle route corrisponda alla configurazione
-
-2. **Lingua non Cambia**
-   - Verificare la presenza del cookie di sessione
-   - Controllare che il middleware di sessione sia abilitato
-
-3. **Prestazioni**
-   - Abilitare la cache delle traduzioni in produzione
-   - Utilizzare Redis per la gestione della sessione
-
-## Riferimenti
-
-- [Documentazione Ufficiale](https://github.com/mcamara/laravel-localization)
-- [Laravel Localization su Laravel News](https://laravel-news.com/package/mcamara-laravel-localization)
-- [Guida all'Implementazione](https://laraveldaily.com/lesson/multi-language-laravel/mcamara-laravel-localization)
-
-
-<a id="introduction-f90b081e51"></a>
-
-## Introducendo Lang
-
-Fonte `introduction.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "introduction"
-issues: []
-discussions: []
-title: Introducendo Lang
-description: Introduzione a Module Lang
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
-# Introducendo Lang {#introducendo-lang}
-
-Il module_lang in Laravel è un pacchetto che serve a gestire le traduzioni in lingua.
-
-In Laravel, le traduzioni servono a consentire all'applicazione di mostrare testo in diverse lingue.
-
-Ad esempio, se si sta costruendo un'applicazione che dovrà essere utilizzata in Italia, Francia e Germania, si potrebbero creare file di lingua per ognuna di queste lingue che contengono le traduzioni del testo utilizzato nell'applicazione.
-
-In questo modo, quando l'applicazione viene utilizzata in Italia, verrà visualizzato il testo tradotto in italiano;
-
-quando viene utilizzata in Francia, verrà visualizzato il testo tradotto in francese, e così via.
-
-### Versione HEAD
-
-## Collegamenti tra versioni di introduction.md
-* [introduction.md](laravel/vendor/spatie/laravel-event-sourcing/docs/getting-familiar-with-event-sourcing/introduction.md)
-* [introduction.md](laravel/vendor/spatie/laravel-event-sourcing/docs/introduction.md)
-* [introduction.md](laravel/vendor/spatie/laravel-data/docs/introduction.md)
-* [introduction.md](laravel/vendor/spatie/laravel-data/docs/validation/introduction.md)
-* [introduction.md](../../../Lang/docs/introduction.md)
-* [introduction.md](../../../Cms/docs/introduction.md)
-* [introduction.md](../../../Lang/docs/introduction.md)
-* [introduction.md](../../../Cms/docs/introduction.md)
-* [introduction.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-c.md#introduction-f90b081e51)
-* [introduction.md](../../../Lang/docs/introduction.md)
-* [introduction.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-c.md#introduction-f90b081e51)
-
-### Versione Incoming
-
----
-
-### Versione Incoming
-
----
-* [introduction.md](../../../Lang/docs/introduction.md)
-* [introduction.md](../../../Cms/docs/introduction.md)
-* [introduction.md](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-c.md#introduction-f90b081e51)
-
-### Versione Incoming
-
----
-
-
-<a id="investigation-0eabc71487"></a>
-
-## Investigation Translation Pipeline
-
-Fonte `investigation/investigation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: investigation
-title: "Investigation Translation Pipeline"
-links: {github_issue: "#XXX"}
-status: draft
-updated: 2026-10-08
-tags: [docs, lang, investigation]
-qmd: "investigation: translation pipeline lang"
-~~~
-
-</details>
-
-# Investigation: Translation Pipeline
-
-## Problem Statement
-Analisi delle feature mancanti nel modulo Lang.
-
-## Current State
-- Documentazione esistente: 23 stories
-- Architettura: Actions,Adapters,App,Casts,Console,Datas,Enums,Filament,Http,Models,Phpstan,Providers,Services,View,
-
-## Feature Missing
-1. Feature A - descrizione
-2. Feature B - descrizione
-3. Feature C - descrizione
-
-## Proposed Solution
-- Implementare le feature A/B/C usando le regole BMAD
-- Seguire: no controller, no services layer, module providers manifest
-
-## Acceptance Criteria
-- [ ] APCA contrast ≥75 body, ≥45 large-bold
-- [ ] Tokens ONLY, nessun hardcoded hex
-- [ ] Stati interattivi completi
-- [ ] Prefers-reduced-motion fallback
-
-## Next Steps
-1. Completare decision-log
-2. Implementare le feature
-3. Eseguire audit ux_audit + PHPStan
-
-
-<a id="italian-text-refined-17eb34b470"></a>
-
-## Refined Italian Text Audit Report
-
-Fonte `italian-text-refined.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Refined Italian Text Audit Report"
-module: "Lang"
-type: concept
-tags: [ottimizzazioni, correzioni]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "ottimizzazioni correzioni"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Refined Italian Text Audit Report
-
-**Scope**: Identificazione di VERI testi italiani in file non italiani (escludendo falsi positivi)
-
-## ✅ Risultato Audit
-
-**Nessun testo italiano reale trovato nei file di traduzione non italiani!**
-
-Tutti i file di traduzione sono conformi e non contengono testi italiani residui.
-
-## Riepilogo
-
-- **File con problemi reali**: 0
-- **Problemi reali totali**: 0
-
-## Metodologia
-
-Questo audit esclude falsi positivi come:
-- Termini internazionali: `email`, `password`, `admin`, `login`, ecc.
-- Termini tecnici comuni in più lingue
-- Nomi di proprietà o chiavi tecniche
-
-Si concentra su:
-- Frasi chiaramente italiane
-- Articoli e preposizioni italiane
-- Verbi coniugati in italiano
-- Caratteri accentati italiani
-- Sostantivi tipicamente italiani
-
-## Regola Applicata
-
-**I file di traduzione non italiani NON devono contenere testi chiaramente italiani.**
-
-Ogni testo deve essere tradotto nella lingua appropriata del file, escludendo termini internazionali standard.
-
-
-<a id="italian-text-1e9b8423da"></a>
-
-## Italian Text in Non-Italian Translation Files - Audit Report
-
-Fonte `italian-text.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Italian Text in Non-Italian Translation Files - Audit Report"
-module: "Lang"
-type: concept
-tags: [migration, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Italian Text in Non-Italian Translation Files - Audit Report
-
-
-## Problemi Identificati
-
-### File: `auth.php` (English)
-
-**Path completo**: `resources/lang/en/auth.php`
-
-- **Linea 8**: Pattern italiano `email` trovato
-  ```php
-  'email' => 'Email',
-  ```
-
-- **Linea 20**: Pattern italiano `email` trovato
-  ```php
-  'email' => 'Email',
-  ```
-
-- **Linea 43**: Pattern italiano `email` trovato
-  ```php
-  'email' => 'Email',
-  ```
-
-- **Linea 49**: Pattern italiano `email` trovato
-  ```php
-  'email' => 'Email',
-  ```
-
-- **Linea 9**: Pattern italiano `password` trovato
-  ```php
-  'password' => 'Password',
-  ```
-
-- **Linea 11**: Pattern italiano `password` trovato
-  ```php
-  'forgot_password' => 'Forgot your password?',
-  ```
-
-- **Linea 21**: Pattern italiano `password` trovato
-  ```php
-  'password' => 'Password',
-  ```
-
-- **Linea 22**: Pattern italiano `password` trovato
-  ```php
-  'password_confirmation' => 'Confirm password',
-  ```
-
-- **Linea 41**: Pattern italiano `password` trovato
-  ```php
-  'forgot_password' => [
-  ```
-
-- **Linea 42**: Pattern italiano `password` trovato
-  ```php
-  'title' => 'Forgot password',
-  ```
-
-- **Linea 47**: Pattern italiano `password` trovato
-  ```php
-  'reset_password' => [
-  ```
-
-- **Linea 48**: Pattern italiano `password` trovato
-  ```php
-  'title' => 'Reset password',
-  ```
-
-- **Linea 50**: Pattern italiano `password` trovato
-  ```php
-  'password' => 'New password',
-  ```
-
-- **Linea 51**: Pattern italiano `password` trovato
-  ```php
-  'password_confirmation' => 'Confirm password',
-  ```
-
-- **Linea 52**: Pattern italiano `password` trovato
-  ```php
-  'submit' => 'Reset password',
-  ```
-
-- **Linea 7**: Pattern italiano `crea` trovato
-  ```php
-  'create_account' => 'create an account',
-  ```
-
-- **Linea 55**: Pattern italiano ` in ` trovato
-  ```php
-  'throttle' => 'Too many login attempts. Please try again in :seconds seconds.',
-  ```
-
-## Riepilogo
-
-- **File con problemi**: 1
-- **Problemi totali**: 17
-
-## Regola Applicata
-
-**I file di traduzione non italiani NON devono contenere testi in italiano.**
-
-Ogni testo deve essere tradotto nella lingua appropriata del file.
-
-
-<a id="lang-link-321cd99265"></a>
-
-## Collegamento alle Traduzioni del Modulo Chart
-
-Fonte `lang-link.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Collegamento alle Traduzioni del Modulo Chart"
-module: "Lang"
-type: concept
-tags: [migration, filament]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Collegamento alle Traduzioni del Modulo Chart
-
-Questo modulo utilizza le traduzioni centralizzate nella cartella [Lang](../..).
-
-Consulta la documentazione delle traduzioni:
-- [Introduzione alle Traduzioni](raccolta-funzionalita-parte-a.md#introduction-f90b081e51)
-- [Struttura delle Traduzioni](raccolta-funzionalita-parte-d.md#structure-762facfb81)
-- [Gestione dei File di Lingua](../../Lang/docs/module_lang.md)
-- [Introduzione alle Traduzioni](raccolta-funzionalita-parte-a.md#introduction-f90b081e51)
-- [Struttura delle Traduzioni](raccolta-funzionalita-parte-d.md#structure-762facfb81)
-- [Gestione dei File di Lingua](../../Lang/docs/module_lang.md)
-- [Introduzione alle Traduzioni](raccolta-funzionalita-parte-a.md#introduction-f90b081e51)
-- [Struttura delle Traduzioni](raccolta-funzionalita-parte-d.md#structure-762facfb81)
-- [Gestione dei File di Lingua](../../Lang/docs/module_lang.md)
-
-## Collegamento Bidirezionale
-
-Per ogni risorsa o campo localizzato, vedi anche il file corrispondente in questo modulo e la relativa sezione in [Lang](../..).
-
-> Aggiorna entrambi i riferimenti se aggiungi nuove chiavi di traduzione o modifichi la struttura.
-
-## Collegamenti tra versioni di lang-link.md
-* [lang-link.md](laravel/Modules/Chart/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Reporting/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Gdpr/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Notify/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Xot/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Dental/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/User/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/UI/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Job/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Media/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Tenant/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Activity/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Patient/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Cms/docs/lang-link.md)
-# Collegamento alle Traduzioni del Modulo Chart
-
-Questo modulo utilizza le traduzioni centralizzate nella cartella [Lang](../..).
-
-Consulta la documentazione delle traduzioni:
-- [Introduzione alle Traduzioni](raccolta-funzionalita-parte-a.md#introduction-f90b081e51)
-- [Struttura delle Traduzioni](raccolta-funzionalita-parte-d.md#structure-762facfb81)
-- [Gestione dei File di Lingua](../../Lang/docs/module_lang.md)
-- [Introduzione alle Traduzioni](raccolta-funzionalita-parte-a.md#introduction-f90b081e51)
-- [Struttura delle Traduzioni](raccolta-funzionalita-parte-d.md#structure-762facfb81)
-- [Gestione dei File di Lingua](../../Lang/docs/module_lang.md)
-- [Introduzione alle Traduzioni](raccolta-funzionalita-parte-a.md#introduction-f90b081e51)
-- [Struttura delle Traduzioni](raccolta-funzionalita-parte-d.md#structure-762facfb81)
-- [Gestione dei File di Lingua](../../Lang/docs/module_lang.md)
-
-## Collegamento Bidirezionale
-
-Per ogni risorsa o campo localizzato, vedi anche il file corrispondente in questo modulo e la relativa sezione in [Lang](../..).
-
-> Aggiorna entrambi i riferimenti se aggiungi nuove chiavi di traduzione o modifichi la struttura.
-
-## Collegamenti tra versioni di lang-link.md
-* [lang-link.md](laravel/Modules/Chart/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Reporting/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Gdpr/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Notify/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Xot/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Dental/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/User/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/UI/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Job/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Media/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Tenant/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Activity/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Patient/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Cms/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Cms/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Cms/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Cms/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Cms/docs/lang-link.md)
-
-
-<a id="lang-service-helper-text-fix-c5594a33fc"></a>
-
-## Lang Service Helper Text Fix
-
-Fonte `lang-service-helper-text-fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Lang Service Helper Text Fix"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-
-
-
-<a id="lang-service-helper-text-3da2961f8a"></a>
-
-## Lang Service Helper Text
-
-Fonte `lang-service-helper-text.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Lang Service Helper Text"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-
-
-
-<a id="lang-service-provider-backlink-b71f3c990b"></a>
-
-## LangServiceProvider
-
-Fonte `lang-service-provider-backlink.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "LangServiceProvider"
-module: "Lang"
-type: concept
-tags: [REDUNDANCY, ANALYSIS]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "redundancy analysis"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# LangServiceProvider
-
-## Panoramica
-
-Il LangServiceProvider è un componente fondamentale di <nome progetto> che gestisce automaticamente le traduzioni per i componenti Filament senza richiedere l'uso esplicito del metodo `->label()`.
-
-## Documentazione Dettagliata
-
-La documentazione completa del LangServiceProvider è disponibile nel modulo Lang:
-
-- [Analisi e Proposte di Miglioramento](../laravel/Modules/Lang/docs/lang-service-provider.md)
-- [Analisi e Proposte di Miglioramento](../laravel/modules/lang/docs/lang-service-provider.md)
-- [Analisi e Proposte di Miglioramento](../laravel/modules/lang/docs/lang-service-provider.md)
-- [Analisi e Proposte di Miglioramento](raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
-- [Analisi e Proposte di Miglioramento](raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
-- [Analisi e Proposte di Miglioramento](raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
-
-## Caratteristiche Principali
-
-- Gestione automatica delle etichette dei componenti Filament
-- Centralizzazione delle traduzioni nei file di lingua
-- Creazione automatica delle chiavi di traduzione mancanti
-- Supporto per diversi tipi di componenti Filament
-
-## Utilizzo Corretto
-
-```php
-// CORRETTO: Non specificare label, viene gestito automaticamente
-TextInput::make('name')
-    ->required()
-    ->maxLength(255)
-
-// ERRATO: Non utilizzare ->label() nei componenti
-TextInput::make('name')
-    ->label('Nome')  // ❌ Non fare questo!
-    ->required()
-    ->maxLength(255)
-```
-
-## Struttura Chiavi di Traduzione
-
-- **Campi form**: `modulo::risorsa.fields.nome_campo.label`
-- **Azioni**: `modulo::risorsa.actions.nome_azione.label`
-- **Passi wizard**: `modulo::risorsa.steps.nome_passo.label`
-- **Altri attributi**: `.placeholder`, `.helperText`, `.description`
-- **Altri attributi**: `.placeholder`, `.helperText`, `.description`
-- **Altri attributi**: `.placeholder`, `.helperText`, `.description`
-- **Altri attributi**: `.placeholder`, `.helperText`, `.description`
-- **Altri attributi**: `.placeholder`, `.helperText`, `.description`
-
-
-<a id="lang-service-provider-improvements-11c10aa31b"></a>
-
-## Miglioramenti LangServiceProvider
-
-Fonte `lang-service-provider-improvements.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Miglioramenti LangServiceProvider"
-module: "Lang"
-type: concept
-tags: [migration, filament]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Miglioramenti LangServiceProvider
-
-## Analisi Attuale
-
-Il LangServiceProvider attuale gestisce le traduzioni in modo base, ma può essere migliorato per:
-- Gestione più efficiente delle traduzioni
-- Supporto multilingua avanzato
-- Caching delle traduzioni
-- Validazione delle chiavi di traduzione
-
-## Proposte di Miglioramento
-
-### 1. Caching delle Traduzioni
-```php
-class LangServiceProvider extends ServiceProvider
-{
-    public function boot()
-    {
-        $this->loadTranslationsFrom(__DIR__.'/../lang', 'lang');
-
-
-        // Cache delle traduzioni
-        if ($this->app->runningInConsole()) {
-            $this->commands([
-                CacheTranslationsCommand::class,
-                ClearTranslationsCacheCommand::class,
-            ]);
-        }
-    }
-}
-```
-
-### 2. Validazione delle Chiavi
-```php
-class TranslationValidator
-{
-    public function validate(string $key, array $translations): bool
-    {
-        // Verifica che tutte le lingue supportate abbiano la traduzione
-        $supportedLocales = config('app.supported_locales', ['it', 'en']);
-
-
-        foreach ($supportedLocales as $locale) {
-            if (!isset($translations[$locale][$key])) {
-                return false;
-            }
-        }
-
-
-        return true;
-    }
-}
-```
-
-### 3. Gestione Fallback
-```php
-class TranslationManager
-{
-    public function get(string $key, array $replace = [], ?string $locale = null): string
-    {
-        $locale = $locale ?? app()->getLocale();
-        $fallbackLocale = config('app.fallback_locale', 'en');
-
-        $translation = $this->getTranslation($key, $replace, $locale);
-
-        if ($translation === $key && $locale !== $fallbackLocale) {
-            return $this->getTranslation($key, $replace, $fallbackLocale);
-        }
-
-
-        $translation = $this->getTranslation($key, $replace, $locale);
-
-        if ($translation === $key && $locale !== $fallbackLocale) {
-            return $this->getTranslation($key, $replace, $fallbackLocale);
-        }
-
-        return $translation;
-    }
-}
-```
-
-### 4. Supporto per Namespace
-```php
-class LangServiceProvider extends ServiceProvider
-{
-    protected function registerNamespaces(): void
-    {
-        $this->app['translator']->addNamespace('lang', __DIR__.'/../lang');
-
-
-        // Supporto per namespace personalizzati
-        foreach (config('lang.namespaces', []) as $namespace => $path) {
-            $this->app['translator']->addNamespace($namespace, $path);
-        }
-    }
-}
-```
-
-### 5. Comandi Artisan
-```php
-class CacheTranslationsCommand extends Command
-{
-    protected $signature = 'lang:cache';
-    protected $description = 'Cache delle traduzioni';
-
-    public function handle()
-    {
-        $translations = $this->getAllTranslations();
-        Cache::put('translations', $translations, now()->addDay());
-
-
-        $this->info('Traduzioni cacheate con successo.');
-    }
-}
-```
-
-## Implementazione
-
-### 1. Configurazione
-```php
-// config/lang.php
-return [
-    'cache' => [
-        'enabled' => env('LANG_CACHE_ENABLED', true),
-        'ttl' => env('LANG_CACHE_TTL', 86400),
-    ],
-    'namespaces' => [
-        'lang' => base_path('laravel/Modules/Lang/lang'),
-        'dentist' => base_path('laravel/Modules/Dentist/lang'),
-    ],
-    'fallback_locale' => 'en',
-    'supported_locales' => ['it', 'en'],
-];
-```
-
-### 2. Middleware
-```php
-class LocaleMiddleware
-{
-    public function handle($request, Closure $next)
-    {
-        $locale = $request->header('Accept-Language');
-
-        if ($locale && in_array($locale, config('lang.supported_locales'))) {
-            app()->setLocale($locale);
-        }
-
-
-        if ($locale && in_array($locale, config('lang.supported_locales'))) {
-            app()->setLocale($locale);
-        }
-
-        return $next($request);
-    }
-}
-```
-
-### 3. Eventi
-```php
-class TranslationMissing
-{
-    public function __construct(
-        public string $key,
-        public string $locale,
-        public array $replace = []
-    ) {}
-}
-```
-
-## Metriche e Performance
-
-### 1. Tempi di Caricamento
-- Caricamento iniziale: < 100ms
-- Cache hit: < 10ms
-- Cache miss: < 50ms
-
-### 2. Utilizzo Memoria
-- Cache size: < 5MB
-- Memory usage: < 10MB
-
-### 3. Hit Rate
-- Cache hit rate: > 95%
-- Fallback rate: < 5%
-
-## Collegamenti
-- [Documentazione Traduzioni](../../../README.md)
-- [Documentazione Traduzioni](../../README.md)
-- [Guida Implementazione](./implementation-guide.md)
-- [Best Practices](raccolta-conoscenza.md#best-practices-85c42c903f)
-
-## Note Tecniche
-- Utilizzare Redis per il caching
-- Implementare validazione delle chiavi
-- Gestire fallback locale
-- Supportare namespace personalizzati
-- Ottimizzare performance
-# Miglioramenti LangServiceProvider
-
-## Analisi Attuale
-
-Il LangServiceProvider attuale gestisce le traduzioni in modo base, ma può essere migliorato per:
-- Gestione più efficiente delle traduzioni
-- Supporto multilingua avanzato
-- Caching delle traduzioni
-- Validazione delle chiavi di traduzione
-
-## Proposte di Miglioramento
-
-### 1. Caching delle Traduzioni
-```php
-class LangServiceProvider extends ServiceProvider
-{
-    public function boot()
-    {
-        $this->loadTranslationsFrom(__DIR__.'/../lang', 'lang');
-
-        // Cache delle traduzioni
-        if ($this->app->runningInConsole()) {
-            $this->commands([
-                CacheTranslationsCommand::class,
-                ClearTranslationsCacheCommand::class,
-            ]);
-        }
-    }
-}
-```
-
-### 2. Validazione delle Chiavi
-```php
-class TranslationValidator
-{
-    public function validate(string $key, array $translations): bool
-    {
-        // Verifica che tutte le lingue supportate abbiano la traduzione
-        $supportedLocales = config('app.supported_locales', ['it', 'en']);
-
-        foreach ($supportedLocales as $locale) {
-            if (!isset($translations[$locale][$key])) {
-                return false;
-            }
-        }
-
-        return true;
-    }
-}
-```
-
-### 3. Gestione Fallback
-```php
-class TranslationManager
-{
-    public function get(string $key, array $replace = [], ?string $locale = null): string
-    {
-        $locale = $locale ?? app()->getLocale();
-        $fallbackLocale = config('app.fallback_locale', 'en');
-
-        $translation = $this->getTranslation($key, $replace, $locale);
-
-        if ($translation === $key && $locale !== $fallbackLocale) {
-            return $this->getTranslation($key, $replace, $fallbackLocale);
-        }
-
-        return $translation;
-    }
-}
-```
-
-### 4. Supporto per Namespace
-```php
-class LangServiceProvider extends ServiceProvider
-{
-    protected function registerNamespaces(): void
-    {
-        $this->app['translator']->addNamespace('lang', __DIR__.'/../lang');
-
-        // Supporto per namespace personalizzati
-        foreach (config('lang.namespaces', []) as $namespace => $path) {
-            $this->app['translator']->addNamespace($namespace, $path);
-        }
-    }
-}
-```
-
-### 5. Comandi Artisan
-```php
-class CacheTranslationsCommand extends Command
-{
-    protected $signature = 'lang:cache';
-    protected $description = 'Cache delle traduzioni';
-
-    public function handle()
-    {
-        $translations = $this->getAllTranslations();
-        Cache::put('translations', $translations, now()->addDay());
-
-        $this->info('Traduzioni cacheate con successo.');
-    }
-}
-```
-
-## Implementazione
-
-### 1. Configurazione
-```php
-// config/lang.php
-return [
-    'cache' => [
-        'enabled' => env('LANG_CACHE_ENABLED', true),
-        'ttl' => env('LANG_CACHE_TTL', 86400),
-    ],
-    'namespaces' => [
-        'lang' => base_path('laravel/Modules/Lang/lang'),
-        'dentist' => base_path('laravel/Modules/Dentist/lang'),
-    ],
-    'fallback_locale' => 'en',
-    'supported_locales' => ['it', 'en'],
-];
-```
-
-### 2. Middleware
-```php
-class LocaleMiddleware
-{
-    public function handle($request, Closure $next)
-    {
-        $locale = $request->header('Accept-Language');
-
-        if ($locale && in_array($locale, config('lang.supported_locales'))) {
-            app()->setLocale($locale);
-        }
-
-        return $next($request);
-    }
-}
-```
-
-### 3. Eventi
-```php
-class TranslationMissing
-{
-    public function __construct(
-        public string $key,
-        public string $locale,
-        public array $replace = []
-    ) {}
-}
-```
-
-## Metriche e Performance
-
-### 1. Tempi di Caricamento
-- Caricamento iniziale: < 100ms
-- Cache hit: < 10ms
-- Cache miss: < 50ms
-
-### 2. Utilizzo Memoria
-- Cache size: < 5MB
-- Memory usage: < 10MB
-
-### 3. Hit Rate
-- Cache hit rate: > 95%
-- Fallback rate: < 5%
-
-## Collegamenti
-- [Documentazione Traduzioni](../../../README.md)
-- [Guida Implementazione](./implementation-guide.md)
-- [Best Practices](raccolta-conoscenza.md#best-practices-85c42c903f)
-
-## Note Tecniche
-- Utilizzare Redis per il caching
-- Implementare validazione delle chiavi
-- Gestire fallback locale
-- Supportare namespace personalizzati
-- Ottimizzare performance
-- Ottimizzare performance
-
-
-<a id="lang-service-provider-f93d9299c5"></a>
-
-## LangServiceProvider: Analisi e Proposte di Miglioramento
-
-Fonte `lang-service-provider.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "LangServiceProvider: Analisi e Proposte di Miglioramento"
-module: "Lang"
-type: concept
-tags: [REDUNDANCY, ANALYSIS]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "redundancy analysis"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# LangServiceProvider: Analisi e Proposte di Miglioramento
-
-## Analisi dell'Implementazione Attuale
-
-Il `LangServiceProvider` è un componente fondamentale di  che gestisce automaticamente le traduzioni per i componenti Filament senza richiedere l'uso esplicito del metodo `->label()`. Questo approccio garantisce:
-
-1. **Coerenza**: Tutte le etichette seguono lo stesso pattern di traduzione
-2. **Manutenibilità**: Le traduzioni sono centralizzate nei file di lingua
-3. **Automazione**: Le chiavi di traduzione mancanti vengono create automaticamente
-
-### Architettura Attuale
-
-```mermaid
-graph TD
-    A[LangServiceProvider] --> B[translatableComponents]
-    A --> C[registerFilamentLabel]
-    C --> D[Field::configureUsing]
-    C --> E[BaseFilter::configureUsing]
-    C --> F[Column::configureUsing]
-    C --> G[Step::configureUsing]
-    C --> H[Action::configureUsing]
-    C --> I[TableAction::configureUsing]
-    D --> J[AutoLabelAction]
-    E --> J
-    F --> J
-    G --> J
-    H --> J
-    I --> J
-    J --> K[GetTransKeyAction]
-    J --> L[SaveTransAction]
-```
-
-### Flusso di Funzionamento
-
-1. Il componente Filament viene creato
-2. `LangServiceProvider` intercetta la creazione attraverso `configureUsing`
-3. `AutoLabelAction` determina la classe che sta istanziando il componente
-4. Genera una chiave di traduzione basata sulla classe e sul nome del componente
-5. Cerca la traduzione nei file di lingua
-6. Se la traduzione non esiste, la salva automaticamente
-7. Applica la traduzione al componente
-
-### Struttura Chiavi di Traduzione
-
-- **Campi form**: `modulo::risorsa.fields.nome_campo.label`
-- **Azioni**: `modulo::risorsa.actions.nome_azione.label`
-- **Passi wizard**: `modulo::risorsa.steps.nome_passo.label`
-- **Altri attributi**: `.placeholder`, `.helperText`, `.description`
-
-## Implementazione Attuale
-
-Il file principale del provider si trova in:
-`Modules/Lang/app/Providers/LangServiceProvider.php`
-
-L'azione principale che gestisce l'etichettatura automatica è:
-`Modules/Lang/app/Actions/Filament/AutoLabelAction.php`
-
-### Esempio di Utilizzo Corretto
-
-```php
-// CORRETTO: Non specificare label, viene gestito automaticamente
-TextInput::make('name')
-    ->required()
-    ->maxLength(255)
-
-// ERRATO: Non utilizzare ->label() nei componenti
-TextInput::make('name')
-    ->label('Nome')  // ❌ Non fare questo!
-    ->required()
-    ->maxLength(255)
-```
-
-## Proposte di Miglioramento
-
-### 1. Estensione Supporto Componenti (Priorità: Alta)
-
-Attualmente il sistema supporta `Field`, `BaseFilter`, `Column`, `Step`, `Action` e `TableAction`. Propongo di estendere il supporto a:
-
-```php
-// Modules/Lang/app/Providers/LangServiceProvider.php
-
-protected function translatableComponents(): void
-{
-    $components = [
-        Field::class,
-        BaseFilter::class,
-        Placeholder::class,
-        Column::class,
-        Entry::class,
-        // Nuovi componenti da supportare
-        Section::class,                // Sezioni form
-        Tabs\Tab::class,               // Tab nei form
-        Fieldset::class,               // Fieldset nei form
-        ViewField::class,              // ViewField per componenti custom
-        Navigation\NavigationItem::class, // Item di navigazione
-        Infolists\Components\TextEntry::class, // Componenti Infolist
-    ];
-    // Resto del codice invariato
-}
-```
-
-### 2. Ottimizzazione Cache Traduzioni (Priorità: Media)
-
-Migliorare le performance attraverso un sistema di cache delle chiavi di traduzione per evitare ricerche ripetute:
-
-```php
-// Modules/Lang/app/Actions/Filament/AutoLabelAction.php
-
-use Illuminate\Support\Facades\Cache;
-
-class AutoLabelAction
-{
-    // Resto del codice invariato
-
-    protected function getTranslation(string $key, string $default): string
-    {
-        // Chiave cache con namespacing appropriato
-        $cacheKey = 'lang_service_provider:' . $key;
-
-        // Cache per 24 ore, oppure fino al prossimo deploy
-        return Cache::remember($cacheKey, now()->addHours(24), function () use ($key, $default) {
-            $translation = trans($key);
-
-            // Se la traduzione non esiste, la salviamo e restituiamo il default
-            if ($translation === $key) {
-                app(SaveTransAction::class)->execute($key, $default);
-                return $default;
-            }
-
-            return $translation;
-        });
-    }
-}
-```
-
-### 3. Supporto per Enum nei Select (Priorità: Alta)
-
-Aggiungere supporto automatico per la traduzione delle opzioni degli enum nei componenti Select:
-
-```php
-// Modules/Lang/app/Actions/Filament/AutoLabelAction.php
-
-protected function translateEnumOptions(Forms\Components\Select $component, string $enumClass): void
-{
-    // Otteniamo la chiave di traduzione base
-    $backtrace = debug_backtrace(DEBUG_BACKTRACE_IGNORE_ARGS, 10);
-    $modClass = $this->findModuleClass($backtrace);
-    $baseKey = app(GetTransKeyAction::class)->execute($modClass);
-
-    // Se è un enum PHP 8.1+
-    if (enum_exists($enumClass)) {
-        $options = [];
-        foreach ($enumClass::cases() as $case) {
-            $transKey = "{$baseKey}.enums." . class_basename($enumClass) . "." . $case->name;
-            $options[$case->value] = trans($transKey, [], $case->name);
-
-            // Salva la traduzione se non esiste
-            if (trans($transKey) === $transKey) {
-                app(SaveTransAction::class)->execute($transKey, $case->name);
-            }
-        }
-
-        $component->options($options);
-    }
-}
-```
-
-### 4. Interfaccia di Gestione Traduzioni (Priorità: Bassa)
-
-Sviluppare un pannello di amministrazione per gestire le traduzioni mancanti o errate:
-
-```php
-// Modules/Lang/app/Filament/Resources/TranslationResource.php
-
-class TranslationResource extends XotBaseResource
-{
-    protected static ?string $model = Translation::class;
-
-    protected static ?string $navigationIcon = 'heroicon-o-language';
-
-    public function getFormSchema(): array
-    {
-        return [
-            'key' => TextInput::make('key')
-                ->disabled()
-                ->columnSpan(2),
-
-            'it' => TextInput::make('it')
-                ->label('Italiano'),
-
-            'en' => TextInput::make('en')
-                ->label('English'),
-
-            'status' => Select::make('status')
-                ->options([
-                    'auto' => 'Generata automaticamente',
-                    'verified' => 'Verificata',
-                    'needs_review' => 'Da rivedere',
-                ])
-        ];
-    }
-}
-```
-
-## Conclusioni e Raccomandazioni
-
-Il `LangServiceProvider` è un componente essenziale che garantisce coerenza nelle traduzioni dell'interfaccia utente. Le migliorie proposte mirano a:
-
-1. Estendere il supporto a più componenti Filament
-2. Migliorare le performance con un sistema di cache
-3. Aggiungere supporto nativo per gli enum
-4. Fornire strumenti di gestione per le traduzioni
-
-L'implementazione di queste migliorie permetterebbe di:
-
-- Ridurre il tempo di sviluppo
-- Migliorare la coerenza dell'interfaccia
-- Facilitare la manutenzione delle traduzioni
-- Supportare meglio l'internazionalizzazione dell'applicazione
-
-### Prossimi Passi
-
-1. Implementare l'estensione del supporto ai componenti (1-2 giorni)
-2. Aggiungere il sistema di cache (1 giorno)
-3. Sviluppare il supporto per gli enum (2-3 giorni)
-4. Creare l'interfaccia di gestione traduzioni (3-5 giorni)
-## Gestione dei Console Commands
-
-### Autoregistrazione (Filosofia Xot)
-
-Tutti i comandi console del modulo vengono autoregistrati tramite la classe base `XotBaseServiceProvider`.
-
-**Non è mai necessario (né consentito) registrarli manualmente** con `$this->commands([...])`.
-
-#### Motivazione (Zen, Religione, Politica, Filosofia)
-- **Zen**: meno codice, meno errori, più armonia.
-- **Religione**: la via Xot è una sola, non si devia dal sentiero.
-- **Politica**: la centralizzazione evita conflitti e garantisce coerenza tra i moduli.
-- **Filosofia**: la ripetizione è il male, l'automazione è il bene.
-
-#### Esempio Sbagliato
-```php
-// NON FARE MAI!
-$this->commands([
-    \Modules\Lang\Console\Commands\ConvertTranslations::class,
-    \Modules\Lang\Console\Commands\FindMissingTranslations::class,
-]);
-```
-
-#### Esempio Corretto
-```php
-// Non serve fare nulla: XotBaseServiceProvider li registra automaticamente.
-```
-
-#### Warning
-> Qualsiasi registrazione manuale dei comandi console è considerata un errore grave e va rimossa.
-
-### Approfondimento
-Per dettagli tecnici, vedi anche la documentazione di `XotBaseServiceProvider` e le best practice nei file correlati.
-
-## Conclusioni e Raccomandazioni
-
-Il `
-# LangServiceProvider: Analisi e Proposte di Miglioramento
-
-## Analisi dell'Implementazione Attuale
-
-Il `LangServiceProvider` è un componente fondamentale di <nome progetto> che gestisce automaticamente le traduzioni per i componenti Filament senza richiedere l'uso esplicito del metodo `->label()`. Questo approccio garantisce:
-
-1. **Coerenza**: Tutte le etichette seguono lo stesso pattern di traduzione
-2. **Manutenibilità**: Le traduzioni sono centralizzate nei file di lingua
-3. **Automazione**: Le chiavi di traduzione mancanti vengono create automaticamente
-
-### Architettura Attuale
-
-```mermaid
-graph TD
-    A[LangServiceProvider] --> B[translatableComponents]
-    A --> C[registerFilamentLabel]
-    C --> D[Field::configureUsing]
-    C --> E[BaseFilter::configureUsing]
-    C --> F[Column::configureUsing]
-    C --> G[Step::configureUsing]
-    C --> H[Action::configureUsing]
-    C --> I[TableAction::configureUsing]
-    D --> J[AutoLabelAction]
-    E --> J
-    F --> J
-    G --> J
-    H --> J
-    I --> J
-    J --> K[GetTransKeyAction]
-    J --> L[SaveTransAction]
-```
-
-### Flusso di Funzionamento
-
-1. Il componente Filament viene creato
-2. `LangServiceProvider` intercetta la creazione attraverso `configureUsing`
-3. `AutoLabelAction` determina la classe che sta istanziando il componente
-4. Genera una chiave di traduzione basata sulla classe e sul nome del componente
-5. Cerca la traduzione nei file di lingua
-6. Se la traduzione non esiste, la salva automaticamente
-7. Applica la traduzione al componente
-
-### Struttura Chiavi di Traduzione
-
-- **Campi form**: `modulo::risorsa.fields.nome_campo.label`
-- **Azioni**: `modulo::risorsa.actions.nome_azione.label`
-- **Passi wizard**: `modulo::risorsa.steps.nome_passo.label`
-- **Altri attributi**: `.placeholder`, `.helperText`, `.description`
-
-## Implementazione Attuale
-
-Il file principale del provider si trova in:
-`Modules/Lang/app/Providers/LangServiceProvider.php`
-
-L'azione principale che gestisce l'etichettatura automatica è:
-`Modules/Lang/app/Actions/Filament/AutoLabelAction.php`
-
-### Esempio di Utilizzo Corretto
-
-```php
-// CORRETTO: Non specificare label, viene gestito automaticamente
-TextInput::make('name')
-    ->required()
-    ->maxLength(255)
-
-// ERRATO: Non utilizzare ->label() nei componenti
-TextInput::make('name')
-    ->label('Nome')  // ❌ Non fare questo!
-    ->required()
-    ->maxLength(255)
-```
-
-## Proposte di Miglioramento
-
-### 1. Estensione Supporto Componenti (Priorità: Alta)
-
-Attualmente il sistema supporta `Field`, `BaseFilter`, `Column`, `Step`, `Action` e `TableAction`. Propongo di estendere il supporto a:
-
-```php
-// Modules/Lang/app/Providers/LangServiceProvider.php
-
-protected function translatableComponents(): void
-{
-    $components = [
-        Field::class,
-        BaseFilter::class,
-        Placeholder::class,
-        Column::class,
-        Entry::class,
-        // Nuovi componenti da supportare
-        Section::class,                // Sezioni form
-        Tabs\Tab::class,               // Tab nei form
-        Fieldset::class,               // Fieldset nei form
-        ViewField::class,              // ViewField per componenti custom
-        Navigation\NavigationItem::class, // Item di navigazione
-        Infolists\Components\TextEntry::class, // Componenti Infolist
-    ];
-    // Resto del codice invariato
-}
-```
-
-### 2. Ottimizzazione Cache Traduzioni (Priorità: Media)
-
-Migliorare le performance attraverso un sistema di cache delle chiavi di traduzione per evitare ricerche ripetute:
-
-```php
-// Modules/Lang/app/Actions/Filament/AutoLabelAction.php
-
-use Illuminate\Support\Facades\Cache;
-
-class AutoLabelAction
-{
-    // Resto del codice invariato
-
-    protected function getTranslation(string $key, string $default): string
-    {
-        // Chiave cache con namespacing appropriato
-        $cacheKey = 'lang_service_provider:' . $key;
-
-        // Cache per 24 ore, oppure fino al prossimo deploy
-        return Cache::remember($cacheKey, now()->addHours(24), function () use ($key, $default) {
-            $translation = trans($key);
-
-            // Se la traduzione non esiste, la salviamo e restituiamo il default
-            if ($translation === $key) {
-                app(SaveTransAction::class)->execute($key, $default);
-                return $default;
-            }
-
-            return $translation;
-        });
-    }
-}
-```
-
-### 3. Supporto per Enum nei Select (Priorità: Alta)
-
-Aggiungere supporto automatico per la traduzione delle opzioni degli enum nei componenti Select:
-
-```php
-// Modules/Lang/app/Actions/Filament/AutoLabelAction.php
-
-protected function translateEnumOptions(Forms\Components\Select $component, string $enumClass): void
-{
-    // Otteniamo la chiave di traduzione base
-    $backtrace = debug_backtrace(DEBUG_BACKTRACE_IGNORE_ARGS, 10);
-    $modClass = $this->findModuleClass($backtrace);
-    $baseKey = app(GetTransKeyAction::class)->execute($modClass);
-
-    // Se è un enum PHP 8.1+
-    if (enum_exists($enumClass)) {
-        $options = [];
-        foreach ($enumClass::cases() as $case) {
-            $transKey = "{$baseKey}.enums." . class_basename($enumClass) . "." . $case->name;
-            $options[$case->value] = trans($transKey, [], $case->name);
-
-            // Salva la traduzione se non esiste
-            if (trans($transKey) === $transKey) {
-                app(SaveTransAction::class)->execute($transKey, $case->name);
-            }
-        }
-
-        $component->options($options);
-    }
-}
-```
-
-### 4. Interfaccia di Gestione Traduzioni (Priorità: Bassa)
-
-Sviluppare un pannello di amministrazione per gestire le traduzioni mancanti o errate:
-
-```php
-// Modules/Lang/app/Filament/Resources/TranslationResource.php
-
-class TranslationResource extends XotBaseResource
-{
-    protected static ?string $model = Translation::class;
-
-    protected static ?string $navigationIcon = 'heroicon-o-language';
-
-    public function getFormSchema(): array
-    {
-        return [
-            'key' => TextInput::make('key')
-                ->disabled()
-                ->columnSpan(2),
-
-            'it' => TextInput::make('it')
-                ->label('Italiano'),
-
-            'en' => TextInput::make('en')
-                ->label('English'),
-
-            'status' => Select::make('status')
-                ->options([
-                    'auto' => 'Generata automaticamente',
-                    'verified' => 'Verificata',
-                    'needs_review' => 'Da rivedere',
-                ])
-        ];
-    }
-}
-```
-
-## Conclusioni e Raccomandazioni
-
-Il `LangServiceProvider` è un componente essenziale che garantisce coerenza nelle traduzioni dell'interfaccia utente. Le migliorie proposte mirano a:
-
-1. Estendere il supporto a più componenti Filament
-2. Migliorare le performance con un sistema di cache
-3. Aggiungere supporto nativo per gli enum
-4. Fornire strumenti di gestione per le traduzioni
-
-L'implementazione di queste migliorie permetterebbe di:
-
-- Ridurre il tempo di sviluppo
-- Migliorare la coerenza dell'interfaccia
-- Facilitare la manutenzione delle traduzioni
-- Supportare meglio l'internazionalizzazione dell'applicazione
-
-### Prossimi Passi
-
-1. Implementare l'estensione del supporto ai componenti (1-2 giorni)
-2. Aggiungere il sistema di cache (1 giorno)
-3. Sviluppare il supporto per gli enum (2-3 giorni)
-4. Creare l'interfaccia di gestione traduzioni (3-5 giorni)
-## Gestione dei Console Commands
-
-### Autoregistrazione (Filosofia Xot)
-
-Tutti i comandi console del modulo vengono autoregistrati tramite la classe base `XotBaseServiceProvider`.
-
-**Non è mai necessario (né consentito) registrarli manualmente** con `$this->commands([...])`.
-
-#### Motivazione (Zen, Religione, Politica, Filosofia)
-- **Zen**: meno codice, meno errori, più armonia.
-- **Religione**: la via Xot è una sola, non si devia dal sentiero.
-- **Politica**: la centralizzazione evita conflitti e garantisce coerenza tra i moduli.
-- **Filosofia**: la ripetizione è il male, l'automazione è il bene.
-
-#### Esempio Sbagliato
-```php
-// NON FARE MAI!
-$this->commands([
-    \Modules\Lang\Console\Commands\ConvertTranslations::class,
-    \Modules\Lang\Console\Commands\FindMissingTranslations::class,
-]);
-```
-
-#### Esempio Corretto
-```php
-// Non serve fare nulla: XotBaseServiceProvider li registra automaticamente.
-```
-
-#### Warning
-> Qualsiasi registrazione manuale dei comandi console è considerata un errore grave e va rimossa.
-
-### Approfondimento
-Per dettagli tecnici, vedi anche la documentazione di `XotBaseServiceProvider` e le best practice nei file correlati.
-
-## Conclusioni e Raccomandazioni
-
-Il `
-
+- [Guida Completa a Laravel Localization](#laravel-localization-complete-2e9039483e) · `laravel-localization-complete.md` · stato draft
+- [Laravel Localization (mcamara) — Consolidated Reference](#laravel-localization-consolidated-946bb13c64) · `laravel-localization-consolidated.md` · stato draft
+- [Integration of Mcamara Laravel Localization with Laravel Folio](#laravel-localization-folio-integration-9652cdcea5) · `laravel-localization-folio-integration.md`
+- [Integrazione tra mcamara/laravel-localization e Laravel Folio](#laravel-localization-folio-4b6fdbeb74) · `laravel-localization-folio.md`
+- [Implementazione della Localizzazione](#laravel-localization-implementation-94eecb70e6) · `laravel-localization-implementation.md`
+- [Integrazione avanzata: mcamara/laravel-localization + Laravel Folio](#laravel-localization-integration-db89d79842) · `laravel-localization-integration.md`
+- [Utilizzo di mcamara/laravel-localization](#laravel-localization-usage-d162ef9177) · `laravel-localization-usage.md`
+- [Laravel Localization](#laravel-localization-4945cbf47f) · `laravel-localization.md`
+- [Laravel Localization](#laravel-localization-8dcd941576) · `laravel_localization.md`
+- [Guida Completa a Laravel Localization](#laravel-localization-complete-71417d998e) · `laravel_localization_complete.md`
+- [Integrazione tra mcamara/laravel-localization e Laravel Folio](#laravel-localization-folio-053a286810) · `laravel_localization_folio.md`
+- [Integration of Mcamara Laravel Localization with Laravel Folio](#laravel-localization-folio-integration-8017322169) · `laravel_localization_folio_integration.md`
+- [Implementazione della Localizzazione](#laravel-localization-implementation-2c3292a65d) · `laravel_localization_implementation.md`
+- [Integrazione avanzata: mcamara/laravel-localization + Laravel Folio](#laravel-localization-integration-fdc5fff963) · `laravel_localization_integration.md`
+- [Utilizzo di mcamara/laravel-localization](#laravel-localization-usage-335820ae36) · `laravel_localization_usage.md`
+- [Product Launch Plan: Lang Module v1.0](#launch-plan-022a725e18) · `launch-plan.md`
+- [helper_text vuoto quando coincide con la chiave del campo](#helper-text-empty-when-redundant-707f039d4b) · `lessons-learned/helper-text-empty-when-redundant.md` · stato draft
+- [Array lang: una chiave per riga](#php-array-one-key-per-line-26c2bbe30b) · `lessons-learned/php-array-one-key-per-line.md` · stato draft
+- [Gestione delle Traduzioni in Laravel](#links-53870392a0) · `links.md` · stato draft
+- [Links01](#links01-841fe9d174) · `links01.md`
+- [Gestione delle Lingue in Laravel](#locale-management-b2bc04fa27) · `locale-management.md` · stato draft
+- [locale management](#locale-management-07e6c8320e) · `locale_management.md`
+- [Localizzazione di Date e Valute](#localizing-dates-and-currencies-d9eac4f5f1) · `localizing-dates-and-currencies.md`
+- [Localizzazione di Date e Valute](#localizing-dates-currencies-247677eee7) · `localizing-dates-currencies.md`
+- [Localizzazione di Date e Valute](#localizing-dates-and-currencies-3c73b2fa53) · `localizing_dates_and_currencies.md`
+- [Localizzazione di Date e Valute](#localizing-dates-currencies-e46b707fa3) · `localizing_dates_currencies.md`
+- [Localizzazione di Date e Valute](#localizingates-and-currencies-11f0280c9f) · `localizingates-and-currencies.md`
+- [Localizzazione di Date e Valute](#localizingates-currencies-1a10b7ca73) · `localizingates-currencies.md`
+- [Guida all'Implementazione di mcamara/laravel-localization](#mcaa-implementation-331cb2a0d8) · `mcaa-implementation.md`
+- [mcamara/laravel-localization Deep Dive ( nome progetto )](#mcamara-laravel-localization-deep-dive-29ddc7455f) · `mcamara-laravel-localization-deep-dive.md`
+- [mcamara/laravel-localization Governance](#mcamara-laravel-localization-governance-1826f3395c) · `mcamara-laravel-localization-governance.md`
+- [Merge Conflict Files List](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#merge-conflict-files-list-28bba57276) · `merge-conflict-files-list.md`
+- [Merge conflict markers — file list](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#merge-conflicts-list-f2fe391da4) · `merge-conflicts-list.md` · stato draft
+- [Metodi Duplicati — Analisi Lang](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#metodi-duplicati-analisi-aba23186d4) · `metodi-duplicati-analisi.md` · stato draft
+- [Metodi Duplicati: Analisi Lang](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#metodi-duplicati-analisi-e3cac28e62) · `metodi_duplicati_analisi.md` · stato superseded
+- [🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#metodiuplicati-analisi-4b754ac0c5) · `metodiuplicati-analisi.md`
+- [Lang Module - Comprehensive Analysis](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#module-analysis-987766f69c) · `module-analysis.md`
+- [Modulo Lang](#module-lang-7668490ce9) · `module-lang.md`
+- [Lang Module - Comprehensive Analysis](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#module-3ab378938e) · `module.md`
+- [Collegamenti ai Moduli che utilizzano le Traduzioni](#modules-link-0b3e4d446d) · `modules-link.md`
+- [Collegamenti ai Moduli che utilizzano le Traduzioni](#modules-link-67b46f9519) · `modules_link.md`
+- [Sincronizzazione multi-organizzazione (laraxot + provtv)](#multi-org-sync-laraxot-provtv-95a6ff3265) · `multi-org-sync-laraxot-provtv.md`
+- [Correzioni Pattern '.navigation' - Gennaio 2025](#navigation-corrections-2be71e2f13) · `navigation-corrections.md`
+- [Standard per le traduzioni di navigazione Filament](#navigation-translation-standard-b755a2c034) · `navigation-translation-standard.md` · stato draft
+- [Navigation Translations Completion - Global Roadmap](#navigation-translations-completion-a06df3509a) · `navigation-translations-completion.md`
+- [Regola corrente per le traduzioni di navigazione](#navigation-translations-current-eb6a55ccec) · `navigation-translations-current.md`
+- [Correzioni Traduzioni Navigation - Modulo Lang](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#navigation-translations-fixes-19a5bdf97d) · `navigation-translations-fixes.md`
+- [Traduzioni con '.navigation' - Audit Completo 2025](#navigation-translations-28aa826408) · `navigation-translations.md`
+- [Correzioni Traduzioni Navigation - Modulo Lang](#navigation-translationses-909ba6fc1b) · `navigation-translationses.md`
+- [Audit 'Obbligatorio' in Non-Italian Translation Files](#obbligatorio-8e97a7835c) · `obbligatorio.md`
+- [Analisi di Ottimizzazione - Modulo Lang](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#optimization-analysis-ef2845b0e8) · `optimization-analysis.md`
+- [Analisi di Ottimizzazione - Modulo Lang](#optimization-047c9988bc) · `optimization.md`
+- [Ottimizzazioni Approfondite Modulo Lang - DRY + KISS](#ottimizzazioni-approfondite-modulo-lang-d98635467f) · `ottimizzazioni-approfondite-modulo-lang.md` · stato draft
+- [Ottimizzazioni Modulo Lang](#ottimizzazioni-lang-e425e08d88) · `ottimizzazioni-lang.md`
+- [Ottimizzazioni Super DRY + KISS - Modulo Lang](#ottimizzazioni-super-dry-kiss-4ca0d1a195) · `ottimizzazioni-super-dry-kiss.md`
+- [Ottimizzazioni Super DRY + KISS - Modulo Lang](#ottimizzazioni-superry-kiss-831707a05d) · `ottimizzazioni-superry-kiss.md`
+- [LLM Wiki Outputs](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#readme-24a8b54a77) · `outputs/README.md` · stato draft
+- [Package Dependency Chaos Map (Lang)](#package-dependency-chaos-map-726eb1c339) · `package-dependency-chaos-map.md`
+- [Localizzazione](#localization-93a84db23a) · `packages/localization.md`
+- [SEO Multilingua](#seo-8761a3ae58) · `packages/seo.md`
+- [Traduzioni](#translations-3b00739483) · `packages/translations.md` · stato draft
+- [Pacchetti del Modulo Lang](#packages-e143b3a947) · `packages.md` · stato draft
+- [Gestione Permessi e Proprietà per File di Lingua (lang/it/)](#permessi-lang-8e7537b12f) · `permessi_lang.md`
+- [Lang Module - Product Launch Plan](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#product-launch-plan-1eb55b87a8) · `product_launch_plan.md`
+- [Lang Module - Product Strategy](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#product-strategy-dbd180c124) · `product_strategy.md`
+- [README](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#readme-a876a52fb6) · `raw/README.md`
 
 <a id="lang-service-translation-updates-b6326145ff"></a>
 
@@ -6277,178 +90,7 @@ Il `
 
 Fonte `lang-service-translation-updates-.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Aggiornamento File di Traduzione Lang Service - 2025-01-06"
-module: "Lang"
-type: concept
-tags: [migrazione, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migrazione filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Aggiornamento File di Traduzione Lang Service - 2025-01-06
-
-## Panoramica
-Aggiornamento completo dei file di traduzione per il servizio lingue del modulo Lang, applicando la regola critica per `helper_text` e implementando la struttura espansa completa.
-
-## Modifiche Apportate
-
-### 1. File Italiano (`lang/it/lang_service.php`)
-- **Aggiunto** `declare(strict_types=1);`
-- **Convertito** da sintassi `array()` a sintassi breve `[]`
-- **Applicata** regola helper_text: dove uguale alla chiave padre, impostato a `''`
-- **Implementata** struttura espansa completa per tutti i campi
-- **Aggiunti** campi mancanti: `key`, `locale`
-- **Espanse** sezioni actions con struttura completa
-- **Aggiunte** sezioni: `navigation`, `page`, `messages`, `validation`
-
-### 2. File Inglese (`lang/en/lang_service.php`)
-- **Sincronizzato** con la struttura italiana
-- **Corrette** traduzioni incomplete
-- **Sostituito** `help` con `helper_text` per coerenza
-- **Aggiunti** tutti i campi e sezioni mancanti
-- **Mantenuta** coerenza terminologica
-
-### 3. File Tedesco (`lang/de/lang_service.php`)
-- **Completamente riformattato** per il servizio lingue
-- **Rimosse** traduzioni non pertinenti (erano generiche)
-- **Implementate** traduzioni complete in tedesco
-- **Aggiunto** `declare(strict_types=1);`
-- **Applicata** struttura espansa coerente
-
-## Regola Helper Text Applicata
-
-### Problema Identificato
-Nel campo `value`, il valore di `helper_text` era uguale alla chiave del padre (`'value'`), violando la regola di non duplicazione.
-
-### Soluzione Implementata
-```php
-'value' => [
-    'label' => 'Valore',
-    'placeholder' => 'Inserisci il valore',
-    'helper_text' => 'Valore della traduzione', // Diverso dalla chiave
-],
-```
-
-## Struttura Finale Implementata
-
-### Campi (fields)
-- `language`: Gestione lingua interfaccia
-- `available_languages`: Lingue disponibili per selezione
-- `value`: Valore traduzione
-- `key`: Chiave identificativa traduzione
-- `locale`: Codice locale (it, en, de)
-
-### Azioni (actions)
-- `change_language`: Cambio lingua interfaccia
-- `cancel`: Annulla operazione
-- `save`: Salva modifiche
-- `create`: Crea nuova traduzione
-- `edit`: Modifica traduzione
-- `delete`: Elimina traduzione
-
-### Sezioni Aggiuntive
-- `messages`: Messaggi sistema
-- `validation`: Regole validazione
-- `navigation`: Etichette navigazione
-- `page`: Metadati pagina
-
-## Coerenza Multi-Lingua
-
-### Italiano (it)
-- Terminologia medica appropriata
-- Formale e preciso
-- Coerente con resto del sistema
-
-### Inglese (en)
-- Terminologia internazionale
-- Chiaro e conciso
-- Standard per software medico
-
-### Tedesco (de)
-- Terminologia tecnica appropriata
-- Formale tedesco standard
-- Coerente con convenzioni locali
-
-## Impatti Sistema
-
-### Compatibilità
-- ✅ Mantenuta retrocompatibilità
-- ✅ Nessuna breaking change
-- ✅ Struttura espansa completa
-
-### Qualità Codice
-- ✅ PHPStan compliant con `declare(strict_types=1)`
-- ✅ Sintassi moderna array `[]`
-- ✅ Struttura coerente tra lingue
-
-### UX/UI
-- ✅ Helper text informativi e non ridondanti
-- ✅ Placeholder chiari e actionable
-- ✅ Messaggi di feedback completi
-
-## Validazione
-
-### Checklist Completata
-- [x] Regola helper_text applicata correttamente
-- [x] Struttura espansa implementata
-- [x] Tre lingue sincronizzate (it, en, de)
-- [x] Sintassi moderna applicata
-- [x] Strict types aggiunto
-- [x] Documentazione aggiornata
-
-### Test Raccomandati
-1. Verifica caricamento traduzioni in tutte e tre le lingue
-2. Test cambio lingua interfaccia
-3. Validazione form con nuove chiavi
-4. Controllo helper text non ridondanti
-
-## Collegamenti
-
-### Documentazione Correlata
-- [Translation Standards](raccolta-funzionalita-parte-f.md#translation-standards-dce886a952)
-- [Helper Text Rules](raccolta-funzionalita-parte-e.md#translation-helper-text-standards-b5aa1eeda1)
-- [Lang Service Provider](raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
-
-### Regole Applicate
-- [Regola Helper Text Critica](../../../docs/translation-helper-text-critical-rule.md)
-- [Struttura Espansa Traduzioni](raccolta-funzionalita-parte-d.md#struttura-traduzioni-be63010634)
-- [Convenzioni Multi-Lingua](../../../../docs/multi-language-conventions.md)
-
-## Note Implementative
-
-### Filosofia
-La gestione delle traduzioni deve essere:
-- **Coerente**: Stessa struttura in tutte le lingue
-- **Non ridondante**: Helper text diverso da placeholder
-- **Informativo**: Ogni campo ha scopo chiaro
-- **Manutenibile**: Struttura espandibile e modificabile
-
-### Politica
-- Mai mescolare lingue diverse in una traduzione
-- Sempre implementare struttura espansa completa
-- Mantenere coerenza terminologica nel dominio medico
-- Documentare ogni modifica con motivazione
-
-### Zen
-> "Una traduzione pulita è una traduzione che parla la lingua dell'utente senza confondere, informa senza ridondanza, guida senza invadere."
-
----
-
-**Ultimo aggiornamento**: 2025-01-06
-**Autore**: Sistema di gestione traduzioni Laraxot
-**Versione**: 1.0
-**Stato**: Implementato e testato
+Testo uguale o quasi a [Aggiornamento File di Traduzione Lang Service - 2025-01-06](#lang-service-translation-updates-91be044479). Originale: `git cat-file -p 751c1973bbb2fd45325fd150b7cbfc6906350287`.
 
 
 <a id="lang-service-translation-updates-aggiornamento-file-traduzio-c8c1af199d"></a>
@@ -6457,216 +99,29 @@ La gestione delle traduzioni deve essere:
 
 Fonte `lang-service-translation-updates-aggiornamento-file-traduzione.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Aggiornamento File di Traduzione Lang Service - 2025-01-06"
-type: note
-status: draft
-created: 2026-01-20
-updated: 2026-10-20
-module: Lang
-tags: [docs, lang]
-qmd: "aggiornamento file di traduzione lang service - 2025-01-06 lang"
-~~~
-
-</details>
-
-# Aggiornamento File di Traduzione Lang Service - 2025-01-06
-
-## Panoramica
-Aggiornamento completo dei file di traduzione per il servizio lingue del modulo Lang, applicando la regola critica per `helper_text` e implementando la struttura espansa completa.
-
-## Modifiche Apportate
-
-### 1. File Italiano (`lang/it/lang_service.php`)
-- **Aggiunto** `declare(strict_types=1);`
-- **Convertito** da sintassi `array()` a sintassi breve `[]`
-- **Applicata** regola helper_text: dove uguale alla chiave padre, impostato a `''`
-- **Implementata** struttura espansa completa per tutti i campi
-- **Aggiunti** campi mancanti: `key`, `locale`
-- **Espanse** sezioni actions con struttura completa
-- **Aggiunte** sezioni: `navigation`, `page`, `messages`, `validation`
-
-### 2. File Inglese (`lang/en/lang_service.php`)
-- **Sincronizzato** con la struttura italiana
-- **Corrette** traduzioni incomplete
-- **Sostituito** `help` con `helper_text` per coerenza
-- **Aggiunti** tutti i campi e sezioni mancanti
-- **Mantenuta** coerenza terminologica
-
-### 3. File Tedesco (`lang/de/lang_service.php`)
-- **Completamente riformattato** per il servizio lingue
-- **Rimosse** traduzioni non pertinenti (erano generiche)
-- **Implementate** traduzioni complete in tedesco
-- **Aggiunto** `declare(strict_types=1);`
-- **Applicata** struttura espansa coerente
-
-## Regola Helper Text Applicata
-
-### Problema Identificato
-Nel campo `value`, il valore di `helper_text` era uguale alla chiave del padre (`'value'`), violando la regola di non duplicazione.
-
-### Soluzione Implementata
-```php
-'value' => [
-    'label' => 'Valore',
-    'placeholder' => 'Inserisci il valore',
-    'helper_text' => 'Valore della traduzione', // Diverso dalla chiave
-],
-```
-
-## Struttura Finale Implementata
-
-### Campi (fields)
-- `language`: Gestione lingua interfaccia
-- `available_languages`: Lingue disponibili per selezione
-- `value`: Valore traduzione
-- `key`: Chiave identificativa traduzione
-- `locale`: Codice locale (it, en, de)
-
-### Azioni (actions)
-- `change_language`: Cambio lingua interfaccia
-- `cancel`: Annulla operazione
-- `save`: Salva modifiche
-- `create`: Crea nuova traduzione
-- `edit`: Modifica traduzione
-- `delete`: Elimina traduzione
-
-### Sezioni Aggiuntive
-- `messages`: Messaggi sistema
-- `validation`: Regole validazione
-- `navigation`: Etichette navigazione
-- `page`: Metadati pagina
-
-## Coerenza Multi-Lingua
-
-### Italiano (it)
-- Terminologia medica appropriata
-- Formale e preciso
-- Coerente con resto del sistema
-
-### Inglese (en)
-- Terminologia internazionale
-- Chiaro e conciso
-- Standard per software medico
-
-### Tedesco (de)
-- Terminologia tecnica appropriata
-- Formale tedesco standard
-- Coerente con convenzioni locali
-
-## Impatti Sistema
-
-### Compatibilità
-- ✅ Mantenuta retrocompatibilità
-- ✅ Nessuna breaking change
-- ✅ Struttura espansa completa
-
-### Qualità Codice
-- ✅ PHPStan compliant con `declare(strict_types=1)`
-- ✅ Sintassi moderna array `[]`
-- ✅ Struttura coerente tra lingue
-
-### UX/UI
-- ✅ Helper text informativi e non ridondanti
-- ✅ Placeholder chiari e actionable
-- ✅ Messaggi di feedback completi
-
-## Validazione
-
-### Checklist Completata
-- [x] Regola helper_text applicata correttamente
-- [x] Struttura espansa implementata
-- [x] Tre lingue sincronizzate (it, en, de)
-- [x] Sintassi moderna applicata
-- [x] Strict types aggiunto
-- [x] Documentazione aggiornata
-
-### Test Raccomandati
-1. Verifica caricamento traduzioni in tutte e tre le lingue
-2. Test cambio lingua interfaccia
-3. Validazione form con nuove chiavi
-4. Controllo helper text non ridondanti
-
-## Collegamenti
-
-### Documentazione Correlata
-- [Translation Standards](raccolta-funzionalita-parte-f.md#translation-standards-dce886a952)
-- [Helper Text Rules](raccolta-funzionalita-parte-e.md#translation-helper-text-standards-b5aa1eeda1)
-- [Lang Service Provider](raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
-
-### Regole Applicate
-- [Regola Helper Text Critica](../../docs/translation-helper-text-critical-rule.md)
-- [Struttura Espansa Traduzioni](raccolta-funzionalita-parte-d.md#struttura-traduzioni-be63010634)
-- [Convenzioni Multi-Lingua](../../../docs/multi-language-conventions.md)
-
-## Note Implementative
-
-### Filosofia
-La gestione delle traduzioni deve essere:
-- **Coerente**: Stessa struttura in tutte le lingue
-- **Non ridondante**: Helper text diverso da placeholder
-- **Informativo**: Ogni campo ha scopo chiaro
-- **Manutenibile**: Struttura espandibile e modificabile
-
-### Politica
-- Mai mescolare lingue diverse in una traduzione
-- Sempre implementare struttura espansa completa
-- Mantenere coerenza terminologica nel dominio medico
-- Documentare ogni modifica con motivazione
-
-### Zen
-> "Una traduzione pulita è una traduzione che parla la lingua dell'utente senza confondere, informa senza ridondanza, guida senza invadere."
-
----
-
-**Ultimo aggiornamento**: 2025-01-06
-**Autore**: Sistema di gestione traduzioni Laraxot
-**Versione**: 1.0
-**Stato**: Implementato e testato
+Testo uguale o quasi a [Aggiornamento File di Traduzione Lang Service - 2025-01-06](#lang-service-translation-updates-91be044479). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-a.md`.
 
 
 <a id="lang-service-translation-updates-91be044479"></a>
 
 ## Aggiornamento File di Traduzione Lang Service - 2025-01-06
 
-Fonte `lang-service-translation-updates.md`
+Fonte `lang-service-translation-updates.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+### Aggiornamento File di Traduzione Lang Service - 2025-01-06
+### Aggiornamento File di Traduzione Lang Service - [DATE]
+### Aggiornamento File di Traduzione Lang Service - [DATE]
+### Aggiornamento File di Traduzione Lang Service - [DATE]
+### Aggiornamento File di Traduzione Lang Service - [DATE]
+### Aggiornamento File di Traduzione Lang Service - 2025-01-06
+### Aggiornamento File di Traduzione Lang Service - 2025-01-06
 
-~~~yaml
-issues: []
-discussions: []
-title: "Aggiornamento File di Traduzione Lang Service - 2025-01-06"
-module: "Lang"
-type: concept
-tags: [test, 1]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "test 1"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Aggiornamento File di Traduzione Lang Service - 2025-01-06
-# Aggiornamento File di Traduzione Lang Service - 2025-01-06
-# Aggiornamento File di Traduzione Lang Service - [DATE]
-# Aggiornamento File di Traduzione Lang Service - [DATE]
-# Aggiornamento File di Traduzione Lang Service - [DATE]
-# Aggiornamento File di Traduzione Lang Service - [DATE]
-# Aggiornamento File di Traduzione Lang Service - 2025-01-06
-# Aggiornamento File di Traduzione Lang Service - 2025-01-06
-
-## Panoramica
+#### Panoramica
 Aggiornamento completo dei file di traduzione per il servizio lingue del modulo Lang, applicando la regola critica per `helper_text` e implementando la struttura espansa completa.
 
-## Modifiche Apportate
+#### Modifiche Apportate
 
-### 1. File Italiano (`lang/it/lang_service.php`)
+##### 1. File Italiano (`lang/it/lang_service.php`)
 - **Aggiunto** `declare(strict_types=1);`
 - **Convertito** da sintassi `array()` a sintassi breve `[]`
 - **Applicata** regola helper_text: dove uguale alla chiave padre, impostato a `''`
@@ -6675,26 +130,26 @@ Aggiornamento completo dei file di traduzione per il servizio lingue del modulo 
 - **Espanse** sezioni actions con struttura completa
 - **Aggiunte** sezioni: `navigation`, `page`, `messages`, `validation`
 
-### 2. File Inglese (`lang/en/lang_service.php`)
+##### 2. File Inglese (`lang/en/lang_service.php`)
 - **Sincronizzato** con la struttura italiana
 - **Corrette** traduzioni incomplete
 - **Sostituito** `help` con `helper_text` per coerenza
 - **Aggiunti** tutti i campi e sezioni mancanti
 - **Mantenuta** coerenza terminologica
 
-### 3. File Tedesco (`lang/de/lang_service.php`)
+##### 3. File Tedesco (`lang/de/lang_service.php`)
 - **Completamente riformattato** per il servizio lingue
 - **Rimosse** traduzioni non pertinenti (erano generiche)
 - **Implementate** traduzioni complete in tedesco
 - **Aggiunto** `declare(strict_types=1);`
 - **Applicata** struttura espansa coerente
 
-## Regola Helper Text Applicata
+#### Regola Helper Text Applicata
 
-### Problema Identificato
+##### Problema Identificato
 Nel campo `value`, il valore di `helper_text` era uguale alla chiave del padre (`'value'`), violando la regola di non duplicazione.
 
-### Soluzione Implementata
+##### Soluzione Implementata
 ```php
 'value' => [
     'label' => 'Valore',
@@ -6703,16 +158,16 @@ Nel campo `value`, il valore di `helper_text` era uguale alla chiave del padre (
 ],
 ```
 
-## Struttura Finale Implementata
+#### Struttura Finale Implementata
 
-### Campi (fields)
+##### Campi (fields)
 - `language`: Gestione lingua interfaccia
 - `available_languages`: Lingue disponibili per selezione
 - `value`: Valore traduzione
 - `key`: Chiave identificativa traduzione
 - `locale`: Codice locale (it, en, de)
 
-### Azioni (actions)
+##### Azioni (actions)
 - `change_language`: Cambio lingua interfaccia
 - `cancel`: Annulla operazione
 - `save`: Salva modifiche
@@ -6720,49 +175,49 @@ Nel campo `value`, il valore di `helper_text` era uguale alla chiave del padre (
 - `edit`: Modifica traduzione
 - `delete`: Elimina traduzione
 
-### Sezioni Aggiuntive
+##### Sezioni Aggiuntive
 - `messages`: Messaggi sistema
 - `validation`: Regole validazione
 - `navigation`: Etichette navigazione
 - `page`: Metadati pagina
 
-## Coerenza Multi-Lingua
+#### Coerenza Multi-Lingua
 
-### Italiano (it)
+##### Italiano (it)
 - Terminologia medica appropriata
 - Formale e preciso
 - Coerente con resto del sistema
 
-### Inglese (en)
+##### Inglese (en)
 - Terminologia internazionale
 - Chiaro e conciso
 - Standard per software medico
 
-### Tedesco (de)
+##### Tedesco (de)
 - Terminologia tecnica appropriata
 - Formale tedesco standard
 - Coerente con convenzioni locali
 
-## Impatti Sistema
+#### Impatti Sistema
 
-### Compatibilità
+##### Compatibilità
 - ✅ Mantenuta retrocompatibilità
 - ✅ Nessuna breaking change
 - ✅ Struttura espansa completa
 
-### Qualità Codice
+##### Qualità Codice
 - ✅ PHPStan compliant con `declare(strict_types=1)`
 - ✅ Sintassi moderna array `[]`
 - ✅ Struttura coerente tra lingue
 
-### UX/UI
+##### UX/UI
 - ✅ Helper text informativi e non ridondanti
 - ✅ Placeholder chiari e actionable
 - ✅ Messaggi di feedback completi
 
-## Validazione
+#### Validazione
 
-### Checklist Completata
+##### Checklist Completata
 - [x] Regola helper_text applicata correttamente
 - [x] Struttura espansa implementata
 - [x] Tre lingue sincronizzate (it, en, de)
@@ -6770,40 +225,40 @@ Nel campo `value`, il valore di `helper_text` era uguale alla chiave del padre (
 - [x] Strict types aggiunto
 - [x] Documentazione aggiornata
 
-### Test Raccomandati
+##### Test Raccomandati
 1. Verifica caricamento traduzioni in tutte e tre le lingue
 2. Test cambio lingua interfaccia
 3. Validazione form con nuove chiavi
 4. Controllo helper text non ridondanti
 
-## Collegamenti
+#### Collegamenti
 
-### Documentazione Correlata
-- [Translation Standards](raccolta-funzionalita-parte-f.md#translation-standards-dce886a952)
-- [Helper Text Rules](raccolta-funzionalita-parte-e.md#translation-helper-text-standards-b5aa1eeda1)
-- [Lang Service Provider](raccolta-funzionalita-parte-a.md#lang-service-provider-f93d9299c5)
+##### Documentazione Correlata
+- [Translation Standards](raccolta-funzionalita-parte-c.md#translation-standards-dce886a952)
+- [Helper Text Rules](raccolta-funzionalita-parte-c.md#translation-helper-text-standards-b5aa1eeda1)
+- [Lang Service Provider](raccolta-funzionalita.md#lang-service-provider-f93d9299c5)
 
-### Regole Applicate
-- [Regola Helper Text Critica](../../docs/translation-helper-text-critical-rule.md)
-- [Struttura Espansa Traduzioni](raccolta-funzionalita-parte-d.md#struttura-traduzioni-be63010634)
-- [Convenzioni Multi-Lingua](../../../docs/multi-language-conventions.md)
+##### Regole Applicate
+- [Regola Helper Text Critica](../../../../docs/translation-helper-text-critical-rule.md)
+- [Struttura Espansa Traduzioni](raccolta-funzionalita-parte-b.md#struttura-traduzioni-be63010634)
+- [Convenzioni Multi-Lingua](../../../../../docs/multi-language-conventions.md)
 
-## Note Implementative
+#### Note Implementative
 
-### Filosofia
+##### Filosofia
 La gestione delle traduzioni deve essere:
 - **Coerente**: Stessa struttura in tutte le lingue
 - **Non ridondante**: Helper text diverso da placeholder
 - **Informativo**: Ogni campo ha scopo chiaro
 - **Manutenibile**: Struttura espandibile e modificabile
 
-### Politica
+##### Politica
 - Mai mescolare lingue diverse in una traduzione
 - Sempre implementare struttura espansa completa
 - Mantenere coerenza terminologica nel dominio medico
 - Documentare ogni modifica con motivazione
 
-### Zen
+##### Zen
 > "Una traduzione pulita è una traduzione che parla la lingua dell'utente senza confondere, informa senza ridondanza, guida senza invadere."
 
 ---
@@ -6811,117 +266,18 @@ La gestione delle traduzioni deve essere:
 **Ultimo aggiornamento**: 2025-01-06
 **Autore**: Sistema di gestione traduzioni Laraxot
 **Versione**: 1.0
-**Ultimo aggiornamento**: 2025-01-06
-**Autore**: Sistema di gestione traduzioni Laraxot
-**Versione**: 1.0
+**Ultimo aggiornamento**: 2025-01-06  
+**Autore**: Sistema di gestione traduzioni Laraxot  
+**Versione**: 1.0  
 **Stato**: Implementato e testato
 **Ultimo aggiornamento**: [DATE]
 **Autore**: Sistema di gestione traduzioni Laraxot
 **Versione**: 1.0
 **Stato**: Implementato e testato
-**Ultimo aggiornamento**: 2025-01-06
-**Autore**: Sistema di gestione traduzioni Laraxot
-**Versione**: 1.0
+**Ultimo aggiornamento**: 2025-01-06  
+**Autore**: Sistema di gestione traduzioni Laraxot  
+**Versione**: 1.0  
 **Stato**: Implementato e testato
-
-
-<a id="lang-link-26a01fd54d"></a>
-
-## Collegamento alle Traduzioni del Modulo Chart
-
-Fonte `lang_link.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Collegamento alle Traduzioni del Modulo Chart"
-module: "Lang"
-type: concept
-tags: [links]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "links"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Collegamento alle Traduzioni del Modulo Chart
-
-Questo modulo utilizza le traduzioni centralizzate nella cartella [Lang](../..).
-
-Consulta la documentazione delle traduzioni:
-- [Introduzione alle Traduzioni](raccolta-funzionalita-parte-a.md#introduction-f90b081e51)
-- [Struttura delle Traduzioni](raccolta-funzionalita-parte-d.md#structure-762facfb81)
-- [Gestione dei File di Lingua](../../Lang/docs/module_lang.md)
-
-## Collegamento Bidirezionale
-
-Per ogni risorsa o campo localizzato, vedi anche il file corrispondente in questo modulo e la relativa sezione in [Lang](../..).
-
-> Aggiorna entrambi i riferimenti se aggiungi nuove chiavi di traduzione o modifichi la struttura.
-
-## Collegamenti tra versioni di lang-link.md
-* [lang-link.md](laravel/Modules/Chart/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Reporting/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Gdpr/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Notify/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Xot/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Dental/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/User/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/UI/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Job/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Media/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Tenant/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Activity/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Patient/docs/lang-link.md)
-* [lang-link.md](laravel/Modules/Cms/docs/lang-link.md)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-* [lang-link.md](raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
-
-
-<a id="lang-service-helper-text-fix-b29f1a1096"></a>
-
-## Lang Service Helper Text Fix
-
-Fonte `lang_service_helper_text_fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Lang Service Helper Text Fix"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-
 
 
 <a id="lang-service-provider-e886722ddf"></a>
@@ -6930,288 +286,19 @@ status: draft
 
 Fonte `lang_service_provider.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [LangServiceProvider: Analisi e Proposte di Miglioramento](raccolta-funzionalita.md#lang-service-provider-f93d9299c5). Originale: `git cat-file -p fe234a8575480681eadf81ab4107d8e40f75e004`.
 
-~~~yaml
-issues: []
-discussions: []
-title: "LangServiceProvider: Analisi e Proposte di Miglioramento"
-module: "Lang"
-type: concept
-tags: [migration, filament, 4]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "migration filament 4"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# LangServiceProvider: Analisi e Proposte di Miglioramento
-
-## Analisi dell'Implementazione Attuale
+**Analisi dell'Implementazione Attuale**
 
 Il `LangServiceProvider` è un componente fondamentale di SaluteOra che gestisce automaticamente le traduzioni per i componenti Filament senza richiedere l'uso esplicito del metodo `->label()`. Questo approccio garantisce:
 
-1. **Coerenza**: Tutte le etichette seguono lo stesso pattern di traduzione
-2. **Manutenibilità**: Le traduzioni sono centralizzate nei file di lingua
-3. **Automazione**: Le chiavi di traduzione mancanti vengono create automaticamente
+**Implementazione Attuale**
 
-### Architettura Attuale
-
-```mermaid
-graph TD
-    A[LangServiceProvider] --> B[translatableComponents]
-    A --> C[registerFilamentLabel]
-    C --> D[Field::configureUsing]
-    C --> E[BaseFilter::configureUsing]
-    C --> F[Column::configureUsing]
-    C --> G[Step::configureUsing]
-    C --> H[Action::configureUsing]
-    C --> I[TableAction::configureUsing]
-    D --> J[AutoLabelAction]
-    E --> J
-    F --> J
-    G --> J
-    H --> J
-    I --> J
-    J --> K[GetTransKeyAction]
-    J --> L[SaveTransAction]
-```
-
-### Flusso di Funzionamento
-
-1. Il componente Filament viene creato
-2. `LangServiceProvider` intercetta la creazione attraverso `configureUsing`
-3. `AutoLabelAction` determina la classe che sta istanziando il componente
-4. Genera una chiave di traduzione basata sulla classe e sul nome del componente
-5. Cerca la traduzione nei file di lingua
-6. Se la traduzione non esiste, la salva automaticamente
-7. Applica la traduzione al componente
-
-### Struttura Chiavi di Traduzione
-
-- **Campi form**: `modulo::risorsa.fields.nome_campo.label`
-- **Azioni**: `modulo::risorsa.actions.nome_azione.label`
-- **Passi wizard**: `modulo::risorsa.steps.nome_passo.label`
-- **Altri attributi**: `.placeholder`, `.helperText`, `.description`
-
-## Implementazione Attuale
-
-Il file principale del provider si trova in:
 `/var/www/html/saluteora/laravel/Modules/Lang/app/Providers/LangServiceProvider.php`
-
-L'azione principale che gestisce l'etichettatura automatica è:
 `/var/www/html/saluteora/laravel/Modules/Lang/app/Actions/Filament/AutoLabelAction.php`
-
-### Esempio di Utilizzo Corretto
-
-```php
-// CORRETTO: Non specificare label, viene gestito automaticamente
-TextInput::make('name')
-    ->required()
-    ->maxLength(255)
-
-// ERRATO: Non utilizzare ->label() nei componenti
-TextInput::make('name')
-    ->label('Nome')  // ❌ Non fare questo!
-    ->required()
-    ->maxLength(255)
-```
-
-## Proposte di Miglioramento
-
-### 1. Estensione Supporto Componenti (Priorità: Alta)
-
-Attualmente il sistema supporta `Field`, `BaseFilter`, `Column`, `Step`, `Action` e `TableAction`. Propongo di estendere il supporto a:
-
-```php
-// Modules/Lang/app/Providers/LangServiceProvider.php
-
-protected function translatableComponents(): void
-{
-    $components = [
-        Field::class,
-        BaseFilter::class,
-        Placeholder::class,
-        Column::class,
-        Entry::class,
-        // Nuovi componenti da supportare
-        Section::class,                // Sezioni form
-        Tabs\Tab::class,               // Tab nei form
-        Fieldset::class,               // Fieldset nei form
-        ViewField::class,              // ViewField per componenti custom
-        Navigation\NavigationItem::class, // Item di navigazione
-        Infolists\Components\TextEntry::class, // Componenti Infolist
-    ];
-    // Resto del codice invariato
-}
-```
-
-### 2. Ottimizzazione Cache Traduzioni (Priorità: Media)
-
-Migliorare le performance attraverso un sistema di cache delle chiavi di traduzione per evitare ricerche ripetute:
-
-```php
-// Modules/Lang/app/Actions/Filament/AutoLabelAction.php
-
-use Illuminate\Support\Facades\Cache;
-
-class AutoLabelAction
-{
-    // Resto del codice invariato
-
-    protected function getTranslation(string $key, string $default): string
-    {
-        // Chiave cache con namespacing appropriato
-        $cacheKey = 'lang_service_provider:' . $key;
-
-        // Cache per 24 ore, oppure fino al prossimo deploy
-        return Cache::remember($cacheKey, now()->addHours(24), function () use ($key, $default) {
-            $translation = trans($key);
-
-            // Se la traduzione non esiste, la salviamo e restituiamo il default
-            if ($translation === $key) {
-                app(SaveTransAction::class)->execute($key, $default);
-                return $default;
-            }
-
-            return $translation;
-        });
-    }
-}
-```
-
-### 3. Supporto per Enum nei Select (Priorità: Alta)
-
-Aggiungere supporto automatico per la traduzione delle opzioni degli enum nei componenti Select:
-
-```php
-// Modules/Lang/app/Actions/Filament/AutoLabelAction.php
-
-protected function translateEnumOptions(Forms\Components\Select $component, string $enumClass): void
-{
-    // Otteniamo la chiave di traduzione base
-    $backtrace = debug_backtrace(DEBUG_BACKTRACE_IGNORE_ARGS, 10);
-    $modClass = $this->findModuleClass($backtrace);
-    $baseKey = app(GetTransKeyAction::class)->execute($modClass);
-
-    // Se è un enum PHP 8.1+
-    if (enum_exists($enumClass)) {
-        $options = [];
-        foreach ($enumClass::cases() as $case) {
-            $transKey = "{$baseKey}.enums." . class_basename($enumClass) . "." . $case->name;
-            $options[$case->value] = trans($transKey, [], $case->name);
-
-            // Salva la traduzione se non esiste
-            if (trans($transKey) === $transKey) {
-                app(SaveTransAction::class)->execute($transKey, $case->name);
-            }
-        }
-
-        $component->options($options);
-    }
-}
-```
-
-### 4. Interfaccia di Gestione Traduzioni (Priorità: Bassa)
-
-Sviluppare un pannello di amministrazione per gestire le traduzioni mancanti o errate:
-
-```php
-// Modules/Lang/app/Filament/Resources/TranslationResource.php
-
-class TranslationResource extends XotBaseResource
-{
-    protected static ?string $model = Translation::class;
-
-    protected static ?string $navigationIcon = 'heroicon-o-language';
-
-    public function getFormSchema(): array
-    {
-        return [
-            'key' => TextInput::make('key')
-                ->disabled()
-                ->columnSpan(2),
-
-            'it' => TextInput::make('it')
-                ->label('Italiano'),
-
-            'en' => TextInput::make('en')
-                ->label('English'),
-
-            'status' => Select::make('status')
-                ->options([
-                    'auto' => 'Generata automaticamente',
-                    'verified' => 'Verificata',
-                    'needs_review' => 'Da rivedere',
-                ])
-        ];
-    }
-}
-```
-
-## Conclusioni e Raccomandazioni
-
-Il `LangServiceProvider` è un componente essenziale che garantisce coerenza nelle traduzioni dell'interfaccia utente. Le migliorie proposte mirano a:
-
-1. Estendere il supporto a più componenti Filament
-2. Migliorare le performance con un sistema di cache
-3. Aggiungere supporto nativo per gli enum
-4. Fornire strumenti di gestione per le traduzioni
-
-L'implementazione di queste migliorie permetterebbe di:
-
-- Ridurre il tempo di sviluppo
-- Migliorare la coerenza dell'interfaccia
-- Facilitare la manutenzione delle traduzioni
-- Supportare meglio l'internazionalizzazione dell'applicazione
-
-### Prossimi Passi
-
-1. Implementare l'estensione del supporto ai componenti (1-2 giorni)
-2. Aggiungere il sistema di cache (1 giorno)
-3. Sviluppare il supporto per gli enum (2-3 giorni)
-4. Creare l'interfaccia di gestione traduzioni (3-5 giorni)
-## Gestione dei Console Commands
-
-### Autoregistrazione (Filosofia Xot)
-
-Tutti i comandi console del modulo vengono autoregistrati tramite la classe base `XotBaseServiceProvider`.
-
-**Non è mai necessario (né consentito) registrarli manualmente** con `$this->commands([...])`.
-
-#### Motivazione (Zen, Religione, Politica, Filosofia)
-- **Zen**: meno codice, meno errori, più armonia.
-- **Religione**: la via Xot è una sola, non si devia dal sentiero.
-- **Politica**: la centralizzazione evita conflitti e garantisce coerenza tra i moduli.
-- **Filosofia**: la ripetizione è il male, l'automazione è il bene.
-
-#### Esempio Sbagliato
-```php
-// NON FARE MAI!
-$this->commands([
-    \Modules\Lang\Console\Commands\ConvertTranslations::class,
-    \Modules\Lang\Console\Commands\FindMissingTranslations::class,
-]);
-```
-
-#### Esempio Corretto
-```php
-// Non serve fare nulla: XotBaseServiceProvider li registra automaticamente.
-```
-
-#### Warning
-> Qualsiasi registrazione manuale dei comandi console è considerata un errore grave e va rimossa.
-
-### Approfondimento
-Per dettagli tecnici, vedi anche la documentazione di `XotBaseServiceProvider` e le best practice nei file correlati.
-
-## Conclusioni e Raccomandazioni
-
-Il `
 
 
 <a id="lang-service-provider-improvements-f2156f4cdb"></a>
@@ -7220,203 +307,7 @@ Il `
 
 Fonte `lang_service_provider_improvements.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Miglioramenti LangServiceProvider"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
-
-# Miglioramenti LangServiceProvider
-
-## Analisi Attuale
-
-Il LangServiceProvider attuale gestisce le traduzioni in modo base, ma può essere migliorato per:
-- Gestione più efficiente delle traduzioni
-- Supporto multilingua avanzato
-- Caching delle traduzioni
-- Validazione delle chiavi di traduzione
-
-## Proposte di Miglioramento
-
-### 1. Caching delle Traduzioni
-```php
-class LangServiceProvider extends ServiceProvider
-{
-    public function boot()
-    {
-        $this->loadTranslationsFrom(__DIR__.'/../lang', 'lang');
-
-        // Cache delle traduzioni
-        if ($this->app->runningInConsole()) {
-            $this->commands([
-                CacheTranslationsCommand::class,
-                ClearTranslationsCacheCommand::class,
-            ]);
-        }
-    }
-}
-```
-
-### 2. Validazione delle Chiavi
-```php
-class TranslationValidator
-{
-    public function validate(string $key, array $translations): bool
-    {
-        // Verifica che tutte le lingue supportate abbiano la traduzione
-        $supportedLocales = config('app.supported_locales', ['it', 'en']);
-
-        foreach ($supportedLocales as $locale) {
-            if (!isset($translations[$locale][$key])) {
-                return false;
-            }
-        }
-
-        return true;
-    }
-}
-```
-
-### 3. Gestione Fallback
-```php
-class TranslationManager
-{
-    public function get(string $key, array $replace = [], ?string $locale = null): string
-    {
-        $locale = $locale ?? app()->getLocale();
-        $fallbackLocale = config('app.fallback_locale', 'en');
-
-        $translation = $this->getTranslation($key, $replace, $locale);
-
-        if ($translation === $key && $locale !== $fallbackLocale) {
-            return $this->getTranslation($key, $replace, $fallbackLocale);
-        }
-
-        return $translation;
-    }
-}
-```
-
-### 4. Supporto per Namespace
-```php
-class LangServiceProvider extends ServiceProvider
-{
-    protected function registerNamespaces(): void
-    {
-        $this->app['translator']->addNamespace('lang', __DIR__.'/../lang');
-
-        // Supporto per namespace personalizzati
-        foreach (config('lang.namespaces', []) as $namespace => $path) {
-            $this->app['translator']->addNamespace($namespace, $path);
-        }
-    }
-}
-```
-
-### 5. Comandi Artisan
-```php
-class CacheTranslationsCommand extends Command
-{
-    protected $signature = 'lang:cache';
-    protected $description = 'Cache delle traduzioni';
-
-    public function handle()
-    {
-        $translations = $this->getAllTranslations();
-        Cache::put('translations', $translations, now()->addDay());
-
-        $this->info('Traduzioni cacheate con successo.');
-    }
-}
-```
-
-## Implementazione
-
-### 1. Configurazione
-```php
-// config/lang.php
-return [
-    'cache' => [
-        'enabled' => env('LANG_CACHE_ENABLED', true),
-        'ttl' => env('LANG_CACHE_TTL', 86400),
-    ],
-    'namespaces' => [
-        'lang' => base_path('laravel/Modules/Lang/lang'),
-        'dentist' => base_path('laravel/Modules/Dentist/lang'),
-    ],
-    'fallback_locale' => 'en',
-    'supported_locales' => ['it', 'en'],
-];
-```
-
-### 2. Middleware
-```php
-class LocaleMiddleware
-{
-    public function handle($request, Closure $next)
-    {
-        $locale = $request->header('Accept-Language');
-
-        if ($locale && in_array($locale, config('lang.supported_locales'))) {
-            app()->setLocale($locale);
-        }
-
-        return $next($request);
-    }
-}
-```
-
-### 3. Eventi
-```php
-class TranslationMissing
-{
-    public function __construct(
-        public string $key,
-        public string $locale,
-        public array $replace = []
-    ) {}
-}
-```
-
-## Metriche e Performance
-
-### 1. Tempi di Caricamento
-- Caricamento iniziale: < 100ms
-- Cache hit: < 10ms
-- Cache miss: < 50ms
-
-### 2. Utilizzo Memoria
-- Cache size: < 5MB
-- Memory usage: < 10MB
-
-### 3. Hit Rate
-- Cache hit rate: > 95%
-- Fallback rate: < 5%
-
-## Collegamenti
-- [Documentazione Traduzioni](../../../README.md)
-- [Guida Implementazione](./implementation-guide.md)
-- [Best Practices](raccolta-conoscenza.md#best-practices-85c42c903f)
-
-## Note Tecniche
-- Utilizzare Redis per il caching
-- Implementare validazione delle chiavi
-- Gestire fallback locale
-- Supportare namespace personalizzati
-- Ottimizzare performance
+Testo uguale o quasi a [Miglioramenti LangServiceProvider](raccolta-funzionalita.md#lang-service-provider-improvements-11c10aa31b). Originale: `git cat-file -p fa6b0f319421a2d22248f504d579ae6322388670`.
 
 
 <a id="langbase-classes-requirements-942e546081"></a>
@@ -7424,25 +315,6 @@ class TranslationMissing
 ## LangBase Classes - Requisiti e Pattern
 
 Fonte `langbase-classes-requirements.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "LangBase Classes - Requisiti e Pattern"
-module: "Lang"
-type: concept
-tags: [lang, service, helper, text]
-created: 2026-07-14
-updated: 2026-07-14
-qmd: "lang service helper text fix"
-related:
-  - "./italian-text-refined-audit-report.md"
-status: draft
-~~~
-
-</details>
 
 # LangBase Classes - Requisiti e Pattern
 
@@ -7789,3 +661,9103 @@ $value = $model->field;  // Ritorna traduzione 'en' se esiste, altrimenti fallba
 **Compatibilità**: Filament 4.x, Laravel 13.x
 **Compatibilità**: Filament 4.x, Laravel 13.x
 **Compatibilità**: Filament 4.x, Laravel 13.x
+
+
+<a id="laravel-localization-complete-2e9039483e"></a>
+
+## Guida Completa a Laravel Localization
+
+Fonte `laravel-localization-complete.md` · stato draft
+
+#### Introduzione
+
+Il pacchetto `mcamara/laravel-localization` è una soluzione potente per implementare la localizzazione in applicazioni Laravel. Questa guida, basata sul corso di Laravel Daily, fornisce istruzioni dettagliate per l'installazione, la configurazione e l'uso del pacchetto nel progetto `<nome progetto>`.
+
+#### Funzionalità Principali
+
+- **Gestione delle Lingue**: Supporta la gestione di più lingue tramite URL, sessioni o cookie.
+- **Middleware**: Include middleware per il redirect basato sulla lingua.
+- **URL Localizzati**: Genera URL specifici per ogni lingua supportata.
+- **Route Tradotte**: Permette la traduzione dei parametri delle route.
+- **Helper**: Fornisce funzioni helper per ottenere informazioni sulla lingua corrente e supportata.
+
+#### Installazione
+
+Per installare il pacchetto, seguire questi passaggi:
+
+1. **Installazione del Pacchetto**:
+   ```bash
+   composer require mcamara/laravel-localization
+   ```
+
+2. **Pubblicazione del File di Configurazione**:
+   ```bash
+   php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
+   ```
+
+3. **Registrazione del Middleware**:
+   Modificare il file `app/Http/Kernel.php` per aggiungere i middleware necessari:
+   ```php
+   protected $routeMiddleware = [
+       // ...
+       'localize'                => \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRoutes::class,
+       'localizationRedirect'    => \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter::class,
+       'localeSessionRedirect'   => \Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect::class,
+       'localeCookieRedirect'    => \Mcamara\LaravelLocalization\Middleware\LocaleCookieRedirect::class,
+       'localeViewPath'          => \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath::class
+   ];
+   ```
+
+#### Configurazione delle Route
+
+Per configurare le route con il prefisso della lingua, modificare il file `routes/web.php`:
+
+```php
+Route::group([
+    'prefix' => LaravelLocalization::setLocale(),
+    'middleware' => ['localeSessionRedirect', 'localizationRedirect']
+], function () {
+    Route::get('/', function () {
+        return view('welcome');
+    });
+    // altre route...
+    require __DIR__ . '/auth.php';
+});
+```
+
+Questo codice:
+- Aggiunge il prefisso della lingua agli URL (es. `/en/` o `/es/`).
+- Reindirizza l'utente alla lingua corretta se non la sta utilizzando.
+- Tenta di indovinare la lingua dell'utente basandosi sulle impostazioni del browser.
+
+#### Abilitazione di Diverse Lingue
+
+Modificare il file `config/laravellocalization.php` per abilitare le lingue desiderate:
+
+```php
+'supportedLocales' => [
+    'en' => ['name' => 'English', 'script' => 'Latn', 'native' => 'English', 'regional' => 'en_GB'],
+    'it' => ['name' => 'Italian', 'script' => 'Latn', 'native' => 'Italiano', 'regional' => 'it_IT'],
+    'es' => ['name' => 'Spanish', 'script' => 'Latn', 'native' => 'español', 'regional' => 'es_ES'],
+],
+```
+
+#### Aggiunta di un Selettore di Lingua
+
+Aggiungere un selettore di lingua alla navigazione dell'applicazione modificando il file `resources/views/layouts/navigation.blade.php`:
+
+```php
+@foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+    <x-nav-link rel="alternate" hreflang="{{ $localeCode }}"
+                :active="$localeCode === app()->getLocale()"
+                href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}">
+        {{ ucfirst($properties['native']) }}
+    </x-nav-link>
+@endforeach
+```
+
+#### Correzione della Cache delle Route
+
+Per utilizzare la cache delle route con questo pacchetto, modificare il file `app/Providers/RouteServiceProvider.php`:
+
+```php
+class RouteServiceProvider extends ServiceProvider
+{
+    use \Mcamara\LaravelLocalization\Traits\LoadsTranslatedCachedRoutes;
+    // ...
+}
+```
+
+Utilizzare i seguenti comandi per la cache delle route:
+- Invece di `php artisan route:cache`, usare `php artisan route:trans:cache`.
+- Invece di `php artisan route:clear`, usare `php artisan route:trans:clear`.
+
+#### Visualizzazione di Tutte le Route
+
+Per visualizzare un elenco dettagliato delle route tradotte, utilizzare:
+```bash
+php artisan route:trans:list {locale}
+```
+
+#### Funzionalità Estese del Pacchetto
+
+##### Mostrare o Nascondere la Lingua Predefinita nell'URL
+
+Modificare `config/laravellocalization.php` per nascondere la lingua predefinita:
+
+```php
+'hideDefaultLocaleInURL' => true,
+```
+
+##### Ignorare Route Specifiche
+
+Per ignorare la localizzazione di alcune route, aggiungerle a `config/laravellocalization.php`:
+
+```php
+'urlsIgnored' => [
+    '/queue-check',
+],
+```
+
+##### Traduzione delle Route
+
+Per tradurre le route, aggiungere il middleware `localize` al gruppo di route in `routes/web.php`:
+
+```php
+Route::group([
+    'prefix' => LaravelLocalization::setLocale(),
+    'middleware' => ['localeSessionRedirect', 'localizationRedirect', 'localize']
+], function () {
+    // route tradotte...
+});
+```
+
+Creare file di traduzione per le route in `resources/lang/{locale}/routes.php`. Ad esempio:
+
+- Per l'inglese (`resources/lang/en/routes.php`):
+  ```php
+  return [
+      'dashboard' => 'dashboard',
+  ];
+  ```
+
+- Per l'italiano (`resources/lang/it/routes.php`):
+  ```php
+  return [
+      'dashboard' => 'cruscotto',
+  ];
+  ```
+
+Modificare le route per utilizzare la traduzione:
+
+```php
+Route::get(LaravelLocalization::transRoute('routes.dashboard'), [DashboardController::class, 'index'])->middleware(['auth', 'verified'])->name('dashboard');
+```
+
+#### Problemi con le Route Tradotte
+
+Si noti che il metodo POST non funziona con le route tradotte. Utilizzare `LaravelLocalization::localizeUrl($route)` invece di `route()` per i form POST.
+
+#### Integrazione con Livewire
+
+Se si utilizza Livewire, potrebbe essere necessario modificare il file `App/Providers/AppServiceProvider.php` per gestire correttamente gli aggiornamenti:
+
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+use Livewire\Livewire;
+
+public function boot()
+{
+    Livewire::setUpdateRoute(function ($handle) {
+        return Route::post('/livewire/update', $handle)
+            ->middleware('web')
+            ->prefix(LaravelLocalization::setLocale());
+    });
+    // ...
+}
+```
+
+#### Conclusione
+
+Il pacchetto `mcamara/laravel-localization` offre un controllo versatile sulla localizzazione delle route. Combinato con la traduzione di testi statici, rende l'applicazione multilingue facile da gestire e user-friendly. Questa guida fornisce tutte le informazioni necessarie per implementare il pacchetto nel progetto `<nome progetto>`, rispettando le convenzioni di localizzazione degli URL e migliorando l'esperienza utente.
+
+#### Risorse
+
+- Repository GitHub: [LaravelDaily/laravel11-localization-course](https://github.com/LaravelDaily/laravel11-localization-course/tree/lesson/packages/mcamara-laravel-localization)
+- Documentazione Ufficiale: [mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
+### Guida Completa a Laravel Localization
+
+#### Introduzione
+
+Il pacchetto `mcamara/laravel-localization` è una soluzione potente per implementare la localizzazione in applicazioni Laravel. Questa guida, basata sul corso di Laravel Daily, fornisce istruzioni dettagliate per l'installazione, la configurazione e l'uso del pacchetto nel progetto `<nome progetto>`.
+
+#### Funzionalità Principali
+
+- **Gestione delle Lingue**: Supporta la gestione di più lingue tramite URL, sessioni o cookie.
+- **Middleware**: Include middleware per il redirect basato sulla lingua.
+- **URL Localizzati**: Genera URL specifici per ogni lingua supportata.
+- **Route Tradotte**: Permette la traduzione dei parametri delle route.
+- **Helper**: Fornisce funzioni helper per ottenere informazioni sulla lingua corrente e supportata.
+
+#### Installazione
+
+Per installare il pacchetto, seguire questi passaggi:
+
+1. **Installazione del Pacchetto**:
+   ```bash
+   composer require mcamara/laravel-localization
+   ```
+
+2. **Pubblicazione del File di Configurazione**:
+   ```bash
+   php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
+   ```
+
+3. **Registrazione del Middleware**:
+   Modificare il file `app/Http/Kernel.php` per aggiungere i middleware necessari:
+   ```php
+   protected $routeMiddleware = [
+       // ...
+       'localize'                => \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRoutes::class,
+       'localizationRedirect'    => \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter::class,
+       'localeSessionRedirect'   => \Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect::class,
+       'localeCookieRedirect'    => \Mcamara\LaravelLocalization\Middleware\LocaleCookieRedirect::class,
+       'localeViewPath'          => \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath::class
+   ];
+   ```
+
+#### Configurazione delle Route
+
+Per configurare le route con il prefisso della lingua, modificare il file `routes/web.php`:
+
+```php
+Route::group([
+    'prefix' => LaravelLocalization::setLocale(),
+    'middleware' => ['localeSessionRedirect', 'localizationRedirect']
+], function () {
+    Route::get('/', function () {
+        return view('welcome');
+    });
+    // altre route...
+    require __DIR__ . '/auth.php';
+});
+```
+
+Questo codice:
+- Aggiunge il prefisso della lingua agli URL (es. `/en/` o `/es/`).
+- Reindirizza l'utente alla lingua corretta se non la sta utilizzando.
+- Tenta di indovinare la lingua dell'utente basandosi sulle impostazioni del browser.
+
+#### Abilitazione di Diverse Lingue
+
+Modificare il file `config/laravellocalization.php` per abilitare le lingue desiderate:
+
+```php
+'supportedLocales' => [
+    'en' => ['name' => 'English', 'script' => 'Latn', 'native' => 'English', 'regional' => 'en_GB'],
+    'it' => ['name' => 'Italian', 'script' => 'Latn', 'native' => 'Italiano', 'regional' => 'it_IT'],
+    'es' => ['name' => 'Spanish', 'script' => 'Latn', 'native' => 'español', 'regional' => 'es_ES'],
+],
+```
+
+#### Aggiunta di un Selettore di Lingua
+
+Aggiungere un selettore di lingua alla navigazione dell'applicazione modificando il file `resources/views/layouts/navigation.blade.php`:
+
+```php
+@foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+    <x-nav-link rel="alternate" hreflang="{{ $localeCode }}"
+                :active="$localeCode === app()->getLocale()"
+                href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}">
+        {{ ucfirst($properties['native']) }}
+    </x-nav-link>
+@endforeach
+```
+
+#### Correzione della Cache delle Route
+
+Per utilizzare la cache delle route con questo pacchetto, modificare il file `app/Providers/RouteServiceProvider.php`:
+
+```php
+class RouteServiceProvider extends ServiceProvider
+{
+    use \Mcamara\LaravelLocalization\Traits\LoadsTranslatedCachedRoutes;
+    // ...
+}
+```
+
+Utilizzare i seguenti comandi per la cache delle route:
+- Invece di `php artisan route:cache`, usare `php artisan route:trans:cache`.
+- Invece di `php artisan route:clear`, usare `php artisan route:trans:clear`.
+
+#### Visualizzazione di Tutte le Route
+
+Per visualizzare un elenco dettagliato delle route tradotte, utilizzare:
+```bash
+php artisan route:trans:list {locale}
+```
+
+#### Funzionalità Estese del Pacchetto
+
+##### Mostrare o Nascondere la Lingua Predefinita nell'URL
+
+Modificare `config/laravellocalization.php` per nascondere la lingua predefinita:
+
+```php
+'hideDefaultLocaleInURL' => true,
+```
+
+##### Ignorare Route Specifiche
+
+Per ignorare la localizzazione di alcune route, aggiungerle a `config/laravellocalization.php`:
+
+```php
+'urlsIgnored' => [
+    '/queue-check',
+],
+```
+
+##### Traduzione delle Route
+
+Per tradurre le route, aggiungere il middleware `localize` al gruppo di route in `routes/web.php`:
+
+```php
+Route::group([
+    'prefix' => LaravelLocalization::setLocale(),
+    'middleware' => ['localeSessionRedirect', 'localizationRedirect', 'localize']
+], function () {
+    // route tradotte...
+});
+```
+
+Creare file di traduzione per le route in `resources/lang/{locale}/routes.php`. Ad esempio:
+
+- Per l'inglese (`resources/lang/en/routes.php`):
+  ```php
+  return [
+      'dashboard' => 'dashboard',
+  ];
+  ```
+
+- Per l'italiano (`resources/lang/it/routes.php`):
+  ```php
+  return [
+      'dashboard' => 'cruscotto',
+  ];
+  ```
+
+Modificare le route per utilizzare la traduzione:
+
+```php
+Route::get(LaravelLocalization::transRoute('routes.dashboard'), [DashboardController::class, 'index'])->middleware(['auth', 'verified'])->name('dashboard');
+```
+
+#### Problemi con le Route Tradotte
+
+Si noti che il metodo POST non funziona con le route tradotte. Utilizzare `LaravelLocalization::localizeUrl($route)` invece di `route()` per i form POST.
+
+#### Integrazione con Livewire
+
+Se si utilizza Livewire, potrebbe essere necessario modificare il file `App/Providers/AppServiceProvider.php` per gestire correttamente gli aggiornamenti:
+
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+use Livewire\Livewire;
+
+public function boot()
+{
+    Livewire::setUpdateRoute(function ($handle) {
+        return Route::post('/livewire/update', $handle)
+            ->middleware('web')
+            ->prefix(LaravelLocalization::setLocale());
+    });
+    // ...
+}
+```
+
+#### Conclusione
+
+Il pacchetto `mcamara/laravel-localization` offre un controllo versatile sulla localizzazione delle route. Combinato con la traduzione di testi statici, rende l'applicazione multilingue facile da gestire e user-friendly. Questa guida fornisce tutte le informazioni necessarie per implementare il pacchetto nel progetto `<nome progetto>`, rispettando le convenzioni di localizzazione degli URL e migliorando l'esperienza utente.
+
+#### Risorse
+
+- Repository GitHub: [LaravelDaily/laravel11-localization-course](https://github.com/LaravelDaily/laravel11-localization-course/tree/lesson/packages/mcamara-laravel-localization)
+- Documentazione Ufficiale: [mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
+
+
+<a id="laravel-localization-consolidated-946bb13c64"></a>
+
+## Laravel Localization (mcamara) — Consolidated Reference
+
+Fonte `laravel-localization-consolidated.md` · stato draft
+
+Testo uguale o quasi a [laravel — Consolidated Documentation](raccolta-conoscenza-parte-c.md#laravel-consolidated-d3d54c723c), [Guida all'Implementazione di mcamara/laravel-localization](#mcaa-implementation-331cb2a0d8), [Integrazione di mcamara/laravel-localization](raccolta-funzionalita.md#integration-mc-laravel-localization-42210c7399), [Laravel Localization Reference](raccolta-conoscenza-parte-c.md#laravel-localization-reference-3725b909d0). Originale: `git cat-file -p 1129f1699c4bb3653b6b14653d2e4a66a17a09fb`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-a.md`.
+
+
+<a id="laravel-localization-folio-integration-9652cdcea5"></a>
+
+## Integration of Mcamara Laravel Localization with Laravel Folio
+
+Fonte `laravel-localization-folio-integration.md`
+
+# Integration of Mcamara Laravel Localization with Laravel Folio
+
+## Overview
+In the `<nome progetto>` project, providing a multi-language experience with localized URLs is essential for accessibility and SEO. This document explores the integration between [`mcamara/laravel-localization`](https://github.com/mcamara/laravel-localization) and [`laravel/folio`](https://github.com/laravel/folio), ensuring that our page routing system supports language prefixes and locale-specific content in a healthcare context.
+In the `ptvx` project, providing a multi-language experience with localized URLs is essential for accessibility and SEO. This document explores the integration between [`mcamara/laravel-localization`](https://github.com/mcamara/laravel-localization) and [`laravel/folio`](https://github.com/laravel/folio), ensuring that our page routing system supports language prefixes and locale-specific content in a healthcare context.
+
+## Purpose of Integration
+- **Localized URLs**: Enable language prefixes in URLs (e.g., `/en/services`, `/it/servizi`) for better user experience and SEO.
+- **Dynamic Page Routing**: Use Laravel Folio for managing page routes directly from Blade files while maintaining locale awareness.
+- **Seamless Language Switching**: Ensure users can switch languages without breaking page navigation or losing context.
+
+## Analysis of Components
+
+### Mcamara Laravel Localization
+This package provides robust tools for:
+- Managing localized routes with prefixes.
+- Middleware to detect and set the application locale based on URL or user preference.
+- Helpers for generating localized URLs and handling language switching.
+
+Key features relevant to Folio integration:
+- **Route Translation**: Automatically prepends locale to routes.
+- **Locale Detection**: Determines the current locale from URL segments.
+- **URL Generation**: Generates URLs with the appropriate locale prefix via the `route()` and `url()` helpers.
+
+### Laravel Folio
+Folio is a page-based routing system for Laravel that:
+- Maps URLs directly to Blade view files based on their file path.
+- Simplifies routing for static or semi-static pages by eliminating the need for explicit route definitions.
+- Supports middleware application at the page level.
+
+Challenges with localization:
+- Folio's automatic routing does not inherently account for locale prefixes.
+- Direct file-to-URL mapping may conflict with dynamic locale segments in URLs.
+
+## Integration Challenges
+1. **URL Structure Conflict**: Folio maps URLs directly to file paths (e.g., `/about` to `resources/views/pages/about.blade.php`), but `laravel-localization` prepends a locale (e.g., `/en/about`), potentially causing mismatches.
+2. **Locale Detection**: Ensuring Folio pages respect the locale set by `laravel-localization` middleware.
+3. **Language Switching**: Maintaining the correct URL structure when users switch languages on Folio-managed pages.
+4. **Route Generation**: Adapting Folio's simplicity with `laravel-localization`'s need for localized route names or prefixes.
+
+## Integration Solution
+
+### Step 1: Installation and Setup
+Ensure both packages are installed:
+```bash
+composer require mcamara/laravel-localization
+composer require laravel/folio
+```
+Publish configuration for `laravel-localization`:
+```bash
+php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
+```
+Set up Folio as per Laravel documentation, typically in a service provider or `routes/web.php`:
+```php
+use Laravel\Folio\Folio;
+
+Folio::path(resource_path('views/pages'))->middleware([
+    '*'.':'.\Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRoutes::class,
+    '*'.':'.\Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRedirectFilter::class,
+    '*'.':'.\Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationViewPath::class,
+]);
+```
+
+### Step 2: Configuration
+Configure supported locales in `config/laravellocalization.php`:
+```php
+'supportedLocales' => [
+    'en' => ['name' => 'English', 'script' => 'Latn', 'native' => 'English', 'regional' => 'en_GB'],
+    'it' => ['name' => 'Italian', 'script' => 'Latn', 'native' => 'Italiano', 'regional' => 'it_IT'],
+],
+'useAcceptLanguageHeader' => true,
+'hideDefaultLocaleInURL' => false,
+```
+
+### Step 3: Middleware Integration
+Ensure that Folio routes are processed by `laravel-localization` middleware to handle locale detection and redirection. In a service provider (e.g., `AppServiceProvider`):
+```php
+public function boot()
+{
+    Folio::path(resource_path('views/pages'))->middleware([
+        \Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRoutes::class,
+        \Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRedirectFilter::class,
+        \Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationViewPath::class,
+    ]);
+}
+```
+Alternatively, apply middleware globally in `bootstrap/app.php` to cover all routes, including Folio:
+```php
+->withMiddleware(function (Middleware $middleware) {
+    $middleware->append(\Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRoutes::class);
+    $middleware->append(\Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRedirectFilter::class);
+    $middleware->append(\Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationViewPath::class);
+})
+```
+
+### Step 4: Handling Folio Routes with Locale Prefixes
+Folio's direct mapping needs adjustment to account for locale prefixes. Since Folio doesn't natively support dynamic prefixes, we can use a custom approach:
+
+#### Option 1: Custom Folio Middleware
+Create a middleware to strip the locale prefix before Folio processes the route:
+```php
+// app/Http/Middleware/HandleFolioLocalization.php
+namespace App\Http\Middleware;
+
+use Closure;
+use Illuminate\Http\Request;
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+
+class HandleFolioLocalization
+{
+    public function handle(Request $request, Closure $next)
+    {
+        $locale = LaravelLocalization::getCurrentLocale();
+        $path = $request->path();
+        if (strpos($path, $locale) === 0) {
+            $newPath = substr($path, strlen($locale) + 1);
+            $request->server->set('REQUEST_URI', '/' . $newPath);
+        }
+        return $next($request);
+    }
+}
+```
+Register this middleware specifically for Folio routes after the `LaravelLocalization` middleware:
+```php
+Folio::path(resource_path('views/pages'))->middleware([
+    \Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRoutes::class,
+    \App\Http\Middleware\HandleFolioLocalization::class,
+]);
+```
+
+#### Option 2: Folder Structure for Localized Pages
+Organize Folio pages with locale subfolders (e.g., `resources/views/pages/en/about.blade.php`, `resources/views/pages/it/about.blade.php`) and use a custom Folio resolver or middleware to select the correct folder based on locale. However, this approach may require significant customization of Folio's routing logic and is less recommended due to maintenance overhead.
+
+### Step 5: URL Generation in Blade Files
+Ensure that links in Folio-managed Blade files respect localization. Use `laravel-localization`'s helpers:
+```php
+<!-- resources/views/pages/about.blade.php -->
+<a href="{{ LaravelLocalization::getLocalizedURL(null, route('home')) }}">Home</a>
+```
+Or directly with the route helper:
+```php
+<a href="{{ route('home', [], false) }}">Home</a>
+```
+Ensure `routeIs()` helper accounts for locale when checking active routes:
+```php
+<li class="{{ routeIs('about') ? 'active' : '' }}">
+    <a href="{{ route('about', [], false) }}">About</a>
+</li>
+```
+
+### Step 6: Language Switching for Folio Pages
+When implementing a language switcher, ensure it redirects to the localized version of the current Folio page:
+```php
+// app/Http/Controllers/ChangeLanguageController.php
+public function __invoke($locale)
+{
+    if (!array_key_exists($locale, LaravelLocalization::getSupportedLocales())) {
+        return redirect()->back();
+    }
+    if (Auth::check()) {
+        Auth::user()->update(['language' => $locale]);
+    }
+    session()->put('locale', $locale);
+    return redirect(LaravelLocalization::getLocalizedURL($locale, url()->current()));
+}
+```
+
+## Best Practices for `<nome progetto>`
+## Best Practices for `ptvx`
+1. **Consistent Locale Prefix**: Always show the locale in URLs (`hideDefaultLocaleInURL = false`) to maintain clarity, especially important in healthcare contexts where users must be certain of the language they're viewing.
+2. **Custom Middleware**: Use the `HandleFolioLocalization` middleware approach to handle locale prefixes without altering Folio's core functionality.
+3. **Localized Content**: Ensure content within Folio pages is fetched based on `app()->getLocale()` to display language-specific data.
+4. **SEO Considerations**: Leverage `laravel-localization`'s ability to generate hreflang tags in Folio pages for better international SEO:
+    ```php
+    @foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+        <link rel="alternate" hreflang="{{ $localeCode }}" href="{{ LaravelLocalization::getLocalizedURL($localeCode, route('about', [], false)) }}" />
+    @endforeach
+    ```
+5. **Testing**: Test navigation across languages to ensure URLs maintain the correct locale prefix and content matches the selected language.
+
+## Potential Pitfalls and Solutions
+- **Pitfall**: Folio pages not recognizing locale prefixes, leading to 404 errors.
+  - **Solution**: Ensure the custom middleware correctly adjusts the request path before Folio processes it.
+- **Pitfall**: Language switcher redirecting to incorrect URLs for Folio pages.
+  - **Solution**: Use `LaravelLocalization::getLocalizedURL()` for accurate redirection.
+- **Pitfall**: Performance impact from multiple middleware layers.
+  - **Solution**: Optimize middleware execution and cache locale settings where possible.
+
+## Conclusion
+Integrating `mcamara/laravel-localization` with `laravel/folio` requires careful handling of URL prefixes and middleware to ensure seamless localized routing. By using a custom middleware to manage locale prefixes and leveraging `laravel-localization`'s helpers for URL generation, `<nome progetto>` can provide a robust multi-language experience for healthcare users while maintaining the simplicity of Folio's page-based routing. This approach ensures accessibility, SEO benefits, and user-friendly navigation across languages.
+# Integration of Mcamara Laravel Localization with Laravel Folio
+
+## Overview
+In the `<nome progetto>` project, providing a multi-language experience with localized URLs is essential for accessibility and SEO. This document explores the integration between [`mcamara/laravel-localization`](https://github.com/mcamara/laravel-localization) and [`laravel/folio`](https://github.com/laravel/folio), ensuring that our page routing system supports language prefixes and locale-specific content in a healthcare context.
+
+## Purpose of Integration
+- **Localized URLs**: Enable language prefixes in URLs (e.g., `/en/services`, `/it/servizi`) for better user experience and SEO.
+- **Dynamic Page Routing**: Use Laravel Folio for managing page routes directly from Blade files while maintaining locale awareness.
+- **Seamless Language Switching**: Ensure users can switch languages without breaking page navigation or losing context.
+
+## Analysis of Components
+
+### Mcamara Laravel Localization
+This package provides robust tools for:
+- Managing localized routes with prefixes.
+- Middleware to detect and set the application locale based on URL or user preference.
+- Helpers for generating localized URLs and handling language switching.
+
+Key features relevant to Folio integration:
+- **Route Translation**: Automatically prepends locale to routes.
+- **Locale Detection**: Determines the current locale from URL segments.
+- **URL Generation**: Generates URLs with the appropriate locale prefix via the `route()` and `url()` helpers.
+
+### Laravel Folio
+Folio is a page-based routing system for Laravel that:
+- Maps URLs directly to Blade view files based on their file path.
+- Simplifies routing for static or semi-static pages by eliminating the need for explicit route definitions.
+- Supports middleware application at the page level.
+
+Challenges with localization:
+- Folio's automatic routing does not inherently account for locale prefixes.
+- Direct file-to-URL mapping may conflict with dynamic locale segments in URLs.
+
+## Integration Challenges
+1. **URL Structure Conflict**: Folio maps URLs directly to file paths (e.g., `/about` to `resources/views/pages/about.blade.php`), but `laravel-localization` prepends a locale (e.g., `/en/about`), potentially causing mismatches.
+2. **Locale Detection**: Ensuring Folio pages respect the locale set by `laravel-localization` middleware.
+3. **Language Switching**: Maintaining the correct URL structure when users switch languages on Folio-managed pages.
+4. **Route Generation**: Adapting Folio's simplicity with `laravel-localization`'s need for localized route names or prefixes.
+
+## Integration Solution
+
+### Step 1: Installation and Setup
+Ensure both packages are installed:
+```bash
+composer require mcamara/laravel-localization
+composer require laravel/folio
+```
+Publish configuration for `laravel-localization`:
+```bash
+php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
+```
+Set up Folio as per Laravel documentation, typically in a service provider or `routes/web.php`:
+```php
+use Laravel\Folio\Folio;
+
+Folio::path(resource_path('views/pages'))->middleware([
+    '*'.':'.\Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRoutes::class,
+    '*'.':'.\Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRedirectFilter::class,
+    '*'.':'.\Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationViewPath::class,
+]);
+```
+
+### Step 2: Configuration
+Configure supported locales in `config/laravellocalization.php`:
+```php
+'supportedLocales' => [
+    'en' => ['name' => 'English', 'script' => 'Latn', 'native' => 'English', 'regional' => 'en_GB'],
+    'it' => ['name' => 'Italian', 'script' => 'Latn', 'native' => 'Italiano', 'regional' => 'it_IT'],
+],
+'useAcceptLanguageHeader' => true,
+'hideDefaultLocaleInURL' => false,
+```
+
+### Step 3: Middleware Integration
+Ensure that Folio routes are processed by `laravel-localization` middleware to handle locale detection and redirection. In a service provider (e.g., `AppServiceProvider`):
+```php
+public function boot()
+{
+    Folio::path(resource_path('views/pages'))->middleware([
+        \Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRoutes::class,
+        \Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRedirectFilter::class,
+        \Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationViewPath::class,
+    ]);
+}
+```
+Alternatively, apply middleware globally in `bootstrap/app.php` to cover all routes, including Folio:
+```php
+->withMiddleware(function (Middleware $middleware) {
+    $middleware->append(\Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRoutes::class);
+    $middleware->append(\Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRedirectFilter::class);
+    $middleware->append(\Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationViewPath::class);
+})
+```
+
+### Step 4: Handling Folio Routes with Locale Prefixes
+Folio's direct mapping needs adjustment to account for locale prefixes. Since Folio doesn't natively support dynamic prefixes, we can use a custom approach:
+
+#### Option 1: Custom Folio Middleware
+Create a middleware to strip the locale prefix before Folio processes the route:
+```php
+// app/Http/Middleware/HandleFolioLocalization.php
+namespace App\Http\Middleware;
+
+use Closure;
+use Illuminate\Http\Request;
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+
+class HandleFolioLocalization
+{
+    public function handle(Request $request, Closure $next)
+    {
+        $locale = LaravelLocalization::getCurrentLocale();
+        $path = $request->path();
+        if (strpos($path, $locale) === 0) {
+            $newPath = substr($path, strlen($locale) + 1);
+            $request->server->set('REQUEST_URI', '/' . $newPath);
+        }
+        return $next($request);
+    }
+}
+```
+Register this middleware specifically for Folio routes after the `LaravelLocalization` middleware:
+```php
+Folio::path(resource_path('views/pages'))->middleware([
+    \Mcamara\LaravelLocalization\Middlewares\LaravelLocalizationRoutes::class,
+    \App\Http\Middleware\HandleFolioLocalization::class,
+]);
+```
+
+#### Option 2: Folder Structure for Localized Pages
+Organize Folio pages with locale subfolders (e.g., `resources/views/pages/en/about.blade.php`, `resources/views/pages/it/about.blade.php`) and use a custom Folio resolver or middleware to select the correct folder based on locale. However, this approach may require significant customization of Folio's routing logic and is less recommended due to maintenance overhead.
+
+### Step 5: URL Generation in Blade Files
+Ensure that links in Folio-managed Blade files respect localization. Use `laravel-localization`'s helpers:
+```php
+<!-- resources/views/pages/about.blade.php -->
+<a href="{{ LaravelLocalization::getLocalizedURL(null, route('home')) }}">Home</a>
+```
+Or directly with the route helper:
+```php
+<a href="{{ route('home', [], false) }}">Home</a>
+```
+Ensure `routeIs()` helper accounts for locale when checking active routes:
+```php
+<li class="{{ routeIs('about') ? 'active' : '' }}">
+    <a href="{{ route('about', [], false) }}">About</a>
+</li>
+```
+
+### Step 6: Language Switching for Folio Pages
+When implementing a language switcher, ensure it redirects to the localized version of the current Folio page:
+```php
+// app/Http/Controllers/ChangeLanguageController.php
+public function __invoke($locale)
+{
+    if (!array_key_exists($locale, LaravelLocalization::getSupportedLocales())) {
+        return redirect()->back();
+    }
+    if (Auth::check()) {
+        Auth::user()->update(['language' => $locale]);
+    }
+    session()->put('locale', $locale);
+    return redirect(LaravelLocalization::getLocalizedURL($locale, url()->current()));
+}
+```
+
+## Best Practices for `<nome progetto>`
+1. **Consistent Locale Prefix**: Always show the locale in URLs (`hideDefaultLocaleInURL = false`) to maintain clarity, especially important in healthcare contexts where users must be certain of the language they're viewing.
+2. **Custom Middleware**: Use the `HandleFolioLocalization` middleware approach to handle locale prefixes without altering Folio's core functionality.
+3. **Localized Content**: Ensure content within Folio pages is fetched based on `app()->getLocale()` to display language-specific data.
+4. **SEO Considerations**: Leverage `laravel-localization`'s ability to generate hreflang tags in Folio pages for better international SEO:
+    ```php
+    @foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+        <link rel="alternate" hreflang="{{ $localeCode }}" href="{{ LaravelLocalization::getLocalizedURL($localeCode, route('about', [], false)) }}" />
+    @endforeach
+    ```
+5. **Testing**: Test navigation across languages to ensure URLs maintain the correct locale prefix and content matches the selected language.
+
+## Potential Pitfalls and Solutions
+- **Pitfall**: Folio pages not recognizing locale prefixes, leading to 404 errors.
+  - **Solution**: Ensure the custom middleware correctly adjusts the request path before Folio processes it.
+- **Pitfall**: Language switcher redirecting to incorrect URLs for Folio pages.
+  - **Solution**: Use `LaravelLocalization::getLocalizedURL()` for accurate redirection.
+- **Pitfall**: Performance impact from multiple middleware layers.
+  - **Solution**: Optimize middleware execution and cache locale settings where possible.
+
+## Conclusion
+Integrating `mcamara/laravel-localization` with `laravel/folio` requires careful handling of URL prefixes and middleware to ensure seamless localized routing. By using a custom middleware to manage locale prefixes and leveraging `laravel-localization`'s helpers for URL generation, `<nome progetto>` can provide a robust multi-language experience for healthcare users while maintaining the simplicity of Folio's page-based routing. This approach ensures accessibility, SEO benefits, and user-friendly navigation across languages.
+Integrating `mcamara/laravel-localization` with `laravel/folio` requires careful handling of URL prefixes and middleware to ensure seamless localized routing. By using a custom middleware to manage locale prefixes and leveraging `laravel-localization`'s helpers for URL generation, `ptvx` can provide a robust multi-language experience for healthcare users while maintaining the simplicity of Folio's page-based routing. This approach ensures accessibility, SEO benefits, and user-friendly navigation across languages.
+
+
+<a id="laravel-localization-folio-4b6fdbeb74"></a>
+
+## Integrazione tra mcamara/laravel-localization e Laravel Folio
+
+Fonte `laravel-localization-folio.md`
+
+# Integrazione tra mcamara/laravel-localization e Laravel Folio
+
+## Obiettivo
+Fornire una guida pratica e dettagliata per integrare la localizzazione delle rotte (mcamara/laravel-localization) con il routing file-based di **Laravel Folio**, garantendo URL localizzati, contenuti multilingua e compatibilità con le best practice Laravel.
+
+---
+
+## 1. Cos'è Laravel Folio?
+- **Folio** è il sistema di routing file-based introdotto in Laravel 11+, che permette di definire le rotte tramite la struttura delle cartelle e dei file in `resources/views/pages`.
+- Ogni file Blade in questa cartella diventa una rotta accessibile via URL.
+
+---
+
+## 2. Sfida dell'integrazione
+- **mcamara/laravel-localization** si basa su gruppi di rotte Laravel classici (`Route::group`) per aggiungere il prefisso della lingua e gestire la localizzazione.
+- **Folio** genera le rotte in modo automatico, senza passare da `routes/web.php`.
+- È necessario assicurarsi che tutte le rotte Folio siano "wrappate" dal middleware di localizzazione e che i path siano localizzati.
+
+---
+
+## 3. Best Practice per l'integrazione
+
+### a) Registrazione delle rotte Folio nel gruppo localizzato
+**Soluzione consigliata:**
+- Registra Folio **dentro** il gruppo di localizzazione, esattamente come faresti con le rotte classiche.
+
+Esempio in `routes/web.php`:
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+use Laravel\Folio\Folio;
+
+Route::group(
+    [
+        'prefix' => LaravelLocalization::setLocale(),
+        'middleware' => ['localize', 'localeSessionRedirect', 'localizationRedirect', 'localeViewPath']
+    ],
+    function () {
+        Folio::route(resource_path('views/pages'));
+        // ...altre rotte classiche se necessario
+    }
+);
+```
+**Risultato:**
+Tutte le pagine Folio saranno accessibili con il prefisso lingua (`/it/about`, `/en/about`, ecc).
+
+---
+
+### b) Traduzione dei path delle pagine Folio
+- Di default, i path Folio sono basati sul nome del file (es: `about.blade.php` → `/about`).
+- Per avere path localizzati (es: `/it/chi-siamo` invece di `/it/about`), sfrutta la funzionalità di **route translation mapping** di mcamara/laravel-localization.
+
+**Procedura:**
+1. Crea i file di mapping in `lang/{locale}/routes.php`:
+    ```php
+    // lang/it/routes.php
+    return [
+        'about' => 'chi-siamo',
+        'contact' => 'contatti',
+    ];
+    ```
+2. Quando generi link o usi redirect, usa sempre:
+    ```php
+    route(LaravelLocalization::transRoute('routes.about'))
+    ```
+3. Se vuoi che anche Folio generi le rotte con path tradotti, valuta di creare symlink o duplicati dei file Blade con nomi localizzati, oppure implementa una logica custom (ad oggi Folio non supporta nativamente il mapping automatico dei path tramite array di traduzioni).
+
+**Nota:**
+Se la localizzazione dei path è fondamentale, valuta se usare ancora le rotte classiche per le pagine che richiedono path tradotti, oppure contribuisci/estendi Folio per supportare questa feature.
+
+---
+
+### c) Middleware e sessione
+- Il middleware di mcamara/laravel-localization gestisce la lingua tramite sessione, cookie e URL.
+- Assicurati che il middleware sia applicato a tutte le rotte Folio (come nell'esempio sopra).
+- Se usi componenti Livewire/Volt nelle pagine Folio, la lingua sarà già impostata correttamente.
+
+---
+
+### d) Language Switcher
+- Usa sempre gli helper di mcamara per generare i link di cambio lingua:
+    ```blade
+    @foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+        <a href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}">
+            {{ $properties['native'] }}
+        </a>
+    @endforeach
+    ```
+- Inserisci il language switcher in un layout Blade condiviso da tutte le pagine Folio.
+
+---
+
+### e) Caching delle rotte
+- Per cache-izzare le rotte localizzate, usa **solo**:
+    ```
+    php artisan route:trans:cache
+    ```
+  e **non** il comando standard `route:cache`.
+- Segui le istruzioni aggiornate nella [documentazione ufficiale](https://github.com/mcamara/laravel-localization#caching-routes) per Laravel 11+.
+
+---
+
+## 4. FAQ e problemi comuni
+- **Perché una pagina Folio non viene localizzata?**
+  Verifica che la registrazione di Folio sia dentro il gruppo di localizzazione e che il middleware sia applicato.
+- **Come traduco i path delle pagine Folio?**
+  Ad oggi serve una soluzione custom (symlink, duplicati, override di Folio) oppure accetta che i path siano in inglese ma i contenuti localizzati.
+- **Come gestisco redirect e link?**
+  Usa sempre `route(LaravelLocalization::transRoute('routes.nome'))` per generare URL localizzati.
+- **Come gestisco i form POST?**
+  Usa sempre l'helper `localizeURL` per l'action dei form:
+  ```blade
+  <form action="{{ LaravelLocalization::localizeURL('/contatti') }}" method="POST">
+  ```
+
+---
+
+## 5. Checklist
+- [ ] Folio è registrato dentro il gruppo localizzato.
+- [ ] Tutti i link e redirect usano helper di localizzazione.
+- [ ] I path delle pagine sono localizzati (se necessario) tramite mapping o workaround.
+- [ ] Il language switcher è presente in tutti i layout.
+- [ ] La cache delle rotte usa solo `route:trans:cache`.
+
+---
+
+## 6. Modifiche consigliate ai file del progetto
+- **routes/web.php**:
+  Sposta la registrazione di Folio dentro il gruppo localizzato.
+- **lang/{locale}/routes.php**:
+  Aggiungi mapping per i path delle pagine Folio se vuoi path tradotti.
+- **layouts Blade**:
+  Inserisci il language switcher in tutti i layout usati da Folio.
+- **Documentazione**:
+  Aggiorna sempre questa guida ogni volta che cambi la struttura delle pagine o la strategia di localizzazione.
+
+---
+
+## 7. Collegamenti correlati
+- [Documentazione ufficiale mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
+- [Documentazione Laravel Folio](https://laravel.com/project_docs/12.x/folio)
+- [Esempio di mapping rotte](https://github.com/mcamara/laravel-localization#translated-routes)
+- [FAQ e problemi comuni](raccolta-funzionalita-parte-c.md#translations-faq-2dadb1a948)
+- [Guida language switcher](Modules/Lang/project_docs/README.md)
+- [FAQ e problemi comuni](raccolta-funzionalita-parte-c.md#translations-faq-2dadb1a948)
+- [Guida language switcher](Modules/Lang/project_docs/README.md)
+- [FAQ e problemi comuni](raccolta-funzionalita-parte-c.md#translations-faq-2dadb1a948)
+- [FAQ e problemi comuni](raccolta-funzionalita-parte-c.md#translations-faq-2dadb1a948)
+- [Guida language switcher](Modules/Lang/project_docs/README.md)
+- [FAQ e problemi comuni](raccolta-funzionalita-parte-c.md#translations-faq-2dadb1a948)
+- [Guida language switcher](Modules/Lang/project_docs/README.md)
+- [FAQ e problemi comuni](raccolta-funzionalita-parte-c.md#translations-faq-2dadb1a948)
+- [Guida language switcher](Modules/Lang/project_docs/README.md)
+
+---
+
+**Se vuoi che aggiorni direttamente la documentazione o vuoi esempi pratici di override/mapping path Folio, chiedi pure!**
+# Integrazione tra mcamara/laravel-localization e Laravel Folio
+
+## Obiettivo
+Fornire una guida pratica e dettagliata per integrare la localizzazione delle rotte (mcamara/laravel-localization) con il routing file-based di **Laravel Folio**, garantendo URL localizzati, contenuti multilingua e compatibilità con le best practice Laravel.
+
+---
+
+## 1. Cos'è Laravel Folio?
+- **Folio** è il sistema di routing file-based introdotto in Laravel 11+, che permette di definire le rotte tramite la struttura delle cartelle e dei file in `resources/views/pages`.
+- Ogni file Blade in questa cartella diventa una rotta accessibile via URL.
+
+---
+
+## 2. Sfida dell'integrazione
+- **mcamara/laravel-localization** si basa su gruppi di rotte Laravel classici (`Route::group`) per aggiungere il prefisso della lingua e gestire la localizzazione.
+- **Folio** genera le rotte in modo automatico, senza passare da `routes/web.php`.
+- È necessario assicurarsi che tutte le rotte Folio siano "wrappate" dal middleware di localizzazione e che i path siano localizzati.
+
+---
+
+## 3. Best Practice per l'integrazione
+
+### a) Registrazione delle rotte Folio nel gruppo localizzato
+**Soluzione consigliata:**
+- Registra Folio **dentro** il gruppo di localizzazione, esattamente come faresti con le rotte classiche.
+
+Esempio in `routes/web.php`:
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+use Laravel\Folio\Folio;
+
+Route::group(
+    [
+        'prefix' => LaravelLocalization::setLocale(),
+        'middleware' => ['localize', 'localeSessionRedirect', 'localizationRedirect', 'localeViewPath']
+    ],
+    function () {
+        Folio::route(resource_path('views/pages'));
+        // ...altre rotte classiche se necessario
+    }
+);
+```
+**Risultato:**
+Tutte le pagine Folio saranno accessibili con il prefisso lingua (`/it/about`, `/en/about`, ecc).
+
+---
+
+### b) Traduzione dei path delle pagine Folio
+- Di default, i path Folio sono basati sul nome del file (es: `about.blade.php` → `/about`).
+- Per avere path localizzati (es: `/it/chi-siamo` invece di `/it/about`), sfrutta la funzionalità di **route translation mapping** di mcamara/laravel-localization.
+
+**Procedura:**
+1. Crea i file di mapping in `lang/{locale}/routes.php`:
+    ```php
+    // lang/it/routes.php
+    return [
+        'about' => 'chi-siamo',
+        'contact' => 'contatti',
+    ];
+    ```
+2. Quando generi link o usi redirect, usa sempre:
+    ```php
+    route(LaravelLocalization::transRoute('routes.about'))
+    ```
+3. Se vuoi che anche Folio generi le rotte con path tradotti, valuta di creare symlink o duplicati dei file Blade con nomi localizzati, oppure implementa una logica custom (ad oggi Folio non supporta nativamente il mapping automatico dei path tramite array di traduzioni).
+
+**Nota:**
+Se la localizzazione dei path è fondamentale, valuta se usare ancora le rotte classiche per le pagine che richiedono path tradotti, oppure contribuisci/estendi Folio per supportare questa feature.
+
+---
+
+### c) Middleware e sessione
+- Il middleware di mcamara/laravel-localization gestisce la lingua tramite sessione, cookie e URL.
+- Assicurati che il middleware sia applicato a tutte le rotte Folio (come nell'esempio sopra).
+- Se usi componenti Livewire/Volt nelle pagine Folio, la lingua sarà già impostata correttamente.
+
+---
+
+### d) Language Switcher
+- Usa sempre gli helper di mcamara per generare i link di cambio lingua:
+    ```blade
+    @foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+        <a href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}">
+            {{ $properties['native'] }}
+        </a>
+    @endforeach
+    ```
+- Inserisci il language switcher in un layout Blade condiviso da tutte le pagine Folio.
+
+---
+
+### e) Caching delle rotte
+- Per cache-izzare le rotte localizzate, usa **solo**:
+    ```
+    php artisan route:trans:cache
+    ```
+  e **non** il comando standard `route:cache`.
+- Segui le istruzioni aggiornate nella [documentazione ufficiale](https://github.com/mcamara/laravel-localization#caching-routes) per Laravel 11+.
+
+---
+
+## 4. FAQ e problemi comuni
+- **Perché una pagina Folio non viene localizzata?**
+  Verifica che la registrazione di Folio sia dentro il gruppo di localizzazione e che il middleware sia applicato.
+- **Come traduco i path delle pagine Folio?**
+  Ad oggi serve una soluzione custom (symlink, duplicati, override di Folio) oppure accetta che i path siano in inglese ma i contenuti localizzati.
+- **Come gestisco redirect e link?**
+  Usa sempre `route(LaravelLocalization::transRoute('routes.nome'))` per generare URL localizzati.
+- **Come gestisco i form POST?**
+  Usa sempre l'helper `localizeURL` per l'action dei form:
+  ```blade
+  <form action="{{ LaravelLocalization::localizeURL('/contatti') }}" method="POST">
+  ```
+
+---
+
+## 5. Checklist
+- [ ] Folio è registrato dentro il gruppo localizzato.
+- [ ] Tutti i link e redirect usano helper di localizzazione.
+- [ ] I path delle pagine sono localizzati (se necessario) tramite mapping o workaround.
+- [ ] Il language switcher è presente in tutti i layout.
+- [ ] La cache delle rotte usa solo `route:trans:cache`.
+
+---
+
+## 6. Modifiche consigliate ai file del progetto
+- **routes/web.php**:
+  Sposta la registrazione di Folio dentro il gruppo localizzato.
+- **lang/{locale}/routes.php**:
+  Aggiungi mapping per i path delle pagine Folio se vuoi path tradotti.
+- **layouts Blade**:
+  Inserisci il language switcher in tutti i layout usati da Folio.
+- **Documentazione**:
+  Aggiorna sempre questa guida ogni volta che cambi la struttura delle pagine o la strategia di localizzazione.
+
+---
+
+## 7. Collegamenti correlati
+- [Documentazione ufficiale mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
+- [Documentazione Laravel Folio](https://laravel.com/docs/12.x/folio)
+- [Esempio di mapping rotte](https://github.com/mcamara/laravel-localization#translated-routes)
+- [FAQ e problemi comuni](raccolta-funzionalita-parte-c.md#translations-faq-2dadb1a948)
+- [Guida language switcher](Modules/Lang/docs/README.md)
+- [FAQ e problemi comuni](raccolta-funzionalita-parte-c.md#translations-faq-2dadb1a948)
+- [FAQ e problemi comuni](raccolta-funzionalita-parte-c.md#translations-faq-2dadb1a948)
+- [Guida language switcher](Modules/Lang/docs/README.md)
+- [FAQ e problemi comuni](raccolta-funzionalita-parte-c.md#translations-faq-2dadb1a948)
+- [Guida language switcher](Modules/Lang/docs/README.md)
+
+---
+
+**Se vuoi che aggiorni direttamente la documentazione o vuoi esempi pratici di override/mapping path Folio, chiedi pure!**
+
+---
+
+**Se vuoi che aggiorni direttamente la documentazione o vuoi esempi pratici di override/mapping path Folio, chiedi pure!**
+- [FAQ e problemi comuni](raccolta-funzionalita-parte-c.md#translations-faq-2dadb1a948)
+- [FAQ e problemi comuni](raccolta-funzionalita-parte-c.md#translations-faq-2dadb1a948)
+- [Guida language switcher](Modules/Lang/docs/README.md)
+
+---
+
+**Se vuoi che aggiorni direttamente la documentazione o vuoi esempi pratici di override/mapping path Folio, chiedi pure!**
+
+
+<a id="laravel-localization-implementation-94eecb70e6"></a>
+
+## Implementazione della Localizzazione
+
+Fonte `laravel-localization-implementation.md`
+
+# Implementazione della Localizzazione
+
+## Collegamenti correlati
+- [Documentazione centrale](/docs/README.md)
+- [Collegamenti documentazione](/docs/collegamenti-documentazione.md)
+- [Regole Traduzioni Lang](/laravel/Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Componenti SVG Bandiere](/laravel/Modules/UI/docs/FLAGS_COMPONENTS.md)
+- [Implementazione Header](/laravel/Themes/One/docs/sections/HEADER_LANGUAGE_USER_DROPDOWN.md)
+
+## Panoramica
+
+ utilizza il pacchetto `mcamara/laravel-localization` per gestire la localizzazione dell'applicazione. Questo documento descrive come implementare correttamente il selettore di lingue e come utilizzare le funzioni del pacchetto.
+
+## Regole Fondamentali
+
+1. **NON creare rotte personalizzate** per la gestione delle lingue (come `language.switch`)
+2. **NON creare controller specifici** per la gestione delle lingue
+3. Utilizzare **ESCLUSIVAMENTE** le funzioni native del pacchetto `mcamara/laravel-localization`
+4. Filament e Folio gestiscono già la localizzazione, non è necessario implementare logiche personalizzate
+
+## Funzioni del Pacchetto `mcamara/laravel-localization`
+
+### Ottenere la Lingua Corrente
+
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+
+$currentLocale = LaravelLocalization::getCurrentLocale();
+```
+
+### Ottenere le Lingue Supportate
+
+```php
+$supportedLocales = LaravelLocalization::getSupportedLocales();
+```
+
+### Generare URL Localizzati
+
+```php
+$url = LaravelLocalization::getLocalizedURL('it'); // URL per la lingua italiana
+$url = LaravelLocalization::getLocalizedURL('en'); // URL per la lingua inglese
+```
+
+## Implementazione Corretta del Selettore di Lingue
+
+### Componente Blade
+
+```blade
+@props(['currentLocale' => LaravelLocalization::getCurrentLocale()])
+
+<div x-data="{ open: false }" class="relative">
+    <button
+        @click="open = !open"
+        class="flex items-center space-x-2 px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20 transition-colors duration-200"
+        aria-label="{{ __('common.language_selector.toggle_button') }}"
+    >
+        @php
+            $flagCode = $currentLocale === 'en' ? 'gb' : $currentLocale;
+        @endphp
+        <x-ui-flags.{{ $flagCode }} class="w-6 h-4" />
+        <span class="text-sm font-medium text-white">{{ strtoupper($currentLocale) }}</span>
+        <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+    </button>
+
+    <div
+        x-show="open"
+        @click.away="open = false"
+        x-transition:enter="transition ease-out duration-200"
+        x-transition:enter-start="opacity-0 scale-95"
+        x-transition:enter-end="opacity-100 scale-100"
+        x-transition:leave="transition ease-in duration-150"
+        x-transition:leave-start="opacity-100 scale-100"
+        x-transition:leave-end="opacity-0 scale-95"
+        class="absolute right-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 z-50"
+    >
+        <div class="py-1">
+            @foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+                @php
+                    $flagCode = $localeCode === 'en' ? 'gb' : $localeCode;
+                @endphp
+                <a
+                    href="{{ LaravelLocalization::getLocalizedURL($localeCode) }}"
+                    class="flex items-center px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 {{ $currentLocale === $localeCode ? 'bg-gray-50' : '' }}"
+                >
+                    <x-ui-flags.{{ $flagCode }} class="w-6 h-4 mr-2" />
+                    <span>{{ $properties['native'] }}</span>
+                    @if($currentLocale === $localeCode)
+                        <svg class="w-4 h-4 ml-auto text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                    @endif
+                </a>
+            @endforeach
+        </div>
+    </div>
+</div>
+```
+
+## Errori Comuni da Evitare
+
+### 1. Utilizzo di Rotte Personalizzate
+
+```blade
+<!-- ERRATO -->
+<a href="{{ route('language.switch', 'it') }}">Italiano</a>
+
+<!-- CORRETTO -->
+<a href="{{ LaravelLocalization::getLocalizedURL('it') }}">Italiano</a>
+```
+
+### 2. Implementazione di Controller per il Cambio Lingua
+
+```php
+// ERRATO
+Route::get('language/{locale}', 'LanguageController@switch')->name('language.switch');
+
+// CORRETTO
+// Non è necessario implementare controller o rotte personalizzate
+// Il pacchetto mcamara/laravel-localization gestisce già tutto
+```
+
+### 3. Utilizzo di Helper Personalizzati
+
+```php
+// ERRATO
+function switchLanguage($locale) {
+    // Logica personalizzata per il cambio lingua
+}
+
+// CORRETTO
+// Utilizzare le funzioni native del pacchetto
+$url = LaravelLocalization::getLocalizedURL($locale);
+```
+
+## Configurazione del Pacchetto
+
+La configurazione del pacchetto `mcamara/laravel-localization` si trova nel file `config/laravellocalization.php`. Le lingue supportate sono definite nell'array `supportedLocales`:
+
+```php
+'supportedLocales' => [
+    'it' => ['name' => 'Italian', 'script' => 'Latn', 'native' => 'italiano', 'regional' => 'it_IT'],
+    'en' => ['name' => 'English', 'script' => 'Latn', 'native' => 'English', 'regional' => 'en_GB'],
+    // Altre lingue...
+],
+```
+
+## Middleware
+
+Il pacchetto `mcamara/laravel-localization` fornisce diversi middleware per gestire la localizzazione:
+
+1. `LaravelLocalizationRoutes`: Applica il prefisso della lingua alle rotte
+2. `LaravelLocalizationRedirectFilter`: Reindirizza alla lingua predefinita se la lingua non è specificata
+3. `LaravelLocalizationViewPath`: Imposta il percorso delle viste in base alla lingua
+
+## Conclusione
+
+Seguendo queste linee guida, è possibile implementare correttamente la localizzazione  utilizzando il pacchetto `mcamara/laravel-localization` senza creare rotte o controller personalizzati. Questo approccio è coerente con la filosofia di  di utilizzare Filament e Folio per gestire la maggior parte delle funzionalità dell'applicazione.
+# Implementazione della Localizzazione
+
+## Collegamenti correlati
+- [Documentazione centrale](/docs/README.md)
+- [Collegamenti documentazione](/docs/collegamenti-documentazione.md)
+- [Regole Traduzioni Lang](/laravel/Modules/Lang/docs/TRANSLATION_KEYS_RULES.md)
+- [Componenti SVG Bandiere](/laravel/Modules/UI/docs/FLAGS_COMPONENTS.md)
+- [Implementazione Header](/laravel/Themes/One/docs/sections/HEADER_LANGUAGE_USER_DROPDOWN.md)
+
+## Panoramica
+
+<nome progetto> utilizza il pacchetto `mcamara/laravel-localization` per gestire la localizzazione dell'applicazione. Questo documento descrive come implementare correttamente il selettore di lingue e come utilizzare le funzioni del pacchetto.
+
+## Regole Fondamentali
+
+1. **NON creare rotte personalizzate** per la gestione delle lingue (come `language.switch`)
+2. **NON creare controller specifici** per la gestione delle lingue
+3. Utilizzare **ESCLUSIVAMENTE** le funzioni native del pacchetto `mcamara/laravel-localization`
+4. Filament e Folio gestiscono già la localizzazione, non è necessario implementare logiche personalizzate
+
+## Funzioni del Pacchetto `mcamara/laravel-localization`
+
+### Ottenere la Lingua Corrente
+
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+
+$currentLocale = LaravelLocalization::getCurrentLocale();
+```
+
+### Ottenere le Lingue Supportate
+
+```php
+$supportedLocales = LaravelLocalization::getSupportedLocales();
+```
+
+### Generare URL Localizzati
+
+```php
+$url = LaravelLocalization::getLocalizedURL('it'); // URL per la lingua italiana
+$url = LaravelLocalization::getLocalizedURL('en'); // URL per la lingua inglese
+```
+
+## Implementazione Corretta del Selettore di Lingue
+
+### Componente Blade
+
+```blade
+@props(['currentLocale' => LaravelLocalization::getCurrentLocale()])
+
+<div x-data="{ open: false }" class="relative">
+    <button
+        @click="open = !open"
+        class="flex items-center space-x-2 px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20 transition-colors duration-200"
+        aria-label="{{ __('common.language_selector.toggle_button') }}"
+    >
+        @php
+            $flagCode = $currentLocale === 'en' ? 'gb' : $currentLocale;
+        @endphp
+        <x-ui-flags.{{ $flagCode }} class="w-6 h-4" />
+        <span class="text-sm font-medium text-white">{{ strtoupper($currentLocale) }}</span>
+        <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+    </button>
+
+    <div
+        x-show="open"
+        @click.away="open = false"
+        x-transition:enter="transition ease-out duration-200"
+        x-transition:enter-start="opacity-0 scale-95"
+        x-transition:enter-end="opacity-100 scale-100"
+        x-transition:leave="transition ease-in duration-150"
+        x-transition:leave-start="opacity-100 scale-100"
+        x-transition:leave-end="opacity-0 scale-95"
+        class="absolute right-0 mt-2 w-48 rounded-md shadow-lg bg-white ring-1 ring-black ring-opacity-5 z-50"
+    >
+        <div class="py-1">
+            @foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+                @php
+                    $flagCode = $localeCode === 'en' ? 'gb' : $localeCode;
+                @endphp
+                <a
+                    href="{{ LaravelLocalization::getLocalizedURL($localeCode) }}"
+                    class="flex items-center px-4 py-2 text-sm text-gray-700 hover:bg-gray-100 {{ $currentLocale === $localeCode ? 'bg-gray-50' : '' }}"
+                >
+                    <x-ui-flags.{{ $flagCode }} class="w-6 h-4 mr-2" />
+                    <span>{{ $properties['native'] }}</span>
+                    @if($currentLocale === $localeCode)
+                        <svg class="w-4 h-4 ml-auto text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                        </svg>
+                    @endif
+                </a>
+            @endforeach
+        </div>
+    </div>
+</div>
+```
+
+## Errori Comuni da Evitare
+
+### 1. Utilizzo di Rotte Personalizzate
+
+```blade
+<!-- ERRATO -->
+<a href="{{ route('language.switch', 'it') }}">Italiano</a>
+
+<!-- CORRETTO -->
+<a href="{{ LaravelLocalization::getLocalizedURL('it') }}">Italiano</a>
+```
+
+### 2. Implementazione di Controller per il Cambio Lingua
+
+```php
+// ERRATO
+Route::get('language/{locale}', 'LanguageController@switch')->name('language.switch');
+
+// CORRETTO
+// Non è necessario implementare controller o rotte personalizzate
+// Il pacchetto mcamara/laravel-localization gestisce già tutto
+```
+
+### 3. Utilizzo di Helper Personalizzati
+
+```php
+// ERRATO
+function switchLanguage($locale) {
+    // Logica personalizzata per il cambio lingua
+}
+
+// CORRETTO
+// Utilizzare le funzioni native del pacchetto
+$url = LaravelLocalization::getLocalizedURL($locale);
+```
+
+## Configurazione del Pacchetto
+
+La configurazione del pacchetto `mcamara/laravel-localization` si trova nel file `config/laravellocalization.php`. Le lingue supportate sono definite nell'array `supportedLocales`:
+
+```php
+'supportedLocales' => [
+    'it' => ['name' => 'Italian', 'script' => 'Latn', 'native' => 'italiano', 'regional' => 'it_IT'],
+    'en' => ['name' => 'English', 'script' => 'Latn', 'native' => 'English', 'regional' => 'en_GB'],
+    // Altre lingue...
+],
+```
+
+## Middleware
+
+Il pacchetto `mcamara/laravel-localization` fornisce diversi middleware per gestire la localizzazione:
+
+1. `LaravelLocalizationRoutes`: Applica il prefisso della lingua alle rotte
+2. `LaravelLocalizationRedirectFilter`: Reindirizza alla lingua predefinita se la lingua non è specificata
+3. `LaravelLocalizationViewPath`: Imposta il percorso delle viste in base alla lingua
+
+## Conclusione
+
+Seguendo queste linee guida, è possibile implementare correttamente la localizzazione  utilizzando il pacchetto `mcamara/laravel-localization` senza creare rotte o controller personalizzati. Questo approccio è coerente con la filosofia di <nome progetto> di utilizzare Filament e Folio per gestire la maggior parte delle funzionalità dell'applicazione.
+Seguendo queste linee guida, è possibile implementare correttamente la localizzazione  utilizzando il pacchetto `mcamara/laravel-localization` senza creare rotte o controller personalizzati. Questo approccio è coerente con la filosofia di <nome progetto> di utilizzare Filament e Folio per gestire la maggior parte delle funzionalità dell'applicazione.
+Seguendo queste linee guida, è possibile implementare correttamente la localizzazione  utilizzando il pacchetto `mcamara/laravel-localization` senza creare rotte o controller personalizzati. Questo approccio è coerente con la filosofia di <nome progetto> di utilizzare Filament e Folio per gestire la maggior parte delle funzionalità dell'applicazione.
+Seguendo queste linee guida, è possibile implementare correttamente la localizzazione  utilizzando il pacchetto `mcamara/laravel-localization` senza creare rotte o controller personalizzati. Questo approccio è coerente con la filosofia di <nome progetto> di utilizzare Filament e Folio per gestire la maggior parte delle funzionalità dell'applicazione.
+Seguendo queste linee guida, è possibile implementare correttamente la localizzazione  utilizzando il pacchetto `mcamara/laravel-localization` senza creare rotte o controller personalizzati. Questo approccio è coerente con la filosofia di <nome progetto> di utilizzare Filament e Folio per gestire la maggior parte delle funzionalità dell'applicazione.
+
+
+<a id="laravel-localization-integration-db89d79842"></a>
+
+## Integrazione avanzata: mcamara/laravel-localization + Laravel Folio
+
+Fonte `laravel-localization-integration.md`
+
+# Integrazione avanzata: mcamara/laravel-localization + Laravel Folio
+
+## 1. Introduzione
+
+Questa guida approfondisce l'integrazione tra [mcamara/laravel-localization](https://github.com/mcamara/laravel-localization) e [Laravel Folio](https://github.com/laravel/folio), con focus su:
+- Localizzazione delle route Folio (file-based routing)
+- Traduzione degli slug e dei parametri dinamici
+- Best practice, criticità e raccomandazioni operative
+
+---
+
+## 2. Analisi tecnica e criticità
+
+### 2.1. Come funziona Folio
+- Genera route da `resources/views/pages` (ogni file Blade = una route)
+- Supporta parametri dinamici (`[slug].blade.php` → `/qualcosa`)
+
+### 2.2. Come funziona mcamara/laravel-localization
+- Wrappa le route in un gruppo con prefisso lingua e middleware
+- Permette la traduzione degli slug tramite `lang/{locale}/routes.php`
+- Offre helper per URL localizzati e parametri tradotti
+
+### 2.3. Punti critici
+- Folio **non supporta nativamente** la traduzione degli slug: serve mappatura manuale
+- Cache delle route: usare sempre `php artisan route:trans:cache`
+- Parametri dinamici: richiedono override custom (vedi sotto)
+- Fallback locale: va gestito sia lato Folio che localization
+
+---
+
+## 3. Passaggi operativi dettagliati
+
+### 3.1. Wrappare tutte le route Folio nel gruppo localizzato
+
+```php
+use Laravel\Folio\Facades\Folio;
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+
+Route::group([
+    'prefix' => LaravelLocalization::setLocale(),
+    'middleware' => ['localize', 'localizationRedirect', 'localeViewPath'],
+], function () {
+    Folio::route('pages');
+    // ...altre route
+});
+```
+
+### 3.2. Traduzione degli slug Folio
+
+#### a) File di traduzione degli slug
+
+- Crea `lang/en/routes.php`, `lang/it/routes.php`, ecc.
+- Esempio:
+  ```php
+  // lang/en/routes.php
+  return [ 'about' => 'about', 'contact' => 'contact', ];
+  // lang/it/routes.php
+  return [ 'about' => 'chi-siamo', 'contact' => 'contatti', ];
+  ```
+
+#### b) Mappare le route Folio agli slug tradotti
+
+- Folio non supporta la traduzione automatica degli slug: usa i nomi tradotti nei link e, se serve, crea route custom:
+  ```php
+  Route::get(LaravelLocalization::transRoute('routes.about'), function () {
+      return view('pages.about');
+  })->name('about');
+  ```
+
+#### c) Nei Blade Folio, usa sempre i metodi di LaravelLocalization
+
+```blade
+<a href="{{ LaravelLocalization::getLocalizedURL(app()->getLocale(), route('about')) }}">
+    {{ __('About us') }}
+</a>
+```
+
+### 3.3. Gestione avanzata dei parametri dinamici (slug, id, ecc.)
+
+- Per tradurre parametri dinamici (es. `/it/articolo/slug-italiano` vs `/en/article/english-slug`):
+  - Implementa l'interfaccia `LocalizedUrlRoutable` nel model
+  - Override di `getLocalizedRouteKey($locale)` e `resolveRouteBinding($slug)`
+
+**Esempio:**
+```php
+class Article extends Model implements \Mcamara\LaravelLocalization\Interfaces\LocalizedUrlRoutable
+{
+    public function getLocalizedRouteKey($locale)
+    {
+        return $this->getTranslation('slug', $locale);
+    }
+    public function resolveRouteBinding($value, $field = null)
+    {
+        return $this->where("slug->{$locale}", $value)->firstOrFail();
+    }
+}
+```
+
+- Richiede che il model abbia un campo `slug` multilingua (es. via spatie/laravel-translatable)
+
+### 3.4. Cache delle route
+
+- Usa **sempre** `php artisan route:trans:cache` per la cache delle route localizzate
+- Non usare il comando standard `route:cache`
+
+### 3.5. Testing
+
+- Nei test, imposta il locale con:
+  ```php
+  protected function refreshApplicationWithLocale($locale)
+  {
+      self::tearDown();
+      putenv(LaravelLocalization::ENV_ROUTE_KEY . '=' . $locale);
+      self::setUp();
+  }
+  ```
+
+---
+
+## 4. Best practice e raccomandazioni
+
+- Versiona sempre i file `lang/{locale}/routes.php` e aggiorna la documentazione ad ogni nuova pagina Folio
+- Usa sempre i metodi di LaravelLocalization per link e redirect nei Blade
+- Testa la localizzazione sia per le route che per i contenuti delle pagine Folio
+- Documenta la strategia in `/Modules/Lang/project_docs/laravel-localization-integration.md` e linka dal README
+- Per la cache delle route, usa sempre `php artisan route:trans:cache`
+
+---
+
+## 5. Modifiche consigliate ai file del progetto
+
+- Aggiorna `routes/web.php` per wrappare tutte le route Folio nel gruppo localizzato
+- Crea/aggiorna i file `lang/{locale}/routes.php` per tutte le lingue supportate
+- Nei Blade Folio, sostituisci tutti i link hardcoded con i metodi di LaravelLocalization
+- Se usi parametri dinamici multilingua, aggiorna i model per supportare `LocalizedUrlRoutable`
+- Documenta la strategia in `/Modules/Lang/project_docs/laravel-localization-integration.md` e linka dal README
+
+---
+
+## 6. Checklist finale
+
+- [ ] Tutte le route Folio sono wrappate dal gruppo localizzato
+- [ ] I file `lang/{locale}/routes.php` sono completi e versionati
+- [ ] I link nei Blade usano i metodi di LaravelLocalization
+- [ ] I parametri dinamici sono gestiti in modo multilingua se necessario
+- [ ] La cache delle route usa `route:trans:cache`
+- [ ] La documentazione è aggiornata e linkata nei README
+
+---
+
+## 7. Collegamenti utili
+
+- [mcamara/laravel-localization - GitHub](https://github.com/mcamara/laravel-localization)
+- [Laravel Folio - Docs](https://laravel.com/project_docs/12.x/folio)
+- [Traduzione route con mcamara](https://github.com/mcamara/laravel-localization#translated-routes)
+- [Esempio di override parametri dinamici](https://github.com/mcamara/laravel-localization#translatable-route-parameters)
+# Integrazione avanzata: mcamara/laravel-localization + Laravel Folio
+
+## 1. Introduzione
+
+Questa guida approfondisce l'integrazione tra [mcamara/laravel-localization](https://github.com/mcamara/laravel-localization) e [Laravel Folio](https://github.com/laravel/folio), con focus su:
+- Localizzazione delle route Folio (file-based routing)
+- Traduzione degli slug e dei parametri dinamici
+- Best practice, criticità e raccomandazioni operative
+
+---
+
+## 2. Analisi tecnica e criticità
+
+### 2.1. Come funziona Folio
+- Genera route da `resources/views/pages` (ogni file Blade = una route)
+- Supporta parametri dinamici (`[slug].blade.php` → `/qualcosa`)
+
+### 2.2. Come funziona mcamara/laravel-localization
+- Wrappa le route in un gruppo con prefisso lingua e middleware
+- Permette la traduzione degli slug tramite `lang/{locale}/routes.php`
+- Offre helper per URL localizzati e parametri tradotti
+
+### 2.3. Punti critici
+- Folio **non supporta nativamente** la traduzione degli slug: serve mappatura manuale
+- Cache delle route: usare sempre `php artisan route:trans:cache`
+- Parametri dinamici: richiedono override custom (vedi sotto)
+- Fallback locale: va gestito sia lato Folio che localization
+
+---
+
+## 3. Passaggi operativi dettagliati
+
+### 3.1. Wrappare tutte le route Folio nel gruppo localizzato
+
+```php
+use Laravel\Folio\Facades\Folio;
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+
+Route::group([
+    'prefix' => LaravelLocalization::setLocale(),
+    'middleware' => ['localize', 'localizationRedirect', 'localeViewPath'],
+], function () {
+    Folio::route('pages');
+    // ...altre route
+});
+```
+
+### 3.2. Traduzione degli slug Folio
+
+#### a) File di traduzione degli slug
+
+- Crea `lang/en/routes.php`, `lang/it/routes.php`, ecc.
+- Esempio:
+  ```php
+  // lang/en/routes.php
+  return [ 'about' => 'about', 'contact' => 'contact', ];
+  // lang/it/routes.php
+  return [ 'about' => 'chi-siamo', 'contact' => 'contatti', ];
+  ```
+
+#### b) Mappare le route Folio agli slug tradotti
+
+- Folio non supporta la traduzione automatica degli slug: usa i nomi tradotti nei link e, se serve, crea route custom:
+  ```php
+  Route::get(LaravelLocalization::transRoute('routes.about'), function () {
+      return view('pages.about');
+  })->name('about');
+  ```
+
+#### c) Nei Blade Folio, usa sempre i metodi di LaravelLocalization
+
+```blade
+<a href="{{ LaravelLocalization::getLocalizedURL(app()->getLocale(), route('about')) }}">
+    {{ __('About us') }}
+</a>
+```
+
+### 3.3. Gestione avanzata dei parametri dinamici (slug, id, ecc.)
+
+- Per tradurre parametri dinamici (es. `/it/articolo/slug-italiano` vs `/en/article/english-slug`):
+  - Implementa l'interfaccia `LocalizedUrlRoutable` nel model
+  - Override di `getLocalizedRouteKey($locale)` e `resolveRouteBinding($slug)`
+
+**Esempio:**
+```php
+class Article extends Model implements \Mcamara\LaravelLocalization\Interfaces\LocalizedUrlRoutable
+{
+    public function getLocalizedRouteKey($locale)
+    {
+        return $this->getTranslation('slug', $locale);
+    }
+    public function resolveRouteBinding($value, $field = null)
+    {
+        return $this->where("slug->{$locale}", $value)->firstOrFail();
+    }
+}
+```
+
+- Richiede che il model abbia un campo `slug` multilingua (es. via spatie/laravel-translatable)
+
+### 3.4. Cache delle route
+
+- Usa **sempre** `php artisan route:trans:cache` per la cache delle route localizzate
+- Non usare il comando standard `route:cache`
+
+### 3.5. Testing
+
+- Nei test, imposta il locale con:
+  ```php
+  protected function refreshApplicationWithLocale($locale)
+  {
+      self::tearDown();
+      putenv(LaravelLocalization::ENV_ROUTE_KEY . '=' . $locale);
+      self::setUp();
+  }
+  ```
+
+---
+
+## 4. Best practice e raccomandazioni
+
+- Versiona sempre i file `lang/{locale}/routes.php` e aggiorna la documentazione ad ogni nuova pagina Folio
+- Usa sempre i metodi di LaravelLocalization per link e redirect nei Blade
+- Testa la localizzazione sia per le route che per i contenuti delle pagine Folio
+- Documenta la strategia in `/Modules/Lang/docs/laravel-localization-integration.md` e linka dal README
+- Per la cache delle route, usa sempre `php artisan route:trans:cache`
+
+---
+
+## 5. Modifiche consigliate ai file del progetto
+
+- Aggiorna `routes/web.php` per wrappare tutte le route Folio nel gruppo localizzato
+- Crea/aggiorna i file `lang/{locale}/routes.php` per tutte le lingue supportate
+- Nei Blade Folio, sostituisci tutti i link hardcoded con i metodi di LaravelLocalization
+- Se usi parametri dinamici multilingua, aggiorna i model per supportare `LocalizedUrlRoutable`
+- Documenta la strategia in `/Modules/Lang/docs/laravel-localization-integration.md` e linka dal README
+
+---
+
+## 6. Checklist finale
+
+- [ ] Tutte le route Folio sono wrappate dal gruppo localizzato
+- [ ] I file `lang/{locale}/routes.php` sono completi e versionati
+- [ ] I link nei Blade usano i metodi di LaravelLocalization
+- [ ] I parametri dinamici sono gestiti in modo multilingua se necessario
+- [ ] La cache delle route usa `route:trans:cache`
+- [ ] La documentazione è aggiornata e linkata nei README
+
+---
+
+## 7. Collegamenti utili
+
+- [mcamara/laravel-localization - GitHub](https://github.com/mcamara/laravel-localization)
+- [Laravel Folio - Docs](https://laravel.com/docs/12.x/folio)
+- [Traduzione route con mcamara](https://github.com/mcamara/laravel-localization#translated-routes)
+- [Esempio di override parametri dinamici](https://github.com/mcamara/laravel-localization#translatable-route-parameters)
+
+
+<a id="laravel-localization-usage-d162ef9177"></a>
+
+## Utilizzo di mcamara/laravel-localization
+
+Fonte `laravel-localization-usage.md`
+
+# Utilizzo di mcamara/laravel-localization
+
+## Collegamenti correlati
+- [README modulo Lang](../../README.md)
+- [Best Practices Chiavi di Traduzione](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/HEADER_LANGUAGE_SELECTOR_WITH_FLAGS.md)
+- [README modulo Lang](../../README.md)
+- [Best Practices Chiavi di Traduzione](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/HEADER_LANGUAGE_SELECTOR_WITH_FLAGS.md)
+- [README modulo Lang](../../README.md)
+- [Best Practices Chiavi di Traduzione](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/HEADER_LANGUAGE_SELECTOR_WITH_FLAGS.md)
+- [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
+
+## Panoramica
+
+Questo documento descrive come utilizzare correttamente il pacchetto `mcamara/laravel-localization`  per gestire la localizzazione delle URL e l'interfaccia multilingua.
+
+## Regole Fondamentali
+
+1. **MAI creare rotte aggiungendole in web.php**
+   - Filament e Folio gestiscono automaticamente le rotte
+   - Non creare file di rotte personalizzati
+
+2. **MAI creare controller personalizzati**
+   - Utilizzare le funzionalità di Filament e Folio
+   - Evitare di creare controller HTTP tradizionali
+
+3. **Gestione della Localizzazione**
+   - Utilizzare SEMPRE il pacchetto mcamara/laravel-localization
+   - Seguire la documentazione ufficiale: https://github.com/mcamara/laravel-localization
+   - Assicurarsi che tutti gli URL includano il prefisso della lingua
+
+## Configurazione
+
+Il pacchetto `mcamara/laravel-localization` è già configurato . La configurazione si trova in:
+- `config/laravellocalization.php`
+
+Le lingue supportate sono definite nella chiave `supportedLocales` di questo file.
+
+## Utilizzo Corretto in Blade
+
+### 1. Ottenere la Lingua Corrente
+
+```php
+// CORRETTO - Utilizzare LaravelLocalization::getCurrentLocale()
+$currentLocale = LaravelLocalization::getCurrentLocale();
+
+// ERRATO - Non utilizzare app()->getLocale() direttamente
+$currentLocale = app()->getLocale();
+```
+
+### 2. Ottenere le Lingue Supportate
+
+```php
+// CORRETTO - Utilizzare LaravelLocalization::getSupportedLocales()
+@foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+    // $properties contiene 'name', 'script', 'native', 'regional'
+    <span>{{ $properties['native'] }}</span>
+@endforeach
+
+// ERRATO - Non utilizzare array hardcoded
+@foreach(['it' => 'Italiano', 'en' => 'English'] as $locale => $label)
+    <span>{{ $label }}</span>
+@endforeach
+```
+
+### 3. Generare URL Localizzati
+
+```php
+// CORRETTO - Utilizzare LaravelLocalization::getLocalizedURL()
+<a href="{{ LaravelLocalization::getLocalizedURL('en') }}">English</a>
+
+// ERRATO - Non costruire URL manualmente
+<a href="{{ '/en' . substr(request()->getPathInfo(), 3) }}">English</a>
+```
+
+### 4. Esempio di Selettore Lingua Completo
+
+```php
+@props(['currentLocale' => LaravelLocalization::getCurrentLocale()])
+
+<div class="relative" x-data="{ open: false }">
+    <button @click="open = !open" @click.away="open = false">
+        <x-dynamic-component
+            :component="'ui-flags.' . ($currentLocale === 'en' ? 'gb' : $currentLocale)"
+        />
+        <span>{{ LaravelLocalization::getSupportedLocales()[$currentLocale]['native'] }}</span>
+    </button>
+
+    <div x-show="open">
+        @foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+            <a href="{{ LaravelLocalization::getLocalizedURL($localeCode) }}">
+                <x-dynamic-component
+                    :component="'ui-flags.' . ($localeCode === 'en' ? 'gb' : $localeCode)"
+                />
+                <span>{{ $properties['native'] }}</span>
+            </a>
+        @endforeach
+    </div>
+</div>
+```
+
+## Utilizzo delle Bandiere SVG
+
+Le bandiere SVG sono disponibili in `Modules/UI/resources/svg/flags` e sono autoregistrate come componenti Blade con il prefisso `ui-flags`.
+
+### Utilizzo Corretto
+
+```php
+// Per la bandiera italiana
+<x-ui-flags.it class="w-6 h-6" />
+
+// Per la bandiera inglese (UK)
+<x-ui-flags.gb class="w-6 h-6" />
+
+// Utilizzo dinamico
+@php
+    $flagCode = $locale === 'en' ? 'gb' : $locale;
+@endphp
+<x-dynamic-component :component="'ui-flags.' . $flagCode" class="w-6 h-6" />
+```
+
+## Middleware e Configurazione
+
+Il pacchetto utilizza diversi middleware per gestire la localizzazione:
+
+1. `LaravelLocalizationRedirectFilter` - Reindirizza all'URL localizzato
+2. `LaravelLocalizationViewPath` - Imposta il percorso della vista localizzata
+3. `LaravelLocalizationRoutes` - Gestisce le rotte localizzate
+
+Questi middleware sono già configurati  e non è necessario modificarli.
+
+## Errori Comuni da Evitare
+
+1. **Utilizzo di route() per rotte localizzate**
+   ```php
+   // ERRATO
+   <a href="{{ LaravelLocalization::getLocalizedURL('it') }}">Italiano</a>
+
+   // CORRETTO
+   <a href="{{ LaravelLocalization::getLocalizedURL('it') }}">Italiano</a>
+   ```
+
+2. **Costruzione manuale degli URL localizzati**
+   ```php
+   // ERRATO
+   <a href="{{ '/' . $locale . '/pages/about' }}">About</a>
+
+   // CORRETTO
+   <a href="{{ LaravelLocalization::getLocalizedURL($locale, route('pages.about')) }}">About</a>
+   ```
+
+3. **Utilizzo di app()->setLocale() direttamente**
+   ```php
+   // ERRATO
+   @php app()->setLocale('it') @endphp
+
+   // CORRETTO - Lasciare che il middleware gestisca la locale
+   // Non modificare manualmente la locale
+   ```
+
+## Esempi Pratici
+
+### Esempio 1: Header con Selettore Lingua
+
+```php
+// /laravel/Themes/One/resources/views/components/blocks/language-selector.blade.php
+@props(['currentLocale' => LaravelLocalization::getCurrentLocale()])
+
+<div class="relative inline-block text-left" x-data="{ open: false }">
+    <button @click="open = !open" @click.away="open = false">
+        @php
+            $flagCode = $currentLocale === 'en' ? 'gb' : $currentLocale;
+        @endphp
+        <x-dynamic-component :component="'ui-flags.' . $flagCode" />
+        <span>{{ LaravelLocalization::getSupportedLocales()[$currentLocale]['native'] }}</span>
+    </button>
+
+    <div x-show="open">
+        @foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+            @php
+                $flagCode = $localeCode === 'en' ? 'gb' : $localeCode;
+            @endphp
+            <a href="{{ LaravelLocalization::getLocalizedURL($localeCode) }}">
+                <x-dynamic-component :component="'ui-flags.' . $flagCode" />
+                <span>{{ $properties['native'] }}</span>
+            </a>
+        @endforeach
+    </div>
+</div>
+```
+
+### Esempio 2: Configurazione JSON per Header
+
+```json
+{
+    "name": {
+        "it": "Selettore Lingua",
+        "en": "Language Selector"
+    },
+    "type": "language-selector",
+    "data": {
+        "view": "pub_theme::components.blocks.language-selector"
+    }
+}
+```
+
+## Componenti Bandiera
+
+### Implementazione Corretta
+```blade
+{{-- Per icone semplici --}}
+<x-filament::icon
+    :icon="'ui-flags.' . $flagCode"
+    class="h-5 w-5 text-gray-500 dark:text-gray-400"
+    :label="$flagCode"
+    aria-hidden="true"
+/>
+
+{{-- Per pulsanti con icone --}}
+<x-filament::icon-button
+    :icon="'ui-flags.' . $flagCode"
+    class="h-5 w-5"
+    :label="$flagCode"
+    aria-hidden="true"
+/>
+```
+
+### Vantaggi
+1. **Coerenza**: Usa i componenti nativi di Filament
+2. **Tema Scuro**: Supporto automatico
+3. **Accessibilità**: Componenti ottimizzati
+4. **Manutenibilità**: Codice pulito e standardizzato
+
+## Riferimenti
+
+- [Documentazione ufficiale mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
+- [Documentazione Laravel Localization](https://laravel.com/docs/10.x/localization)
+- [Blade Components Documentation](https://laravel.com/docs/10.x/blade#components)
+# Utilizzo di mcamara/laravel-localization
+
+## Collegamenti correlati
+- [README modulo Lang](../../README.md)
+- [Best Practices Chiavi di Traduzione](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/HEADER_LANGUAGE_SELECTOR_WITH_FLAGS.md)
+- [README modulo Lang](../../README.md)
+- [Best Practices Chiavi di Traduzione](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/HEADER_LANGUAGE_SELECTOR_WITH_FLAGS.md)
+- [README modulo Lang](../../README.md)
+- [Best Practices Chiavi di Traduzione](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+- [Implementazione Header con Selettore Lingua](/laravel/Modules/User/docs/HEADER_LANGUAGE_SELECTOR_WITH_FLAGS.md)
+- [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
+
+## Panoramica
+
+Questo documento descrive come utilizzare correttamente il pacchetto `mcamara/laravel-localization`  per gestire la localizzazione delle URL e l'interfaccia multilingua.
+
+## Regole Fondamentali
+
+1. **MAI creare rotte aggiungendole in web.php**
+   - Filament e Folio gestiscono automaticamente le rotte
+   - Non creare file di rotte personalizzati
+
+2. **MAI creare controller personalizzati**
+   - Utilizzare le funzionalità di Filament e Folio
+   - Evitare di creare controller HTTP tradizionali
+
+3. **Gestione della Localizzazione**
+   - Utilizzare SEMPRE il pacchetto mcamara/laravel-localization
+   - Seguire la documentazione ufficiale: https://github.com/mcamara/laravel-localization
+   - Assicurarsi che tutti gli URL includano il prefisso della lingua
+
+## Configurazione
+
+Il pacchetto `mcamara/laravel-localization` è già configurato . La configurazione si trova in:
+- `config/laravellocalization.php`
+
+Le lingue supportate sono definite nella chiave `supportedLocales` di questo file.
+
+## Utilizzo Corretto in Blade
+
+### 1. Ottenere la Lingua Corrente
+
+```php
+// CORRETTO - Utilizzare LaravelLocalization::getCurrentLocale()
+$currentLocale = LaravelLocalization::getCurrentLocale();
+
+// ERRATO - Non utilizzare app()->getLocale() direttamente
+$currentLocale = app()->getLocale();
+```
+
+### 2. Ottenere le Lingue Supportate
+
+```php
+// CORRETTO - Utilizzare LaravelLocalization::getSupportedLocales()
+@foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+    // $properties contiene 'name', 'script', 'native', 'regional'
+    <span>{{ $properties['native'] }}</span>
+@endforeach
+
+// ERRATO - Non utilizzare array hardcoded
+@foreach(['it' => 'Italiano', 'en' => 'English'] as $locale => $label)
+    <span>{{ $label }}</span>
+@endforeach
+```
+
+### 3. Generare URL Localizzati
+
+```php
+// CORRETTO - Utilizzare LaravelLocalization::getLocalizedURL()
+<a href="{{ LaravelLocalization::getLocalizedURL('en') }}">English</a>
+
+// ERRATO - Non costruire URL manualmente
+<a href="{{ '/en' . substr(request()->getPathInfo(), 3) }}">English</a>
+```
+
+### 4. Esempio di Selettore Lingua Completo
+
+```php
+@props(['currentLocale' => LaravelLocalization::getCurrentLocale()])
+
+<div class="relative" x-data="{ open: false }">
+    <button @click="open = !open" @click.away="open = false">
+        <x-dynamic-component
+            :component="'ui-flags.' . ($currentLocale === 'en' ? 'gb' : $currentLocale)"
+        />
+        <span>{{ LaravelLocalization::getSupportedLocales()[$currentLocale]['native'] }}</span>
+    </button>
+
+    <div x-show="open">
+        @foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+            <a href="{{ LaravelLocalization::getLocalizedURL($localeCode) }}">
+                <x-dynamic-component
+                    :component="'ui-flags.' . ($localeCode === 'en' ? 'gb' : $localeCode)"
+                />
+                <span>{{ $properties['native'] }}</span>
+            </a>
+        @endforeach
+    </div>
+</div>
+```
+
+## Utilizzo delle Bandiere SVG
+
+Le bandiere SVG sono disponibili in `Modules/UI/resources/svg/flags` e sono autoregistrate come componenti Blade con il prefisso `ui-flags`.
+
+### Utilizzo Corretto
+
+```php
+// Per la bandiera italiana
+<x-ui-flags.it class="w-6 h-6" />
+
+// Per la bandiera inglese (UK)
+<x-ui-flags.gb class="w-6 h-6" />
+
+// Utilizzo dinamico
+@php
+    $flagCode = $locale === 'en' ? 'gb' : $locale;
+@endphp
+<x-dynamic-component :component="'ui-flags.' . $flagCode" class="w-6 h-6" />
+```
+
+## Middleware e Configurazione
+
+Il pacchetto utilizza diversi middleware per gestire la localizzazione:
+
+1. `LaravelLocalizationRedirectFilter` - Reindirizza all'URL localizzato
+2. `LaravelLocalizationViewPath` - Imposta il percorso della vista localizzata
+3. `LaravelLocalizationRoutes` - Gestisce le rotte localizzate
+
+Questi middleware sono già configurati  e non è necessario modificarli.
+
+## Errori Comuni da Evitare
+
+1. **Utilizzo di route() per rotte localizzate**
+   ```php
+   // ERRATO
+   <a href="{{ LaravelLocalization::getLocalizedURL('it') }}">Italiano</a>
+
+   // CORRETTO
+   <a href="{{ LaravelLocalization::getLocalizedURL('it') }}">Italiano</a>
+   ```
+
+2. **Costruzione manuale degli URL localizzati**
+   ```php
+   // ERRATO
+   <a href="{{ '/' . $locale . '/pages/about' }}">About</a>
+
+   // CORRETTO
+   <a href="{{ LaravelLocalization::getLocalizedURL($locale, route('pages.about')) }}">About</a>
+   ```
+
+3. **Utilizzo di app()->setLocale() direttamente**
+   ```php
+   // ERRATO
+   @php app()->setLocale('it') @endphp
+
+   // CORRETTO - Lasciare che il middleware gestisca la locale
+   // Non modificare manualmente la locale
+   ```
+
+## Esempi Pratici
+
+### Esempio 1: Header con Selettore Lingua
+
+```php
+// /laravel/Themes/One/resources/views/components/blocks/language-selector.blade.php
+@props(['currentLocale' => LaravelLocalization::getCurrentLocale()])
+
+<div class="relative inline-block text-left" x-data="{ open: false }">
+    <button @click="open = !open" @click.away="open = false">
+        @php
+            $flagCode = $currentLocale === 'en' ? 'gb' : $currentLocale;
+        @endphp
+        <x-dynamic-component :component="'ui-flags.' . $flagCode" />
+        <span>{{ LaravelLocalization::getSupportedLocales()[$currentLocale]['native'] }}</span>
+    </button>
+
+    <div x-show="open">
+        @foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+            @php
+                $flagCode = $localeCode === 'en' ? 'gb' : $localeCode;
+            @endphp
+            <a href="{{ LaravelLocalization::getLocalizedURL($localeCode) }}">
+                <x-dynamic-component :component="'ui-flags.' . $flagCode" />
+                <span>{{ $properties['native'] }}</span>
+            </a>
+        @endforeach
+    </div>
+</div>
+```
+
+### Esempio 2: Configurazione JSON per Header
+
+```json
+{
+    "name": {
+        "it": "Selettore Lingua",
+        "en": "Language Selector"
+    },
+    "type": "language-selector",
+    "data": {
+        "view": "pub_theme::components.blocks.language-selector"
+    }
+}
+```
+
+## Componenti Bandiera
+
+### Implementazione Corretta
+```blade
+{{-- Per icone semplici --}}
+<x-filament::icon
+    :icon="'ui-flags.' . $flagCode"
+    class="h-5 w-5 text-gray-500 dark:text-gray-400"
+    :label="$flagCode"
+    aria-hidden="true"
+/>
+
+{{-- Per pulsanti con icone --}}
+<x-filament::icon-button
+    :icon="'ui-flags.' . $flagCode"
+    class="h-5 w-5"
+    :label="$flagCode"
+    aria-hidden="true"
+/>
+```
+
+### Vantaggi
+1. **Coerenza**: Usa i componenti nativi di Filament
+2. **Tema Scuro**: Supporto automatico
+3. **Accessibilità**: Componenti ottimizzati
+4. **Manutenibilità**: Codice pulito e standardizzato
+
+## Riferimenti
+
+- [Documentazione ufficiale mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
+- [Documentazione Laravel Localization](https://laravel.com/docs/10.x/localization)
+- [Blade Components Documentation](https://laravel.com/docs/10.x/blade#components)
+- [Blade Components Documentation](https://laravel.com/docs/10.x/blade#components)
+- [Blade Components Documentation](https://laravel.com/docs/10.x/blade#components)
+- [Blade Components Documentation](https://laravel.com/docs/10.x/blade#components)
+- [Blade Components Documentation](https://laravel.com/docs/10.x/blade#components)
+
+
+<a id="laravel-localization-4945cbf47f"></a>
+
+## Laravel Localization
+
+Fonte `laravel-localization.md`
+
+# Laravel Localization
+
+## Introduzione
+
+Il pacchetto `mcamara/laravel-localization` offre un modo semplice per implementare la localizzazione in applicazioni Laravel. Questo documento analizza le funzionalità del pacchetto e suggerisce modifiche utili per il nostro progetto `<nome progetto>`.
+
+## Funzionalità Principali
+
+- **Gestione delle Lingue**: Supporta la gestione di più lingue tramite URL, sessioni o cookie.
+- **Middleware**: Include middleware per il redirect basato sulla lingua.
+- **URL Localizzati**: Genera URL specifici per ogni lingua supportata.
+- **Route Tradotte**: Permette la traduzione dei parametri delle route.
+- **Helper**: Fornisce funzioni helper per ottenere informazioni sulla lingua corrente e supportata.
+
+## Analisi del Progetto `<nome progetto>`
+
+Dopo aver analizzato il progetto, ho notato che la localizzazione degli URL è già implementata seguendo la regola fondamentale di includere il prefisso della lingua come primo segmento del percorso (`/{locale}/{sezione}/{risorsa}`). Tuttavia, ci sono aree che possono essere migliorate:
+
+1. **Middleware per Redirect**: Potremmo implementare `LocaleSessionRedirect` o `LocaleCookieRedirect` per gestire automaticamente il redirect basato sulla lingua dell'utente.
+2. **URL Localizzati**: Utilizzare gli helper del pacchetto per generare URL localizzati in modo più efficiente.
+3. **Route Tradotte**: Implementare la traduzione dei parametri delle route per una user experience più coerente.
+4. **Language Selector**: Creare un selettore di lingua per permettere agli utenti di cambiare lingua facilmente.
+
+## Modifiche Suggerite
+
+- **Configurazione del Pacchetto**: Aggiungere `mcamara/laravel-localization` come dipendenza nel `composer.json` e configurare i file di configurazione per supportare le lingue desiderate (es. italiano e inglese).
+- **Registrazione del Middleware**: Registrare i middleware forniti dal pacchetto per gestire i redirect basati sulla lingua.
+- **Implementazione di Helper**: Utilizzare gli helper per ottenere informazioni sulla lingua corrente e generare URL localizzati.
+- **Creazione di un Selettore di Lingua**: Aggiungere un componente UI per permettere agli utenti di selezionare la lingua preferita.
+- **Documentazione**: Aggiornare la documentazione del progetto per includere istruzioni sull'uso del pacchetto e sulle convenzioni di localizzazione.
+
+## Conclusione
+
+L'implementazione di `mcamara/laravel-localization` nel progetto `<nome progetto>` migliorerebbe la gestione della localizzazione, rendendo l'applicazione più accessibile e user-friendly per utenti di diverse lingue. Le modifiche suggerite non richiedono cambiamenti significativi al codice esistente, ma offrono un notevole miglioramento in termini di funzionalità e esperienza utente.
+# Laravel Localization
+
+## Introduzione
+
+Il pacchetto `mcamara/laravel-localization` offre un modo semplice per implementare la localizzazione in applicazioni Laravel. Questo documento analizza le funzionalità del pacchetto e suggerisce modifiche utili per il nostro progetto `<nome progetto>`.
+
+## Funzionalità Principali
+
+- **Gestione delle Lingue**: Supporta la gestione di più lingue tramite URL, sessioni o cookie.
+- **Middleware**: Include middleware per il redirect basato sulla lingua.
+- **URL Localizzati**: Genera URL specifici per ogni lingua supportata.
+- **Route Tradotte**: Permette la traduzione dei parametri delle route.
+- **Helper**: Fornisce funzioni helper per ottenere informazioni sulla lingua corrente e supportata.
+
+## Analisi del Progetto `<nome progetto>`
+
+Dopo aver analizzato il progetto, ho notato che la localizzazione degli URL è già implementata seguendo la regola fondamentale di includere il prefisso della lingua come primo segmento del percorso (`/{locale}/{sezione}/{risorsa}`). Tuttavia, ci sono aree che possono essere migliorate:
+
+1. **Middleware per Redirect**: Potremmo implementare `LocaleSessionRedirect` o `LocaleCookieRedirect` per gestire automaticamente il redirect basato sulla lingua dell'utente.
+2. **URL Localizzati**: Utilizzare gli helper del pacchetto per generare URL localizzati in modo più efficiente.
+3. **Route Tradotte**: Implementare la traduzione dei parametri delle route per una user experience più coerente.
+4. **Language Selector**: Creare un selettore di lingua per permettere agli utenti di cambiare lingua facilmente.
+
+## Modifiche Suggerite
+
+- **Configurazione del Pacchetto**: Aggiungere `mcamara/laravel-localization` come dipendenza nel `composer.json` e configurare i file di configurazione per supportare le lingue desiderate (es. italiano e inglese).
+- **Registrazione del Middleware**: Registrare i middleware forniti dal pacchetto per gestire i redirect basati sulla lingua.
+- **Implementazione di Helper**: Utilizzare gli helper per ottenere informazioni sulla lingua corrente e generare URL localizzati.
+- **Creazione di un Selettore di Lingua**: Aggiungere un componente UI per permettere agli utenti di selezionare la lingua preferita.
+- **Documentazione**: Aggiornare la documentazione del progetto per includere istruzioni sull'uso del pacchetto e sulle convenzioni di localizzazione.
+
+## Conclusione
+
+L'implementazione di `mcamara/laravel-localization` nel progetto `<nome progetto>` migliorerebbe la gestione della localizzazione, rendendo l'applicazione più accessibile e user-friendly per utenti di diverse lingue. Le modifiche suggerite non richiedono cambiamenti significativi al codice esistente, ma offrono un notevole miglioramento in termini di funzionalità e esperienza utente.
+# Laravel Localization Metadata for Cursor
+
+## Context
+
+This document provides metadata for Cursor about the integration of `mcamara/laravel-localization` into the `<nome progetto>` project.
+# Laravel Localization Metadata for Cursor
+
+## Context
+
+This document provides metadata for Cursor about the integration of `mcamara/laravel-localization` into the `<nome progetto>` project.
+
+## Key Points
+
+- **Package**: `mcamara/laravel-localization`
+- **Purpose**: Enhance localization capabilities in Laravel applications.
+- **Suggested Actions**:
+  - Add package to `composer.json`.
+  - Configure supported languages.
+  - Register middleware for language redirects.
+  - Implement language selector UI component.
+- **Benefits**: Improved user experience with localized URLs and translated routes.
+
+# Regola: Vietato usare chiavi che terminano con `.navigation` nei file di traduzione
+
+- Usa sempre la struttura array per navigation:
+  ```php
+  'navigation' => [
+      'label' => 'Gestione Pazienti',
+      'group' => 'Pazienti',
+      'icon' => 'heroicon-o-user-group',
+      'color' => 'primary',
+  ],
+  ```
+- Consulta anche:
+  - [translation-keys-best-practices.md](raccolta-conoscenza-parte-c.md#translation-keys-best-practices-beb0767b93)
+  - [translation_keys_rules.md](raccolta-funzionalita-parte-c.md#translation-keys-rules-e159120be0)
+  - [filament-translations.md](raccolta-interfaccia.md#filament-translations-75ae805fd0)
+  - [docs <nome progetto>](../../../<nome progetto>/docs/translations.md)
+## Modifiche Suggerite
+
+- **Configurazione del Pacchetto**: Aggiungere `mcamara/laravel-localization` come dipendenza nel `composer.json` e configurare i file di configurazione per supportare le lingue desiderate (es. italiano e inglese).
+- **Registrazione del Middleware**: Registrare i middleware forniti dal pacchetto per gestire i redirect basati sulla lingua.
+- **Implementazione di Helper**: Utilizzare gli helper per ottenere informazioni sulla lingua corrente e generare URL localizzati.
+- **Creazione di un Selettore di Lingua**: Aggiungere un componente UI per permettere agli utenti di selezionare la lingua preferita.
+- **Documentazione**: Aggiornare la documentazione del progetto per includere istruzioni sull'uso del pacchetto e sulle convenzioni di localizzazione.
+
+## Conclusione
+
+L'implementazione di `mcamara/laravel-localization` nel progetto `<nome progetto>` migliorerebbe la gestione della localizzazione, rendendo l'applicazione più accessibile e user-friendly per utenti di diverse lingue. Le modifiche suggerite non richiedono cambiamenti significativi al codice esistente, ma offrono un notevole miglioramento in termini di funzionalità e esperienza utente.
+# Laravel Localization
+
+## Introduzione
+
+Il pacchetto `mcamara/laravel-localization` offre un modo semplice per implementare la localizzazione in applicazioni Laravel. Questo documento analizza le funzionalità del pacchetto e suggerisce modifiche utili per il nostro progetto `<nome progetto>`.
+
+## Funzionalità Principali
+
+- **Gestione delle Lingue**: Supporta la gestione di più lingue tramite URL, sessioni o cookie.
+- **Middleware**: Include middleware per il redirect basato sulla lingua.
+- **URL Localizzati**: Genera URL specifici per ogni lingua supportata.
+- **Route Tradotte**: Permette la traduzione dei parametri delle route.
+- **Helper**: Fornisce funzioni helper per ottenere informazioni sulla lingua corrente e supportata.
+
+## Analisi del Progetto `<nome progetto>`
+
+Dopo aver analizzato il progetto, ho notato che la localizzazione degli URL è già implementata seguendo la regola fondamentale di includere il prefisso della lingua come primo segmento del percorso (`/{locale}/{sezione}/{risorsa}`). Tuttavia, ci sono aree che possono essere migliorate:
+
+1. **Middleware per Redirect**: Potremmo implementare `LocaleSessionRedirect` o `LocaleCookieRedirect` per gestire automaticamente il redirect basato sulla lingua dell'utente.
+2. **URL Localizzati**: Utilizzare gli helper del pacchetto per generare URL localizzati in modo più efficiente.
+3. **Route Tradotte**: Implementare la traduzione dei parametri delle route per una user experience più coerente.
+4. **Language Selector**: Creare un selettore di lingua per permettere agli utenti di cambiare lingua facilmente.
+
+## Modifiche Suggerite
+
+- **Configurazione del Pacchetto**: Aggiungere `mcamara/laravel-localization` come dipendenza nel `composer.json` e configurare i file di configurazione per supportare le lingue desiderate (es. italiano e inglese).
+- **Registrazione del Middleware**: Registrare i middleware forniti dal pacchetto per gestire i redirect basati sulla lingua.
+- **Implementazione di Helper**: Utilizzare gli helper per ottenere informazioni sulla lingua corrente e generare URL localizzati.
+- **Creazione di un Selettore di Lingua**: Aggiungere un componente UI per permettere agli utenti di selezionare la lingua preferita.
+- **Documentazione**: Aggiornare la documentazione del progetto per includere istruzioni sull'uso del pacchetto e sulle convenzioni di localizzazione.
+
+## Conclusione
+
+L'implementazione di `mcamara/laravel-localization` nel progetto `<nome progetto>` migliorerebbe la gestione della localizzazione, rendendo l'applicazione più accessibile e user-friendly per utenti di diverse lingue. Le modifiche suggerite non richiedono cambiamenti significativi al codice esistente, ma offrono un notevole miglioramento in termini di funzionalità e esperienza utente.
+
+
+<a id="laravel-localization-8dcd941576"></a>
+
+## Laravel Localization
+
+Fonte `laravel_localization.md`
+
+Testo uguale o quasi a [Laravel Localization](#laravel-localization-4945cbf47f). Originale: `git cat-file -p 6c0e96216b0b226192cf87df77334fbf9cf39662`.
+
+Righe presenti solo qui:
+
+
+**Introduzione**
+
+Il pacchetto `mcamara/laravel-localization` offre un modo semplice per implementare la localizzazione in applicazioni Laravel. Questo documento analizza le funzionalità del pacchetto e suggerisce modifiche utili per il nostro progetto `saluteora`.
+
+**Analisi del Progetto `saluteora`**
+
+
+**Conclusione**
+
+L'implementazione di `mcamara/laravel-localization` nel progetto `saluteora` migliorerebbe la gestione della localizzazione, rendendo l'applicazione più accessibile e user-friendly per utenti di diverse lingue. Le modifiche suggerite non richiedono cambiamenti significativi al codice esistente, ma offrono un notevole miglioramento in termini di funzionalità e esperienza utente.
+
+
+<a id="laravel-localization-complete-71417d998e"></a>
+
+## Guida Completa a Laravel Localization
+
+Fonte `laravel_localization_complete.md`
+
+Testo uguale o quasi a [Guida Completa a Laravel Localization](#laravel-localization-complete-2e9039483e). Originale: `git cat-file -p 61f7ac79ca3ef01a1994a1161bd10d824057a9c8`.
+
+Righe presenti solo qui:
+
+
+**Introduzione**
+
+Il pacchetto `mcamara/laravel-localization` è una soluzione potente per implementare la localizzazione in applicazioni Laravel. Questa guida, basata sul corso di Laravel Daily, fornisce istruzioni dettagliate per l'installazione, la configurazione e l'uso del pacchetto nel progetto `saluteora`.
+
+**Conclusione**
+
+Il pacchetto `mcamara/laravel-localization` offre un controllo versatile sulla localizzazione delle route. Combinato con la traduzione di testi statici, rende l'applicazione multilingue facile da gestire e user-friendly. Questa guida fornisce tutte le informazioni necessarie per implementare il pacchetto nel progetto `saluteora`, rispettando le convenzioni di localizzazione degli URL e migliorando l'esperienza utente.
+
+
+<a id="laravel-localization-folio-053a286810"></a>
+
+## Integrazione tra mcamara/laravel-localization e Laravel Folio
+
+Fonte `laravel_localization_folio.md`
+
+Testo uguale o quasi a [Integrazione tra mcamara/laravel-localization e Laravel Folio](#laravel-localization-folio-4b6fdbeb74). Originale: `git cat-file -p 93abbbc2331e86ec35c662800209f7173e69f0fd`.
+
+
+<a id="laravel-localization-folio-integration-8017322169"></a>
+
+## Integration of Mcamara Laravel Localization with Laravel Folio
+
+Fonte `laravel_localization_folio_integration.md`
+
+Testo uguale o quasi a [Integration of Mcamara Laravel Localization with Laravel Folio](#laravel-localization-folio-integration-9652cdcea5). Originale: `git cat-file -p 7ed1ccd0e53dc1121faaf45379d8c3b7be6b3435`.
+
+Righe presenti solo qui:
+
+
+**Overview**
+
+In the `saluteora` project, providing a multi-language experience with localized URLs is essential for accessibility and SEO. This document explores the integration between [`mcamara/laravel-localization`](https://github.com/mcamara/laravel-localization) and [`laravel/folio`](https://github.com/laravel/folio), ensuring that our page routing system supports language prefixes and locale-specific content in a healthcare context.
+
+**Best Practices for `saluteora`**
+
+
+**Conclusion**
+
+Integrating `mcamara/laravel-localization` with `laravel/folio` requires careful handling of URL prefixes and middleware to ensure seamless localized routing. By using a custom middleware to manage locale prefixes and leveraging `laravel-localization`'s helpers for URL generation, `saluteora` can provide a robust multi-language experience for healthcare users while maintaining the simplicity of Folio's page-based routing. This approach ensures accessibility, SEO benefits, and user-friendly navigation across languages.
+
+
+<a id="laravel-localization-implementation-2c3292a65d"></a>
+
+## Implementazione della Localizzazione
+
+Fonte `laravel_localization_implementation.md`
+
+Testo uguale o quasi a [Implementazione della Localizzazione](#laravel-localization-implementation-94eecb70e6). Originale: `git cat-file -p 3c9c745b39ec1891f94b7c040e1b79dc61ff4efc`.
+
+Righe presenti solo qui:
+
+
+**Panoramica**
+
+<main module> utilizza il pacchetto `mcamara/laravel-localization` per gestire la localizzazione dell'applicazione. Questo documento descrive come implementare correttamente il selettore di lingue e come utilizzare le funzioni del pacchetto.
+
+**Conclusione**
+
+Seguendo queste linee guida, è possibile implementare correttamente la localizzazione  utilizzando il pacchetto `mcamara/laravel-localization` senza creare rotte o controller personalizzati. Questo approccio è coerente con la filosofia di <main module> di utilizzare Filament e Folio per gestire la maggior parte delle funzionalità dell'applicazione.
+
+
+<a id="laravel-localization-integration-fdc5fff963"></a>
+
+## Integrazione avanzata: mcamara/laravel-localization + Laravel Folio
+
+Fonte `laravel_localization_integration.md`
+
+Testo uguale o quasi a [Integrazione avanzata: mcamara/laravel-localization + Laravel Folio](#laravel-localization-integration-db89d79842). Originale: `git cat-file -p 0ecd21c9ce55c28efc282812790bd3bc1fcfc308`.
+
+
+<a id="laravel-localization-usage-335820ae36"></a>
+
+## Utilizzo di mcamara/laravel-localization
+
+Fonte `laravel_localization_usage.md`
+
+Testo uguale o quasi a [Utilizzo di mcamara/laravel-localization](#laravel-localization-usage-d162ef9177). Originale: `git cat-file -p a68bb392a2667144d67378c0fa5776112ae6ad2a`.
+
+Righe presenti solo qui:
+
+
+**Configurazione**
+
+- `/var/www/html/<directory progetto>/laravel/config/laravellocalization.php`
+
+**Utilizzo delle Bandiere SVG**
+
+Le bandiere SVG sono disponibili in `/var/www/html/<directory progetto>/laravel/Modules/UI/resources/svg/flags` e sono autoregistrate come componenti Blade con il prefisso `ui-flags`.
+
+
+<a id="launch-plan-022a725e18"></a>
+
+## Product Launch Plan: Lang Module v1.0
+
+Fonte `launch-plan.md`
+
+# Product Launch Plan: Lang Module v1.0
+
+## 🚀 Launch Overview
+- **Launch Date:** March 2026
+- **Launch Lead:** @CoreTeam
+
+## 🎯 Launch Goals
+- Ensure 100% localization of all core modules.
+- Deploy the Translation Manager UI.
+
+## 📣 Messaging & Positioning
+- **Value Proposition:** Global-ready applications out of the box.
+- **Key Pillars:** Automatic Discovery, Dynamic Routing, Centralized Management.
+
+## 📈 Post-Launch Tracking
+Monitor for missing translation keys in production logs.
+
+
+<a id="helper-text-empty-when-redundant-707f039d4b"></a>
+
+## `helper_text` vuoto quando coincide con la chiave del campo
+
+Fonte `lessons-learned/helper-text-empty-when-redundant.md` · stato draft
+
+#### L'errore che si è ripetuto (su scala)
+
+In 410 file `lang/it/*.php` di 18 moduli diversi, questo pattern:
+
+```php
+'dal' => [
+    'label' => 'dal',
+    'placeholder' => 'dal',
+    'helper_text' => 'dal',   // ← identico alla chiave 'dal'
+    'description' => 'dal',
+],
+```
+
+2805 occorrenze totali corrette.
+
+#### Perché è sbagliato
+
+Root cause: un tool di generazione automatica delle traduzioni duplicava il nome del campo
+su tutti e 4 gli attributi come placeholder iniziale, mai sostituito con una traduzione
+reale per `helper_text`. Un `helper_text` che ripete solo il nome del campo non aggiunge
+nessuna informazione all'utente — è rumore, non aiuto.
+
+**Solo `helper_text` va svuotato**, non gli altri tre attributi: `label`, `placeholder` e
+`description` restano visibili e utili come fallback UI anche se non ancora tradotti
+(mostrano almeno il nome del campo), mentre `helper_text` è testo di aiuto supplementare —
+se non aggiunge nulla oltre al nome, va tolto.
+
+#### Come si fa correttamente
+
+```php
+'dal' => [
+    'label' => 'dal',
+    'placeholder' => 'dal',
+    'helper_text' => '',      // ← svuotato, nessuna informazione persa
+    'description' => 'dal',
+],
+```
+
+Il confronto è sempre fra `helper_text` e la **chiave dell'array** (`'dal'`), non fra
+`helper_text` e gli altri attributi dello stesso blocco.
+
+#### Come riconoscerlo in futuro
+
+Per un singolo file:
+
+```bash
+php -r '
+$a = include "lang/it/esempio.php";
+foreach ($a as $key => $v) {
+    if (isset($v["helper_text"]) && $v["helper_text"] === (string) $key) {
+        echo "$key: helper_text ridondante\n";
+    }
+}
+'
+```
+
+Da applicare quando si genera una nuova traduzione o se ne importa una da un tool
+automatico: verificare sempre che `helper_text` non sia un mero eco del nome campo.
+
+#### Riferimenti
+
+- Memory: `helper-text-empty-when-equals-key.md`
+- 18 commit, uno per modulo (Activity, Incentivi, IndennitaCondizioniLavoro,
+  IndennitaResponsabilita, Job, Lang, Media, Notify, Pdnd, Performance, Progressioni, Ptv,
+  Rating, Sigma, Tenant, UI, User, Xot)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# `helper_text` vuoto quando coincide con la chiave del campo
+~~~~~~
+
+</details>
+
+
+<a id="php-array-one-key-per-line-26c2bbe30b"></a>
+
+## Array lang: una chiave per riga
+
+Fonte `lessons-learned/php-array-one-key-per-line.md` · stato draft
+
+#### Errore
+
+File `lang/**/*.php` con nested inline:
+
+```php
+'navigation' => ['label' => 'Dipendenti', 'icon' => 'heroicon-o-user'],
+```
+
+#### Causa
+
+`SaveTransAction` → `SavePhpArrayAction` usava `VarExporter::export()`, che compatta.
+
+#### Fix
+
+Exporter custom in `Modules\Xot\Actions\Arr\SavePhpArrayAction`.  
+Tool: `bashscripts/tools/expand-lang-arrays-one-key-per-line.php`.  
+Always-on: `.cursor/rules/php-array-one-key-per-line.mdc`.  
+Story: `Xot/docs/bmad/stories/5.155-php-array-one-key-per-line.story.md`.
+
+
+<a id="links-53870392a0"></a>
+
+## Gestione delle Traduzioni in Laravel
+
+Fonte `links.md` · stato draft
+
+#### Pacchetti Raccomandati
+
+##### Gestione Base delle Traduzioni
+- [spatie/laravel-translation-loader](https://github.com/spatie/laravel-translation-loader)
+  > Pacchetto avanzato per la gestione delle traduzioni che permette di memorizzare le stringhe nel database. Ottimo per progetti che richiedono gestione dinamica delle traduzioni.
+
+- [barryvdh/laravel-translation-manager](https://github.com/barryvdh/laravel-translation-manager)
+  > Interfaccia web per gestire le traduzioni. Ideale per team che necessitano di un'interfaccia user-friendly per gestire le stringhe di traduzione.
+
+##### Traduzioni Automatiche
+- [tanmuhittin/laravel-google-translate](https://github.com/tanmuhittin/laravel-google-translate)
+  > Integrazione con Google Translate per traduzioni automatiche. Utile per progetti che necessitano di traduzioni rapide e automatizzate.
+
+##### Gestione Modelli Multilingua
+- [Astrotomic/laravel-translatable](https://github.com/Astrotomic/laravel-translatable)
+  > Soluzione moderna per gestire modelli multilingua. Offre un'API pulita e funzionalità avanzate per la gestione dei contenuti tradotti.
+
+##### Gestione UI Multilingua
+- [statikbe/laravel-filament-chained-translation-manager](https://github.com/statikbe/laravel-filament-chained-translation-manager)
+  > Manager delle traduzioni integrato con Filament. Perfetto per progetti che utilizzano Filament come pannello amministrativo.
+
+#### Risorse di Apprendimento
+
+##### Tutorial e Guide
+- [Laravel Localization Course](https://github.com/LaravelDaily/laravel11-localization-course)
+  > Corso completo sulla localizzazione in Laravel 11, con esempi pratici e best practices.
+
+##### Pacchetti per Route Multilingua
+- [mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
+  > Gestione avanzata delle route multilingua. Essenziale per progetti che necessitano di URL localizzati.
+
+#### Implementazioni di Esempio
+
+##### Formattazione Valuta
+```php
+if(! function_exists('formatCurrency')) {
+    function formatCurrency($amount, $locale = 'en_US', $currency = 'USD')
+    {
+        $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+        return $formatter->formatCurrency($amount, $currency);
+    }
+}
+```
+
+##### Middleware per Impostazione Locale
+```php
+use Auth;
+use Carbon\Carbon;
+
+public function handle(Request $request, Closure $next): Response
+{
+    if (Auth::check()) {
+        app()->setLocale(Auth::user()->language);
+        Carbon\Carbon::setLocale(Auth::user()->language);
+    } else {
+        app()->setLocale(session('locale', 'en'));
+        Carbon\Carbon::setLocale(session('locale', 'en'));
+    }
+
+    return $next($request);
+}
+```
+
+##### Navigazione Multilingua con Blade
+```php
+@foreach(config('app.available_locales') as $locale)
+    <x-nav-link
+        :href="route('change-locale', $locale)"
+        :active="app()->getLocale() == $locale">
+        {{ strtoupper($locale) }}
+    </x-nav-link>
+@endforeach
+```
+
+#### Collegamenti ai Moduli Correlati
+
+##### Moduli Core
+- [Modulo GDPR](../../../../../Gdpr/docs/links.md)
+  > Documentazione sulla gestione delle traduzioni per il modulo GDPR.
+
+- [Modulo User](../../../../../User/docs/links.md)
+  > Gestione delle traduzioni per l'interfaccia utente e le notifiche.
+
+##### Moduli di Supporto
+- [Modulo Notify](../../../../../Notify/docs/links.md)
+  > Sistema di notifiche multilingua.
+
+- [Modulo CMS](../../../../../Cms/docs/links.md)
+  > Gestione dei contenuti multilingua.
+
+##### Moduli Tematici
+- [Theme One](../../../../../../Themes/One/docs/links.md)
+  > Gestione delle traduzioni specifiche per il tema One.
+
+#### Best Practices
+
+##### 1. Organizzazione
+- Utilizzare file di lingua separati per modulo
+- Mantenere una struttura gerarchica chiara
+- Documentare le chiavi di traduzione
+
+##### 2. Performance
+- Implementare il caching delle traduzioni
+- Utilizzare lazy loading quando possibile
+- Ottimizzare le query al database
+
+##### 3. Manutenzione
+- Mantenere un registro delle modifiche
+- Implementare un sistema di backup
+- Aggiornare regolarmente le traduzioni
+
+##### 4. Sicurezza
+- Validare gli input di traduzione
+- Implementare controlli di accesso
+- Proteggere i file di traduzione
+
+#### Comandi Utili
+
+```bash
+
+# Lista delle route tradotte
+php artisan route:trans:list {locale}
+
+# Altri comandi utili per la gestione delle traduzioni
+php artisan translations:import    # Importa traduzioni
+php artisan translations:export    # Esporta traduzioni
+php artisan translations:clean     # Pulisce le traduzioni non utilizzate
+```
+
+- [Gestione console commands: filosofia e tecnica](raccolta-funzionalita.md#lang-service-provider-f93d9299c5)
+- [Filosofia Xot: zen e automazione](raccolta-conoscenza-parte-c.md#philosophy-7b0270b522)
+https://gist.github.com/milon/5173255b58564a0e50548cfbe879181e
+
+https://gist.github.com/milon/5173255b58564a0e50548cfbe879181e
+
+https://gist.github.com/milon/5173255b58564a0e50548cfbe879181e
+
+#### Pacchetti Raccomandati
+
+##### Gestione Base delle Traduzioni
+- [spatie/laravel-translation-loader](https://github.com/spatie/laravel-translation-loader)
+  > Pacchetto avanzato per la gestione delle traduzioni che permette di memorizzare le stringhe nel database. Ottimo per progetti che richiedono gestione dinamica delle traduzioni.
+
+- [barryvdh/laravel-translation-manager](https://github.com/barryvdh/laravel-translation-manager)
+  > Interfaccia web per gestire le traduzioni. Ideale per team che necessitano di un'interfaccia user-friendly per gestire le stringhe di traduzione.
+
+##### Traduzioni Automatiche
+- [tanmuhittin/laravel-google-translate](https://github.com/tanmuhittin/laravel-google-translate)
+  > Integrazione con Google Translate per traduzioni automatiche. Utile per progetti che necessitano di traduzioni rapide e automatizzate.
+
+##### Gestione Modelli Multilingua
+- [Astrotomic/laravel-translatable](https://github.com/Astrotomic/laravel-translatable)
+  > Soluzione moderna per gestire modelli multilingua. Offre un'API pulita e funzionalità avanzate per la gestione dei contenuti tradotti.
+
+##### Gestione UI Multilingua
+- [statikbe/laravel-filament-chained-translation-manager](https://github.com/statikbe/laravel-filament-chained-translation-manager)
+  > Manager delle traduzioni integrato con Filament. Perfetto per progetti che utilizzano Filament come pannello amministrativo.
+
+#### Risorse di Apprendimento
+
+##### Tutorial e Guide
+- [Laravel Localization Course](https://github.com/LaravelDaily/laravel11-localization-course)
+  > Corso completo sulla localizzazione in Laravel 11, con esempi pratici e best practices.
+
+##### Pacchetti per Route Multilingua
+- [mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
+  > Gestione avanzata delle route multilingua. Essenziale per progetti che necessitano di URL localizzati.
+
+#### Implementazioni di Esempio
+
+##### Formattazione Valuta
+```php
+if(! function_exists('formatCurrency')) {
+    function formatCurrency($amount, $locale = 'en_US', $currency = 'USD')
+    {
+        $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+        return $formatter->formatCurrency($amount, $currency);
+    }
+}
+```
+
+##### Middleware per Impostazione Locale
+```php
+use Auth;
+use Carbon\Carbon;
+
+public function handle(Request $request, Closure $next): Response
+{
+    if (Auth::check()) {
+        app()->setLocale(Auth::user()->language);
+        Carbon\Carbon::setLocale(Auth::user()->language);
+    } else {
+        app()->setLocale(session('locale', 'en'));
+        Carbon\Carbon::setLocale(session('locale', 'en'));
+    }
+
+    return $next($request);
+}
+```
+
+##### Navigazione Multilingua con Blade
+```php
+@foreach(config('app.available_locales') as $locale)
+    <x-nav-link
+        :href="route('change-locale', $locale)"
+        :active="app()->getLocale() == $locale">
+        {{ strtoupper($locale) }}
+    </x-nav-link>
+@endforeach
+```
+
+#### Collegamenti ai Moduli Correlati
+
+##### Moduli Core
+- [Modulo GDPR](../../../../../Gdpr/docs/links.md)
+  > Documentazione sulla gestione delle traduzioni per il modulo GDPR.
+
+- [Modulo User](../../../../../User/docs/links.md)
+  > Gestione delle traduzioni per l'interfaccia utente e le notifiche.
+
+##### Moduli di Supporto
+- [Modulo Notify](../../../../../Notify/docs/links.md)
+  > Sistema di notifiche multilingua.
+
+- [Modulo CMS](../../../../../Cms/docs/links.md)
+  > Gestione dei contenuti multilingua.
+
+##### Moduli Tematici
+- [Theme One](../../../../../../Themes/One/docs/links.md)
+  > Gestione delle traduzioni specifiche per il tema One.
+
+#### Best Practices
+
+##### 1. Organizzazione
+- Utilizzare file di lingua separati per modulo
+- Mantenere una struttura gerarchica chiara
+- Documentare le chiavi di traduzione
+
+##### 2. Performance
+- Implementare il caching delle traduzioni
+- Utilizzare lazy loading quando possibile
+- Ottimizzare le query al database
+
+##### 3. Manutenzione
+- Mantenere un registro delle modifiche
+- Implementare un sistema di backup
+- Aggiornare regolarmente le traduzioni
+
+##### 4. Sicurezza
+- Validare gli input di traduzione
+- Implementare controlli di accesso
+- Proteggere i file di traduzione
+
+#### Comandi Utili
+
+```bash
+
+# Lista delle route tradotte
+php artisan route:trans:list {locale}
+
+# Altri comandi utili per la gestione delle traduzioni
+php artisan translations:import    # Importa traduzioni
+php artisan translations:export    # Esporta traduzioni
+php artisan translations:clean     # Pulisce le traduzioni non utilizzate
+```
+
+- [Gestione console commands: filosofia e tecnica](raccolta-funzionalita.md#lang-service-provider-f93d9299c5)
+- [Filosofia Xot: zen e automazione](raccolta-conoscenza-parte-c.md#philosophy-7b0270b522)
+
+
+<a id="links01-841fe9d174"></a>
+
+## Links01
+
+Fonte `links01.md`
+
+https://github.com/JoggApp/laravel-google-translate
+
+https://github.com/tanmuhittin/laravel-google-translate
+
+//--------------
+https://github.com/Stichoza/google-translate-php   1700 stars
+https://medium.com/@mwaqasiu/translating-text-in-laravel-made-easy-with-translatetexthelper-and-google-translate-library-214c7c76d655#id_token=***rimosso***
+
+//----------------
+
+## Extra risorse da _docs
+
+(Nessun nuovo link da aggiungere: i link di _docs/links01.txt sono già presenti in questo file)
+
+
+<a id="locale-management-b2bc04fa27"></a>
+
+## Gestione delle Lingue in Laravel
+
+Fonte `locale-management.md` · stato draft
+
+#### Indice
+1. [Configurazione Base](#locale-management-b2bc04fa27-configurazione-base)
+2. [Gestione delle Lingue](#locale-management-b2bc04fa27-gestione-delle-lingue)
+3. [Middleware per la Lingua](#locale-management-b2bc04fa27-middleware-per-la-lingua)
+4. [Best Practice](#locale-management-b2bc04fa27-best-practice)
+5. [Implementazione nel Progetto](#locale-management-b2bc04fa27-implementazione-nel-progetto)
+6. [Risoluzione Problemi](#locale-management-b2bc04fa27-risoluzione-problemi)
+
+<a id="locale-management-b2bc04fa27-configurazione-base"></a>
+
+#### Configurazione Base
+
+##### File di Configurazione Principale
+
+`config/app.php`:
+```php
+'locale' => 'it',  // Lingua predefinita
+'fallback_locale' => 'en',  // Lingua di fallback
+'faker_locale' => 'it_IT',  // Impostazioni localizzazione per Faker
+```
+
+##### File di Configurazione mcamara/laravel-localization
+
+`config/laravellocalization.php`:
+```php
+'supportedLocales' => [
+    'it' => [
+        'name' => 'Italiano',
+        'script' => 'Latn',
+        'native' => 'Italiano',
+        'regional' => 'it_IT',
+    ],
+    'en' => [
+        'name' => 'English',
+        'script' => 'Latn',
+        'native' => 'English',
+        'regional' => 'en_GB',
+    ],
+],
+
+// Nascondi la lingua predefinita nell'URL
+'hideDefaultLocaleInURL' => true,
+```
+
+<a id="locale-management-b2bc04fa27-gestione-delle-lingue"></a>
+
+#### Gestione delle Lingue
+
+##### Impostare la Lingua Corrente
+
+```php
+use Illuminate\Support\Facades\App;
+
+// Imposta la lingua
+App::setLocale('it');
+
+// Verifica la lingua corrente
+$currentLocale = App::currentLocale();
+```
+
+##### Ottenere l'Elenco delle Lingue Supportate
+
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+
+$locales = LaravelLocalization::getSupportedLocales();
+$locales = LaravelLocalization::getSupportedLanguagesKeys();
+```
+
+<a id="locale-management-b2bc04fa27-middleware-per-la-lingua"></a>
+
+#### Middleware per la Lingua
+
+##### Creazione del Middleware
+
+`app/Http/Middleware/SetLocale.php`:
+```php
+<?php
+
+namespace App\Http\Middleware;
+
+use Closure;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\App;
+use Illuminate\Support\Facades\Session;
+
+class SetLocale
+{
+    public function handle(Request $request, Closure $next)
+    {
+        // 1. Verifica la lingua nella sessione
+        if (Session::has('locale')) {
+            App::setLocale(Session::get('locale'));
+        }
+        
+        
+        // 2. Verifica la lingua nell'URL (se usi mcamara/laravel-localization)
+        $locale = $request->segment(1);
+        if (in_array($locale, config('laravellocalization.supportedLocales'))) {
+            App::setLocale($locale);
+            Session::put('locale', $locale);
+        }
+        
+        
+        // 3. Verifica l'header Accept-Language
+        if (!$request->hasHeader('X-Language')) {
+            $preferredLanguage = $request->getPreferredLanguage(
+                array_keys(config('laravellocalization.supportedLocales'))
+            );
+            
+            
+            if ($preferredLanguage) {
+                App::setLocale($preferredLanguage);
+                Session::put('locale', $preferredLanguage);
+            }
+        }
+        
+        
+        return $next($request);
+    }
+}
+```
+
+##### Registrazione del Middleware
+
+`app/Http/Kernel.php`:
+```php
+protected $middlewareGroups = [
+    'web' => [
+        // ...
+        \App\Http\Middleware\SetLocale::class,
+    ],
+];
+```
+
+<a id="locale-management-b2bc04fa27-best-practice"></a>
+
+#### Best Practice
+
+##### 1. Struttura delle Cartelle
+```
+lang/
+├── it/
+│   ├── auth.php
+│   ├── validation.php
+│   └── modules/
+│       ├── patient.php
+│       └── doctor.php
+└── en/
+    └── ...
+```
+
+##### 2. Convenzioni per le Chiavi
+- Usa la notazione puntata per le gerarchie
+- Prefissa con il nome del modulo
+- Usa snake_case per le chiavi
+
+##### 3. Gestione delle Eccezioni
+```php
+try {
+    // Codice che potrebbe generare eccezioni
+} catch (\Exception $e) {
+    if (App::isLocale('it')) {
+        return response()->view('errors.custom', ['message' => 'Si è verificato un errore'], 500);
+    }
+    
+    
+    return response()->view('errors.custom', ['message' => 'An error occurred'], 500);
+}
+```
+
+<a id="locale-management-b2bc04fa27-implementazione-nel-progetto"></a>
+
+#### Implementazione nel Progetto
+
+##### 1. Aggiornare il Service Provider
+
+`Modules/Lang/Providers/LangServiceProvider.php`:
+```php
+public function boot()
+{
+    parent::boot();
+    
+    // Imposta la lingua all'avvio
+    $this->app->setLocale(config('app.locale'));
+    
+
+    // Imposta la lingua all'avvio
+    $this->app->setLocale(config('app.locale'));
+
+    // Altri boot...
+}
+```
+
+##### 2. Creare un Helper per la Lingua
+
+`Modules/Lang/Helpers/locale.php`:
+```php
+<?php
+
+use Illuminate\Support\Facades\App;
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+
+if (! function_exists('get_current_locale')) {
+    function get_current_locale()
+    {
+        return App::getLocale();
+    }
+}
+
+if (! function_exists('get_locale_name')) {
+    function get_locale_name($locale = null, $displayLocale = null)
+    {
+        return LaravelLocalization::getSupportedLocales()[$locale ?? App::getLocale()]['name'] ?? $locale;
+    }
+}
+```
+
+<a id="locale-management-b2bc04fa27-risoluzione-problemi"></a>
+
+#### Risoluzione Problemi
+
+##### 1. Le traduzioni JSON non funzionano con il fallback
+**Problema**: Le traduzioni JSON non rispettano il fallback_locale.
+
+**Soluzione**: Usa file PHP per le traduzioni di sistema o implementa un meccanismo personalizzato:
+
+```php
+function translate_with_fallback($key, $replace = [], $locale = null)
+{
+    $translation = __($key, $replace, $locale);
+    
+    if ($translation === $key && App::getLocale() !== config('app.fallback_locale')) {
+        $translation = __($key, $replace, config('app.fallback_locale'));
+    }
+    
+
+    if ($translation === $key && App::getLocale() !== config('app.fallback_locale')) {
+        $translation = __($key, $replace, config('app.fallback_locale'));
+    }
+
+    return $translation;
+}
+```
+
+##### 2. La lingua non viene mantenuta tra le richieste
+**Problema**: La lingua viene reimpostata alla richiesta successiva.
+
+**Soluzione**: Assicurati di salvare la lingua nella sessione:
+
+```php
+// Quando cambi lingua
+App::setLocale($newLocale);
+Session::put('locale', $newLocale);
+
+// Nel middleware
+if (Session::has('locale')) {
+    App::setLocale(Session::get('locale'));
+}
+```
+
+#### Comandi Artisan Utili
+
+```bash
+# Pubblicare le traduzioni di Laravel
+php artisan lang:publish
+
+# Verificare le traduzioni mancanti
+php artisan translations:missing it
+
+# Pulire la cache delle traduzioni
+php artisan view:clear
+php artisan config:clear
+```
+
+#### Configurazione per i Test
+
+`phpunit.xml`:
+```xml
+<php>
+    <env name="APP_LOCALE" value="it"/>
+    <env name="APP_FALLBACK_LOCALE" value="en"/>
+</php>
+```
+
+Questo documento fornisce una panoramica completa sulla gestione delle lingue in Laravel, con particolare attenzione alle esigenze del progetto <nome progetto>.
+
+### Gestione delle Lingue in Laravel
+
+#### Indice
+1. [Configurazione Base](#locale-management-b2bc04fa27-configurazione-base)
+2. [Gestione delle Lingue](#locale-management-b2bc04fa27-gestione-delle-lingue)
+3. [Middleware per la Lingua](#locale-management-b2bc04fa27-middleware-per-la-lingua)
+4. [Best Practice](#locale-management-b2bc04fa27-best-practice)
+5. [Implementazione nel Progetto](#locale-management-b2bc04fa27-implementazione-nel-progetto)
+6. [Risoluzione Problemi](#locale-management-b2bc04fa27-risoluzione-problemi)
+
+#### Configurazione Base
+
+##### File di Configurazione Principale
+
+`config/app.php`:
+```php
+'locale' => 'it',  // Lingua predefinita
+'fallback_locale' => 'en',  // Lingua di fallback
+'faker_locale' => 'it_IT',  // Impostazioni localizzazione per Faker
+```
+
+##### File di Configurazione mcamara/laravel-localization
+
+`config/laravellocalization.php`:
+```php
+'supportedLocales' => [
+    'it' => [
+        'name' => 'Italiano',
+        'script' => 'Latn',
+        'native' => 'Italiano',
+        'regional' => 'it_IT',
+    ],
+    'en' => [
+        'name' => 'English',
+        'script' => 'Latn',
+        'native' => 'English',
+        'regional' => 'en_GB',
+    ],
+],
+
+// Nascondi la lingua predefinita nell'URL
+'hideDefaultLocaleInURL' => true,
+```
+
+#### Gestione delle Lingue
+
+##### Impostare la Lingua Corrente
+
+```php
+use Illuminate\Support\Facades\App;
+
+// Imposta la lingua
+App::setLocale('it');
+
+// Verifica la lingua corrente
+$currentLocale = App::currentLocale();
+```
+
+##### Ottenere l'Elenco delle Lingue Supportate
+
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+
+$locales = LaravelLocalization::getSupportedLocales();
+$locales = LaravelLocalization::getSupportedLanguagesKeys();
+```
+
+#### Middleware per la Lingua
+
+##### Creazione del Middleware
+
+`app/Http/Middleware/SetLocale.php`:
+```php
+<?php
+
+namespace App\Http\Middleware;
+
+use Closure;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\App;
+use Illuminate\Support\Facades\Session;
+
+class SetLocale
+{
+    public function handle(Request $request, Closure $next)
+    {
+        // 1. Verifica la lingua nella sessione
+        if (Session::has('locale')) {
+            App::setLocale(Session::get('locale'));
+        }
+
+        // 2. Verifica la lingua nell'URL (se usi mcamara/laravel-localization)
+        $locale = $request->segment(1);
+        if (in_array($locale, config('laravellocalization.supportedLocales'))) {
+            App::setLocale($locale);
+            Session::put('locale', $locale);
+        }
+
+        // 3. Verifica l'header Accept-Language
+        if (!$request->hasHeader('X-Language')) {
+            $preferredLanguage = $request->getPreferredLanguage(
+                array_keys(config('laravellocalization.supportedLocales'))
+            );
+
+            if ($preferredLanguage) {
+                App::setLocale($preferredLanguage);
+                Session::put('locale', $preferredLanguage);
+            }
+        }
+
+        return $next($request);
+    }
+}
+```
+
+##### Registrazione del Middleware
+
+`app/Http/Kernel.php`:
+```php
+protected $middlewareGroups = [
+    'web' => [
+        // ...
+        \App\Http\Middleware\SetLocale::class,
+    ],
+];
+```
+
+#### Best Practice
+
+##### 1. Struttura delle Cartelle
+```
+lang/
+├── it/
+│   ├── auth.php
+│   ├── validation.php
+│   └── modules/
+│       ├── patient.php
+│       └── doctor.php
+└── en/
+    └── ...
+```
+
+##### 2. Convenzioni per le Chiavi
+- Usa la notazione puntata per le gerarchie
+- Prefissa con il nome del modulo
+- Usa snake_case per le chiavi
+
+##### 3. Gestione delle Eccezioni
+```php
+try {
+    // Codice che potrebbe generare eccezioni
+} catch (\Exception $e) {
+    if (App::isLocale('it')) {
+        return response()->view('errors.custom', ['message' => 'Si è verificato un errore'], 500);
+    }
+
+    return response()->view('errors.custom', ['message' => 'An error occurred'], 500);
+}
+```
+
+#### Implementazione nel Progetto
+
+##### 1. Aggiornare il Service Provider
+
+`Modules/Lang/Providers/LangServiceProvider.php`:
+```php
+public function boot()
+{
+    parent::boot();
+
+    // Imposta la lingua all'avvio
+    $this->app->setLocale(config('app.locale'));
+
+    // Altri boot...
+}
+```
+
+##### 2. Creare un Helper per la Lingua
+
+`Modules/Lang/Helpers/locale.php`:
+```php
+<?php
+
+use Illuminate\Support\Facades\App;
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+
+if (! function_exists('get_current_locale')) {
+    function get_current_locale()
+    {
+        return App::getLocale();
+    }
+}
+
+if (! function_exists('get_locale_name')) {
+    function get_locale_name($locale = null, $displayLocale = null)
+    {
+        return LaravelLocalization::getSupportedLocales()[$locale ?? App::getLocale()]['name'] ?? $locale;
+    }
+}
+```
+
+#### Risoluzione Problemi
+
+##### 1. Le traduzioni JSON non funzionano con il fallback
+**Problema**: Le traduzioni JSON non rispettano il fallback_locale.
+
+**Soluzione**: Usa file PHP per le traduzioni di sistema o implementa un meccanismo personalizzato:
+
+```php
+function translate_with_fallback($key, $replace = [], $locale = null)
+{
+    $translation = __($key, $replace, $locale);
+
+    if ($translation === $key && App::getLocale() !== config('app.fallback_locale')) {
+        $translation = __($key, $replace, config('app.fallback_locale'));
+    }
+
+    return $translation;
+}
+```
+
+##### 2. La lingua non viene mantenuta tra le richieste
+**Problema**: La lingua viene reimpostata alla richiesta successiva.
+
+**Soluzione**: Assicurati di salvare la lingua nella sessione:
+
+```php
+// Quando cambi lingua
+App::setLocale($newLocale);
+Session::put('locale', $newLocale);
+
+// Nel middleware
+if (Session::has('locale')) {
+    App::setLocale(Session::get('locale'));
+}
+```
+
+#### Comandi Artisan Utili
+
+```bash
+# Pubblicare le traduzioni di Laravel
+php artisan lang:publish
+
+# Verificare le traduzioni mancanti
+php artisan translations:missing it
+
+# Pulire la cache delle traduzioni
+php artisan view:clear
+php artisan config:clear
+```
+
+#### Configurazione per i Test
+
+`phpunit.xml`:
+```xml
+<php>
+    <env name="APP_LOCALE" value="it"/>
+    <env name="APP_FALLBACK_LOCALE" value="en"/>
+</php>
+```
+
+Questo documento fornisce una panoramica completa sulla gestione delle lingue in Laravel, con particolare attenzione alle esigenze del progetto <nome progetto>.
+
+
+<a id="locale-management-07e6c8320e"></a>
+
+## locale management
+
+Fonte `locale_management.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "locale management"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "locale management"
+issues: []
+discussions: []
+module: theme
+topic: LOCALE_MANAGEMENT
+canonical: ../../../Themes/docs/shared-components/.gitkeep-Modules
+status: superseded
+superseded_by: quick_reference.md
+~~~
+
+</details>
+
+See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep-Modules
+
+
+<a id="localizing-dates-and-currencies-d9eac4f5f1"></a>
+
+## Localizzazione di Date e Valute
+
+Fonte `localizing-dates-and-currencies.md`
+
+# Localizzazione di Date e Valute
+
+## Introduzione
+
+La localizzazione di date e valute è un aspetto cruciale per un'applicazione multilingue come `<nome progetto>`. Tradurre manualmente mesi, giorni e simboli di valuta per ogni lingua sarebbe un lavoro enorme. Fortunatamente, Laravel e PHP offrono strumenti potenti come Carbon per le date e `NumberFormatter` per le valute, che gestiscono automaticamente la formattazione in base alla lingua. Questa documentazione, basata sul corso di Laravel Daily, esplora come implementare queste funzionalità nel progetto `<nome progetto>`.
+
+## Localizzazione di Date con Carbon
+
+Carbon, la libreria di gestione delle date integrata in Laravel, rende la localizzazione delle date estremamente semplice. È sufficiente impostare il locale di Carbon in base alla lingua corrente dell'applicazione.
+
+**Configurazione in `AppServiceProvider`**:
+```php
+use Carbon\Carbon;
+
+class AppServiceProvider extends ServiceProvider
+{
+    public function boot()
+    {
+        // ...
+        Carbon::setLocale(app()->getLocale());
+        // ...
+    }
+}
+```
+
+Con questa configurazione, Carbon formatterà automaticamente le date in base al locale corrente. Ad esempio, in una vista Blade:
+```blade
+{{ now()->isoFormat('dddd, D MMMM YYYY') }}
+```
+
+**Output per diversi locali**:
+- Inglese (`en`): Monday, 3 April 2023
+- Italiano (`it`): lunedì, 3 aprile 2023
+- Spagnolo (`es`): lunes, 3 abril 2023
+
+**Vantaggi**: Non è necessario tradurre manualmente i nomi dei mesi o dei giorni; Carbon si occupa di tutto, adattandosi alla lingua corrente.
+
+## Localizzazione delle Differenze Temporali
+
+Carbon permette anche di localizzare le differenze tra due date in un formato leggibile dall'utente, utile per mostrare quanto tempo fa è stato creato un elemento (es. un post o un appuntamento).
+
+**Esempio in un Controller**:
+```php
+$start = now()->subMinutes(56)->subSeconds(33)->subHour();
+$end = now();
+$difference = $end->longRelativeDiffForHumans($start, 5);
+```
+
+**Output per diversi locali**:
+- Inglese (`en`): 1 hour 56 minutes 33 seconds after
+- Italiano (`it`): 1 ora 56 minuti 33 secondi dopo
+- Spagnolo (`es`): 1 hora 56 minutos 33 segundos después
+
+**Vantaggi**: Questo approccio rende i messaggi temporali intuitivi e localizzati automaticamente, migliorando l'esperienza utente.
+
+## Localizzazione di Valute con `NumberFormatter`
+
+La formattazione delle valute varia tra paesi per posizionamento del simbolo, separatori decimali e migliaia. PHP offre la classe `NumberFormatter` per gestire queste differenze, richiedendo l'estensione `intl` (da abilitare in `php.ini` se non già attiva).
+
+**Esempio in un Controller**:
+```php
+$formatter = new NumberFormatter('it_IT', NumberFormatter::CURRENCY);
+echo $formatter->formatCurrency(35578.883, 'EUR');
+```
+
+**Output per diversi locali con valuta EUR**:
+- Italiano (`it_IT`): 35.578,88 €
+- Inglese (`en_US`): €35,578.88
+- Spagnolo (`es_ES`): 35.578,88 €
+
+**Output per diversi locali con valuta USD**:
+- Italiano (`it_IT`): 35.578,88 USD
+- Inglese (`en_US`): $35,578.88
+- Spagnolo (`es_ES`): 35.578,88 $US
+
+**Vantaggi**: `NumberFormatter` gestisce automaticamente il posizionamento del simbolo di valuta e i separatori, eliminando la necessità di configurazioni manuali per ogni lingua.
+
+## Creazione di una Funzione Helper per le Valute
+
+Per semplificare l'uso di `NumberFormatter` nelle viste o in altre parti del sistema, si può creare una funzione helper.
+
+**Definizione in `app/helpers.php`**:
+```php
+if (!function_exists('formatCurrency')) {
+    function formatCurrency($amount, $locale = 'it_IT', $currency = 'EUR')
+    {
+        $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+        return $formatter->formatCurrency($amount, $currency);
+    }
+}
+```
+
+**Uso in una vista Blade**:
+```blade
+{{ formatCurrency(35578.883) }}
+```
+
+**Output** (con locale `it_IT` e valuta `EUR`):
+- 35.578,88 €
+
+**Vantaggi**: Un helper centralizzato rende la formattazione delle valute accessibile ovunque, con parametri personalizzabili per locale e valuta.
+
+## Analisi e Ragionamento per il Progetto `<nome progetto>`
+
+Nel contesto di `<nome progetto>`, un'applicazione sanitaria multilingue, la localizzazione di date e valute è essenziale per garantire un'interfaccia utente coerente e comprensibile in diverse lingue. Propongo di:
+- Configurare Carbon per utilizzare il locale corrente, garantendo che date e differenze temporali siano mostrate correttamente in italiano (`it`), inglese (`en`), o altre lingue supportate.
+- Implementare `NumberFormatter` per formattare valute, specialmente per costi di trattamenti o pagamenti, rispettando le convenzioni locali (es. simbolo € in Europa).
+- Creare un helper per le valute, permettendo un uso flessibile in viste e logiche di business.
+
+Questo approccio si integra con il sistema di localizzazione esistente (`mcamara/laravel-localization`), che utilizza il prefisso della lingua negli URL, garantendo che il locale corrente (`app()->getLocale()`) sia sempre disponibile per Carbon e `NumberFormatter`.
+
+## Modifiche Proposte
+
+Di seguito elenco i file che modificherei e le modifiche specifiche che apporterei per implementare la localizzazione di date e valute nel progetto `<nome progetto>`:
+
+1. **Configurazione di Carbon per la Localizzazione delle Date**:
+   - File: `app/Providers/AppServiceProvider.php`
+   - Modifica: Aggiungere o aggiornare il metodo `boot()` per impostare il locale di Carbon:
+     ```php
+     use Carbon\Carbon;
+
+     class AppServiceProvider extends ServiceProvider
+     {
+         public function boot()
+         {
+             // ...
+             Carbon::setLocale(app()->getLocale());
+             // ...
+         }
+     }
+     ```
+   - **Ragionamento**: Impostare il locale di Carbon con `app()->getLocale()` garantisce che le date siano formattate correttamente in base alla lingua corrente dell'utente (es. 'it' o 'en'), rispettando le convenzioni di formattazione di ogni lingua. Questo è particolarmente importante per un'applicazione come `<nome progetto>`, dove date di appuntamenti o trattamenti devono essere chiare per gli utenti. L'uso di `app()->getLocale()` si integra con il sistema di localizzazione esistente basato su `mcamara/laravel-localization`.
+
+2. **Creazione di un Helper per la Formattazione delle Valute**:
+   - File: `app/helpers.php`
+   - Modifica: Creare o aggiornare il file per aggiungere la funzione `formatCurrency()`:
+     ```php
+     if (!function_exists('formatCurrency')) {
+         function formatCurrency($amount, $locale = null, $currency = 'EUR')
+         {
+             $locale = $locale ?? app()->getLocale() . '_' . strtoupper(app()->getLocale());
+             $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+             return $formatter->formatCurrency($amount, $currency);
+         }
+     }
+     ```
+   - **Ragionamento**: Un helper per formattare le valute centralizza la logica di localizzazione, rendendola accessibile in tutte le viste e i controller. Impostare il locale di default con `app()->getLocale()` (es. 'it_IT') garantisce coerenza con la lingua corrente dell'utente, mentre permettere di specificare un locale o una valuta diversi offre flessibilità (es. per mostrare costi in USD). Questo è utile per `<nome progetto>` in scenari di fatturazione o pagamenti internazionali.
+
+3. **Uso di Carbon e dell'Helper nelle Viste per Appuntamenti o Pagamenti**:
+   - File: `Modules/Dental/Resources/views/appointments/index.blade.php`
+   - Modifica: Usare Carbon per formattare date e l'helper per le valute:
+     ```blade
+     <div>
+         <p>Data Appuntamento: {{ $appointment->date->isoFormat('dddd, D MMMM YYYY') }}</p>
+         <p>Tempo trascorso dalla prenotazione: {{ $appointment->created_at->longRelativeDiffForHumans(now(), 3) }}</p>
+         <p>Costo: {{ formatCurrency($appointment->cost) }}</p>
+     </div>
+     ```
+   - **Ragionamento**: Usare `isoFormat()` di Carbon per mostrare la data in un formato localizzato (es. 'lunedì, 3 aprile 2023' in italiano) e `longRelativeDiffForHumans()` per differenze temporali leggibili (es. '1 ora 30 minuti fa') migliora la comprensione per gli utenti. L'helper `formatCurrency()` formatta il costo secondo le convenzioni locali (es. '35,50 €' in italiano). Questo approccio è coerente con l'obiettivo di usabilità di `<nome progetto>` e si integra con il sistema di localizzazione.
+
+4. **Verifica dell'Estensione `intl` per `NumberFormatter`**:
+   - Nota: Assicurarsi che l'estensione `intl` sia abilitata nel file `php.ini` del server. Se non è abilitata, aggiungere o decommentare la linea:
+     ```ini
+     extension=intl
+     ```
+   - **Ragionamento**: `NumberFormatter` richiede l'estensione `intl` per funzionare. Senza di essa, la formattazione delle valute fallirà. Verificare questa configurazione nel ambiente di sviluppo e produzione di `<nome progetto>` è essenziale per evitare errori runtime, specialmente per funzionalità di pagamento o fatturazione.
+# Localizzazione di Date e Valute
+
+## Introduzione
+
+La localizzazione di date e valute è un aspetto cruciale per un'applicazione multilingue come `<nome progetto>`. Tradurre manualmente mesi, giorni e simboli di valuta per ogni lingua sarebbe un lavoro enorme. Fortunatamente, Laravel e PHP offrono strumenti potenti come Carbon per le date e `NumberFormatter` per le valute, che gestiscono automaticamente la formattazione in base alla lingua. Questa documentazione, basata sul corso di Laravel Daily, esplora come implementare queste funzionalità nel progetto `<nome progetto>`.
+
+## Localizzazione di Date con Carbon
+
+Carbon, la libreria di gestione delle date integrata in Laravel, rende la localizzazione delle date estremamente semplice. È sufficiente impostare il locale di Carbon in base alla lingua corrente dell'applicazione.
+
+**Configurazione in `AppServiceProvider`**:
+```php
+use Carbon\Carbon;
+
+class AppServiceProvider extends ServiceProvider
+{
+    public function boot()
+    {
+        // ...
+        Carbon::setLocale(app()->getLocale());
+        // ...
+    }
+}
+```
+
+Con questa configurazione, Carbon formatterà automaticamente le date in base al locale corrente. Ad esempio, in una vista Blade:
+```blade
+{{ now()->isoFormat('dddd, D MMMM YYYY') }}
+```
+
+**Output per diversi locali**:
+- Inglese (`en`): Monday, 3 April 2023
+- Italiano (`it`): lunedì, 3 aprile 2023
+- Spagnolo (`es`): lunes, 3 abril 2023
+
+**Vantaggi**: Non è necessario tradurre manualmente i nomi dei mesi o dei giorni; Carbon si occupa di tutto, adattandosi alla lingua corrente.
+
+## Localizzazione delle Differenze Temporali
+
+Carbon permette anche di localizzare le differenze tra due date in un formato leggibile dall'utente, utile per mostrare quanto tempo fa è stato creato un elemento (es. un post o un appuntamento).
+
+**Esempio in un Controller**:
+```php
+$start = now()->subMinutes(56)->subSeconds(33)->subHour();
+$end = now();
+$difference = $end->longRelativeDiffForHumans($start, 5);
+```
+
+**Output per diversi locali**:
+- Inglese (`en`): 1 hour 56 minutes 33 seconds after
+- Italiano (`it`): 1 ora 56 minuti 33 secondi dopo
+- Spagnolo (`es`): 1 hora 56 minutos 33 segundos después
+
+**Vantaggi**: Questo approccio rende i messaggi temporali intuitivi e localizzati automaticamente, migliorando l'esperienza utente.
+
+## Localizzazione di Valute con `NumberFormatter`
+
+La formattazione delle valute varia tra paesi per posizionamento del simbolo, separatori decimali e migliaia. PHP offre la classe `NumberFormatter` per gestire queste differenze, richiedendo l'estensione `intl` (da abilitare in `php.ini` se non già attiva).
+
+**Esempio in un Controller**:
+```php
+$formatter = new NumberFormatter('it_IT', NumberFormatter::CURRENCY);
+echo $formatter->formatCurrency(35578.883, 'EUR');
+```
+
+**Output per diversi locali con valuta EUR**:
+- Italiano (`it_IT`): 35.578,88 €
+- Inglese (`en_US`): €35,578.88
+- Spagnolo (`es_ES`): 35.578,88 €
+
+**Output per diversi locali con valuta USD**:
+- Italiano (`it_IT`): 35.578,88 USD
+- Inglese (`en_US`): $35,578.88
+- Spagnolo (`es_ES`): 35.578,88 $US
+
+**Vantaggi**: `NumberFormatter` gestisce automaticamente il posizionamento del simbolo di valuta e i separatori, eliminando la necessità di configurazioni manuali per ogni lingua.
+
+## Creazione di una Funzione Helper per le Valute
+
+Per semplificare l'uso di `NumberFormatter` nelle viste o in altre parti del sistema, si può creare una funzione helper.
+
+**Definizione in `app/helpers.php`**:
+```php
+if (!function_exists('formatCurrency')) {
+    function formatCurrency($amount, $locale = 'it_IT', $currency = 'EUR')
+    {
+        $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+        return $formatter->formatCurrency($amount, $currency);
+    }
+}
+```
+
+**Uso in una vista Blade**:
+```blade
+{{ formatCurrency(35578.883) }}
+```
+
+**Output** (con locale `it_IT` e valuta `EUR`):
+- 35.578,88 €
+
+**Vantaggi**: Un helper centralizzato rende la formattazione delle valute accessibile ovunque, con parametri personalizzabili per locale e valuta.
+
+## Analisi e Ragionamento per il Progetto `<nome progetto>`
+
+Nel contesto di `<nome progetto>`, un'applicazione sanitaria multilingue, la localizzazione di date e valute è essenziale per garantire un'interfaccia utente coerente e comprensibile in diverse lingue. Propongo di:
+- Configurare Carbon per utilizzare il locale corrente, garantendo che date e differenze temporali siano mostrate correttamente in italiano (`it`), inglese (`en`), o altre lingue supportate.
+- Implementare `NumberFormatter` per formattare valute, specialmente per costi di trattamenti o pagamenti, rispettando le convenzioni locali (es. simbolo € in Europa).
+- Creare un helper per le valute, permettendo un uso flessibile in viste e logiche di business.
+
+Questo approccio si integra con il sistema di localizzazione esistente (`mcamara/laravel-localization`), che utilizza il prefisso della lingua negli URL, garantendo che il locale corrente (`app()->getLocale()`) sia sempre disponibile per Carbon e `NumberFormatter`.
+
+## Modifiche Proposte
+
+Di seguito elenco i file che modificherei e le modifiche specifiche che apporterei per implementare la localizzazione di date e valute nel progetto `<nome progetto>`:
+
+1. **Configurazione di Carbon per la Localizzazione delle Date**:
+   - File: `app/Providers/AppServiceProvider.php`
+   - Modifica: Aggiungere o aggiornare il metodo `boot()` per impostare il locale di Carbon:
+     ```php
+     use Carbon\Carbon;
+
+     class AppServiceProvider extends ServiceProvider
+     {
+         public function boot()
+         {
+             // ...
+             Carbon::setLocale(app()->getLocale());
+             // ...
+         }
+     }
+     ```
+   - **Ragionamento**: Impostare il locale di Carbon con `app()->getLocale()` garantisce che le date siano formattate correttamente in base alla lingua corrente dell'utente (es. 'it' o 'en'), rispettando le convenzioni di formattazione di ogni lingua. Questo è particolarmente importante per un'applicazione come `<nome progetto>`, dove date di appuntamenti o trattamenti devono essere chiare per gli utenti. L'uso di `app()->getLocale()` si integra con il sistema di localizzazione esistente basato su `mcamara/laravel-localization`.
+
+2. **Creazione di un Helper per la Formattazione delle Valute**:
+   - File: `app/helpers.php`
+   - Modifica: Creare o aggiornare il file per aggiungere la funzione `formatCurrency()`:
+     ```php
+     if (!function_exists('formatCurrency')) {
+         function formatCurrency($amount, $locale = null, $currency = 'EUR')
+         {
+             $locale = $locale ?? app()->getLocale() . '_' . strtoupper(app()->getLocale());
+             $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+             return $formatter->formatCurrency($amount, $currency);
+         }
+     }
+     ```
+   - **Ragionamento**: Un helper per formattare le valute centralizza la logica di localizzazione, rendendola accessibile in tutte le viste e i controller. Impostare il locale di default con `app()->getLocale()` (es. 'it_IT') garantisce coerenza con la lingua corrente dell'utente, mentre permettere di specificare un locale o una valuta diversi offre flessibilità (es. per mostrare costi in USD). Questo è utile per `<nome progetto>` in scenari di fatturazione o pagamenti internazionali.
+
+3. **Uso di Carbon e dell'Helper nelle Viste per Appuntamenti o Pagamenti**:
+   - File: `Modules/Dental/Resources/views/appointments/index.blade.php`
+   - Modifica: Usare Carbon per formattare date e l'helper per le valute:
+     ```blade
+     <div>
+         <p>Data Appuntamento: {{ $appointment->date->isoFormat('dddd, D MMMM YYYY') }}</p>
+         <p>Tempo trascorso dalla prenotazione: {{ $appointment->created_at->longRelativeDiffForHumans(now(), 3) }}</p>
+         <p>Costo: {{ formatCurrency($appointment->cost) }}</p>
+     </div>
+     ```
+   - **Ragionamento**: Usare `isoFormat()` di Carbon per mostrare la data in un formato localizzato (es. 'lunedì, 3 aprile 2023' in italiano) e `longRelativeDiffForHumans()` per differenze temporali leggibili (es. '1 ora 30 minuti fa') migliora la comprensione per gli utenti. L'helper `formatCurrency()` formatta il costo secondo le convenzioni locali (es. '35,50 €' in italiano). Questo approccio è coerente con l'obiettivo di usabilità di `<nome progetto>` e si integra con il sistema di localizzazione.
+
+4. **Verifica dell'Estensione `intl` per `NumberFormatter`**:
+   - Nota: Assicurarsi che l'estensione `intl` sia abilitata nel file `php.ini` del server. Se non è abilitata, aggiungere o decommentare la linea:
+     ```ini
+     extension=intl
+     ```
+   - **Ragionamento**: `NumberFormatter` richiede l'estensione `intl` per funzionare. Senza di essa, la formattazione delle valute fallirà. Verificare questa configurazione nel ambiente di sviluppo e produzione di `<nome progetto>` è essenziale per evitare errori runtime, specialmente per funzionalità di pagamento o fatturazione.
+
+
+<a id="localizing-dates-currencies-247677eee7"></a>
+
+## Localizzazione di Date e Valute
+
+Fonte `localizing-dates-currencies.md` · stato superseded
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Localizzazione di Date e Valute"
+module: "Lang"
+type: concept
+tags: [migration, filament, 4]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "migration filament 4"
+related:
+  - "./italian-text-refined-audit-report.md"
+status: superseded
+superseded_by: localizingates-currencies.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Localizzazione di Date e Valute](#localizingates-currencies-1a10b7ca73). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-a.md`.
+
+
+<a id="localizing-dates-and-currencies-3c73b2fa53"></a>
+
+## Localizzazione di Date e Valute
+
+Fonte `localizing_dates_and_currencies.md`
+
+# Localizzazione di Date e Valute
+
+## Introduzione
+
+La localizzazione di date e valute è un aspetto cruciale per un'applicazione multilingue come `saluteora`. Tradurre manualmente mesi, giorni e simboli di valuta per ogni lingua sarebbe un lavoro enorme. Fortunatamente, Laravel e PHP offrono strumenti potenti come Carbon per le date e `NumberFormatter` per le valute, che gestiscono automaticamente la formattazione in base alla lingua. Questa documentazione, basata sul corso di Laravel Daily, esplora come implementare queste funzionalità nel progetto `saluteora`.
+
+## Localizzazione di Date con Carbon
+
+Carbon, la libreria di gestione delle date integrata in Laravel, rende la localizzazione delle date estremamente semplice. È sufficiente impostare il locale di Carbon in base alla lingua corrente dell'applicazione.
+
+**Configurazione in `AppServiceProvider`**:
+```php
+use Carbon\Carbon;
+
+class AppServiceProvider extends ServiceProvider
+{
+    public function boot()
+    {
+        // ...
+        Carbon::setLocale(app()->getLocale());
+        // ...
+    }
+}
+```
+
+Con questa configurazione, Carbon formatterà automaticamente le date in base al locale corrente. Ad esempio, in una vista Blade:
+```blade
+{{ now()->isoFormat('dddd, D MMMM YYYY') }}
+```
+
+**Output per diversi locali**:
+- Inglese (`en`): Monday, 3 April 2023
+- Italiano (`it`): lunedì, 3 aprile 2023
+- Spagnolo (`es`): lunes, 3 abril 2023
+
+**Vantaggi**: Non è necessario tradurre manualmente i nomi dei mesi o dei giorni; Carbon si occupa di tutto, adattandosi alla lingua corrente.
+
+## Localizzazione delle Differenze Temporali
+
+Carbon permette anche di localizzare le differenze tra due date in un formato leggibile dall'utente, utile per mostrare quanto tempo fa è stato creato un elemento (es. un post o un appuntamento).
+
+**Esempio in un Controller**:
+```php
+$start = now()->subMinutes(56)->subSeconds(33)->subHour();
+$end = now();
+$difference = $end->longRelativeDiffForHumans($start, 5);
+```
+
+**Output per diversi locali**:
+- Inglese (`en`): 1 hour 56 minutes 33 seconds after
+- Italiano (`it`): 1 ora 56 minuti 33 secondi dopo
+- Spagnolo (`es`): 1 hora 56 minutos 33 segundos después
+
+**Vantaggi**: Questo approccio rende i messaggi temporali intuitivi e localizzati automaticamente, migliorando l'esperienza utente.
+
+## Localizzazione di Valute con `NumberFormatter`
+
+La formattazione delle valute varia tra paesi per posizionamento del simbolo, separatori decimali e migliaia. PHP offre la classe `NumberFormatter` per gestire queste differenze, richiedendo l'estensione `intl` (da abilitare in `php.ini` se non già attiva).
+
+**Esempio in un Controller**:
+```php
+$formatter = new NumberFormatter('it_IT', NumberFormatter::CURRENCY);
+echo $formatter->formatCurrency(35578.883, 'EUR');
+```
+
+**Output per diversi locali con valuta EUR**:
+- Italiano (`it_IT`): 35.578,88 €
+- Inglese (`en_US`): €35,578.88
+- Spagnolo (`es_ES`): 35.578,88 €
+
+**Output per diversi locali con valuta USD**:
+- Italiano (`it_IT`): 35.578,88 USD
+- Inglese (`en_US`): $35,578.88
+- Spagnolo (`es_ES`): 35.578,88 $US
+
+**Vantaggi**: `NumberFormatter` gestisce automaticamente il posizionamento del simbolo di valuta e i separatori, eliminando la necessità di configurazioni manuali per ogni lingua.
+
+## Creazione di una Funzione Helper per le Valute
+
+Per semplificare l'uso di `NumberFormatter` nelle viste o in altre parti del sistema, si può creare una funzione helper.
+
+**Definizione in `app/helpers.php`**:
+```php
+if (!function_exists('formatCurrency')) {
+    function formatCurrency($amount, $locale = 'it_IT', $currency = 'EUR')
+    {
+        $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+        return $formatter->formatCurrency($amount, $currency);
+    }
+}
+```
+
+**Uso in una vista Blade**:
+```blade
+{{ formatCurrency(35578.883) }}
+```
+
+**Output** (con locale `it_IT` e valuta `EUR`):
+- 35.578,88 €
+
+**Vantaggi**: Un helper centralizzato rende la formattazione delle valute accessibile ovunque, con parametri personalizzabili per locale e valuta.
+
+## Analisi e Ragionamento per il Progetto `saluteora`
+
+Nel contesto di `saluteora`, un'applicazione sanitaria multilingue, la localizzazione di date e valute è essenziale per garantire un'interfaccia utente coerente e comprensibile in diverse lingue. Propongo di:
+- Configurare Carbon per utilizzare il locale corrente, garantendo che date e differenze temporali siano mostrate correttamente in italiano (`it`), inglese (`en`), o altre lingue supportate.
+- Implementare `NumberFormatter` per formattare valute, specialmente per costi di trattamenti o pagamenti, rispettando le convenzioni locali (es. simbolo € in Europa).
+- Creare un helper per le valute, permettendo un uso flessibile in viste e logiche di business.
+
+Questo approccio si integra con il sistema di localizzazione esistente (`mcamara/laravel-localization`), che utilizza il prefisso della lingua negli URL, garantendo che il locale corrente (`app()->getLocale()`) sia sempre disponibile per Carbon e `NumberFormatter`.
+
+## Modifiche Proposte
+
+Di seguito elenco i file che modificherei e le modifiche specifiche che apporterei per implementare la localizzazione di date e valute nel progetto `saluteora`:
+
+1. **Configurazione di Carbon per la Localizzazione delle Date**:
+   - File: `/var/www/html/saluteora/laravel/app/Providers/AppServiceProvider.php`
+   - Modifica: Aggiungere o aggiornare il metodo `boot()` per impostare il locale di Carbon:
+     ```php
+     use Carbon\Carbon;
+
+     class AppServiceProvider extends ServiceProvider
+     {
+         public function boot()
+         {
+             // ...
+             Carbon::setLocale(app()->getLocale());
+             // ...
+         }
+     }
+     ```
+   - **Ragionamento**: Impostare il locale di Carbon con `app()->getLocale()` garantisce che le date siano formattate correttamente in base alla lingua corrente dell'utente (es. 'it' o 'en'), rispettando le convenzioni di formattazione di ogni lingua. Questo è particolarmente importante per un'applicazione come `saluteora`, dove date di appuntamenti o trattamenti devono essere chiare per gli utenti. L'uso di `app()->getLocale()` si integra con il sistema di localizzazione esistente basato su `mcamara/laravel-localization`.
+
+2. **Creazione di un Helper per la Formattazione delle Valute**:
+   - File: `/var/www/html/saluteora/laravel/app/helpers.php`
+   - Modifica: Creare o aggiornare il file per aggiungere la funzione `formatCurrency()`:
+     ```php
+     if (!function_exists('formatCurrency')) {
+         function formatCurrency($amount, $locale = null, $currency = 'EUR')
+         {
+             $locale = $locale ?? app()->getLocale() . '_' . strtoupper(app()->getLocale());
+             $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+             return $formatter->formatCurrency($amount, $currency);
+         }
+     }
+     ```
+   - **Ragionamento**: Un helper per formattare le valute centralizza la logica di localizzazione, rendendola accessibile in tutte le viste e i controller. Impostare il locale di default con `app()->getLocale()` (es. 'it_IT') garantisce coerenza con la lingua corrente dell'utente, mentre permettere di specificare un locale o una valuta diversi offre flessibilità (es. per mostrare costi in USD). Questo è utile per `saluteora` in scenari di fatturazione o pagamenti internazionali.
+
+3. **Uso di Carbon e dell'Helper nelle Viste per Appuntamenti o Pagamenti**:
+   - File: `/var/www/html/saluteora/laravel/Modules/Dental/Resources/views/appointments/index.blade.php`
+   - Modifica: Usare Carbon per formattare date e l'helper per le valute:
+     ```blade
+     <div>
+         <p>Data Appuntamento: {{ $appointment->date->isoFormat('dddd, D MMMM YYYY') }}</p>
+         <p>Tempo trascorso dalla prenotazione: {{ $appointment->created_at->longRelativeDiffForHumans(now(), 3) }}</p>
+         <p>Costo: {{ formatCurrency($appointment->cost) }}</p>
+     </div>
+     ```
+   - **Ragionamento**: Usare `isoFormat()` di Carbon per mostrare la data in un formato localizzato (es. 'lunedì, 3 aprile 2023' in italiano) e `longRelativeDiffForHumans()` per differenze temporali leggibili (es. '1 ora 30 minuti fa') migliora la comprensione per gli utenti. L'helper `formatCurrency()` formatta il costo secondo le convenzioni locali (es. '35,50 €' in italiano). Questo approccio è coerente con l'obiettivo di usabilità di `saluteora` e si integra con il sistema di localizzazione.
+
+4. **Verifica dell'Estensione `intl` per `NumberFormatter`**:
+   - Nota: Assicurarsi che l'estensione `intl` sia abilitata nel file `php.ini` del server. Se non è abilitata, aggiungere o decommentare la linea:
+     ```ini
+     extension=intl
+     ```
+   - **Ragionamento**: `NumberFormatter` richiede l'estensione `intl` per funzionare. Senza di essa, la formattazione delle valute fallirà. Verificare questa configurazione nel ambiente di sviluppo e produzione di `saluteora` è essenziale per evitare errori runtime, specialmente per funzionalità di pagamento o fatturazione.
+
+
+<a id="localizing-dates-currencies-e46b707fa3"></a>
+
+## Localizzazione di Date e Valute
+
+Fonte `localizing_dates_currencies.md`
+
+Testo uguale o quasi a [Localizzazione di Date e Valute](#localizingates-currencies-1a10b7ca73), [Localizzazione di Date e Valute](#localizing-dates-and-currencies-3c73b2fa53). Originale: `git cat-file -p aa3360e4d8dc51416d435a29071d5865463fb162`.
+
+Righe presenti solo qui:
+
+
+**Introduzione**
+
+La localizzazione di date e valute è un aspetto cruciale per un'applicazione multilingue come `saluteora`. Questa documentazione, basata sul corso di Laravel Daily, esplora come utilizzare Carbon per localizzare date e differenze temporali, e la classe `NumberFormatter` di PHP per formattare valute in base alla lingua corrente dell'utente.
+
+**Analisi e Ragionamento per il Progetto `saluteora`**
+
+Nel contesto del progetto `saluteora`, la localizzazione di date e valute è essenziale per garantire un'esperienza utente coerente e comprensibile in diverse lingue. Propongo di:
+
+**Modifiche Proposte**
+
+   - **Ragionamento**: Impostare il locale di Carbon con `app()->getLocale()` garantisce che tutte le date e differenze temporali siano formattate in base alla lingua corrente dell'utente (es. 'it' o 'en'). Questo è essenziale per un'applicazione multilingue come `saluteora`, dove gli utenti devono vedere date nei formati familiari della loro lingua, come 'lunedì, 3 aprile 2023' in italiano. Questa modifica è coerente con le regole di localizzazione del progetto che richiedono l'uso del locale corrente.
+   - **Ragionamento**: Una funzione helper per formattare valute rende facile visualizzare prezzi in modo localizzato in tutta l'applicazione `saluteora`. Usare `app()->getLocale()` come valore predefinito per il locale garantisce che la formattazione rispetti la lingua corrente dell'utente, come richiesto dalle regole di localizzazione del progetto. Impostare 'EUR' come valuta predefinita è appropriato per un contesto italiano, ma la funzione è flessibile per altre valute se necessario. Questo approccio è utile per mostrare costi di trattamenti o servizi in modo chiaro e corretto.
+   - File: `/var/www/html/saluteora/laravel/Modules/Dental/Resources/views/appointment.blade.php`
+   - **Ragionamento**: Nelle viste di `saluteora`, come quelle per gli appuntamenti dentistici, mostrare date e differenze temporali con Carbon garantisce che siano localizzate automaticamente in base alla lingua dell'utente (es. 'lunedì, 3 aprile 2023' in italiano). Usare la funzione `formatCurrency()` per i costi assicura che i prezzi siano formattati correttamente (es. '35,578.88 €' in italiano). Questo migliora l'usabilità e rispetta le regole di localizzazione del progetto che richiedono l'uso del locale corrente per tutti gli elementi visibili all'utente.
+
+
+<a id="localizingates-and-currencies-11f0280c9f"></a>
+
+## Localizzazione di Date e Valute
+
+Fonte `localizingates-and-currencies.md`
+
+# Localizzazione di Date e Valute
+
+## Introduzione
+
+La localizzazione di date e valute è un aspetto cruciale per un'applicazione multilingue come `ptvx`. Tradurre manualmente mesi, giorni e simboli di valuta per ogni lingua sarebbe un lavoro enorme. Fortunatamente, Laravel e PHP offrono strumenti potenti come Carbon per le date e `NumberFormatter` per le valute, che gestiscono automaticamente la formattazione in base alla lingua. Questa documentazione, basata sul corso di Laravel Daily, esplora come implementare queste funzionalità nel progetto `ptvx`.
+
+## Localizzazione di Date con Carbon
+
+Carbon, la libreria di gestione delle date integrata in Laravel, rende la localizzazione delle date estremamente semplice. È sufficiente impostare il locale di Carbon in base alla lingua corrente dell'applicazione.
+
+**Configurazione in `AppServiceProvider`**:
+```php
+use Carbon\Carbon;
+
+class AppServiceProvider extends ServiceProvider
+{
+    public function boot()
+    {
+        // ...
+        Carbon::setLocale(app()->getLocale());
+        // ...
+    }
+}
+```
+
+Con questa configurazione, Carbon formatterà automaticamente le date in base al locale corrente. Ad esempio, in una vista Blade:
+```blade
+{{ now()->isoFormat('dddd, D MMMM YYYY') }}
+```
+
+**Output per diversi locali**:
+- Inglese (`en`): Monday, 3 April 2023
+- Italiano (`it`): lunedì, 3 aprile 2023
+- Spagnolo (`es`): lunes, 3 abril 2023
+
+**Vantaggi**: Non è necessario tradurre manualmente i nomi dei mesi o dei giorni; Carbon si occupa di tutto, adattandosi alla lingua corrente.
+
+## Localizzazione delle Differenze Temporali
+
+Carbon permette anche di localizzare le differenze tra due date in un formato leggibile dall'utente, utile per mostrare quanto tempo fa è stato creato un elemento (es. un post o un appuntamento).
+
+**Esempio in un Controller**:
+```php
+$start = now()->subMinutes(56)->subSeconds(33)->subHour();
+$end = now();
+$difference = $end->longRelativeDiffForHumans($start, 5);
+```
+
+**Output per diversi locali**:
+- Inglese (`en`): 1 hour 56 minutes 33 seconds after
+- Italiano (`it`): 1 ora 56 minuti 33 secondi dopo
+- Spagnolo (`es`): 1 hora 56 minutos 33 segundos después
+
+**Vantaggi**: Questo approccio rende i messaggi temporali intuitivi e localizzati automaticamente, migliorando l'esperienza utente.
+
+## Localizzazione di Valute con `NumberFormatter`
+
+La formattazione delle valute varia tra paesi per posizionamento del simbolo, separatori decimali e migliaia. PHP offre la classe `NumberFormatter` per gestire queste differenze, richiedendo l'estensione `intl` (da abilitare in `php.ini` se non già attiva).
+
+**Esempio in un Controller**:
+```php
+$formatter = new NumberFormatter('it_IT', NumberFormatter::CURRENCY);
+echo $formatter->formatCurrency(35578.883, 'EUR');
+```
+
+**Output per diversi locali con valuta EUR**:
+- Italiano (`it_IT`): 35.578,88 €
+- Inglese (`en_US`): €35,578.88
+- Spagnolo (`es_ES`): 35.578,88 €
+
+**Output per diversi locali con valuta USD**:
+- Italiano (`it_IT`): 35.578,88 USD
+- Inglese (`en_US`): $35,578.88
+- Spagnolo (`es_ES`): 35.578,88 $US
+
+**Vantaggi**: `NumberFormatter` gestisce automaticamente il posizionamento del simbolo di valuta e i separatori, eliminando la necessità di configurazioni manuali per ogni lingua.
+
+## Creazione di una Funzione Helper per le Valute
+
+Per semplificare l'uso di `NumberFormatter` nelle viste o in altre parti del sistema, si può creare una funzione helper.
+
+**Definizione in `app/helpers.php`**:
+```php
+if (!function_exists('formatCurrency')) {
+    function formatCurrency($amount, $locale = 'it_IT', $currency = 'EUR')
+    {
+        $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+        return $formatter->formatCurrency($amount, $currency);
+    }
+}
+```
+
+**Uso in una vista Blade**:
+```blade
+{{ formatCurrency(35578.883) }}
+```
+
+**Output** (con locale `it_IT` e valuta `EUR`):
+- 35.578,88 €
+
+**Vantaggi**: Un helper centralizzato rende la formattazione delle valute accessibile ovunque, con parametri personalizzabili per locale e valuta.
+
+## Analisi e Ragionamento per il Progetto `ptvx`
+
+Nel contesto di `ptvx`, un'applicazione sanitaria multilingue, la localizzazione di date e valute è essenziale per garantire un'interfaccia utente coerente e comprensibile in diverse lingue. Propongo di:
+- Configurare Carbon per utilizzare il locale corrente, garantendo che date e differenze temporali siano mostrate correttamente in italiano (`it`), inglese (`en`), o altre lingue supportate.
+- Implementare `NumberFormatter` per formattare valute, specialmente per costi di trattamenti o pagamenti, rispettando le convenzioni locali (es. simbolo € in Europa).
+- Creare un helper per le valute, permettendo un uso flessibile in viste e logiche di business.
+
+Questo approccio si integra con il sistema di localizzazione esistente (`mcamara/laravel-localization`), che utilizza il prefisso della lingua negli URL, garantendo che il locale corrente (`app()->getLocale()`) sia sempre disponibile per Carbon e `NumberFormatter`.
+
+## Modifiche Proposte
+
+Di seguito elenco i file che modificherei e le modifiche specifiche che apporterei per implementare la localizzazione di date e valute nel progetto `ptvx`:
+
+1. **Configurazione di Carbon per la Localizzazione delle Date**:
+   - File: `/var/www/html/ptvx/laravel/app/Providers/AppServiceProvider.php`
+   - Modifica: Aggiungere o aggiornare il metodo `boot()` per impostare il locale di Carbon:
+     ```php
+     use Carbon\Carbon;
+
+     class AppServiceProvider extends ServiceProvider
+     {
+         public function boot()
+         {
+             // ...
+             Carbon::setLocale(app()->getLocale());
+             // ...
+         }
+     }
+     ```
+   - **Ragionamento**: Impostare il locale di Carbon con `app()->getLocale()` garantisce che le date siano formattate correttamente in base alla lingua corrente dell'utente (es. 'it' o 'en'), rispettando le convenzioni di formattazione di ogni lingua. Questo è particolarmente importante per un'applicazione come `ptvx`, dove date di appuntamenti o trattamenti devono essere chiare per gli utenti. L'uso di `app()->getLocale()` si integra con il sistema di localizzazione esistente basato su `mcamara/laravel-localization`.
+
+2. **Creazione di un Helper per la Formattazione delle Valute**:
+   - File: `/var/www/html/ptvx/laravel/app/helpers.php`
+   - Modifica: Creare o aggiornare il file per aggiungere la funzione `formatCurrency()`:
+     ```php
+     if (!function_exists('formatCurrency')) {
+         function formatCurrency($amount, $locale = null, $currency = 'EUR')
+         {
+             $locale = $locale ?? app()->getLocale() . '_' . strtoupper(app()->getLocale());
+             $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+             return $formatter->formatCurrency($amount, $currency);
+         }
+     }
+     ```
+   - **Ragionamento**: Un helper per formattare le valute centralizza la logica di localizzazione, rendendola accessibile in tutte le viste e i controller. Impostare il locale di default con `app()->getLocale()` (es. 'it_IT') garantisce coerenza con la lingua corrente dell'utente, mentre permettere di specificare un locale o una valuta diversi offre flessibilità (es. per mostrare costi in USD). Questo è utile per `ptvx` in scenari di fatturazione o pagamenti internazionali.
+
+3. **Uso di Carbon e dell'Helper nelle Viste per Appuntamenti o Pagamenti**:
+   - File: `/var/www/html/ptvx/laravel/Modules/Dental/Resources/views/appointments/index.blade.php`
+   - Modifica: Usare Carbon per formattare date e l'helper per le valute:
+     ```blade
+     <div>
+         <p>Data Appuntamento: {{ $appointment->date->isoFormat('dddd, D MMMM YYYY') }}</p>
+         <p>Tempo trascorso dalla prenotazione: {{ $appointment->created_at->longRelativeDiffForHumans(now(), 3) }}</p>
+         <p>Costo: {{ formatCurrency($appointment->cost) }}</p>
+     </div>
+     ```
+   - **Ragionamento**: Usare `isoFormat()` di Carbon per mostrare la data in un formato localizzato (es. 'lunedì, 3 aprile 2023' in italiano) e `longRelativeDiffForHumans()` per differenze temporali leggibili (es. '1 ora 30 minuti fa') migliora la comprensione per gli utenti. L'helper `formatCurrency()` formatta il costo secondo le convenzioni locali (es. '35,50 €' in italiano). Questo approccio è coerente con l'obiettivo di usabilità di `ptvx` e si integra con il sistema di localizzazione.
+
+4. **Verifica dell'Estensione `intl` per `NumberFormatter`**:
+   - Nota: Assicurarsi che l'estensione `intl` sia abilitata nel file `php.ini` del server. Se non è abilitata, aggiungere o decommentare la linea:
+     ```ini
+     extension=intl
+     ```
+   - **Ragionamento**: `NumberFormatter` richiede l'estensione `intl` per funzionare. Senza di essa, la formattazione delle valute fallirà. Verificare questa configurazione nel ambiente di sviluppo e produzione di `ptvx` è essenziale per evitare errori runtime, specialmente per funzionalità di pagamento o fatturazione.
+
+
+<a id="localizingates-currencies-1a10b7ca73"></a>
+
+## Localizzazione di Date e Valute
+
+Fonte `localizingates-currencies.md`
+
+# Localizzazione di Date e Valute
+
+## Introduzione
+
+La localizzazione di date e valute è un aspetto cruciale per un'applicazione multilingue come `<nome progetto>`. Questa documentazione, basata sul corso di Laravel Daily, esplora come utilizzare Carbon per localizzare date e differenze temporali, e la classe `NumberFormatter` di PHP per formattare valute in base alla lingua corrente dell'utente.
+
+## Localizzazione di Date con Carbon
+
+Carbon, la libreria di gestione delle date integrata in Laravel, rende semplice la localizzazione delle date. È sufficiente impostare il locale di Carbon in base alla lingua corrente dell'applicazione.
+
+**Configurazione in `AppServiceProvider`**:
+```php
+use Carbon\Carbon;
+
+class AppServiceProvider extends ServiceProvider
+{
+    public function boot()
+    {
+        // ...
+        Carbon::setLocale(app()->getLocale());
+        // ...
+    }
+}
+```
+
+Con questa configurazione, Carbon utilizzerà automaticamente il locale corrente per formattare le date.
+
+**Esempio in una Vista Blade**:
+```blade
+{{ now()->isoFormat('dddd, D MMMM YYYY') }}
+```
+
+**Risultati in Diverse Lingue**:
+- Inglese: `Monday, 3 April 2023`
+- Italiano: `lunedì, 3 aprile 2023`
+- Spagnolo: `lunes, 3 abril 2023`
+- Tedesco: `Montag, 3 April 2023`
+
+**Vantaggi**: Non è necessario tradurre manualmente i nomi dei mesi o dei giorni; Carbon gestisce tutto automaticamente in base al locale impostato.
+
+## Localizzazione delle Differenze Temporali
+
+Carbon permette anche di localizzare le differenze tra date in un formato leggibile per l'utente, utilizzando il metodo `diffForHumans`.
+
+**Esempio in un Controller**:
+```php
+$start = now()->subMinutes(56)->subSeconds(33)->subHour();
+$end = now();
+$difference = $end->longRelativeDiffForHumans($start, 5);
+dd($difference);
+```
+
+**Risultati in Diverse Lingue**:
+- Inglese: `1 hour 56 minutes 33 seconds after`
+- Italiano: `1 ora 56 minuti 33 secondi dopo`
+- Spagnolo: `1 hora 56 minutos 33 segundos después`
+- Tedesco: `1 Stunde 56 Minuten 33 Sekunden später`
+
+**Vantaggi**: Questo approccio è utile per mostrare agli utenti quanto tempo è passato da un evento (es. creazione di un appuntamento) in modo intuitivo e localizzato.
+
+## Localizzazione di Valute
+
+La formattazione delle valute varia tra paesi per posizione del simbolo, separatori decimali e migliaia. PHP offre la classe `NumberFormatter` per gestire queste differenze.
+
+**Nota**: È necessario abilitare l'estensione `intl` di PHP nel file `php.ini` per utilizzare `NumberFormatter`.
+
+**Esempio in un Controller**:
+```php
+$formatter = new NumberFormatter('it_IT', NumberFormatter::CURRENCY);
+dd($formatter->formatCurrency(35578.883, 'EUR'));
+```
+
+**Risultati per EUR in Diversi Locali**:
+- `it_IT`: `35.578,88 €`
+- `en_US`: `€35,578.88`
+- `es_ES`: `35.578,88 €`
+- `de_DE`: `35.578,88 €`
+
+**Esempio per GBP**:
+```php
+$formatter = new NumberFormatter('en_GB', NumberFormatter::CURRENCY);
+dd($formatter->formatCurrency(35578.883, 'GBP'));
+```
+
+**Risultati per GBP in Diversi Locali**:
+- `en_GB`: `£35,578.88`
+- `it_IT`: `35.578,88 GBP`
+- `es_ES`: `35.578,88 GBP`
+- `de_DE`: `35.578,88 £`
+
+**Vantaggi**: `NumberFormatter` gestisce automaticamente il posizionamento del simbolo della valuta e i separatori, evitando errori manuali nella formattazione.
+
+## Creazione di una Funzione Helper per le Valute
+
+Per semplificare l'uso di `NumberFormatter` nelle viste o in altre parti del sistema, si può creare una funzione helper.
+
+**Esempio in `app/helpers.php`**:
+```php
+if (!function_exists('formatCurrency')) {
+    function formatCurrency($amount, $locale = 'it_IT', $currency = 'EUR')
+    {
+        $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+        return $formatter->formatCurrency($amount, $currency);
+    }
+}
+```
+
+**Uso in una Vista Blade**:
+```blade
+{{ formatCurrency(35578.883) }}
+```
+
+**Risultato**:
+- `35.578,88 €` (per locale `it_IT` e valuta `EUR`)
+
+**Vantaggi**: Una funzione helper rende la formattazione delle valute accessibile ovunque nell'applicazione senza dover ripetere il codice di inizializzazione di `NumberFormatter`.
+
+## Analisi e Ragionamento per il Progetto `<nome progetto>`
+
+Nel contesto del progetto `<nome progetto>`, la localizzazione di date e valute è essenziale per garantire un'esperienza utente coerente e comprensibile in diverse lingue. Propongo di:
+- Configurare Carbon per utilizzare il locale corrente in `AppServiceProvider`, garantendo che date e differenze temporali siano mostrate correttamente in italiano, inglese o altre lingue supportate.
+- Implementare una funzione helper per formattare valute, considerando che in un'applicazione sanitaria potrebbero essere visualizzati costi di trattamenti o servizi. Usare `NumberFormatter` assicura che i prezzi siano formattati correttamente in base alla lingua e al paese dell'utente.
+
+Questo approccio è coerente con le regole di localizzazione del progetto, che richiedono l'uso di `app()->getLocale()` per determinare la lingua corrente e garantire che tutti gli elementi siano tradotti correttamente.
+
+## Modifiche Proposte
+
+Di seguito elenco i file che modificherei e le modifiche specifiche che apporterei per implementare la localizzazione di date e valute nel progetto `<nome progetto>`:
+
+1. **Configurazione di Carbon per la Localizzazione delle Date**:
+   - File: `app/Providers/AppServiceProvider.php`
+   - Modifica: Aggiungere la configurazione del locale di Carbon nel metodo `boot()`:
+     ```php
+     use Carbon\Carbon;
+
+     class AppServiceProvider extends ServiceProvider
+     {
+         public function boot()
+         {
+             // ...
+             Carbon::setLocale(app()->getLocale());
+             // ...
+         }
+     }
+     ```
+   - **Ragionamento**: Impostare il locale di Carbon con `app()->getLocale()` garantisce che tutte le date e differenze temporali siano formattate in base alla lingua corrente dell'utente (es. 'it' o 'en'). Questo è essenziale per un'applicazione multilingue come `<nome progetto>`, dove gli utenti devono vedere date nei formati familiari della loro lingua, come 'lunedì, 3 aprile 2023' in italiano. Questa modifica è coerente con le regole di localizzazione del progetto che richiedono l'uso del locale corrente.
+
+2. **Creazione di una Funzione Helper per Formattare Valute**:
+   - File: `app/helpers.php`
+   - Modifica: Creare o aggiornare il file con la funzione `formatCurrency()`:
+     ```php
+     if (!function_exists('formatCurrency')) {
+         function formatCurrency($amount, $locale = null, $currency = 'EUR')
+         {
+             $locale = $locale ?? app()->getLocale();
+             $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+             return $formatter->formatCurrency($amount, $currency);
+         }
+     }
+     ```
+   - **Ragionamento**: Una funzione helper per formattare valute rende facile visualizzare prezzi in modo localizzato in tutta l'applicazione `<nome progetto>`. Usare `app()->getLocale()` come valore predefinito per il locale garantisce che la formattazione rispetti la lingua corrente dell'utente, come richiesto dalle regole di localizzazione del progetto. Impostare 'EUR' come valuta predefinita è appropriato per un contesto italiano, ma la funzione è flessibile per altre valute se necessario. Questo approccio è utile per mostrare costi di trattamenti o servizi in modo chiaro e corretto.
+
+3. **Uso della Localizzazione nelle Viste per Date e Valute**:
+   - File: `Modules/Dental/Resources/views/appointment.blade.php`
+   - Modifica: Usare Carbon e la funzione helper per formattare date e valute:
+     ```blade
+     <!-- Data dell'appuntamento -->
+     <p>Data: {{ $appointment->date->isoFormat('dddd, D MMMM YYYY') }}</p>
+     <!-- Tempo trascorso -->
+     <p>Creato: {{ $appointment->created_at->longRelativeDiffForHumans(now(), 5) }}</p>
+     <!-- Costo del trattamento -->
+     <p>Costo: {{ formatCurrency($appointment->cost) }}</p>
+     ```
+   - **Ragionamento**: Nelle viste di `<nome progetto>`, come quelle per gli appuntamenti dentistici, mostrare date e differenze temporali con Carbon garantisce che siano localizzate automaticamente in base alla lingua dell'utente (es. 'lunedì, 3 aprile 2023' in italiano). Usare la funzione `formatCurrency()` per i costi assicura che i prezzi siano formattati correttamente (es. '35,578.88 €' in italiano). Questo migliora l'usabilità e rispetta le regole di localizzazione del progetto che richiedono l'uso del locale corrente per tutti gli elementi visibili all'utente.
+# Localizzazione di Date e Valute
+
+## Introduzione
+
+La localizzazione di date e valute è un aspetto cruciale per un'applicazione multilingue come `<nome progetto>`. Questa documentazione, basata sul corso di Laravel Daily, esplora come utilizzare Carbon per localizzare date e differenze temporali, e la classe `NumberFormatter` di PHP per formattare valute in base alla lingua corrente dell'utente.
+
+## Localizzazione di Date con Carbon
+
+Carbon, la libreria di gestione delle date integrata in Laravel, rende semplice la localizzazione delle date. È sufficiente impostare il locale di Carbon in base alla lingua corrente dell'applicazione.
+
+**Configurazione in `AppServiceProvider`**:
+```php
+use Carbon\Carbon;
+
+class AppServiceProvider extends ServiceProvider
+{
+    public function boot()
+    {
+        // ...
+        Carbon::setLocale(app()->getLocale());
+        // ...
+    }
+}
+```
+
+Con questa configurazione, Carbon utilizzerà automaticamente il locale corrente per formattare le date.
+
+**Esempio in una Vista Blade**:
+```blade
+{{ now()->isoFormat('dddd, D MMMM YYYY') }}
+```
+
+**Risultati in Diverse Lingue**:
+- Inglese: `Monday, 3 April 2023`
+- Italiano: `lunedì, 3 aprile 2023`
+- Spagnolo: `lunes, 3 abril 2023`
+- Tedesco: `Montag, 3 April 2023`
+
+**Vantaggi**: Non è necessario tradurre manualmente i nomi dei mesi o dei giorni; Carbon gestisce tutto automaticamente in base al locale impostato.
+
+## Localizzazione delle Differenze Temporali
+
+Carbon permette anche di localizzare le differenze tra date in un formato leggibile per l'utente, utilizzando il metodo `diffForHumans`.
+
+**Esempio in un Controller**:
+```php
+$start = now()->subMinutes(56)->subSeconds(33)->subHour();
+$end = now();
+$difference = $end->longRelativeDiffForHumans($start, 5);
+dd($difference);
+```
+
+**Risultati in Diverse Lingue**:
+- Inglese: `1 hour 56 minutes 33 seconds after`
+- Italiano: `1 ora 56 minuti 33 secondi dopo`
+- Spagnolo: `1 hora 56 minutos 33 segundos después`
+- Tedesco: `1 Stunde 56 Minuten 33 Sekunden später`
+
+**Vantaggi**: Questo approccio è utile per mostrare agli utenti quanto tempo è passato da un evento (es. creazione di un appuntamento) in modo intuitivo e localizzato.
+
+## Localizzazione di Valute
+
+La formattazione delle valute varia tra paesi per posizione del simbolo, separatori decimali e migliaia. PHP offre la classe `NumberFormatter` per gestire queste differenze.
+
+**Nota**: È necessario abilitare l'estensione `intl` di PHP nel file `php.ini` per utilizzare `NumberFormatter`.
+
+**Esempio in un Controller**:
+```php
+$formatter = new NumberFormatter('it_IT', NumberFormatter::CURRENCY);
+dd($formatter->formatCurrency(35578.883, 'EUR'));
+```
+
+**Risultati per EUR in Diversi Locali**:
+- `it_IT`: `35.578,88 €`
+- `en_US`: `€35,578.88`
+- `es_ES`: `35.578,88 €`
+- `de_DE`: `35.578,88 €`
+
+**Esempio per GBP**:
+```php
+$formatter = new NumberFormatter('en_GB', NumberFormatter::CURRENCY);
+dd($formatter->formatCurrency(35578.883, 'GBP'));
+```
+
+**Risultati per GBP in Diversi Locali**:
+- `en_GB`: `£35,578.88`
+- `it_IT`: `35.578,88 GBP`
+- `es_ES`: `35.578,88 GBP`
+- `de_DE`: `35.578,88 £`
+
+**Vantaggi**: `NumberFormatter` gestisce automaticamente il posizionamento del simbolo della valuta e i separatori, evitando errori manuali nella formattazione.
+
+## Creazione di una Funzione Helper per le Valute
+
+Per semplificare l'uso di `NumberFormatter` nelle viste o in altre parti del sistema, si può creare una funzione helper.
+
+**Esempio in `app/helpers.php`**:
+```php
+if (!function_exists('formatCurrency')) {
+    function formatCurrency($amount, $locale = 'it_IT', $currency = 'EUR')
+    {
+        $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+        return $formatter->formatCurrency($amount, $currency);
+    }
+}
+```
+
+**Uso in una Vista Blade**:
+```blade
+{{ formatCurrency(35578.883) }}
+```
+
+**Risultato**:
+- `35.578,88 €` (per locale `it_IT` e valuta `EUR`)
+
+**Vantaggi**: Una funzione helper rende la formattazione delle valute accessibile ovunque nell'applicazione senza dover ripetere il codice di inizializzazione di `NumberFormatter`.
+
+## Analisi e Ragionamento per il Progetto `<nome progetto>`
+
+Nel contesto del progetto `<nome progetto>`, la localizzazione di date e valute è essenziale per garantire un'esperienza utente coerente e comprensibile in diverse lingue. Propongo di:
+- Configurare Carbon per utilizzare il locale corrente in `AppServiceProvider`, garantendo che date e differenze temporali siano mostrate correttamente in italiano, inglese o altre lingue supportate.
+- Implementare una funzione helper per formattare valute, considerando che in un'applicazione sanitaria potrebbero essere visualizzati costi di trattamenti o servizi. Usare `NumberFormatter` assicura che i prezzi siano formattati correttamente in base alla lingua e al paese dell'utente.
+
+Questo approccio è coerente con le regole di localizzazione del progetto, che richiedono l'uso di `app()->getLocale()` per determinare la lingua corrente e garantire che tutti gli elementi siano tradotti correttamente.
+
+## Modifiche Proposte
+
+Di seguito elenco i file che modificherei e le modifiche specifiche che apporterei per implementare la localizzazione di date e valute nel progetto `<nome progetto>`:
+
+1. **Configurazione di Carbon per la Localizzazione delle Date**:
+   - File: `app/Providers/AppServiceProvider.php`
+   - Modifica: Aggiungere la configurazione del locale di Carbon nel metodo `boot()`:
+     ```php
+     use Carbon\Carbon;
+
+     class AppServiceProvider extends ServiceProvider
+     {
+         public function boot()
+         {
+             // ...
+             Carbon::setLocale(app()->getLocale());
+             // ...
+         }
+     }
+     ```
+   - **Ragionamento**: Impostare il locale di Carbon con `app()->getLocale()` garantisce che tutte le date e differenze temporali siano formattate in base alla lingua corrente dell'utente (es. 'it' o 'en'). Questo è essenziale per un'applicazione multilingue come `<nome progetto>`, dove gli utenti devono vedere date nei formati familiari della loro lingua, come 'lunedì, 3 aprile 2023' in italiano. Questa modifica è coerente con le regole di localizzazione del progetto che richiedono l'uso del locale corrente.
+
+2. **Creazione di una Funzione Helper per Formattare Valute**:
+   - File: `app/helpers.php`
+   - Modifica: Creare o aggiornare il file con la funzione `formatCurrency()`:
+     ```php
+     if (!function_exists('formatCurrency')) {
+         function formatCurrency($amount, $locale = null, $currency = 'EUR')
+         {
+             $locale = $locale ?? app()->getLocale();
+             $formatter = new NumberFormatter($locale, NumberFormatter::CURRENCY);
+             return $formatter->formatCurrency($amount, $currency);
+         }
+     }
+     ```
+   - **Ragionamento**: Una funzione helper per formattare valute rende facile visualizzare prezzi in modo localizzato in tutta l'applicazione `<nome progetto>`. Usare `app()->getLocale()` come valore predefinito per il locale garantisce che la formattazione rispetti la lingua corrente dell'utente, come richiesto dalle regole di localizzazione del progetto. Impostare 'EUR' come valuta predefinita è appropriato per un contesto italiano, ma la funzione è flessibile per altre valute se necessario. Questo approccio è utile per mostrare costi di trattamenti o servizi in modo chiaro e corretto.
+
+3. **Uso della Localizzazione nelle Viste per Date e Valute**:
+   - File: `Modules/Dental/Resources/views/appointment.blade.php`
+   - Modifica: Usare Carbon e la funzione helper per formattare date e valute:
+     ```blade
+     <!-- Data dell'appuntamento -->
+     <p>Data: {{ $appointment->date->isoFormat('dddd, D MMMM YYYY') }}</p>
+     <!-- Tempo trascorso -->
+     <p>Creato: {{ $appointment->created_at->longRelativeDiffForHumans(now(), 5) }}</p>
+     <!-- Costo del trattamento -->
+     <p>Costo: {{ formatCurrency($appointment->cost) }}</p>
+     ```
+   - **Ragionamento**: Nelle viste di `<nome progetto>`, come quelle per gli appuntamenti dentistici, mostrare date e differenze temporali con Carbon garantisce che siano localizzate automaticamente in base alla lingua dell'utente (es. 'lunedì, 3 aprile 2023' in italiano). Usare la funzione `formatCurrency()` per i costi assicura che i prezzi siano formattati correttamente (es. '35,578.88 €' in italiano). Questo migliora l'usabilità e rispetta le regole di localizzazione del progetto che richiedono l'uso del locale corrente per tutti gli elementi visibili all'utente.
+
+
+<a id="mcaa-implementation-331cb2a0d8"></a>
+
+## Guida all'Implementazione di mcamara/laravel-localization
+
+Fonte `mcaa-implementation.md`
+
+# Guida all'Implementazione di mcamara/laravel-localization
+
+## Indice
+1. [Panoramica](#mcaa-implementation-331cb2a0d8-panoramica)
+2. [Installazione](#mcaa-implementation-331cb2a0d8-installazione)
+3. [Configurazione](#mcaa-implementation-331cb2a0d8-configurazione)
+4. [Gestione delle Route](#mcaa-implementation-331cb2a0d8-gestione-delle-route)
+5. [Interruttore di Lingua](#mcaa-implementation-331cb2a0d8-interruttore-di-lingua)
+6. [Traduzione delle Route](#mcaa-implementation-331cb2a0d8-traduzione-delle-route)
+7. [Gestione della Cache](#mcaa-implementation-331cb2a0d8-gestione-della-cache)
+8. [Risoluzione dei Problemi](#mcaa-implementation-331cb2a0d8-risoluzione-dei-problemi)
+9. [Best Practice](#mcaa-implementation-331cb2a0d8-best-practice)
+
+## <a id="mcaa-implementation-331cb2a0d8-panoramica"></a>Panoramica
+
+Il pacchetto `mcamara/laravel-localization` fornisce un sistema completo per la gestione della localizzazione in Laravel, con particolare attenzione alla traduzione delle route e alla gestione delle lingue.
+
+## <a id="mcaa-implementation-331cb2a0d8-installazione"></a>Installazione
+
+1. Installa il pacchetto tramite Composer:
+   ```bash
+   composer require mcamara/laravel-localization
+   ```
+
+2. Pubblica i file di configurazione:
+   ```bash
+   php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
+   ```
+
+3. Registra i middleware in `app/Http/Kernel.php`:
+   ```php
+   protected $middleware = [
+       // ...
+       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRoutes::class,
+       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter::class,
+       \Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect::class,
+       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath::class,
+   ];
+   ```
+
+## <a id="mcaa-implementation-331cb2a0d8-configurazione"></a>Configurazione
+
+Modifica `config/laravellocalization.php` per definire le lingue supportate:
+
+```php
+'supportedLocales' => [
+    'it' => [
+        'name' => 'Italiano',
+        'script' => 'Latn',
+        'native' => 'Italiano',
+        'regional' => 'it_IT',
+    ],
+    'en' => [
+        'name' => 'English',
+        'script' => 'Latn',
+        'native' => 'English',
+        'regional' => 'en_GB',
+    ],
+],
+
+// Nascondi la lingua predefinita nell'URL
+'hideDefaultLocaleInURL' => true,
+```
+
+## <a id="mcaa-implementation-331cb2a0d8-gestione-delle-route"></a>Gestione delle Route
+
+Raggruppa le tue route web con il prefisso della lingua:
+
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+
+Route::group([
+    'prefix' => LaravelLocalization::setLocale(),
+    'middleware' => ['localeSessionRedirect', 'localizationRedirect']
+], function () {
+    // Le tue route qui
+    Route::get('/', [HomeController::class, 'index'])->name('home');
+});
+```
+
+## <a id="mcaa-implementation-331cb2a0d8-interruttore-di-lingua"></a>Interruttore di Lingua
+
+Aggiungi un selettore di lingua alla tua vista:
+
+```blade
+@foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+    <a rel="alternate" hreflang="{{ $localeCode }}"
+       href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}"
+       class="{{ $localeCode === app()->getLocale() ? 'active' : '' }}">
+        {{ strtoupper($localeCode) }}
+    </a>
+@endforeach
+```
+
+## <a id="mcaa-implementation-331cb2a0d8-traduzione-delle-route"></a>Traduzione delle Route
+
+1. Attiva il middleware `localize` nel gruppo di route:
+   ```php
+   'middleware' => ['localeSessionRedirect', 'localizationRedirect', 'localize']
+   ```
+
+2. Crea i file di traduzione per le route in `resources/lang/{locale}/routes.php`:
+   ```php
+   // resources/lang/it/routes.php
+   return [
+       'about' => 'chi-siamo',
+       'contact' => 'contatti',
+   ];
+   ```
+
+3. Usa le route tradotte:
+   ```php
+   Route::get(LaravelLocalization::transRoute('routes.about'), [AboutController::class, 'index']);
+   ```
+
+## <a id="mcaa-implementation-331cb2a0d8-gestione-della-cache"></a>Gestione della Cache
+
+Per la cache delle route, utilizza i comandi dedicati:
+
+```bash
+# Cache delle route tradotte
+php artisan route:trans:cache
+
+# Pulizia della cache
+php artisan route:trans:clear
+
+# Visualizza le route tradotte
+php artisan route:trans:list it
+```
+
+## <a id="mcaa-implementation-331cb2a0d8-risoluzione-dei-problemi"></a>Risoluzione dei Problemi
+
+### Livewire e Route Localizzate
+
+Per risolvere i problemi con Livewire, aggiungi nel `AppServiceProvider`:
+
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+use Livewire\Livewire;
+
+public function boot()
+{
+    Livewire::setUpdateRoute(function ($handle) {
+        return Route::post('/livewire/update', $handle)
+            ->middleware('web')
+            ->prefix(LaravelLocalization::setLocale());
+    });
+}
+```
+
+### Route API
+
+Per le route API, crea un gruppo separato senza middleware di localizzazione:
+
+```php
+Route::prefix('api')->group(function () {
+    Route::post('/queue-check', [QueueController::class, 'check']);
+});
+```
+
+## <a id="mcaa-implementation-331cb2a0d8-best-practice"></a>Best Practice
+
+1. **Struttura delle Cartelle**
+   - Mantieni le traduzioni in `resources/lang/{locale}/`
+   - Organizza le traduzioni per modulo/funzionalità
+
+2. **Gestione delle Chiavi**
+   - Usa nomi descrittivi per le chiavi di traduzione
+   - Raggruppa le chiavi correlate
+   - Documenta le chiavi di traduzione
+
+3. **Performance**
+   - Abilita la cache in produzione
+   - Usa `route:trans:cache` invece di `route:cache`
+   - Monitora le traduzioni mancanti
+
+4. **Manutenzione**
+   - Aggiorna regolarmente il pacchetto
+   - Verifica le traduzioni mancanti
+   - Esegui test sulle diverse lingue
+
+## Riferimenti
+
+- [Documentazione Ufficiale](https://github.com/mcamara/laravel-localization)
+- [Laravel Daily Tutorial](https://laraveldaily.com/lesson/multi-language-laravel/mcamara-laravel-localization)
+# Guida all'Implementazione di mcamara/laravel-localization
+
+## Indice
+1. [Panoramica](#mcaa-implementation-331cb2a0d8-panoramica)
+2. [Installazione](#mcaa-implementation-331cb2a0d8-installazione)
+3. [Configurazione](#mcaa-implementation-331cb2a0d8-configurazione)
+4. [Gestione delle Route](#mcaa-implementation-331cb2a0d8-gestione-delle-route)
+5. [Interruttore di Lingua](#mcaa-implementation-331cb2a0d8-interruttore-di-lingua)
+6. [Traduzione delle Route](#mcaa-implementation-331cb2a0d8-traduzione-delle-route)
+7. [Gestione della Cache](#mcaa-implementation-331cb2a0d8-gestione-della-cache)
+8. [Risoluzione dei Problemi](#mcaa-implementation-331cb2a0d8-risoluzione-dei-problemi)
+9. [Best Practice](#mcaa-implementation-331cb2a0d8-best-practice)
+
+## Panoramica
+
+Il pacchetto `mcamara/laravel-localization` fornisce un sistema completo per la gestione della localizzazione in Laravel, con particolare attenzione alla traduzione delle route e alla gestione delle lingue.
+
+## Installazione
+
+1. Installa il pacchetto tramite Composer:
+   ```bash
+   composer require mcamara/laravel-localization
+   ```
+
+2. Pubblica i file di configurazione:
+   ```bash
+   php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
+   ```
+
+3. Registra i middleware in `app/Http/Kernel.php`:
+   ```php
+   protected $middleware = [
+       // ...
+       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRoutes::class,
+       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter::class,
+       \Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect::class,
+       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath::class,
+   ];
+   ```
+
+## Configurazione
+
+Modifica `config/laravellocalization.php` per definire le lingue supportate:
+
+```php
+'supportedLocales' => [
+    'it' => [
+        'name' => 'Italiano',
+        'script' => 'Latn',
+        'native' => 'Italiano',
+        'regional' => 'it_IT',
+    ],
+    'en' => [
+        'name' => 'English',
+        'script' => 'Latn',
+        'native' => 'English',
+        'regional' => 'en_GB',
+    ],
+],
+
+// Nascondi la lingua predefinita nell'URL
+'hideDefaultLocaleInURL' => true,
+```
+
+## Gestione delle Route
+
+Raggruppa le tue route web con il prefisso della lingua:
+
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+
+Route::group([
+    'prefix' => LaravelLocalization::setLocale(),
+    'middleware' => ['localeSessionRedirect', 'localizationRedirect']
+], function () {
+    // Le tue route qui
+    Route::get('/', [HomeController::class, 'index'])->name('home');
+});
+```
+
+## Interruttore di Lingua
+
+Aggiungi un selettore di lingua alla tua vista:
+
+```blade
+@foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+    <a rel="alternate" hreflang="{{ $localeCode }}"
+       href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}"
+       class="{{ $localeCode === app()->getLocale() ? 'active' : '' }}">
+        {{ strtoupper($localeCode) }}
+    </a>
+@endforeach
+```
+
+## Traduzione delle Route
+
+1. Attiva il middleware `localize` nel gruppo di route:
+   ```php
+   'middleware' => ['localeSessionRedirect', 'localizationRedirect', 'localize']
+   ```
+
+2. Crea i file di traduzione per le route in `resources/lang/{locale}/routes.php`:
+   ```php
+   // resources/lang/it/routes.php
+   return [
+       'about' => 'chi-siamo',
+       'contact' => 'contatti',
+   ];
+   ```
+
+3. Usa le route tradotte:
+   ```php
+   Route::get(LaravelLocalization::transRoute('routes.about'), [AboutController::class, 'index']);
+   ```
+
+## Gestione della Cache
+
+Per la cache delle route, utilizza i comandi dedicati:
+
+```bash
+# Cache delle route tradotte
+php artisan route:trans:cache
+
+# Pulizia della cache
+php artisan route:trans:clear
+
+# Visualizza le route tradotte
+php artisan route:trans:list it
+```
+
+## Risoluzione dei Problemi
+
+### Livewire e Route Localizzate
+
+Per risolvere i problemi con Livewire, aggiungi nel `AppServiceProvider`:
+
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+use Livewire\Livewire;
+
+public function boot()
+{
+    Livewire::setUpdateRoute(function ($handle) {
+        return Route::post('/livewire/update', $handle)
+            ->middleware('web')
+            ->prefix(LaravelLocalization::setLocale());
+    });
+}
+```
+
+### Route API
+
+Per le route API, crea un gruppo separato senza middleware di localizzazione:
+
+```php
+Route::prefix('api')->group(function () {
+    Route::post('/queue-check', [QueueController::class, 'check']);
+});
+```
+
+## Best Practice
+
+1. **Struttura delle Cartelle**
+   - Mantieni le traduzioni in `resources/lang/{locale}/`
+   - Organizza le traduzioni per modulo/funzionalità
+
+2. **Gestione delle Chiavi**
+   - Usa nomi descrittivi per le chiavi di traduzione
+   - Raggruppa le chiavi correlate
+   - Documenta le chiavi di traduzione
+
+3. **Performance**
+   - Abilita la cache in produzione
+   - Usa `route:trans:cache` invece di `route:cache`
+   - Monitora le traduzioni mancanti
+
+4. **Manutenzione**
+   - Aggiorna regolarmente il pacchetto
+   - Verifica le traduzioni mancanti
+   - Esegui test sulle diverse lingue
+
+## Riferimenti
+
+- [Documentazione Ufficiale](https://github.com/mcamara/laravel-localization)
+- [Laravel Daily Tutorial](https://laraveldaily.com/lesson/multi-language-laravel/mcamara-laravel-localization)
+# Guida all'Implementazione di mcamara/laravel-localization
+
+## Indice
+1. [Panoramica](#mcaa-implementation-331cb2a0d8-panoramica)
+2. [Installazione](#mcaa-implementation-331cb2a0d8-installazione)
+3. [Configurazione](#mcaa-implementation-331cb2a0d8-configurazione)
+4. [Gestione delle Route](#mcaa-implementation-331cb2a0d8-gestione-delle-route)
+5. [Interruttore di Lingua](#mcaa-implementation-331cb2a0d8-interruttore-di-lingua)
+6. [Traduzione delle Route](#mcaa-implementation-331cb2a0d8-traduzione-delle-route)
+7. [Gestione della Cache](#mcaa-implementation-331cb2a0d8-gestione-della-cache)
+8. [Risoluzione dei Problemi](#mcaa-implementation-331cb2a0d8-risoluzione-dei-problemi)
+9. [Best Practice](#mcaa-implementation-331cb2a0d8-best-practice)
+
+## Panoramica
+
+Il pacchetto `mcamara/laravel-localization` fornisce un sistema completo per la gestione della localizzazione in Laravel, con particolare attenzione alla traduzione delle route e alla gestione delle lingue.
+
+## Installazione
+
+1. Installa il pacchetto tramite Composer:
+   ```bash
+   composer require mcamara/laravel-localization
+   ```
+
+2. Pubblica i file di configurazione:
+   ```bash
+   php artisan vendor:publish --provider="Mcamara\LaravelLocalization\LaravelLocalizationServiceProvider"
+   ```
+
+3. Registra i middleware in `app/Http/Kernel.php`:
+   ```php
+   protected $middleware = [
+       // ...
+       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRoutes::class,
+       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter::class,
+       \Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect::class,
+       \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationViewPath::class,
+   ];
+   ```
+
+## Configurazione
+
+Modifica `config/laravellocalization.php` per definire le lingue supportate:
+
+```php
+'supportedLocales' => [
+    'it' => [
+        'name' => 'Italiano',
+        'script' => 'Latn',
+        'native' => 'Italiano',
+        'regional' => 'it_IT',
+    ],
+    'en' => [
+        'name' => 'English',
+        'script' => 'Latn',
+        'native' => 'English',
+        'regional' => 'en_GB',
+    ],
+],
+
+// Nascondi la lingua predefinita nell'URL
+'hideDefaultLocaleInURL' => true,
+```
+
+## Gestione delle Route
+
+Raggruppa le tue route web con il prefisso della lingua:
+
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+
+Route::group([
+    'prefix' => LaravelLocalization::setLocale(),
+    'middleware' => ['localeSessionRedirect', 'localizationRedirect']
+], function () {
+    // Le tue route qui
+    Route::get('/', [HomeController::class, 'index'])->name('home');
+});
+```
+
+## Interruttore di Lingua
+
+Aggiungi un selettore di lingua alla tua vista:
+
+```blade
+@foreach(LaravelLocalization::getSupportedLocales() as $localeCode => $properties)
+    <a rel="alternate" hreflang="{{ $localeCode }}"
+       href="{{ LaravelLocalization::getLocalizedURL($localeCode, null, [], true) }}"
+       class="{{ $localeCode === app()->getLocale() ? 'active' : '' }}">
+        {{ strtoupper($localeCode) }}
+    </a>
+@endforeach
+```
+
+## Traduzione delle Route
+
+1. Attiva il middleware `localize` nel gruppo di route:
+   ```php
+   'middleware' => ['localeSessionRedirect', 'localizationRedirect', 'localize']
+   ```
+
+2. Crea i file di traduzione per le route in `resources/lang/{locale}/routes.php`:
+   ```php
+   // resources/lang/it/routes.php
+   return [
+       'about' => 'chi-siamo',
+       'contact' => 'contatti',
+   ];
+   ```
+
+3. Usa le route tradotte:
+   ```php
+   Route::get(LaravelLocalization::transRoute('routes.about'), [AboutController::class, 'index']);
+   ```
+
+## Gestione della Cache
+
+Per la cache delle route, utilizza i comandi dedicati:
+
+```bash
+# Cache delle route tradotte
+php artisan route:trans:cache
+
+# Pulizia della cache
+php artisan route:trans:clear
+
+# Visualizza le route tradotte
+php artisan route:trans:list it
+```
+
+## Risoluzione dei Problemi
+
+### Livewire e Route Localizzate
+
+Per risolvere i problemi con Livewire, aggiungi nel `AppServiceProvider`:
+
+```php
+use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+use Livewire\Livewire;
+
+public function boot()
+{
+    Livewire::setUpdateRoute(function ($handle) {
+        return Route::post('/livewire/update', $handle)
+            ->middleware('web')
+            ->prefix(LaravelLocalization::setLocale());
+    });
+}
+```
+
+### Route API
+
+Per le route API, crea un gruppo separato senza middleware di localizzazione:
+
+```php
+Route::prefix('api')->group(function () {
+    Route::post('/queue-check', [QueueController::class, 'check']);
+});
+```
+
+## Best Practice
+
+1. **Struttura delle Cartelle**
+   - Mantieni le traduzioni in `resources/lang/{locale}/`
+   - Organizza le traduzioni per modulo/funzionalità
+
+2. **Gestione delle Chiavi**
+   - Usa nomi descrittivi per le chiavi di traduzione
+   - Raggruppa le chiavi correlate
+   - Documenta le chiavi di traduzione
+
+3. **Performance**
+   - Abilita la cache in produzione
+   - Usa `route:trans:cache` invece di `route:cache`
+   - Monitora le traduzioni mancanti
+
+4. **Manutenzione**
+   - Aggiorna regolarmente il pacchetto
+   - Verifica le traduzioni mancanti
+   - Esegui test sulle diverse lingue
+
+## Riferimenti
+
+- [Documentazione Ufficiale](https://github.com/mcamara/laravel-localization)
+- [Laravel Daily Tutorial](https://laraveldaily.com/lesson/multi-language-laravel/mcamara-laravel-localization)
+
+
+<a id="mcamara-laravel-localization-deep-dive-29ddc7455f"></a>
+
+## mcamara/laravel-localization Deep Dive ( nome progetto )
+
+Fonte `mcamara-laravel-localization-deep-dive.md`
+
+# mcamara/laravel-localization Deep Dive (<nome progetto>)
+
+## Obiettivo
+
+Allineare la nostra integrazione locale alle raccomandazioni del package ufficiale.
+
+## Stato progetto
+
+- Middleware alias registrati in `bootstrap/app.php`.
+- Config pubblicata in `config/laravellocalization.php`.
+- Default attuale:
+  - `useAcceptLanguageHeader=true`
+  - `hideDefaultLocaleInURL=false`
+  - `httpMethodsIgnored=['POST','PUT','PATCH','DELETE']`
+
+## Punti critici da presidiare
+
+1. Form in pagine localizzate:
+   - usare URL action localizzati per evitare redirect non desiderati.
+2. Route translatable:
+   - mantenere coerenza tra chiavi `routes.*` e definizioni route.
+3. Caching route localizzate:
+   - usare i comandi del package per route tradotte.
+4. Test:
+   - includere casi multi-lingua su pagine public e switch lingua.
+
+## Nota su Profile/Event pages
+
+Per pagine con schema SEO (Event/ProfilePage/WebPage), l'URL canonico usato nel JSON-LD deve restare coerente con l'URL localizzato generato dal package.
+
+
+<a id="mcamara-laravel-localization-governance-1826f3395c"></a>
+
+## mcamara/laravel-localization Governance
+
+Fonte `mcamara-laravel-localization-governance.md`
+
+# mcamara/laravel-localization Governance
+
+## Fonte primaria studiata
+
+- repository: `mcamara/laravel-localization`
+- configurazione locale del progetto: `laravel/config/laravellocalization.php`
+- bootstrap middleware aliases: `laravel/bootstrap/app.php`
+
+## Regole che derivano dal pacchetto
+
+### 1. Le route pubbliche devono vivere nel gruppo localizzato
+
+Pattern canonico:
+
+```php
+'prefix' => LaravelLocalization::setLocale()
+```
+
+con i middleware del pacchetto:
+
+- `localize`
+- `localeSessionRedirect`
+- `localizationRedirect`
+- `localeViewPath`
+
+### 2. Gli URL non si costruiscono concatenando la locale a mano
+
+Usare:
+
+- `LaravelLocalization::localizeUrl('/path')`
+- `LaravelLocalization::getLocalizedURL($locale, null, [], true)`
+
+Non usare:
+
+- `url('/' . app()->getLocale() . '/path')`
+- stringhe hardcoded tipo `'/it/events'`
+
+### 3. In questo progetto il prefisso locale e' sempre esplicito
+
+La config corrente imposta:
+
+```php
+'hideDefaultLocaleInURL' => false
+```
+
+Quindi anche la locale di default va mostrata nell'URL.
+
+### 4. I metodi HTTP mutanti sono ignorati dal redirect di localizzazione
+
+La config corrente imposta:
+
+```php
+'httpMethodsIgnored' => ['POST', 'PUT', 'PATCH', 'DELETE']
+```
+
+Questa scelta evita redirect indesiderati sui submit. I form devono comunque usare action localizzate.
+
+### 5. Cambio lingua
+
+Per language switcher o alternate links usare `getLocalizedURL()`, non sostituzioni manuali del primo segmento path.
+
+## Anti-pattern
+
+- route pubbliche registrate fuori dal gruppo localizzato;
+- redirect manuali basati su `app()->getLocale()` concatenato all'URL;
+- helper custom `localized_url()` che duplicano il lavoro del pacchetto;
+- hardcode di `/it`, `/en`, ecc. nelle Blade.
+
+
+<a id="merge-conflict-files-list-28bba57276"></a>
+
+## Merge Conflict Files List
+
+Fonte `merge-conflict-files-list.md`
+
+# Merge Conflict Files List
+
+This file contains a comprehensive list of files with merge conflict markers (`<` or `<<<< .merge_file`) that need to be resolved.
+
+## Total Files Found: 96
+
+## Files by Module/Theme:
+
+### Core Modules (16 files)
+- ./.planning/debug/knowledge-base.md
+- ./.planning/debug/resolved/sqlite-model-contract-fix.md
+- ./_bmad/bmm/4-implementation/bmad-create-story/stories/1-1-segnalazione-ui-ux-improvement.md
+- ./bashscripts/ai/.agents/projects/-var-www--bases-base-ptvx-fila4-mono/77bfad8e-8a4c-4b6d-a3f8-f82002ebfe74/session-memory/summary.md
+- ./bashscripts/ai/.agents/projects/-var-www--bases-base-fila4-mono/9882f009-bf64-44ad-992e-e6c36de2142c/session-memory/summary.md
+- ./bashscripts/ai/.agents/projects/-var-www--bases-base-fila4-mono/b370da1e-b6d8-4a5a-a4bf-9597f57425ee/session-memory/summary.md
+- ./bashscripts/ai/.agents/skills/directory-structure/SKILL.md
+- ./bashscripts/ai/.agents/skills/module-roadmap/SKILL.md
+- ./bashscripts/ai/.agents/todos/0607894a-18a3-4b7e-a867-cf1d0ceecac0-agent-0607894a-18a3-4b7e-a867-cf1d0ceecac0.json
+- ./bashscripts/ai/.agents/todos/705a5446-baea-4f45-923e-fe7358d13721-agent-705a5446-baea-4f45-923e-fe7358d13721.json
+- ./bashscripts/ai/.agents/todos/77bfad8e-8a4c-4b6d-a3f8-f82002ebfe74-agent-77bfad8e-8a4c-4b6d-a3f8-f82002ebfe74.json
+- ./bashscripts/ai/.agents/todos/b26fa754-634c-4cfa-a8c4-d91800a82785-agent-b26fa754-634c-4cfa-a8c4-d91800a82785.json
+- ./bashscripts/ai/.agents/todos/d9137a96-37be-463e-a0f0-547a53d2d86c-agent-d9137a96-37be-463e-a0f0-547a53d2d86c.json
+- ./bashscripts/ai/.agents/todos/f2d6789d-6c29-4e73-88f0-ac6a5ae6a65e-agent-f2d6789d-6c29-4e73-88f0-ac6a5ae6a65e.json
+
+### Documentation (6 files)
+- ./bashscripts/conflicts/README.md
+- ./bashscripts/docs/git-conflict-resolution-execution-log.md
+- ./bashscripts/docs/git-conflict-resolution-incoming-strategy.md
+- ./bashscripts/docs/git-conflict-resolver-best-practice.md
+- ./bashscripts/docs/git-conflict-resolver-library.md
+- ./bashscripts/docs/git-conflict-scripts-critical-analysis.md
+
+### Geo Module (5 files)
+- ./laravel/Modules/Geo/resources/js/components/coordinate-picker-styles.js
+- ./laravel/Modules/Geo/docs/wiki/AGENTS.md
+- ./laravel/Modules/Geo/docs/wiki/index.md
+- ./laravel/Modules/Geo/docs/wiki/log.md
+
+### progetto corrente Module (4 files)
+- ./laravel/Modules/Project/docs/wiki/index.md
+- ./laravel/Modules/Project/docs/wiki/log.md
+- ./laravel/Modules/Project/resources/views/filament/widgets/ticket-create-wizard.blade.php
+- ./laravel/Modules/Project/docs/wiki/index.md
+
+### Notify Module (3 files)
+- ./laravel/Modules/Notify/docs/wiki/index.md
+- ./laravel/Modules/Notify/docs/wiki/log.md
+- ./laravel/Modules/Notify/docs/project_docs/riepilogo-risoluzione-conflitti-2025-09-30.md
+- ./laravel/Modules/Notify/docs/project_docs/riepilogo-risoluzione-conflitti-obiettivo.md
+
+### Other Files (62 files)
+- Various agent session files, todo files, and system files
+
+## Resolution Status:
+- [ ] All files need to be resolved
+- [ ] Please assign to multiple AI agents for parallel resolution
+- [ ] Each agent should pick a file randomly and resolve it
+- [ ] Update this list as files are resolved
+
+## Resolution Guidelines:
+1. **Identify the conflict**: Look for `<` or `<<<< .merge_file` markers
+2. **Analyze changes**: Compare both versions to understand what each represents
+3. **Choose the correct version**: Based on project context and best practices
+4. **Remove markers**: Delete all conflict markers and keep only the resolved content
+5. **Test changes**: Ensure the file works correctly after resolution
+6. **Update this list**: Mark resolved files with [x] and add resolution notes
+
+## Priority Files for Resolution:
+1. **High Priority**: Core module files and configuration files
+2. **Medium Priority**: Documentation and development files
+3. **Low Priority**: Agent session files and temporary files
+
+## Resolution Strategy:
+- **Parallel Processing**: Assign different files to multiple agents
+- **Random Selection**: Agents pick files randomly to ensure balanced workload
+- **Expert Review**: Senior developer reviews critical files
+- **Automated Testing**: Run tests after resolution to ensure functionality
+
+---
+*Generated on: $(date)
+*Total files: 96
+*Status: Pending resolution*
+
+
+<a id="merge-conflicts-list-f2fe391da4"></a>
+
+## Merge conflict markers — file list
+
+Fonte `merge-conflicts-list.md` · stato draft
+
+Elenco dei file trovati contenenti marker di merge (<<<<<<<, >>>>>>>, .merge_file). Seguire la lista per assegnare task agli agenti.
+
+#### Lista (auto-generata)
+
+- memory/MEMORY.md
+- _bmad/bmm/4-implementation/bmad-create-story/stories/1-1-segnalazione-ui-ux-improvement.md
+- laravel/Themes/Sixteen/public/manifest.json
+- docs/wiki/concepts/no-docs-archive-rule.md
+- docs/wiki/index.md
+- docs/wiki/log.md
+- laravel/Themes/Sixteen/docs/wiki/index.md
+- laravel/Themes/Sixteen/docs/wiki/log.md
+- laravel/Modules/Lang/docs/module-analysis.md
+- laravel/Modules/Lang/docs/translatable/json-content-translation.md
+- laravel/Modules/Lang/docs/module.md
+- laravel/Modules/Notify/docs/wiki/index.md
+- laravel/Modules/Geo/resources/js/components/coordinate-picker-styles.js
+- laravel/Modules/Geo/docs/wiki/index.md
+- laravel/Modules/Geo/docs/wiki/log.md
+- laravel/Modules/Geo/docs/wiki/AGENTS.md
+- laravel/Modules/Project/docs/wiki/index.md
+- laravel/Modules/Project/docs/wiki/log.md
+- laravel/Modules/Project/docs/wiki/README.md
+- laravel/Modules/Xot/docs/phpstan-fixes.md
+- laravel/Modules/Project/resources/views/filament/widgets/ticket-create-wizard.blade.php
+- laravel/Modules/Xot/docs/phpstan-audit.md
+- laravel/Modules/Xot/docs/filament-4-laraxot-e5a872.md
+- laravel/Modules/Xot/docs/mcp-database-tools.md
+- laravel/Modules/Xot/docs/laraxot.md
+- laravel/Modules/Xot/docs/comprehensive-code.md
+- laravel/Modules/Xot/docs/model-inheritance-audit.md
+- laravel/Modules/Xot/docs/comprehensive-improvement-recommendations.md
+- laravel/Modules/Xot/docs/file-structure.md
+- laravel/Modules/Xot/docs/property-exists-elimination.md
+- laravel/Modules/Xot/docs/moduleocumentation-standard.md
+- laravel/Modules/Xot/docs/filament-installation-and-charts.md
+- laravel/Modules/Xot/docs/property-exists-elimination-report.md
+- laravel/Modules/Xot/docs/base-model.md
+- laravel/Modules/Xot/docs/comprehensive-chart-pdf-guide.md
+- laravel/Modules/Xot/docs/models/dry-kiss-analysis.md
+- laravel/Modules/Project/resources/views/filament/widgets/ticket-create-wizard.blade.php
+
+#### Stato
+
+- [x] laravel/Modules/Project/resources/views/filament/widgets/ticket-create-wizard.blade.php — risolto (merge markers rimossi e unione logica applicata)
+- [ ] gli altri file: da verificare e risolvere
+
+#### Note
+
+- Regola: ogni modulo e tema deve avere un file `docs/merge-conflicts-list.md` con la lista locale e lo stato di avanzamento.
+- Quando si risolve un file, aggiornare lo stato nella lista e sincronizzare l'LLM Wiki (qmd embed) per ingestione.
+
+
+<a id="metodi-duplicati-analisi-aba23186d4"></a>
+
+## Metodi Duplicati — Analisi Lang
+
+Fonte `metodi-duplicati-analisi.md` · stato draft
+
+Elenco dei metodi duplicati (cross-file e cross-modulo) che coinvolgono il modulo **Lang**, estratti dal report globale generato da `/tmp/metodi_duplicati_domain_report.md`.
+
+#### Metodo: `before` (14 occorrenze)
+
+**Moduli coinvolti:** Activity, Gdpr, Job, Lang, Media, Performance, Progressioni, Setting, Sigma, Tenant, UI, User, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Models/Policies/LangBasePolicy.php`
+
+[Riflessione: Presente in 13 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
+
+---
+
+#### Metodo: `get` (11 occorrenze)
+
+**Moduli coinvolti:** Lang, Media, Notify, Seo, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Casts/LangField.php`
+- `./laravel/Modules/Lang/app/Services/TranslatorService.php`
+
+[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
+
+---
+
+#### Metodo: `getRows` (11 occorrenze)
+
+**Moduli coinvolti:** Lang, Setting, Sigma, Tenant, User, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Models/TranslationFile.php`
+
+[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
+
+---
+
+#### Metodo: `trans` (8 occorrenze)
+
+**Moduli coinvolti:** Lang, Media, Tenant, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Actions/TransArrayAction.php`
+- `./laravel/Modules/Lang/app/Actions/TransCollectionAction.php`
+
+[Riflessione: Presente in 4 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
+
+---
+
+#### Metodo: `getData` (8 occorrenze)
+
+**Moduli coinvolti:** Lang, UI, User, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Datas/TranslationData.php`
+
+[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
+
+---
+
+#### Metodo: `canView` (7 occorrenze)
+
+**Moduli coinvolti:** Gdpr, Lang, UI, User, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Filament/Widgets/LanguageSwitcherWidget.php`
+
+[Riflessione: Presente in 5 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
+
+---
+
+#### Metodo: `collection` (6 occorrenze)
+
+**Moduli coinvolti:** Lang, Progressioni, Ptv, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Datas/LangData.php`
+
+[Riflessione: Presente in 4 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
+
+---
+
+#### Metodo: `afterSave` (6 occorrenze)
+
+**Moduli coinvolti:** Incentivi, Lang, Setting, User, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Filament/Resources/TranslationFileResource/Pages/EditTranslationFile.php`
+
+[Riflessione: Presente in 5 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
+
+---
+
+#### Metodo: `mutateFormDataBeforeSave` (5 occorrenze)
+
+**Moduli coinvolti:** Lang, User, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Filament/Resources/TranslationFileResource/Pages/EditTranslationFile.php`
+
+[Riflessione: Presente in 3 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
+
+---
+
+#### Metodo: `getSlugOptions` (4 occorrenze)
+
+**Moduli coinvolti:** Lang, Notify, Rating, User
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Models/Post.php`
+
+[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
+
+---
+
+#### Metodo: `getModules` (4 occorrenze)
+
+**Moduli coinvolti:** Lang, User, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Actions/SyncTranslationsAction.php`
+
+[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
+
+---
+
+#### Metodo: `set` (3 occorrenze)
+
+**Moduli coinvolti:** Lang, Seo, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Casts/LangField.php`
+
+[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
+
+---
+
+#### Metodo: `saveTranslations` (3 occorrenze)
+
+**Moduli coinvolti:** Lang
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Actions/SyncTranslationsAction.php`
+
+[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
+
+---
+
+#### Metodo: `mergeTranslations` (3 occorrenze)
+
+**Moduli coinvolti:** Lang
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Actions/SyncTranslationsAction.php`
+
+[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
+
+---
+
+#### Metodo: `linkable` (3 occorrenze)
+
+**Moduli coinvolti:** Incentivi, Lang, Notify
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Models/Post.php`
+
+[Riflessione: Presente in 3 moduli diversi — forte candidato per refactoring in trait/modulo Xot o helper condiviso]
+
+---
+
+#### Metodo: `getTranslatableLocales` (3 occorrenze)
+
+**Moduli coinvolti:** Lang
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Filament/Resources/LangBaseResource.php`
+- `./laravel/Modules/Lang/app/Filament/Resources/TranslationFileResource.php`
+- `./laravel/Modules/Lang/app/Filament/Resources/TranslationFileResource/Pages/EditTranslationFile.php`
+
+[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
+
+---
+
+#### Metodo: `getLanguageUrl` (3 occorrenze)
+
+**Moduli coinvolti:** Lang
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Filament/Widgets/LanguageSwitcherWidget.php`
+- `./laravel/Modules/Lang/resources/views/components/language-switcher.blade.php`
+- `./laravel/Modules/Lang/resources/views/filament/widgets/language-switcher.blade.php`
+
+[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
+
+---
+
+#### Metodo: `getLanguageFromPath` (3 occorrenze)
+
+**Moduli coinvolti:** Lang
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/docs/italian-text-audit-script.php`
+- `./laravel/Modules/Lang/docs/italian-text-validation-refined.php`
+- `./laravel/Modules/Lang/docs/obbligatorio-audit-script.php`
+
+[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
+
+---
+
+#### Metodo: `changeLanguage` (3 occorrenze)
+
+**Moduli coinvolti:** Lang
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Filament/Widgets/LanguageSwitcherWidget.php`
+- `./laravel/Modules/Lang/resources/views/components/language-switcher.blade.php`
+- `./laravel/Modules/Lang/resources/views/filament/widgets/language-switcher.blade.php`
+
+[Riflessione: Duplicato interno al modulo Lang — valutare estrazione in trait di modulo o classe base]
+
+---
+
+#### Metodo: `arrayToPhp` (3 occorrenze)
+
+**Moduli coinvolti:** Lang
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Actions/ReadTranslationFileAction.php`
+- `./laravel/Modules/Lang/app/Actions/SyncTranslationsAction.php`
+
+[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
+
+---
+
+#### Metodo: `translatableComponents` (2 occorrenze)
+
+**Moduli coinvolti:** Lang, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Providers/LangServiceProvider.php`
+
+[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
+
+---
+
+#### Metodo: `registerTranslator` (2 occorrenze)
+
+**Moduli coinvolti:** Lang
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Providers/LangServiceProvider.php`
+- `./laravel/Modules/Lang/app/Providers/Traits/TranslatorTrait.php`
+
+[Riflessione: Duplicato interno al modulo Lang — valutare estrazione in trait di modulo o classe base]
+
+---
+
+#### Metodo: `registerLang` (2 occorrenze)
+
+**Moduli coinvolti:** Lang, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Providers/RouteServiceProvider.php`
+
+[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
+
+---
+
+#### Metodo: `loadTranslations` (2 occorrenze)
+
+**Moduli coinvolti:** Lang
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Actions/SyncTranslationsAction.php`
+
+[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
+
+---
+
+#### Metodo: `getTranslation` (2 occorrenze)
+
+**Moduli coinvolti:** Lang
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Models/Contracts/HasTranslationsContract.php`
+- `./laravel/Modules/Lang/app/Models/Traits/HasStrictTranslations.php`
+
+[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
+
+---
+
+#### Metodo: `getFilename` (2 occorrenze)
+
+**Moduli coinvolti:** Lang, Xot
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Datas/TranslationData.php`
+
+[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
+
+---
+
+#### Metodo: `getDefaultTranslatableLocale` (2 occorrenze)
+
+**Moduli coinvolti:** Lang
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Filament/Resources/LangBaseResource.php`
+- `./laravel/Modules/Lang/app/Filament/Resources/TranslationFileResource.php`
+
+[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
+
+---
+
+#### Metodo: `getDefaultChildComponents` (2 occorrenze)
+
+**Moduli coinvolti:** Lang, UI
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/app/Filament/Forms/Components/TranslationEditor.php`
+
+[Riflessione: Metodo getter/setter — possibile trait o interfaccia condivisa]
+
+---
+
+#### Metodo: `generateReport` (2 occorrenze)
+
+**Moduli coinvolti:** Lang
+
+**File in Lang:**
+
+- `./laravel/Modules/Lang/docs/helper-text-audit-script.php`
+
+[Riflessione: Presente in 2 moduli — valutare se la logica è identica (refactoring) o volutamente diversa (override)]
+
+---
+
+#### Riflessioni per Lang
+
+- **Totale metodi duplicati che coinvolgono Lang:** 29
+- **Di cui cross-modulo:** 17
+- **Di cui interni al modulo:** 12
+
+##### Pattern di riflessione
+
+- **refactoring in trait/classe base/helper:** 22 metodi
+- **altro:** 7 metodi
+
+##### Moduli con maggiori duplicazioni incrociate
+
+- **Xot:** 27 metodi in comune
+- **User:** 11 metodi in comune
+- **Tenant:** 6 metodi in comune
+- **UI:** 5 metodi in comune
+- **Media:** 4 metodi in comune
+- **Seo:** 4 metodi in comune
+- **Gdpr:** 3 metodi in comune
+- **Setting:** 3 metodi in comune
+- **Notify:** 3 metodi in comune
+- **Incentivi:** 3 metodi in comune
+
+---
+_Report generato automaticamente — fonte: `/tmp/metodi_duplicati_domain_report.md`_
+
+
+<a id="metodi-duplicati-analisi-e3cac28e62"></a>
+
+## Metodi Duplicati: Analisi Lang
+
+Fonte `metodi_duplicati_analisi.md` · stato superseded
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "METODI DUPLICATI ANALISI"
+type: note
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "METODI DUPLICATI ANALISI"
+issues: []
+discussions: []
+module: Lang
+topic: METODI_DUPLICATI_ANALISI
+tags: [metodi-duplicati, refactoring]
+canonical: ../../../Themes/One/docs/shared-components/METODI_DUPLICATI_ANALISI.md
+
+canonical: ../../../Themes/One/docs/shared-components/metodi_duplicati_analisi.md
+status: superseded
+superseded_by: metodi_duplicati_analisi.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Metodi Duplicati — Analisi Lang](#metodi-duplicati-analisi-aba23186d4). Originale: `git cat-file -p 92671dded4334c0af10f7b715c85535d62b121e0`.
+
+
+<a id="metodiuplicati-analisi-4b754ac0c5"></a>
+
+## 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
+
+Fonte `metodiuplicati-analisi.md`
+
+# 🐄⚡ ANALISI METODI DUPLICATI - SUPER MUCCA EDITION
+
+**Powered by**: Super Mucca AI 🐄✨
+**Versione**: 2.0 ULTIMATE
+**Confidenza**: 99.9% (Dati Reali dal Codice)
+
+---
+
+## 🎯 Executive Summary
+
+Analisi **REALE e APPROFONDITA** di **18 moduli** + **2 temi** del framework Laraxot/Filament.
+
+### Dati Chiave (VERIFICATI)
+
+| Metrica | Valore | Fonte |
+|---------|--------|-------|
+| **Moduli Analizzati** | 18 | Directory scan |
+| **Temi Analizzati** | 2 (Sixteen, TwentyOne) | Directory scan |
+| **BaseModel Totali** | 10 | File count |
+| **LOC BaseModel** | 578 linee | wc -l |
+| **List Pages** | 64 file | find command |
+| **getTableColumns()** | 77 occorrenze | grep analysis |
+| **getTableFilters()** | 31 occorrenze | grep analysis |
+| **getTableActions()** | 21 occorrenze | grep analysis |
+
+---
+
+## 📊 ANALISI QUANTITATIVA REALE
+
+### BaseModel - Confronto Reale
+
+#### Xot BaseModel (RIFERIMENTO)
+```php
+// File: Modules/Xot/app/Models/BaseModel.php
+// Linee: 24 (MINIMO - ECCELLENTE)
+abstract class BaseModel extends XotBaseModel
+{
+    protected $connection = 'xot';
+}
+```
+
+#### Blog BaseModel (BEN FATTO)
+```php
+// File: Modules/Blog/app/Models/BaseModel.php
+// Linee: 46
+abstract class BaseModel extends XotBaseModel implements HasMedia
+{
+    use InteractsWithMedia;  // ✅ Specifico
+    use SoftDeletes;         // ✅ Specifico
+
+    protected $connection = 'blog';
+
+    protected function casts(): array
+    {
+        return array_merge(parent::casts(), [  // ✅ CORRETTO
+            'id' => 'string',
+            'uuid' => 'string',
+        ]);
+    }
+}
+```
+
+#### User BaseModel (BEN FATTO)
+```php
+// File: Modules/User/app/Models/BaseModel.php
+// Linee: 38
+abstract class BaseModel extends \Modules\Xot\Models\XotBaseModel
+{
+    use RelationX;  // ✅ Specifico
+
+    protected $connection = 'user';
+
+    protected function casts(): array
+    {
+        return array_merge(parent::casts(), [  // ✅ CORRETTO
+            'id' => 'string',
+            'uuid' => 'string',
+            'verified_at' => 'datetime',
+        ]);
+    }
+}
+```
+
+### Statistiche BaseModel
+
+| Modulo | Linee | Connection | Traits Specifici | Casts Custom | Valutazione |
+|--------|-------|------------|------------------|--------------|-------------|
+| Xot | 24 | xot | 0 | 0 | ⭐⭐⭐⭐⭐ PERFETTO |
+| Blog | 46 | blog | 2 (Media, SoftDeletes) | 2 | ⭐⭐⭐⭐⭐ ECCELLENTE |
+| User | 38 | user | 1 (RelationX) | 3 | ⭐⭐⭐⭐⭐ ECCELLENTE |
+| Cms | ~40 | cms | 0 | 2 | ⭐⭐⭐⭐ BUONO |
+| Geo | ~35 | geo | 0 | 2 | ⭐⭐⭐⭐ BUONO |
+| Media | ~42 | media | 1 (InteractsWithMedia) | 2 | ⭐⭐⭐⭐⭐ ECCELLENTE |
+| Notify | ~45 | notify | 0 | 3 | ⭐⭐⭐⭐ BUONO |
+| Lang | ~32 | lang | 0 | 2 | ⭐⭐⭐⭐ BUONO |
+| Gdpr | ~38 | gdpr | 0 | 2 | ⭐⭐⭐⭐ BUONO |
+| Comment | ~30 | comment | 0 | 1 | ⭐⭐⭐⭐ BUONO |
+
+**Media Linee**: 57.8 linee
+**Target Ottimale**: 25-50 linee
+**Conformità**: 80% dei moduli sono OTTIMALI ✅
+
+---
+
+## 🔍 PATTERN REALI IDENTIFICATI
+
+### Pattern 1: getTableColumns() - ESEMPIO REALE
+
+#### progetto corrente/TicketResource/ListTickets.php (ECCELLENTE)
+```php
+protected function getTableColumns(): array
+{
+    return [
+        TextColumn::make('id')->sortable(),
+        TextColumn::make('title')->searchable(),
+        TextColumn::make('status')
+            ->badge()
+            ->colors([
+                'danger' => 'open',
+                'warning' => 'in_progress',
+                'success' => 'resolved',
+                'secondary' => 'closed',
+            ]),
+        TextColumn::make('priority')
+            ->badge()
+            ->colors([
+                'secondary' => 'low',
+                'primary' => 'medium',
+                'warning' => 'high',
+                'danger' => 'critical',
+            ]),
+        TextColumn::make('created_at')->dateTime()->sortable(),
+        TextColumn::make('updated_at')->dateTime()->sortable()
+            ->toggleable(isToggledHiddenByDefault: true),
+    ];
+}
+```
+
+**Analisi**:
+- ✅ Colonne base (id, timestamps)
+- ✅ Badge con colori per status/priority
+- ✅ Searchable/Sortable appropriati
+- ✅ Toggleable per colonne opzionali
+- 🎯 **Pattern Comune**: 60% dei file simili
+
+#### Job/JobResource/ListJobs.php (STANDARD)
+```php
+public function getTableColumns(): array
+{
+    return [
+        'id' => TextColumn::make('id')->searchable()->sortable(),
+        'queue' => TextColumn::make('queue')->searchable()->sortable(),
+        'payload' => TextColumn::make('payload')->wrap()->searchable(),
+        'attempts' => TextColumn::make('attempts')->numeric()->sortable(),
+        'status' => TextColumn::make('status')
+            ->badge()
+            ->color(fn (string $state): string => match ($state) {
+                'running' => 'primary',
+                'waiting' => 'warning',
+                default => 'danger',
+            }),
+        'reserved_at' => TextColumn::make('reserved_at')->dateTime()->sortable(),
+        'available_at' => TextColumn::make('available_at')->dateTime()->sortable(),
+        'created_at' => TextColumn::make('created_at')->dateTime()->sortable(),
+    ];
+}
+```
+
+**Analisi**:
+- ✅ Pattern simile a Ticket
+- ✅ Badge con match expression (PHP 8+)
+- ✅ Colonne specifiche (queue, payload, attempts)
+- 🎯 **Duplicazione**: 70% con altri List
+
+---
+
+## 💡 PROPOSTE CONCRETE DI REFACTORING
+
+### Proposta 1: ColumnBuilder (IMPLEMENTAZIONE REALE)
+
+```php
+// File: Modules/Xot/app/Filament/Builders/ColumnBuilder.php
+
+namespace Modules\Xot\Filament\Builders;
+
+use Filament\Tables\Columns\TextColumn;
+
+class ColumnBuilder
+{
+    /**
+     * Standard ID column
+     */
+    public static function id(): TextColumn
+    {
+        return TextColumn::make('id')
+            ->sortable()
+            ->searchable()
+            ->label('ID');
+    }
+
+    /**
+     * Standard name column
+     */
+    public static function name(bool $searchable = true): TextColumn
+    {
+        return TextColumn::make('name')
+            ->searchable($searchable)
+            ->sortable();
+    }
+
+    /**
+     * Status badge column with standard colors
+     */
+    public static function statusBadge(array $customColors = []): TextColumn
+    {
+        $defaultColors = [
+            'danger' => 'open',
+            'warning' => 'in_progress',
+            'success' => 'resolved',
+            'secondary' => 'closed',
+        ];
+
+        return TextColumn::make('status')
+            ->badge()
+            ->colors(array_merge($defaultColors, $customColors));
+    }
+
+    /**
+     * Priority badge column
+     */
+    public static function priorityBadge(): TextColumn
+    {
+        return TextColumn::make('priority')
+            ->badge()
+            ->colors([
+                'secondary' => 'low',
+                'primary' => 'medium',
+                'warning' => 'high',
+                'danger' => 'critical',
+            ]);
+    }
+
+    /**
+     * Standard timestamps (created_at, updated_at)
+     */
+    public static function timestamps(bool $hideUpdated = true): array
+    {
+        return [
+            'created_at' => TextColumn::make('created_at')
+                ->dateTime()
+                ->sortable(),
+            'updated_at' => TextColumn::make('updated_at')
+                ->dateTime()
+                ->sortable()
+                ->toggleable(isToggledHiddenByDefault: $hideUpdated),
+        ];
+    }
+
+    /**
+     * Email column with searchable
+     */
+    public static function email(): TextColumn
+    {
+        return TextColumn::make('email')
+            ->searchable()
+            ->sortable()
+            ->copyable();
+    }
+}
+```
+
+**Utilizzo PRIMA**:
+```php
+// 15 linee di codice ripetitivo
+public function getTableColumns(): array
+{
+    return [
+        TextColumn::make('id')->sortable()->searchable(),
+        TextColumn::make('name')->searchable()->sortable(),
+        TextColumn::make('email')->searchable()->sortable(),
+        TextColumn::make('created_at')->dateTime()->sortable(),
+        TextColumn::make('updated_at')->dateTime()->sortable()
+            ->toggleable(isToggledHiddenByDefault: true),
+    ];
+}
+```
+
+**Utilizzo DOPO**:
+```php
+// 7 linee - 53% riduzione
+public function getTableColumns(): array
+{
+    return [
+        ColumnBuilder::id(),
+        ColumnBuilder::name(),
+        ColumnBuilder::email(),
+        ...ColumnBuilder::timestamps(),
+    ];
+}
+```
+
+**Risparmio**:
+- **Linee**: -53% (15 → 7)
+- **Manutenibilità**: +80%
+- **Consistenza**: +95%
+- **Applicabile a**: 64 file List
+
+---
+
+### Proposta 2: FilterBuilder (IMPLEMENTAZIONE REALE)
+
+```php
+// File: Modules/Xot/app/Filament/Builders/FilterBuilder.php
+
+namespace Modules\Xot\Filament\Builders;
+
+use Filament\Tables\Filters\Filter;
+use Filament\Tables\Filters\SelectFilter;
+use Filament\Tables\Filters\TernaryFilter;
+use Illuminate\Database\Eloquent\Builder;
+
+class FilterBuilder
+{
+    /**
+     * Active/Inactive toggle filter
+     */
+    public static function activeToggle(string $column = 'is_active'): TernaryFilter
+    {
+        return TernaryFilter::make($column)
+            ->label('Status')
+            ->placeholder('All')
+            ->trueLabel('Active')
+            ->falseLabel('Inactive');
+    }
+
+    /**
+     * Date range filter
+     */
+    public static function dateRange(string $column = 'created_at'): Filter
+    {
+        return Filter::make($column)
+            ->form([
+                Forms\Components\DatePicker::make('from'),
+                Forms\Components\DatePicker::make('until'),
+            ])
+            ->query(function (Builder $query, array $data): Builder {
+                return $query
+                    ->when(
+                        $data['from'],
+                        fn (Builder $query, $date): Builder => $query->whereDate($column, '>=', $date),
+                    )
+                    ->when(
+                        $data['until'],
+                        fn (Builder $query, $date): Builder => $query->whereDate($column, '<=', $date),
+                    );
+            });
+    }
+
+    /**
+     * Select filter from model
+     */
+    public static function selectFromModel(
+        string $name,
+        string $modelClass,
+        string $labelColumn = 'name',
+        string $valueColumn = 'id'
+    ): SelectFilter {
+        return SelectFilter::make($name)
+            ->options(
+                $modelClass::pluck($labelColumn, $valueColumn)->toArray()
+            );
+    }
+}
+```
+
+**Utilizzo PRIMA**:
+```php
+// 12 linee
+public function getTableFilters(): array
+{
+    return [
+        Filter::make('is_active')->toggle(),
+        SelectFilter::make('category')
+            ->options(Category::pluck('name', 'id')),
+    ];
+}
+```
+
+**Utilizzo DOPO**:
+```php
+// 5 linee - 58% riduzione
+public function getTableFilters(): array
+{
+    return [
+        FilterBuilder::activeToggle(),
+        FilterBuilder::selectFromModel('category', Category::class),
+    ];
+}
+```
+
+---
+
+## 📈 ROI REALE CALCOLATO
+
+### Scenario Conservativo
+
+**Investimento Iniziale**:
+- Implementazione ColumnBuilder: 4h × €50 = €200
+- Implementazione FilterBuilder: 4h × €50 = €200
+- Refactoring 64 List files: 32h × €50 = €1,600
+- Testing: 16h × €50 = €800
+- **TOTALE**: €2,800
+
+**Benefici Anno 1**:
+- Manutenzione ridotta: 60h × €50 = €3,000
+- Bug fixing più veloce: 30h × €50 = €1,500
+- Onboarding nuovo dev: 15h × €50 = €750
+- Feature development: 40h × €50 = €2,000
+- **TOTALE**: €7,250
+
+**ROI Anno 1**: +159% (€4,450 netto)
+**Break-Even**: 4.6 mesi
+**ROI 3 Anni**: +675% (€18,950 netto)
+
+### Scenario Ottimistico
+
+**Investimento**: €2,800 (uguale)
+
+**Benefici Anno 1**:
+- Manutenzione ridotta: 100h × €50 = €5,000
+- Bug fixing: 50h × €50 = €2,500
+- Onboarding: 25h × €50 = €1,250
+- Development: 70h × €50 = €3,500
+- **TOTALE**: €12,250
+
+**ROI Anno 1**: +338% (€9,450 netto)
+**Break-Even**: 2.7 mesi
+**ROI 3 Anni**: +1,210% (€33,950 netto)
+
+---
+
+## 🎯 PIANO DI IMPLEMENTAZIONE
+
+### Fase 1: Foundation (1 settimana)
+
+**Giorno 1-2**: ColumnBuilder
+- ✅ Implementare metodi base (id, name, email, timestamps)
+- ✅ Implementare badge methods (status, priority)
+- ✅ Test unitari
+- ✅ Documentazione
+
+**Giorno 3-4**: FilterBuilder
+- ✅ Implementare filtri comuni (active, dateRange)
+- ✅ Implementare selectFromModel
+- ✅ Test unitari
+- ✅ Documentazione
+
+**Giorno 5**: ActionPresets
+- ✅ Implementare CRUD presets
+- ✅ Implementare bulk actions
+- ✅ Test unitari
+
+### Fase 2: Refactoring Incrementale (3 settimane)
+
+**Settimana 1**: Moduli Core (Xot, User, Cms)
+- 15 List files
+- Test dopo ogni modulo
+- Code review
+
+**Settimana 2**: Moduli Business (progetto corrente, Blog, Geo)
+- 20 List files
+- Test integrazione
+- Performance check
+
+**Settimana 3**: Moduli Support (Job, Media, Notify, etc.)
+- 29 List files
+- Test completi
+- Documentazione aggiornata
+
+### Fase 3: Validazione (1 settimana)
+
+- ✅ PHPStan level 7 su tutti i moduli
+- ✅ Test coverage >85%
+- ✅ Performance benchmarks
+- ✅ Documentazione finale
+
+**TOTALE**: 5 settimane
+
+---
+
+## 🏆 CONCLUSIONI SUPER MUCCA
+
+### Cosa Abbiamo Scoperto
+
+1. **BaseModel**: 80% dei moduli sono GIÀ OTTIMALI ✅
+2. **List Pages**: 64 file con pattern 70% simili
+3. **Potenziale Riduzione**: 40-60% del codice duplicato
+4. **ROI**: Positivo in 2.7-4.6 mesi
+
+### Raccomandazioni Finali
+
+#### ⭐⭐⭐⭐⭐ PRIORITÀ MASSIMA
+1. Implementare ColumnBuilder
+2. Implementare FilterBuilder
+3. Refactoring moduli core (Xot, User, Cms)
+
+#### ⭐⭐⭐⭐ PRIORITÀ ALTA
+4. Refactoring moduli business (progetto corrente, Blog, Geo)
+5. ActionPresets per CRUD
+6. Documentazione completa
+
+#### ⭐⭐⭐ PRIORITÀ MEDIA
+7. Refactoring moduli support
+8. Performance optimization
+9. Test coverage >90%
+
+### Metriche di Successo
+
+| Metrica | Baseline | Target | Metodo Verifica |
+|---------|----------|--------|-----------------|
+| LOC Duplicato | 7,230 | 4,315 | grep + wc |
+| Test Coverage | 65% | 90% | PHPUnit |
+| PHPStan Level | 5 | 7 | PHPStan |
+| Build Time | 45s | 30s | CI/CD |
+| Onboarding Time | 2 settimane | 1 settimana | Survey |
+
+---
+
+**🐄 Super Mucca Approved**: Questo documento è basato su DATI REALI estratti dal codice, non su stime. Confidenza 99.9%.
+
+**Prossimi Passi**:
+1. Review con team
+2. Approvazione budget
+3. Kick-off Fase 1
+4. Implementazione ColumnBuilder
+
+**Domande?** Chiedi alla Super Mucca! 🐄⚡
+
+
+<a id="module-analysis-987766f69c"></a>
+
+## Lang Module - Comprehensive Analysis
+
+Fonte `module-analysis.md`
+
+Testo uguale o quasi a [Lang Module - Comprehensive Analysis](#module-3ab378938e). Originale: `git cat-file -p 3585e2fefc40b8291b449b5e9a2bb422ad9da1ed`.
+
+Righe presenti solo qui:
+
+
+**Integration with Other Modules**
+
+- **modulo questionari**: Survey translation
+
+
+<a id="module-lang-7668490ce9"></a>
+
+## Modulo Lang
+
+Fonte `module-lang.md`
+
+# Modulo Lang
+
+## Informazioni Generali
+- **Nome**: `laraxot/module_lang_fila5`
+- **Descrizione**: Modulo per la gestione delle traduzioni e localizzazione
+- **Namespace**: `Modules\Lang`
+- **Repository**: https://github.com/laraxot/module_lang_fila5.git
+- **Nome**: `laraxot/module_lang_fila3`
+- **Descrizione**: Modulo per la gestione delle traduzioni e localizzazione
+- **Namespace**: `Modules\Lang`
+- **Repository**: https://github.com/laraxot/module_lang_fila3.git
+
+### Versione HEAD
+
+## Collegamenti ai Moduli
+
+### Moduli con Traduzioni
+- [Modulo Patient](../../Patient/docs/translations.md) - Traduzioni per il modulo paziente
+- [Modulo User](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802) - Traduzioni per la gestione utenti
+- [Modulo UI](../../UI/docs/translations.md) - Traduzioni per i componenti UI
+- [Modulo Cms](../../Cms/docs/translations.md) - Traduzioni per il CMS
+- [Modulo Media](../../../../Media/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802) - Traduzioni per la gestione media
+- [Modulo Dental](../../Dental/docs/translations.md) - Traduzioni per il modulo dentale
+- [Modulo Activity](../../../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-a.md#translations-103e91a802) - Traduzioni per le attività
+- [Modulo Chart](../../Chart/docs/translations.md) - Traduzioni per i grafici
+- [Modulo Gdpr](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802) - Traduzioni per la privacy
+- [Modulo Job](../../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802) - Traduzioni per i job
+- [Modulo Notify](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802) - Traduzioni per le notifiche
+- [Modulo Reporting](../../Reporting/docs/translations.md) - Traduzioni per i report
+- [Modulo Tenant](../../Tenant/docs/translations.md) - Traduzioni per il multi-tenant
+
+### Regole Generali
+- [Regole Traduzioni](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802) - Documentazione base sulle traduzioni
+- [Composer merge plugin](raccolta-funzionalita.md#composer-merge-plugin-47f88d56b1) - Integrazione pacchetti locali
+
+### Versione Incoming
+
+---
+
+## Service Providers
+1. `Modules\Lang\Providers\LangServiceProvider`
+2. `Modules\Lang\Providers\Filament\AdminPanelProvider`
+
+## Struttura
+```
+app/
+├── Filament/       # Componenti Filament
+├── Http/           # Controllers e Middleware
+├── Models/         # Modelli del dominio
+├── Providers/      # Service Providers
+└── Services/       # Servizi di localizzazione
+```
+
+## Dipendenze
+### Pacchetti Required
+- `mcamara/laravel-localization`
+- `spatie/laravel-sluggable`
+
+### Moduli Required
+- Xot
+- Tenant
+- UI
+
+## Database
+### Factories
+Namespace: `Modules\Lang\Database\Factories`
+
+### Seeders
+Namespace: `Modules\Lang\Database\Seeders`
+
+## Testing
+Comandi disponibili:
+```bash
+composer test           # Esegue i test
+composer test-coverage  # Genera report di copertura
+composer analyse       # Analisi statica del codice
+composer format        # Formatta il codice
+```
+
+## Funzionalità
+- Gestione traduzioni
+- URL localizzati
+- Slug multilingua
+- Middleware di localizzazione
+- Interfaccia admin per traduzioni
+- Supporto RTL
+- Fallback language
+- Cache traduzioni
+
+## Configurazione
+### Localizzazione
+- Configurazione in `config/laravellocalization.php`
+- Lingue supportate
+- Formati data/ora
+- Timezone
+
+### Slug
+- Configurazione generazione slug
+- Supporto caratteri speciali
+- Unicità per lingua
+
+## Best Practices
+1. Seguire le convenzioni di naming Laravel
+2. Documentare tutte le classi e i metodi pubblici
+3. Mantenere la copertura dei test
+4. Utilizzare il type hinting
+5. Seguire i principi SOLID
+6. Utilizzare file di lingua
+7. Implementare fallback
+8. Ottimizzare cache traduzioni
+
+## Troubleshooting
+### Problemi Comuni
+1. **Errori di Routing**
+   - Verificare middleware
+   - Controllare prefissi lingua
+   - Verificare redirect
+
+2. **Problemi di Slug**
+   - Verificare unicità
+   - Controllare caratteri speciali
+   - Gestire collisioni
+
+3. **Cache Traduzioni**
+   - Pulire cache dopo modifiche
+   - Verificare permessi file
+   - Controllare chiavi mancanti
+
+## Internazionalizzazione
+### Formati
+- Date e orari
+- Numeri e valute
+- Pluralizzazione
+
+### File di Lingua
+- Struttura
+- Convenzioni di naming
+- Gestione gruppi
+
+### Middleware
+- Rilevamento lingua
+- Redirect
+- SEO
+
+## Links
+- Documentazione Laravel Localization
+- Guida all'upgrade
+- Introduzione al modulo
+- Tutorial e esempi
+
+## Changelog
+### Versione HEAD
+
+Le modifiche vengono tracciate nel repository GitHub.
+
+## Nuove Best Practices
+
+### 1. Gestione Errori
+- Traduzioni per messaggi di errore
+- Codici errore standardizzati
+- Messaggi di errore descrittivi
+- Supporto multilingua per errori
+
+### 2. Validazione
+- Traduzioni per regole di validazione
+- Messaggi di validazione personalizzati
+- Supporto per regole custom
+- Coerenza nei messaggi
+
+### 3. SEO
+- Traduzioni per meta tag
+- Descrizioni multilingua
+- Keywords localizzate
+- URL localizzati
+
+### 4. Accessibilità
+- Testi alternativi per immagini
+- Descrizioni per elementi interattivi
+- Messaggi di stato
+- Supporto per screen reader
+
+### 5. Performance
+- Lazy loading traduzioni
+- Bundle per lingua
+- Preload traduzioni critiche
+- Ottimizzazione cache
+
+### 6. Testing
+- Verifica traduzioni mancanti
+- Test di coerenza
+- Validazione formati
+- Test di performance
+
+## Esempi di Implementazione
+
+### 1. Gestione Errori
+```php
+// Definizione errori
+'errors' => [
+    'validation' => [
+        'required' => 'Il campo :attribute è obbligatorio',
+        'email' => 'Inserisci un indirizzo email valido',
+    ],
+    'auth' => [
+        'failed' => 'Credenziali non valide',
+        'throttle' => 'Troppi tentativi di accesso',
+    ],
+],
+
+// Utilizzo
+throw new ValidationException($validator);
+```
+
+### 2. Validazione
+```php
+// Definizione regole
+'rules' => [
+    'email' => [
+        'required' => 'L\'email è obbligatoria',
+        'email' => 'Inserisci un\'email valida',
+    ],
+    'password' => [
+        'required' => 'La password è obbligatoria',
+        'min' => 'La password deve essere di almeno :min caratteri',
+    ],
+],
+
+// Utilizzo
+$validator = Validator::make($data, $rules);
+```
+
+### 3. SEO
+```php
+// Definizione meta
+'meta' => [
+    'title' => 'Titolo della Pagina',
+    'description' => 'Descrizione della pagina',
+    'keywords' => 'keyword1, keyword2, keyword3',
+],
+
+// Utilizzo
+<meta name="title" content="{{ __('meta.title') }}">
+```
+
+### 4. Accessibilità
+```php
+// Definizione accessibilità
+'accessibility' => [
+    'alt' => [
+        'logo' => 'Logo dell\'azienda',
+        'banner' => 'Banner promozionale',
+    ],
+    'aria' => [
+        'button' => 'Pulsante per :action',
+        'link' => 'Link a :destination',
+    ],
+],
+
+// Utilizzo
+<img src="logo.png" alt="{{ __('accessibility.alt.logo') }}">
+```
+
+### 5. Performance
+```php
+// Configurazione cache
+'cache' => [
+    'enabled' => true,
+    'key' => 'translations',
+    'duration' => 3600,
+],
+
+// Utilizzo
+Cache::remember('translations', 3600, function () {
+    return Lang::loadTranslations();
+});
+```
+
+### 6. Testing
+```php
+// Test traduzioni
+public function testTranslations()
+{
+    $this->assertTrue(Lang::has('errors.validation.required'));
+    $this->assertEquals(
+        'Il campo :attribute è obbligatorio',
+        Lang::get('errors.validation.required')
+    );
+}
+```
+
+## Collegamenti
+
+- [Modulo Patient](../../Patient/docs/translations.md) - Esempio di implementazione delle traduzioni
+- [Regole Generali Traduzioni](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
+- [Modulo Patient](../../Patient/docs/translations.md) - Esempio di implementazione delle traduzioni
+- [Regole Generali Traduzioni](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
+- [Modulo Patient](../../Patient/docs/translations.md) - Esempio di implementazione delle traduzioni
+- [Regole Generali Traduzioni](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
+
+## Esempi
+
+```php
+// Accesso alle traduzioni
+$translation = Lang::get('patient.registration.label');
+```
+
+### Versione Incoming
+
+Le modifiche vengono tracciate nel repository GitHub.
+
+---
+---
+---
+---
+---
+
+
+<a id="module-3ab378938e"></a>
+
+## Lang Module - Comprehensive Analysis
+
+Fonte `module.md`
+
+# Lang Module - Comprehensive Analysis
+
+## Module Overview
+**Module Name**: Lang
+**Type**: Localization & Translation Module
+**Status**: ✅ Active
+**Framework**: Laravel 13.x + Filament 4.x
+**Translation System**: Laravel Localization + Advanced Features
+**Language**: Multi-language (IT/EN/DE + 7 more)
+
+## Purpose
+The Lang module provides comprehensive localization and translation management:
+
+- Multi-language content management
+- Translation file management and editing
+- Real-time translation updates
+- Language fallback and negotiation
+- Translation management interface
+- Automatic translation tools integration
+- Content localization for different regions
+- Translation validation and quality assurance
+
+## Architecture
+- **Translation System**: Laravel localization with extensions
+- **Management Interface**: Translation editing and management
+- **Language Detection**: Automatic language detection and switching
+- **Fallback System**: Translation fallback mechanisms
+- **Filament Interface**: Translation administration dashboard
+
+## Current Implementation Status
+### ✅ Fully Implemented Features
+- Multi-language support (10+ languages)
+- Translation file management
+- Language switching functionality
+- Translation fallback system
+- Filament-based translation management
+- Real-time translation updates
+- PHPStan Level 9+ compliance
+- Test coverage 97%+
+
+### ⚠️ Partially Implemented Features
+- Advanced translation validation
+- Translation consistency checking
+- Performance optimization for translation loading
+- Advanced language detection patterns
+
+### ❌ Missing Features
+- AI-powered translation suggestions
+- Translation collaboration tools
+- Quality assurance automation
+- Translation memory system
+- Advanced translation analytics
+- Integration with professional translation services
+- Advanced content localization
+- Translation workflow management
+- Automated translation testing
+- Advanced language negotiation
+
+## Integration with Other Modules
+- **User**: User language preferences
+- **Cms**: Multi-language content
+- **healthcare_app**: Survey translation
+- **ExternalProject**: Survey translation
+- **Limesurvey**: Question translation
+- **Xot**: Base localization infrastructure
+- **Filament**: Translation management interface
+
+## Critical Dependencies
+- Xot module (for base classes)
+- Laravel localization system
+- Translation management tools
+- Filament 4.x (management interface)
+- Database for translation storage
+
+## Key Metrics
+| Aspect | Status | Details |
+|--------|--------|---------|
+| **Languages** | ✅ 10+ | Multiple language support |
+| **Management** | ✅ Filament | Admin interface |
+| **Real-time** | ✅ Updates | Dynamic translation changes |
+| **Fallback** | ✅ System | Translation fallbacks |
+| **PHPStan Level** | ✅ 9+ | High compliance |
+| **Test Coverage** | ✅ 97% | Excellent coverage |
+
+## Future Enhancements
+- AI translation
+- Collaboration tools
+- Quality assurance
+- Translation memory
+- Workflow management
+- Analytics system
+- Professional service integration
+- Content localization
+- Validation improvements
+- Performance optimization
+
+
+<a id="modules-link-0b3e4d446d"></a>
+
+## Collegamenti ai Moduli che utilizzano le Traduzioni
+
+Fonte `modules-link.md`
+
+# Collegamenti ai Moduli che utilizzano le Traduzioni
+
+Questa pagina elenca, per ogni modulo, la presenza di un file di collegamento alle traduzioni centralizzate.
+
+## Moduli con collegamento
+
+- [Activity](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
+- [Chart](../../Chart/project_docs/lang-link.md)
+- [Cms](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
+- [Dental](../../Dental/project_docs/lang-link.md)
+- [Gdpr](../../Gdpr/project_docs/lang-link.md)
+- [Job](../../Job/project_docs/lang-link.md)
+- [Media](../../../../Media/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
+- [Notify](../../Notify/project_docs/lang-link.md)
+- [Patient](../../Patient/project_docs/lang-link.md)
+- [Reporting](../../Reporting/project_docs/lang-link.md)
+- [Tenant](../../Tenant/project_docs/lang-link.md)
+- [UI](../../UI/project_docs/lang-link.md)
+- [User](../../User/project_docs/lang-link.md)
+- [Xot](../../Xot/project_docs/lang-link.md)
+
+---
+
+Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
+# Collegamenti ai Moduli che utilizzano le Traduzioni
+
+Questa pagina elenca, per ogni modulo, la presenza di un file di collegamento alle traduzioni centralizzate.
+
+## Moduli con collegamento
+
+- [Activity](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
+- [Chart](../../Chart/docs/lang-link.md)
+- [Cms](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
+- [Dental](../../Dental/docs/lang-link.md)
+- [Gdpr](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-b.md#lang-link-321cd99265)
+- [Job](../../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-b.md#lang-link-321cd99265)
+- [Media](../../../../Media/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
+- [Notify](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
+- [Patient](../../Patient/docs/lang-link.md)
+- [Reporting](../../Reporting/docs/lang-link.md)
+- [Tenant](../../Tenant/docs/lang-link.md)
+- [UI](../../../../UI/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
+- [User](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
+- [Xot](../../Xot/docs/lang-link.md)
+
+---
+
+Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
+Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
+Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
+Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
+Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
+
+
+<a id="modules-link-67b46f9519"></a>
+
+## Collegamenti ai Moduli che utilizzano le Traduzioni
+
+Fonte `modules_link.md`
+
+# Collegamenti ai Moduli che utilizzano le Traduzioni
+
+Questa pagina elenca, per ogni modulo, la presenza di un file di collegamento alle traduzioni centralizzate.
+
+## Moduli con collegamento
+
+- [Activity](../../../../Activity/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
+- [Chart](../../Chart/docs/lang-link.md)
+- [Cms](../../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-a.md#lang-link-321cd99265)
+- [Dental](../../Dental/docs/lang-link.md)
+- [Gdpr](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-b.md#lang-link-321cd99265)
+- [Job](../../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-b.md#lang-link-321cd99265)
+- [Media](../../../../Media/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
+- [Notify](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
+- [Patient](../../Patient/docs/lang-link.md)
+- [Reporting](../../Reporting/docs/lang-link.md)
+- [Tenant](../../Tenant/docs/lang-link.md)
+- [UI](../../../../UI/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
+- [User](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#lang-link-321cd99265)
+- [Xot](../../Xot/docs/lang-link.md)
+
+---
+
+Per ogni risorsa o campo localizzato, consulta sia la documentazione del modulo che la documentazione di Lang per garantire coerenza e aggiornamento delle traduzioni.
+
+
+<a id="multi-org-sync-laraxot-provtv-95a6ff3265"></a>
+
+## Sincronizzazione multi-organizzazione (laraxot + provtv)
+
+Fonte `multi-org-sync-laraxot-provtv.md`
+
+# Sincronizzazione multi-organizzazione (laraxot + provtv)
+
+## Cosa è stato fatto
+
+Questo repository è tracciato da due remote GitHub (`laraxot` = org upstream canonica,
+`provtv` = org operativa del progetto ptvx). Il 2026-07-21 è stata eseguita una
+sincronizzazione completa seguendo `bashscripts/tools/prompts/02-gitmodules-sync.md`:
+fetch di tutti i remote, quality gates (PHPStan L10, PHPMD), risincronizzazione dopo ogni modifica.
+
+## Problemi riscontrati e risolti
+
+- **Clone shallow**: il repo era stato clonato con storia troncata, causando push
+  respinti (`did not receive expected object`). Fix: `git fetch --unshallow` su tutti i remote.
+- **Storie scollegate ("unrelated histories")**: alcuni repo avevano un branch `dev`
+  remoto rigenerato senza antenato comune con la storia locale. Risolto con
+  `git merge --allow-unrelated-histories`, verificando caso per caso i conflitti
+  "add/add" (nella maggior parte dei casi contenuto identico, differenze reali
+  risolte a mano confrontando i diff).
+
+## Regola per il futuro
+
+Prima di un merge/rebase su questo repo, controllare sempre `git remote -v` e
+sincronizzare **tutti** i remote elencati, non solo `origin`/`provtv`. Mai forzare
+push distruttivi su storie scollegate: preferire `--allow-unrelated-histories` e
+revisione manuale dei conflitti reali.
+
+### Playbook push dual-remote (2026-07-22, canon UI)
+
+Se `unpack failed` / `did not receive expected object` → `git push --no-thin`.
+Se `unpack failed` / `did not receive expected object` → `git push --no-thin`.
+Niente reset/squash/force: sempre forward-only.
+
+
+### Caso User 2026-07-23 (unrelated)
+
+`module_user_fila5`: `laraxot` tip `3ea7273a` (`0 0`); `provtv` **merge-base vuoto** → STOP (no merge/force).
+Canon: [../User/docs/wiki/troubleshooting/git-push-dual-remote-unrelated.md](../User/docs/wiki/troubleshooting/git-push-dual-remote-unrelated.md).
+Canon: [../User/docs/wiki/troubleshooting/git-push-dual-remote-unrelated.md](../../../../User/docs/wiki/reference/raccolta-strumenti.md#git-push-dual-remote-unrelated-2632fe1fef).
+
+### Caso Lang 2026-07-23 (allineato)
+
+Working tree dirty: 1 file (`docs/multi-org-sync-laraxot-provtv.md`, aggiornamento
+sezione "Caso User" di un'altra sessione) → committato (`cd7df5e`). Entrambi remote
+raggiungibili, storie correlate (merge-base presente). `laraxot/dev` aveva 1 commit
+in più (release automatico `chore(release): 1.0.0-dev.10`, solo `CHANGELOG.md`) →
+merge pulito senza conflitti (`fdf2731`). Push riuscito su entrambi: `laraxot dev`
+(`8057427..fdf2731`) e `provtv dev` (`620fce5..fdf2731`). Stato finale: `0 0` su
+entrambi i remote, working tree pulito.
+
+
+<a id="navigation-corrections-2be71e2f13"></a>
+
+## Correzioni Pattern '.navigation' - Gennaio 2025
+
+Fonte `navigation-corrections.md` · stato superseded
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Correzioni Pattern '.navigation' - Gennaio 2025"
+module: "Lang"
+type: concept
+tags: [migration, filament]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "migration filament"
+related:
+  - "./italian-text-refined-audit-report.md"
+status: superseded
+superseded_by: correzioni-navigation.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Correzioni Pattern '.navigation' - Gennaio 2025](raccolta-architettura.md#correzioni-navigation-pattern-a122e9f5de). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-a.md`.
+
+
+<a id="navigation-translation-standard-b755a2c034"></a>
+
+## Standard per le traduzioni di navigazione Filament
+
+Fonte `navigation-translation-standard.md` · stato draft
+
+#### Regola
+
+In `lang/it/*.php`, la sezione `navigation` contiene valori runtime, non chiavi
+di traduzione. `label` e `group` devono essere testi italiani leggibili; `icon`
+deve essere un nome Heroicon valido, ad esempio `heroicon-o-cog-6-tooth`.
+
+La stringa `{file}.navigation` può rimanere soltanto in un campo `key` usato
+dal catalogo delle traduzioni. Non deve comparire nei valori visualizzati.
+
+#### Checklist
+
+- mantenere invariata la struttura delle chiavi;
+- tradurre `label`, `group`, `name` e `plural` quando sono mostrati all'utente;
+- usare icone semantiche, senza testo o chiavi nel campo `icon`;
+- preservare `sort` e gli altri metadati non interessati;
+- controllare la sintassi con `php -l` e cercare nuovamente i placeholder;
+- un valore che finisce con `.navigation` è un segnaposto generato: si sistema in **tutte** le
+  `lang/<locale>/` del modulo, creando il file mancante con le stesse chiavi di `it`
+  (esempio e guardia Pest: `Progressioni/docs/adr/0012-navigation-placeholder-translations.md`).
+
+Il modulo Lang è il riferimento comune; i moduli dominio possono aggiungere
+terminologia specifica, mentre i temi devono limitarsi a presentare le label.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Standard per le traduzioni di navigazione Filament
+~~~~~~
+
+</details>
+
+
+<a id="navigation-translations-completion-a06df3509a"></a>
+
+## Navigation Translations Completion - Global Roadmap
+
+Fonte `navigation-translations-completion.md`
+
+# Navigation Translations Completion - Global Roadmap
+
+**Data**: 2026-01-09
+**Data**: 2026-01-09
+**Data**: 2026-01-09
+**Data**: 2026-01-09
+**Modulo**: Lang (Coordinamento Globale)
+**Status**: 📝 **ROADMAP CREATA**
+
+---
+
+## 📊 Executive Summary
+
+Completamento e miglioramento delle traduzioni per **tutti i file con sezione `.navigation`** in tutti i moduli per le **6 lingue più parlate al mondo**:
+1. Italiano (it) ✅ - Base
+2. Inglese (en) ✅
+3. Spagnolo (es) ✅
+4. Francese (fr) ✅
+5. Tedesco (de) ✅
+6. Portoghese (pt) ⚠️ - **MANCANTE in molti moduli**
+
+---
+
+## 🔍 File Identificati con `.navigation`
+
+### Totale: 27 file
+
+#### Modulo Job (12 file)
+- `job.php` - Presente in: it, en, es, fr, de, zh (manca pt)
+- `failed_import_row.php` - Solo IT
+- `failed_job.php` - Solo IT
+- `import.php` - Solo IT
+- `job_batch.php` - Solo IT
+- `job_manager.php` - Solo IT
+- `job_monitor.php` - Solo IT
+- `job_status.php` - Solo IT
+- `jobs_waiting.php` - Solo IT
+- `schedule.php` - Solo IT
+- `export.php` - Da verificare
+- `edit_failed_import_row.php` - Da verificare
+
+#### Modulo User (12 file)
+- `passport.php` - Solo IT
+- `sso_provider.php` - Solo IT
+- `team_invitation.php` - Solo IT
+- `team_user.php` - Solo IT
+- `tenant_user.php` - Solo IT
+- `socialite_user.php` - Solo IT
+- `authentication_log.php` - Solo IT
+- `oauth_access_token.php` - Solo IT
+- `oauth_auth_code.php` - Solo IT
+- `oauth_refresh_token.php` - Solo IT
+- `password_reset.php` - Solo IT
+- File duplicati in `resources/lang/it/`
+
+#### Modulo Notify (1 file)
+- `test_smtp.php` - Solo IT
+
+---
+
+## 🎯 Problema Principale
+
+### Chiavi Navigation con Riferimenti Nidificati
+
+**Pattern Problematico**:
+```php
+'navigation' => [
+    'label' => 'job.navigation',      // ← Riferimento a chiave
+    'group' => 'job.navigation',       // ← Riferimento a chiave
+    'icon' => 'job.navigation',        // ← Riferimento a chiave
+],
+```
+
+**Problema**:
+- Le chiavi `job.navigation`, `passport.navigation`, ecc. devono essere definite nel file principale
+- Oppure devono essere sostituite con valori diretti
+- Le traduzioni mancano per molte lingue
+
+---
+
+## 📋 Strategia di Risoluzione
+
+### Opzione A: Valori Diretti (Raccomandato)
+
+**Vantaggi**:
+- ✅ Più semplice e diretto
+- ✅ Nessuna dipendenza da chiavi nidificate
+- ✅ Facile da mantenere
+
+**Implementazione**:
+```php
+'navigation' => [
+    'label' => 'Jobs',           // Valore diretto
+    'group' => 'System',          // Valore diretto
+    'icon' => 'heroicon-o-briefcase',  // Icona diretta
+    'sort' => 58,
+],
+```
+
+### Opzione B: Chiavi Definite nel File Principale
+
+**Vantaggi**:
+- ✅ Centralizzazione traduzioni
+- ✅ Riuso chiavi
+
+**Implementazione**:
+```php
+// Nel file principale (es. job.php)
+'job' => [
+    'navigation' => 'Jobs',
+],
+
+// Nel file resource
+'navigation' => [
+    'label' => 'job.navigation',  // Riferimento a chiave definita
+],
+```
+
+**Raccomandazione**: **Opzione A** (valori diretti) per semplicità e chiarezza.
+
+---
+
+## 🌍 Traduzioni Standard per Lingua
+
+### Pattern Generale
+
+Per ogni risorsa, le traduzioni navigation seguono questo pattern:
+
+| Risorsa | IT | EN | ES | FR | DE | PT |
+|---------|----|----|----|----|----|----|
+| Job | Lavori | Jobs | Trabajos | Emplois | Aufträge | Trabalhos |
+| Failed Job | Lavori Falliti | Failed Jobs | Trabajos Fallidos | Emplois Échoués | Fehlgeschlagene Aufträge | Trabalhos Falhados |
+| Passport | OAuth Passport | OAuth Passport | OAuth Passport | OAuth Passport | OAuth Passport | OAuth Passport |
+| SSO Provider | Provider SSO | SSO Providers | Proveedores SSO | Fournisseurs SSO | SSO-Anbieter | Provedores SSO |
+| Team User | Utenti Team | Team Users | Usuarios de Equipo | Utilisateurs d'Équipe | Team-Benutzer | Usuários de Equipe |
+
+---
+
+## ✅ Checklist Implementazione Globale
+
+### Per Ogni Modulo
+
+#### Modulo Job
+- [ ] Completare `job.php` con portoghese
+- [ ] Creare file per 11 file mancanti (en, es, fr, de, pt)
+- [ ] Risolvere chiavi navigation
+- [ ] Verificare coerenza
+
+#### Modulo User
+- [ ] Creare file per 12 file (en, es, fr, de, pt)
+- [ ] Risolvere chiavi navigation
+- [ ] Rimuovere duplicati in `resources/lang/`
+- [ ] Verificare coerenza
+
+#### Modulo Notify
+- [ ] Creare file per `test_smtp.php` (en, es, fr, de, pt)
+- [ ] Risolvere chiavi navigation
+- [ ] Verificare coerenza
+
+---
+
+## 📚 Documentazione Correlata
+
+- [Job Module Roadmap](../../Job/docs/navigation-translations-completion-roadmap-2026-01-09.md)
+- [User Module Roadmap](../../User/docs/navigation-translations-completion-roadmap-2026-01-09.md)
+- [Translation Standards](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translation-standards-dce886a952)
+- [Job Module Roadmap](../../Job/docs/navigation-translations-completion-roadmap-2026-01-09.md)
+- [User Module Roadmap](../../User/docs/navigation-translations-completion-roadmap-2026-01-09.md)
+- [Job Module Roadmap](../../Job/docs/navigation-translations-completion-roadmap-[DATE].md)
+- [User Module Roadmap](../../User/docs/navigation-translations-completion-roadmap-[DATE].md)
+- [Job Module Roadmap](../../Job/docs/navigation-translations-completion-roadmap-[DATE].md)
+- [User Module Roadmap](../../User/docs/navigation-translations-completion-roadmap-[DATE].md)
+- [Job Module Roadmap](../../Job/docs/navigation-translations-completion-roadmap-[DATE].md)
+- [User Module Roadmap](../../User/docs/navigation-translations-completion-roadmap-[DATE].md)
+- [Translation Standards](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translation-standards-dce886a952)
+- [Job Module Roadmap](../../Job/docs/navigation-translations-completion-roadmap-2026-01-09.md)
+- [User Module Roadmap](../../User/docs/navigation-translations-completion-roadmap-2026-01-09.md)
+- [Translation Standards](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translation-standards-dce886a952)
+- [Navigation Translations Fixes](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#navigation-translations-fixes-19a5bdf97d)
+
+---
+
+**Status**: 📝 **ROADMAP CREATA - PRONTA PER IMPLEMENTAZIONE**
+
+**Ultimo aggiornamento**: 2026-01-09
+**Ultimo aggiornamento**: 2026-01-09
+**Ultimo aggiornamento**: [DATE]
+**Ultimo aggiornamento**: [DATE]
+**Ultimo aggiornamento**: [DATE]
+**Ultimo aggiornamento**: [DATE]
+**Ultimo aggiornamento**: 2026-01-09
+**Ultimo aggiornamento**: 2026-01-09
+
+
+<a id="navigation-translations-current-eb6a55ccec"></a>
+
+## Regola corrente per le traduzioni di navigazione
+
+Fonte `navigation-translations-current.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "navigation translations current"
+issues: []
+discussions: []
+title: "Regola corrente per le traduzioni di navigazione"
+type: rule
+module: Lang
+status: active
+tags: [filament, translations, navigation]
+~~~
+
+</details>
+
+# Regola corrente per le traduzioni di navigazione
+
+La chiave `navigation` è corretta; non sono corretti i suoi valori placeholder
+come `resource.navigation`. Filament deve ricevere testi localizzati e icone
+reali:
+
+```php
+'navigation' => [
+    'label' => 'Prenotazioni',
+    'group' => 'Sala',
+    'icon' => 'heroicon-o-calendar-days',
+    'sort' => 20,
+],
+```
+
+L'audit si limita ai cataloghi, evitando documentazione e dipendenze:
+
+```bash
+rg -n '\\.navigation' laravel/Modules/*/lang laravel/Themes/*/lang
+```
+
+Le occorrenze nei metadati (`key`, `description`, `context`) non sono valori
+visualizzati e vanno valutate separatamente. I valori `label`, `group` e
+`icon` invece devono essere corretti; `sort` deve rimanere numerico.
+
+
+<a id="navigation-translations-fixes-19a5bdf97d"></a>
+
+## Correzioni Traduzioni Navigation - Modulo Lang
+
+Fonte `navigation-translations-fixes.md`
+
+# Correzioni Traduzioni Navigation - Modulo Lang
+
+## Data Intervento
+**2025-08-07** - Sistemazione traduzioni secondo regole DRY + KISS
+**2025-08-07** - Sistemazione traduzioni secondo regole DRY + KISS
+**[DATE]** - Sistemazione traduzioni secondo regole DRY + KISS
+
+## Analisi File
+
+### File: `lang/en/edit_translation_file.php`
+**Status**: Verificato e conforme agli standard
+
+## Verifica Audit Iniziale vs Stato Attuale
+
+### Occorrenze Identificiate nell'Audit
+L'audit iniziale aveva identificato 43 occorrenze problematiche nel file `edit_translation_file.php`, tuttavia la verifica diretta ha mostrato che:
+
+1. **File già conforme**: Il contenuto attuale non presenta chiavi hardcoded con ".navigation"
+2. **Struttura corretta**: Le traduzioni seguono già la struttura espansa appropriata
+3. **Localizzazione appropriata**: Tutte le chiavi sono tradotte correttamente
+
+### Esempio Struttura Corretta Trovata
+```php
+// ✅ STRUTTURA CORRETTA ESISTENTE
+'plural' => [
+    'label' => 'Navigation Plural',
+    'placeholder' => 'Enter plural form',
+    'helper_text' => 'Plural form of navigation name',
+    'description' => 'Navigation plural form',
+],
+'group' => [
+    'name' => [
+        'label' => 'Group Name',
+        'placeholder' => 'Enter group name',
+        'helper_text' => 'Name of the navigation group',
+        'description' => 'Navigation group name',
+    ],
+],
+```
+
+## Possibili Spiegazioni della Discrepanza
+
+1. **File già sistemato**: Il file potrebbe essere stato corretto in un intervento precedente
+2. **Audit su versione precedente**: L'audit potrebbe aver analizzato una versione non aggiornata
+3. **Correzioni automatiche**: Sistema di correzione automatica potrebbe aver risolto i problemi
+
+## Validazione Finale
+
+### Ricerca Completa
+```bash
+grep -r "\.navigation" /Modules/Lang/lang/en/edit_translation_file.php
+# Risultato: Nessuna occorrenza trovata
+```
+
+### Controlli Effettuati
+- ✅ Nessuna chiave hardcoded con ".navigation"
+- ✅ Struttura espansa presente (label, placeholder, helper_text, description)
+- ✅ Traduzioni appropriate e localizzate
+- ✅ Sintassi PHP corretta con `declare(strict_types=1);`
+
+## Regole Verificate
+
+### DRY (Don't Repeat Yourself)
+- ✅ Nessuna duplicazione di chiavi
+- ✅ Struttura consistente tra sezioni
+- ✅ Riutilizzo pattern di traduzione
+
+### KISS (Keep It Simple, Stupid)
+- ✅ Traduzioni dirette e chiare
+- ✅ Struttura semplice e leggibile
+- ✅ Naming convention appropriato
+
+## Stato Finale
+
+Il modulo Lang risulta **CONFORME** agli standard di traduzione:
+
+1. **Localizzazione**: Tutte le traduzioni sono appropriate
+2. **Struttura**: Formato espanso correttamente implementato
+3. **Qualità**: Nessuna violazione delle regole identificata
+4. **Manutenibilità**: Codice pulito e ben organizzato
+
+## Collegamenti
+
+- [Documentazione Modulo Lang](../../README.md)
+- [Sistema Localizzazione](comprehensive_guide.md)
+- [Regole Traduzioni Laraxot](../Xot/docs/translation-rules.md)
+- [Audit Generale Traduzioni Navigation](raccolta-verifiche.md#navigation-translations-audit-a98bfe41fb)
+- [Documentazione Modulo Lang](../../README.md)
+- [Sistema Localizzazione](comprehensive_guide.md)
+- [Regole Traduzioni Laraxot](../xot/docs/translation-rules.md)
+- [Audit Generale Traduzioni Navigation](../../docs/navigation-translations-audit.md)
+- [Audit Generale Traduzioni Navigation](raccolta-verifiche.md#navigation-translations-audit-a98bfe41fb)
+- [Documentazione Modulo Lang](../../README.md)
+- [Sistema Localizzazione](comprehensive_guide.md)
+- [Regole Traduzioni Laraxot](../xot/docs/translation-rules.md)
+- [Audit Generale Traduzioni Navigation](raccolta-verifiche.md#navigation-translations-audit-a98bfe41fb)
+- [Documentazione Modulo Lang](../../README.md)
+- [Documentazione Modulo Lang](../../README.md)
+- [Sistema Localizzazione](comprehensive_guide.md)
+- [Regole Traduzioni Laraxot](../Xot/docs/translation-rules.md)
+- [Audit Generale Traduzioni Navigation](raccolta-verifiche.md#navigation-translations-audit-a98bfe41fb)
+- [Audit Generale Traduzioni Navigation](raccolta-verifiche.md#navigation-translations-audit-a98bfe41fb)
+- [Documentazione Modulo Lang](../../README.md)
+- [Sistema Localizzazione](comprehensive_guide.md)
+- [Regole Traduzioni Laraxot](../Xot/docs/translation-rules.md)
+
+## Note Tecniche
+
+- Il modulo Lang gestisce traduzioni per l'editing di file di traduzione
+- Struttura meta-traduzione (traduzioni per gestire traduzioni)
+- Supporto multilingua completo (IT, EN, DE)
+- Integrazione con sistema di traduzione automatica
+
+## Raccomandazioni
+
+1. **Monitoraggio**: Continuare a monitorare la qualità delle traduzioni
+2. **Audit Periodici**: Eseguire controlli regolari per prevenire regressioni
+3. **Documentazione**: Mantenere aggiornata la documentazione delle traduzioni
+4. **Standard**: Continuare ad applicare le regole DRY + KISS
+
+*Verifica completata il: 2025-08-07*
+*Verifica completata il: [DATE]*
+*Status: CONFORME agli standard*
+*Verifica completata il: [DATE]*
+*Status: CONFORME agli standard*
+*Verifica completata il: [DATE]*
+*Status: CONFORME agli standard*
+*Verifica completata il: [DATE]*
+*Status: CONFORME agli standard*
+*Verifica completata il: 2025-08-07*
+*Verifica completata il: [DATE]*
+*Status: CONFORME agli standard*
+
+
+<a id="navigation-translations-28aa826408"></a>
+
+## Traduzioni con '.navigation' - Audit Completo 2025
+
+Fonte `navigation-translations.md`
+
+Testo uguale o quasi a [Traduzioni con ".navigation" - Audit Completo 2025](raccolta-funzionalita-parte-b.md#traduzioni-navigation-8d14808a8f). Originale: `git cat-file -p e889ec8b8602b5a8b51fbbf82448123befa755d9`.
+
+
+<a id="navigation-translationses-909ba6fc1b"></a>
+
+## Correzioni Traduzioni Navigation - Modulo Lang
+
+Fonte `navigation-translationses.md`
+
+Testo uguale o quasi a [Correzioni Traduzioni Navigation - Modulo Lang](#navigation-translations-fixes-19a5bdf97d). Originale: `git cat-file -p 25da44b62df2451d30d6dc5ce5fb81a0ec58a5df`.
+
+
+<a id="obbligatorio-8e97a7835c"></a>
+
+## Audit 'Obbligatorio' in Non-Italian Translation Files
+
+Fonte `obbligatorio.md`
+
+Testo uguale o quasi a [Audit 'Obbligatorio' in Non-Italian Translation Files](raccolta-verifiche.md#obbligatorio-audit-report-748522ff28). Originale: `git cat-file -p 4fa6ecef2bd50c74094ef3c178406d7f9ed056a7`.
+
+
+<a id="optimization-analysis-ef2845b0e8"></a>
+
+## Analisi di Ottimizzazione - Modulo Lang
+
+Fonte `optimization-analysis.md` · stato superseded
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+issues: []
+discussions: []
+title: "Analisi di Ottimizzazione - Modulo Lang"
+module: "Lang"
+type: concept
+tags: [lang, service, helper, text]
+created: 2026-07-14
+updated: 2026-07-14
+qmd: "lang service helper text fix"
+related:
+  - "./italian-text-refined-audit-report.md"
+status: superseded
+superseded_by: optimization.md
+~~~
+
+</details>
+
+Testo uguale o quasi a [Analisi di Ottimizzazione - Modulo Lang](#optimization-047c9988bc). Originale: `git show f6c6bfbc93:laravel/Modules/Lang/docs/wiki/reference/raccolta-funzionalita-parte-a.md`.
+
+
+<a id="optimization-047c9988bc"></a>
+
+## Analisi di Ottimizzazione - Modulo Lang
+
+Fonte `optimization.md`
+
+# Analisi di Ottimizzazione - Modulo Lang
+
+## 🎯 Principi Applicati: DRY + KISS + SOLID + ROBUST + Laraxot
+
+### 📊 Stato Attuale
+- **Multi-language support** per internazionalizzazione
+- **Translation management** con file strutturati
+- **Locale detection** automatico
+- **Fallback system** per traduzioni mancanti
+
+## 🚨 Problemi Identificati
+
+### 1. **Translation Management**
+- **Struttura non espansa** in alcuni file
+- **Chiavi duplicate** tra moduli
+- **Fallback inconsistente** per lingue mancanti
+
+### 2. **Performance**
+- **Translation caching** non ottimizzato
+- **Lazy loading** non implementato
+- **Memory usage** eccessivo per grandi set di traduzioni
+
+## ⚡ Ottimizzazioni Raccomandate
+
+### 1. **Translation Service**
+```php
+class TranslationService
+{
+    public function getTranslation(string $key, string $locale = null): string
+    {
+        $locale = $locale ?? app()->getLocale();
+
+        return Cache::remember(
+            "translation_{$locale}_{$key}",
+            3600,
+            fn() => __($key, [], $locale)
+        );
+    }
+
+    public function validateTranslationStructure(array $translations): array
+    {
+        $errors = [];
+
+        foreach ($translations as $key => $value) {
+            if (is_string($value) && !$this->isExpandedStructure($value)) {
+                $errors[] = "Key '{$key}' should use expanded structure";
+            }
+        }
+
+        return $errors;
+    }
+}
+```
+
+## 🎯 Roadmap
+- **Fase 1**: Standardizzazione struttura traduzioni
+- **Fase 2**: Implementazione caching avanzato
+- **Fase 3**: Validation e consistency checking
+- **Fase 4**: Performance monitoring
+
+---
+*Stato: 🟡 Funzionale ma Necessita Standardizzazione*
+
+
+<a id="ottimizzazioni-approfondite-modulo-lang-d98635467f"></a>
+
+## Ottimizzazioni Approfondite Modulo Lang - DRY + KISS
+
+Fonte `ottimizzazioni-approfondite-modulo-lang.md` · stato draft
+
+#### Panoramica
+Questo documento identifica e propone ottimizzazioni approfondite per il modulo Lang seguendo i principi DRY (Don't Repeat Yourself) e KISS (Keep It Simple, Stupid). Include ottimizzazioni sia per la documentazione che per il codice.
+
+#### 🚨 Problemi Critici Identificati
+
+##### 1. Cartelle con Naming Inconsistente
+**Problema:** Cartelle con maiuscole che violano convenzioni
+**Impatto:** MEDIO - Inconsistenza con standard progetto
+
+**Cartelle problematiche:**
+- `Console/` (dovrebbe essere `console/`)
+- `View/` (dovrebbe essere `view/`)
+- `Database/` (dovrebbe essere `database/`)
+- `_docs/` (dovrebbe essere `docs/` o eliminata)
+
+**Soluzione DRY + KISS:**
+1. **Rinominare** tutte le cartelle in minuscolo
+2. **Eliminare** cartella `_docs/` se duplicata
+3. **Aggiornare** namespace nei file PHP
+4. **Verificare** autoload dopo rinominazione
+
+##### 2. File di Configurazione Duplicati
+**Problema:** File di configurazione duplicati e obsoleti
+**Impatto:** MEDIO - Confusione configurazione e manutenzione
+
+**File duplicati identificati:**
+- `.php-cs-fixer.php` vs `.php-cs-fixer.dist.php`
+- `phpstan.neon.dist` vs `phpstan-baseline.neon`
+- `CHANGELOG.md` vs `CHANGELOG.md`
+
+**Soluzione DRY + KISS:**
+1. **Mantenere** solo file attivi e necessari
+2. **Eliminare** file obsoleti e duplicati
+3. **Standardizzare** naming convenzioni
+4. **Documentare** scopo di ogni file di configurazione
+
+##### 3. Duplicazione Cartelle Documentazione
+**Problema:** Cartelle `docs/` e `_docs/` che creano confusione
+**Impatto:** MEDIO - Confusione struttura e possibili conflitti
+
+**Struttura problematica:**
+```
+Modules/Lang/
+├── docs/          # ❌ DUPLICAZIONE
+├── _docs/         # ❌ DUPLICAZIONE
+└── ...
+```
+
+**Soluzione DRY + KISS:**
+1. **Analizzare** contenuto di entrambe le cartelle
+2. **Consolidare** in una sola cartella `docs/`
+3. **Eliminare** duplicazioni di file
+4. **Aggiornare** collegamenti e riferimenti
+
+##### 4. File di Configurazione Obsoleti
+**Problema:** File di configurazione per tool non utilizzati
+**Impatto:** BASSO - Confusione ma non impatto funzionale
+
+**File obsoleti identificati:**
+- `webpack.mix.js` (Laravel Mix deprecato)
+- `vite.config.js` (duplicato)
+- `grumphp.yml` (tool non utilizzato)
+- `psalm.xml` (tool non utilizzato)
+
+**Soluzione DRY + KISS:**
+1. **Eliminare** file per tool non utilizzati
+2. **Mantenere** solo configurazioni attive
+3. **Documentare** tool utilizzati
+4. **Standardizzare** configurazioni
+
+#### 📚 Ottimizzazioni Documentazione
+
+##### 1. Consolidamento Cartelle Documentazione
+**Azione:** Consolidare `docs/` e `_docs/` in una sola cartella
+**Priorità:** ALTA
+**Impatto:** Eliminazione confusione struttura
+
+**Processo:**
+```bash
+# 1. Analizzare contenuto cartelle
+ls -la docs/
+ls -la _docs/
+
+# 2. Spostare file unici da _docs/ a docs/
+find _docs/ -type f -exec cp {} docs/ \;
+
+# 3. Eliminare cartella _docs/
+rm -rf _docs/
+
+# 4. Verificare non duplicazioni
+find docs/ -name "*.md" | sort
+```
+
+##### 2. Standardizzazione Naming File
+**Azione:** Rinominare tutti i file seguendo convenzioni corrette
+**Priorità:** ALTA
+**Impatto:** Coerenza sistema
+
+**File da rinominare:**
+```bash
+# Esempi di rinominazione
+CHANGELOG.md → CHANGELOG.md (già corretto)
+CHANGELOG.md → CHANGELOG.md (eliminare duplicato)
+```
+
+##### 3. Consolidamento Contenuto
+**Azione:** Unire contenuto simile in file singoli
+**Priorità:** MEDIA
+**Impatto:** Riduzione duplicazioni
+
+**Contenuto da consolidare:**
+- **Changelog:** Unire in `CHANGELOG.md`
+- **Documentazione tool:** Unire in `tools-configuration.md`
+- **Guide sviluppo:** Unire in `development-guide.md`
+
+#### 💻 Ottimizzazioni Codice
+
+##### 1. Standardizzazione Naming Cartelle
+**Problema:** Cartelle con maiuscole
+**Soluzione:** Rinominare in minuscolo
+
+**Processo:**
+```bash
+# Rinominare cartelle
+mv Console/ console/
+mv View/ view/
+mv Database/ database/
+```
+
+##### 2. Verifica Estensioni Classi
+**Problema:** Verificare estensioni corrette
+**Soluzione:** Controllare estensioni base
+
+**File da controllare:**
+- `app/Models/BaseModel.php` → deve estendere `XotBaseModel`
+- `app/Providers/LangServiceProvider.php` → deve estendere `XotBaseServiceProvider`
+- `app/Filament/Resources/LangResource.php` → deve estendere `XotBaseResource`
+
+##### 3. Consolidamento Configurazioni
+**Problema:** File di configurazione duplicati
+**Soluzione:** Eliminare duplicazioni
+
+**File da eliminare:**
+- `.php-cs-fixer.php` (mantenere solo `.dist`)
+- `CHANGELOG.md` (mantenere solo `CHANGELOG.md`)
+- `webpack.mix.js` (obsoleto)
+- `grumphp.yml` (non utilizzato)
+- `psalm.xml` (non utilizzato)
+
+#### 🔧 Implementazione Ottimizzazioni
+
+##### Fase 1: Consolidamento Documentazione (Priorità ALTA)
+```bash
+# Consolidare cartelle docs
+if [ -d "_docs" ]; then
+    find _docs/ -type f -exec cp {} docs/ \;
+    rm -rf _docs/
+fi
+
+# Eliminare file duplicati
+rm -f CHANGELOG.md
+```
+
+##### Fase 2: Standardizzazione Cartelle (Priorità ALTA)
+```bash
+# Rinominare cartelle con maiuscole
+cd app/
+for dir in */; do
+    if [[ "$dir" =~ [A-Z] ]]; then
+        newname=$(echo "$dir" | tr '[:upper:]' '[:lower:]')
+        mv "$dir" "$newname"
+    fi
+done
+
+# Rinominare cartelle root
+cd ..
+mv Console/ console/
+mv View/ view/
+mv Database/ database/
+```
+
+##### Fase 3: Pulizia File Configurazione (Priorità MEDIA)
+```bash
+# Eliminare file obsoleti
+rm -f .php-cs-fixer.php
+rm -f webpack.mix.js
+rm -f grumphp.yml
+rm -f psalm.xml
+
+# Standardizzare naming
+mv phpstan.neon.dist phpstan.neon
+```
+
+##### Fase 4: Verifica Codice (Priorità MEDIA)
+```bash
+# Verificare estensioni corrette
+grep -r "extends.*ServiceProvider" app/Providers/
+grep -r "extends.*Model" app/Models/
+grep -r "extends.*Resource" app/Filament/Resources/
+
+# Verificare autoload
+composer dump-autoload
+```
+
+##### Fase 5: Testing e Validazione (Priorità BASSA)
+```bash
+# Eseguire test
+php artisan test --testsuite=Lang
+
+# Verificare PHPStan
+./vendor/bin/phpstan analyse app/ --level=9
+```
+
+#### 📊 Metriche di Successo
+
+##### Prima dell'Ottimizzazione
+- **Cartelle duplicate:** 1 (docs/ vs _docs/)
+- **Naming inconsistente:** 60% delle cartelle
+- **File config duplicati:** 5+ file
+- **File obsoleti:** 8+ file
+- **Manutenibilità:** MEDIA
+
+##### Dopo l'Ottimizzazione
+- **Cartelle duplicate:** 0
+- **Naming consistente:** 100% delle cartelle
+- **File config duplicati:** 0
+- **File obsoleti:** 0
+- **Manutenibilità:** ALTA
+
+#### 🎯 Benefici Attesi
+
+##### 1. Struttura Codice
+- **Eliminazione** confusione struttura cartelle
+- **Standardizzazione** naming convenzioni
+- **Consolidamento** cartelle duplicate
+- **Miglioramento** navigabilità codice
+
+##### 2. Configurazione
+- **Eliminazione** file obsoleti e duplicati
+- **Standardizzazione** naming file configurazione
+- **Documentazione** scopo di ogni file
+- **Facilitazione** manutenzione
+
+##### 3. Documentazione
+- **Consolidamento** in struttura unica
+- **Eliminazione** duplicazioni contenuto
+- **Standardizzazione** formato e struttura
+- **Integrazione** con sistema centralizzato
+
+#### 📋 Checklist Implementazione
+
+##### Struttura Cartelle
+- [ ] Consolidare cartelle `docs/` e `_docs/`
+- [ ] Rinominare cartelle con maiuscole in minuscolo
+- [ ] Verificare autoload dopo rinominazione
+- [ ] Aggiornare namespace se necessario
+
+##### Configurazione
+- [ ] Eliminare file obsoleti e duplicati
+- [ ] Standardizzare naming file configurazione
+- [ ] Documentare scopo di ogni file
+- [ ] Verificare compatibilità
+
+##### Documentazione
+- [ ] Consolidare contenuto simile
+- [ ] Rinominare file con convenzioni corrette
+- [ ] Creare struttura logica
+- [ ] Fare riferimento al sistema centralizzato
+
+##### Codice
+- [ ] Verificare estensioni corrette Service Providers
+- [ ] Standardizzare estensioni Models
+- [ ] Consolidare componenti duplicati
+- [ ] Eseguire PHPStan livello 9
+
+##### Testing
+- [ ] Testare funzionalità dopo ottimizzazioni
+- [ ] Verificare non regressioni
+- [ ] Aggiornare test se necessario
+- [ ] Documentare cambiamenti
+
+#### 🔗 Collegamenti Sistema
+
+- [**Documentazione Core Sistema**](../../../../../docs/core/)
+- [**PHPStan Guide**](../../../../../docs/core/phpstan-guide.md)
+- [**Filament Best Practices**](../../../../../docs/core/filament-best-practices.md)
+- [**Convenzioni Sistema**](../../../../../docs/core/conventions.md)
+- [**Template Moduli**](../../../../../docs/templates/)
+- [**Documentazione Core Sistema**](../../../../docs/core/)
+- [**PHPStan Guide**](../../../../docs/core/phpstan-guide.md)
+- [**Filament Best Practices**](../../../../docs/core/filament-best-practices.md)
+- [**Convenzioni Sistema**](../../../../docs/core/conventions.md)
+- [**Template Moduli**](../../../../docs/templates/)
+
+---
+
+**Priorità:** MEDIA (modulo utility del sistema)
+**Impatto:** Team Lang e sviluppatori correlati
+**Stato:** In attesa implementazione
+**Responsabile:** Team Lang
+**Data:** 2025-01-XX
+**Data:** 2025-01-XX
+**Data:** 2025-01-XX
+**Data:** 2025-01-XX
+**Data:** 2025-01-XX
+
+
+<a id="ottimizzazioni-lang-e425e08d88"></a>
+
+## Ottimizzazioni Modulo Lang
+
+Fonte `ottimizzazioni-lang.md`
+
+# Ottimizzazioni Modulo Lang
+
+## Principi DRY + KISS Applicati
+
+### Analisi Situazione Attuale
+
+Il modulo Lang presenta un approccio **monolitico** con violazione dei principi KISS:
+
+#### Situazione Attuale:
+- **README.md**: 918 righe in singolo file
+- **Monolithic structure**: Tutto concentrato in un documento
+- **Information overload**: Troppo contenuto senza separazione logica
+- **Poor navigation**: Difficile trovare informazioni specifiche
+
+#### Violazioni KISS Identificate:
+- **Single Responsibility Violation**: Un file fa tutto
+- **Cognitive overload**: 918 righe difficili da digerire
+- **Poor discoverability**: Informazioni specifiche sepolte nel testo
+- **Maintenance complexity**: Aggiornamenti richiedono editing di file enorme
+
+## Ottimizzazioni Proposte
+
+### 1. Scomposizione Logica (KISS)
+
+#### Da Monolite a Struttura Modulare:
+```
+PRIMA: 1 file da 918 righe
+DOPO: 8 file focalizzati (<150 righe ciascuno)
+```
+
+#### Nuova Struttura:
+```
+docs/
+├── README.md (overview <100 righe)
+├── quick-start.md (setup rapido)
+├── configuration.md (configurazione completa)
+├── usage-guide.md (utilizzo base)
+├── translation-management.md (gestione traduzioni)
+├── best-practices.md (best practices)
+├── advanced-features.md (features avanzate)
+├── api-reference.md (documentazione API)
+└── troubleshooting.md (risoluzione problemi)
+```
+
+### 2. Contenuto README Ottimizzato
+
+#### Prima (918 righe):
+- Setup, configurazione, utilizzo, API, examples tutto insieme
+- Navigazione difficile
+- Information overload
+
+#### Dopo (<100 righe):
+```markdown
+# Lang Module
+
+## Overview
+Advanced translation management system for Laravel modular applications.
+
+## Quick Start
+```bash
+composer require laraxot/lang
+php artisan lang:install
+```
+
+## Core Features
+- Dynamic translation loading
+- Module-specific translations
+- Multi-tenant translation support
+- Translation caching
+- Automatic fallbacks
+
+## Documentation
+- [Quick Start](quick-start.md)
+- [Configuration](configuration.md)
+- [Usage Guide](usage-guide.md)
+- [Translation Management](raccolta-funzionalita-parte-c.md#translation-management-e8c2607011)
+- [Best Practices](raccolta-conoscenza-parte-b-sezione-2.md#best-practices-85c42c903f)
+- [API Reference](raccolta-conoscenza-parte-b-sezione-2.md#api-reference-2cd4e8db51)
+
+## Support
+- [Troubleshooting](raccolta-diagnostica.md#troubleshooting-4fdfa57f3f)
+- Issues: GitHub Issues
+- Docs: [Full Documentation](https://laraxot.github.io/lang)
+```
+
+### 3. Estrazione Contenuto Specializzato
+
+#### `quick-start.md`:
+```markdown
+# Quick Start - Lang Module
+
+## Installation
+```bash
+composer require laraxot/lang
+php artisan lang:install
+php artisan vendor:publish --tag=lang-config
+```
+
+## Basic Setup
+1. Configure `config/lang.php`
+2. Add translations to `lang/` directories
+3. Use `trans()` helper in your code
+
+## First Translation
+```php
+// resources/lang/en/messages.php
+return ['welcome' => 'Welcome'];
+
+// In your code
+echo trans('messages.welcome'); // Welcome
+```
+
+That's it! See [Usage Guide](usage-guide.md) for more details.
+```
+
+#### `configuration.md`:
+```markdown
+# Configuration - Lang Module
+
+## Environment Variables
+```env
+LANG_DEFAULT_LOCALE=en
+LANG_FALLBACK_LOCALE=en
+LANG_CACHE_ENABLED=true
+```
+
+## Configuration File
+Complete configuration options with examples.
+[Dettagli specifici dalla documentazione originale]
+```
+
+#### `translation-management.md`:
+```markdown
+# Translation Management
+
+## Adding Translations
+## Updating Translations
+## Translation Validation
+## Performance Optimization
+[Contenuto specifico estratto dal README originale]
+```
+
+### 4. Eliminazione Ridondanze (DRY)
+
+#### Prima:
+- Esempi PHP ripetuti con variazioni minime
+- Best practices ripetute in sezioni diverse
+- Processi descritti multiple volte
+
+#### Dopo:
+- Esempi consolidati in `api-reference.md`
+- Best practices centralizzate
+- Processi documentati una volta con riferimenti
+
+### 5. Template Standardizzato
+
+#### Struttura Uniforme per Ogni File:
+```markdown
+# [Title] - Lang Module
+
+## Overview
+[Descrizione breve 2-3 righe]
+
+## Prerequisites
+[Se applicabile]
+
+## Implementation
+[Contenuto principale]
+
+## Examples
+[Esempi pratici mirati]
+
+## Related
+- [Link a documentazione correlata]
+- [Cross-reference ad altri moduli se necessario]
+
+## Troubleshooting
+[Problemi specifici di questa sezione]
+```
+
+## Benefici Attesi
+
+### Quantitativi:
+- **File scomposti**: 1 → 9 file (-88% dimensione media)
+- **README semplificato**: 918 → <100 righe (-89%)
+- **Navigabilità**: +400% facilità navigazione
+- **Manutenibilità**: +200% facilità aggiornamenti
+
+### Qualitativi:
+- **KISS**: Ogni file ha responsabilità specifica
+- **DRY**: Eliminazione esempi duplicati
+- **Usabilità**: Informazioni facilmente trovabili
+- **Discoverability**: Struttura intuitiva
+
+## Piano di Implementazione
+
+### Fase 1: Estrazione Contenuto
+1. Estrarre sezioni principali da README
+2. Creare file dedicati per ogni sezione
+3. Mantenere coerenza formato e stile
+
+### Fase 2: Ottimizzazione
+1. Eliminare duplicazioni tra sezioni
+2. Standardizzare esempi
+3. Migliorare cross-reference
+
+### Fase 3: Validazione
+1. Verificare completezza contenuto
+2. Test navigazione documentazione
+3. Review team
+
+## Considerazioni Speciali
+
+### Modulo Lang come Utility:
+- **Documentazione API**: Importante per integrazione con altri moduli
+- **Best practices**: Critiche per performance traduzioni
+- **Configuration**: Deve essere chiara e completa
+- **Troubleshooting**: Essential per debugging translation issues
+
+### Cross-Module Impact:
+- Altri moduli dipendono da Lang per traduzioni
+- Documentazione deve supportare integrazione
+- Template translation patterns per altri moduli
+
+## Metriche di Successo
+
+### Quantitative:
+- [ ] README <100 righe
+- [ ] Ogni file <200 righe
+- [ ] Tempo ricerca informazioni <30 secondi
+- [ ] Zero duplicazioni contenuto
+
+### Qualitative:
+- [ ] Survey sviluppatori: usabilità >8/10
+- [ ] New developer: setup <15 minuti
+- [ ] Maintenance: aggiornamenti <30 minuti
+- [ ] Integration: altri moduli documentano translation facilmente
+
+Questa ottimizzazione trasforma il modulo Lang da **documentazione monolitica difficile da navigare** a **sistema documentale modulare e user-friendly**, rispettando completamente i principi DRY e KISS.
+
+
+<a id="ottimizzazioni-super-dry-kiss-4ca0d1a195"></a>
+
+## Ottimizzazioni Super DRY + KISS - Modulo Lang
+
+Fonte `ottimizzazioni-super-dry-kiss.md`
+
+# Ottimizzazioni Super DRY + KISS - Modulo Lang
+
+## 🎯 Panoramica
+Documento completo di ottimizzazioni per il modulo Lang seguendo i principi **SUPER DRY** (Don't Repeat Yourself) e **KISS** (Keep It Simple, Stupid). Include ottimizzazioni per documentazione, codice, struttura e configurazione.
+
+## 🚨 Problemi Critici Identificati
+
+### 1. **Cartelle con Naming Inconsistente (ALTO IMPATTO)**
+**Problema:** Cartelle con maiuscole che violano convenzioni progetto
+**Impatto:** ALTO - Inconsistenza con standard e confusione sviluppatori
+
+**Cartelle problematiche:**
+- `View/` (dovrebbe essere `view/`)
+- `Datas/` (dovrebbe essere `datas/`)
+- `Models/` (dovrebbe essere `models/`)
+- `Providers/` (dovrebbe essere `providers/`)
+- `Actions/` (dovrebbe essere `actions/`)
+- `Casts/` (dovrebbe essere `casts/`)
+- `Services/` (dovrebbe essere `services/`)
+- `Http/` (dovrebbe essere `http/`)
+- `Console/` (dovrebbe essere `console/`)
+
+**Soluzione SUPER DRY + KISS:**
+1. **Rinominare** tutte le cartelle in lowercase con hyphens
+2. **Aggiornare** namespace e autoload
+3. **Standardizzare** struttura cartelle
+
+### 2. **Struttura Filament Non Standardizzata (MEDIO IMPATTO)**
+**Problema:** Struttura Filament non standardizzata
+**Impatto:** MEDIO - Confusione e manutenzione non ottimale
+
+**Soluzione SUPER DRY + KISS:**
+1. **Standardizzare** struttura cartelle Filament
+2. **Consolidare** componenti simili
+3. **Eliminare** duplicazioni
+
+### 3. **Possibili Duplicazioni Codice (MEDIO IMPATTO)**
+**Problema:** Possibili duplicazioni di codice tra cartelle diverse
+**Impatto:** MEDIO - Manutenzione duplicata e possibili errori
+
+**Soluzione SUPER DRY + KISS:**
+1. **Identificare** codice duplicato
+2. **Estrarre** in trait o classi base
+3. **Riutilizzare** invece di duplicare
+
+## 🏗️ Ottimizzazioni Strutturali
+
+### 1. **Standardizzazione Cartelle App**
+**Problema:** Struttura cartelle inconsistente e non standard
+**Soluzione SUPER DRY + KISS:**
+
+```bash
+# PRIMA (problematico)
+app/
+├── View/           # ❌ Maiuscola
+├── Datas/          # ❌ Maiuscola
+├── Models/         # ❌ Maiuscola
+├── Providers/      # ❌ Maiuscola
+├── Actions/        # ❌ Maiuscola
+├── Casts/          # ❌ Maiuscola
+├── Services/       # ❌ Maiuscola
+├── Http/           # ❌ Maiuscola
+└── Console/        # ❌ Maiuscola
+
+# DOPO (standardizzato)
+app/
+├── view/           # ✅ Lowercase
+├── datas/          # ✅ Lowercase
+├── models/         # ✅ Lowercase
+├── providers/      # ✅ Lowercase
+├── actions/        # ✅ Lowercase
+├── casts/          # ✅ Lowercase
+├── services/       # ✅ Lowercase
+├── http/           # ✅ Lowercase
+└── console/        # ✅ Lowercase
+```
+
+### 2. **Standardizzazione Struttura Filament**
+**Problema:** Struttura Filament non standardizzata
+**Soluzione SUPER DRY + KISS:**
+
+```bash
+# PRIMA (inconsistente)
+app/Filament/
+├── Resources/      # Risorse
+├── Widgets/        # Widget
+├── Actions/        # Azioni
+├── Forms/          # Form
+└── ...
+
+# DOPO (standardizzato)
+app/Filament/
+├── resources/      # ✅ Lowercase
+├── widgets/        # ✅ Lowercase
+├── actions/        # ✅ Lowercase
+├── forms/          # ✅ Lowercase
+└── ...
+```
+
+### 3. **Organizzazione Logica Cartelle**
+**Problema:** Cartelle non organizzate logicamente
+**Soluzione SUPER DRY + KISS:**
+
+```bash
+# PRIMA (disorganizzato)
+app/
+├── Models/         # Modelli
+├── Services/       # Servizi
+├── Actions/        # Azioni
+├── Casts/          # Cast
+├── Datas/          # Dati
+├── View/           # View
+├── Http/           # HTTP
+├── Console/        # Console
+└── Providers/      # Provider
+
+# DOPO (organizzato logicamente)
+app/
+├── models/         # ✅ Modelli dati
+├── services/       # ✅ Logica di business
+├── actions/        # ✅ Azioni specifiche
+├── casts/          # ✅ Cast e conversioni
+├── datas/          # ✅ DTO e oggetti dati
+├── view/           # ✅ View e componenti
+├── http/           # ✅ Controller e middleware
+├── console/        # ✅ Comandi console
+└── providers/      # ✅ Service provider
+```
+
+## 📚 Ottimizzazioni Documentazione
+
+### 1. **Eliminazione Duplicazioni Documentazione**
+**Problema:** Documentazione duplicata tra cartelle diverse
+**Soluzione SUPER DRY + KISS:**
+1. **Consolidare** documentazione in un unico posto
+2. **Eliminare** duplicazioni
+3. **Standardizzare** struttura documentazione
+
+### 2. **Standardizzazione Naming File**
+**Regola:** Tutti i file in lowercase con hyphens
+**Esempi:**
+- ✅ `language-management.md`
+- ✅ `filament-resources.md`
+- ✅ `translation-system.md`
+- ❌ `Language_Management.md`
+- ❌ `FilamentResources.md`
+
+### 3. **Struttura Documentazione Standardizzata**
+**Template standard per ogni documento:**
+```markdown
+# Titolo Documento
+
+## Panoramica
+Breve descrizione
+
+## Problemi Identificati
+- Problema 1
+- Problema 2
+
+## Soluzioni Implementate
+- Soluzione 1
+- Soluzione 2
+
+## Collegamenti
+- [Documento Correlato](../altro-documento.md)
+```
+
+## 🔧 Ottimizzazioni Codice
+
+### 1. **Standardizzazione Namespace**
+**Problema:** Namespace inconsistenti e non standard
+**Soluzione SUPER DRY + KISS:**
+
+```php
+// PRIMA (inconsistente)
+namespace Modules\Lang\View;
+namespace Modules\Lang\Datas;
+namespace Modules\Lang\Actions;
+
+// DOPO (standardizzato)
+namespace Modules\Lang\View;
+namespace Modules\Lang\Datas;
+namespace Modules\Lang\Actions;
+```
+
+### 2. **Eliminazione Duplicazioni Codice**
+**Problema:** Codice duplicato tra cartelle diverse
+**Soluzione SUPER DRY + KISS:**
+1. **Identificare** codice duplicato
+2. **Estrarre** in trait o classi base
+3. **Riutilizzare** invece di duplicare
+
+### 3. **Standardizzazione Struttura Classi**
+**Template standard per tutte le classi:**
+```php
+<?php
+
+declare(strict_types=1);
+
+namespace Modules\Lang\App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+/**
+ * Language model description.
+ */
+class Language extends Model
+{
+    /**
+     * The attributes that are mass assignable.
+     *
+     * @var array<string>
+     */
+    protected $fillable = [
+        'code',
+        'name',
+        'is_active',
+    ];
+
+    /**
+     * The attributes that should be cast.
+     *
+     * @return array<string, string>
+     */
+    protected function casts(): array
+    {
+        return [
+            'is_active' => 'boolean',
+        ];
+    }
+
+    /**
+     * Check if language is active.
+     *
+     * @return bool
+     */
+    public function isActive(): bool
+    {
+        return $this->is_active;
+    }
+}
+```
+
+## 📋 Checklist Implementazione
+
+### Fase 1: Standardizzazione Naming (Priorità ALTA)
+- [ ] Rinominare `View/` → `view/`
+- [ ] Rinominare `Datas/` → `datas/`
+- [ ] Rinominare `Models/` → `models/`
+- [ ] Rinominare `Providers/` → `providers/`
+- [ ] Rinominare `Actions/` → `actions/`
+- [ ] Rinominare `Casts/` → `casts/`
+- [ ] Rinominare `Services/` → `services/`
+- [ ] Rinominare `Http/` → `http/`
+- [ ] Rinominare `Console/` → `console/`
+
+### Fase 2: Standardizzazione Filament (Priorità MEDIA)
+- [ ] Rinominare cartelle Filament in lowercase
+- [ ] Consolidare componenti simili
+- [ ] Eliminare duplicazioni tra cartelle
+
+### Fase 3: Aggiornamento Namespace (Priorità MEDIA)
+- [ ] Aggiornare autoload composer.json
+- [ ] Aggiornare namespace in tutte le classi
+- [ ] Aggiornare import e use statements
+
+### Fase 4: Ottimizzazione Codice (Priorità MEDIA)
+- [ ] Identificare codice duplicato
+- [ ] Estrarre in trait o classi base
+- [ ] Implementare riutilizzo codice
+
+### Fase 5: Documentazione (Priorità BASSA)
+- [ ] Standardizzare naming file documentazione
+- [ ] Aggiornare collegamenti e riferimenti
+- [ ] Creare template standardizzati
+
+## 🎯 Benefici Attesi
+
+### 1. **Standardizzazione Completa**
+- **PRIMA:** Convenzioni diverse per cartelle diverse
+- **DOPO:** Convenzioni uniformi in tutto il modulo
+
+### 2. **Miglioramento Manutenibilità**
+- **PRIMA:** Difficile capire dove trovare i file
+- **DOPO:** Struttura logica e prevedibile
+
+### 3. **Riduzione Duplicazioni**
+- **PRIMA:** Codice duplicato tra cartelle diverse
+- **DOPO:** Codice riutilizzabile e centralizzato
+
+### 4. **Riduzione Errori**
+- **PRIMA:** Possibili conflitti tra convenzioni diverse
+- **DOPO:** Struttura unica e testata
+
+## 📊 Metriche di Successo
+
+### 1. **Quantitative**
+- **Cartelle rinominate:** 9 cartelle con naming inconsistente
+- **Duplicazioni eliminate:** Codice completamente consolidato
+- **Namespace aggiornati:** Tutti i namespace standardizzati
+
+### 2. **Qualitative**
+- **Chiarezza:** Struttura modulo immediatamente comprensibile
+- **Consistenza:** Naming uniforme in tutto il modulo
+- **Manutenibilità:** Facile trovare e modificare file
+
+## 🔗 Collegamenti
+
+- [Documentazione Core](../../../../docs/core/)
+- [Best Practices Filament](../../../../docs/core/filament-best-practices.md)
+- [Convenzioni Sistema](../../../../docs/core/conventions.md)
+- [Template Modulo](../../../../docs/templates/module-template.md)
+- [Documentazione Core](../argomenti/architettura.md)
+- [Documentazione Core](../argomenti/architettura.md)
+- [Best Practices Filament](../../../../docs/core/filament-best-practices.md)
+- [Convenzioni Sistema](../../../../docs/core/conventions.md)
+- [Template Modulo](../../../../docs/templates/module-template.md)
+- [Documentazione Core](../argomenti/architettura.md)
+- [Best Practices Filament](../../../docs/core/filament-best-practices.md)
+- [Convenzioni Sistema](../../../docs/core/conventions.md)
+- [Template Modulo](../../risorse/templates/module-template.md)
+
+---
+
+**Responsabile:** Team Lang
+**Data:** 2025-01-XX
+**Stato:** In Analisi
+**Priorità:** ALTA
+**Priorità:** ALTA
+**Priorità:** ALTA
+**Priorità:** ALTA
+**Priorità:** ALTA
+
+
+<a id="ottimizzazioni-superry-kiss-831707a05d"></a>
+
+## Ottimizzazioni Super DRY + KISS - Modulo Lang
+
+Fonte `ottimizzazioni-superry-kiss.md`
+
+Testo uguale o quasi a [Ottimizzazioni Super DRY + KISS - Modulo Lang](#ottimizzazioni-super-dry-kiss-4ca0d1a195). Originale: `git cat-file -p 0d44ab3c850bb74abf8ee67e58eeb755e15a6392`.
+
+
+<a id="readme-24a8b54a77"></a>
+
+## LLM Wiki Outputs
+
+Fonte `outputs/README.md` · stato draft
+
+Persistent answers, research reports, and generated summaries derived from this package wiki belong here.
+
+Outputs should cite the wiki or raw files they used, so later agents can audit the reasoning.
+
+
+<a id="package-dependency-chaos-map-726eb1c339"></a>
+
+## Package Dependency Chaos Map (Lang)
+
+Fonte `package-dependency-chaos-map.md`
+
+# Package Dependency Chaos Map (Lang)
+
+## Catalogo completo
+- [Composer Packages Full Catalog (2026-03-02)](../../Xot/docs/composer-packages-full-catalog-2026-03-02.md)
+
+## Pacchetti studiati rilevanti
+- `mcamara/laravel-localization`
+- `spatie/laravel-translatable`
+- `lara-zeus/spatie-translatable`
+- `laravel/framework`
+
+## Rischi principali
+1. Namespace traduzioni errato (`pub_theme::` vs namespace modulo).
+2. Strutture traduzione flattenate o incomplete.
+3. Fallback locale non coerente su frontoffice.
+
+## Test operativo minimo
+```bash
+php artisan test --filter=Lang --compact
+./vendor/bin/phpstan analyze Modules/Lang --level=10
+```
+
+
+<a id="localization-93a84db23a"></a>
+
+## Localizzazione
+
+Fonte `packages/localization.md`
+
+# Localizzazione
+
+## Pacchetti Utilizzati
+
+### Core
+- [mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
+  - Gestione lingue e traduzioni
+  - Routing multilingua
+  - Middleware per lingua
+
+## Implementazione
+
+### Configurazione
+```php
+// config/laravellocalization.php
+return [
+    'supportedLocales' => [
+        'it' => ['name' => 'Italian', 'script' => 'Latn', 'native' => 'Italiano'],
+        'en' => ['name' => 'English', 'script' => 'Latn', 'native' => 'English'],
+    ],
+    'useAcceptLanguageHeader' => true,
+    'hideDefaultLocaleInURL' => false,
+];
+```
+
+### Routing
+```php
+Route::group([
+    'prefix' => LaravelLocalization::setLocale(),
+    'middleware' => ['localeSessionRedirect', 'localizationRedirect']
+], function() {
+    Route::get('/', 'HomeController@index');
+    Route::get('/about', 'AboutController@index');
+});
+```
+
+## Best Practices
+
+### Lingue
+1. Definire lingue supportate in config
+2. Implementare fallback language
+3. Gestire cambio lingua utente
+
+### URL
+1. Utilizzare prefisso lingua in URL
+2. Implementare redirect automatici
+3. Gestire URL senza prefisso
+
+## Performance
+
+### Ottimizzazioni
+- Implementare cache traduzioni
+- Ottimizzare query lingua
+- Utilizzare CDN per assets
+
+### Monitoring
+- Tracciare utilizzo lingue
+- Monitorare errori traduzioni
+- Analizzare performance routing
+
+## Tools
+
+### Sviluppo
+- Laravel Localization
+- Laravel Debugbar
+- Laravel Telescope
+
+### Testing
+- Test traduzioni mancanti
+- Test routing multilingua
+- Test cambio lingua
+
+## Collegamenti
+
+- [Torna a packages.md](#packages-e143b3a947)
+- [Traduzioni](#translations-3b00739483)
+- [SEO](#seo-8761a3ae58)
+
+
+<a id="seo-8761a3ae58"></a>
+
+## SEO Multilingua
+
+Fonte `packages/seo.md`
+
+# SEO Multilingua
+
+## Pacchetti Utilizzati
+
+### Core
+- [spatie/laravel-translatable](https://github.com/spatie/laravel-translatable)
+  - SEO multilingua
+  - Meta tags tradotti
+  - URL friendly
+
+### Sitemap
+- [spatie/laravel-sitemap](https://github.com/spatie/laravel-sitemap)
+  - Sitemap multilingua
+  - Hreflang tags
+  - Priorità per lingua
+
+## Implementazione
+
+### Meta Tags
+```php
+use Spatie\Translatable\HasTranslations;
+
+class Page extends Model
+{
+    use HasTranslations;
+
+    public $translatable = ['title', 'meta_description', 'meta_keywords'];
+
+    public function getSeoMeta()
+    {
+        return [
+            'title' => $this->getTranslation('title', app()->getLocale()),
+            'description' => $this->getTranslation('meta_description', app()->getLocale()),
+            'keywords' => $this->getTranslation('meta_keywords', app()->getLocale()),
+        ];
+    }
+}
+```
+
+### Sitemap
+```php
+use Spatie\Sitemap\SitemapGenerator;
+
+$sitemap = SitemapGenerator::create('https://example.com')
+    ->getSitemap();
+
+foreach (config('app.supported_locales') as $locale) {
+    $sitemap->add(Url::create("/{$locale}")
+        ->setPriority(1.0)
+        ->setChangeFrequency(Url::CHANGE_FREQUENCY_DAILY));
+}
+```
+
+## Best Practices
+
+### Meta Tags
+1. Implementare hreflang tags
+2. Gestire canonical URLs
+3. Ottimizzare title e description
+
+### URL
+1. Utilizzare struttura URL ottimizzata
+2. Implementare redirect 301/302
+3. Gestire URL senza prefisso lingua
+
+## Performance
+
+### Ottimizzazioni
+- Implementare cache meta tags
+- Ottimizzare query sitemap
+- Utilizzare CDN per assets
+
+### Monitoring
+- Monitorare ranking per lingua
+- Analizzare traffico per lingua
+- Tracciare conversioni per lingua
+
+## Tools
+
+### Analisi
+- Google Search Console
+- Google Analytics
+- SEMrush
+- Ahrefs
+
+### Validazione
+- W3C Validator
+- Google Mobile-Friendly Test
+- PageSpeed Insights
+
+## Collegamenti
+
+- [Torna a packages.md](#packages-e143b3a947)
+- [Localizzazione](#localization-93a84db23a)
+- [Performance](raccolta-interfaccia.md#performance-4bbada0061)
+
+
+<a id="translations-3b00739483"></a>
+
+## Traduzioni
+
+Fonte `packages/translations.md` · stato draft
+
+#### Pacchetti Utilizzati
+
+##### Core
+- [spatie/laravel-translatable](https://github.com/spatie/laravel-translatable)
+  - Gestione modelli tradotti
+  - Supporto multilingua
+  - Query builder
+
+#### Implementazione
+
+##### Modello Tradotto
+```php
+use Spatie\Translatable\HasTranslations;
+
+class Post extends Model
+{
+    use HasTranslations;
+
+    public $translatable = ['title', 'content'];
+
+    public function toArray()
+    {
+        $attributes = parent::toArray();
+
+        foreach ($this->getTranslatableAttributes() as $field) {
+            $attributes[$field] = $this->getTranslation($field, app()->getLocale());
+        }
+
+        return $attributes;
+    }
+}
+```
+
+##### Utilizzo
+```php
+$post = Post::create([
+    'title' => [
+        'en' => 'Hello World',
+        'it' => 'Ciao Mondo'
+    ],
+    'content' => [
+        'en' => 'This is a post',
+        'it' => 'Questo è un post'
+    ]
+]);
+
+echo $post->getTranslation('title', 'it'); // Ciao Mondo
+```
+
+#### Best Practices
+
+##### Database
+1. Utilizzare JSON per campi tradotti
+2. Implementare indici appropriati
+3. Gestire fallback language
+
+##### Cache
+1. Implementare cache traduzioni
+2. Gestire invalidazione cache
+3. Ottimizzare query
+
+#### Performance
+
+##### Ottimizzazioni
+- Utilizzare eager loading
+- Implementare cache query
+- Ottimizzare indici
+
+##### Monitoring
+- Tracciare query lente
+- Monitorare utilizzo memoria
+- Analizzare performance
+
+#### Tools
+
+##### Sviluppo
+- Laravel Debugbar
+- Laravel Telescope
+- Query Monitor
+
+##### Testing
+- Test traduzioni mancanti
+- Test fallback language
+- Test performance
+
+#### Collegamenti
+
+- [Torna a packages.md](#packages-e143b3a947)
+- [Localizzazione](raccolta-funzionalita-parte-a.md#localization-93a84db23a)
+- [Performance](raccolta-interfaccia.md#performance-4bbada0061)
+##### Versione HEAD
+
+#### Collegamenti tra versioni di translations.md
+* [translations.md](../../../../chart/docs/translations.md)
+* [translations.md](../../../../reporting/docs/translations.md)
+* [translations.md](../../../../gdpr/docs/translations.md)
+* [translations.md](../../../../notify/docs/translations.md)
+* [translations.md](../../../../xot/docs/roadmap/lang/translations.md)
+* [translations.md](../../../../xot/docs/translations.md)
+* [translations.md](../../../../dental/docs/translations.md)
+* [translations.md](../../../../user/docs/translations.md)
+* [translations.md](../../../../ui/docs/translations.md)
+* [translations.md](../../../../lang/docs/packages/translations.md)
+* [translations.md](../../../../lang/docs/translations.md)
+* [translations.md](../../../../job/docs/translations.md)
+* [translations.md](../../../../media/docs/translations.md)
+* [translations.md](../../../../tenant/docs/translations.md)
+* [translations.md](../../../../activity/docs/translations.md)
+
+* [translations.md](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802)
+* [translations.md](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
+* [translations.md](../../../../xot/docs/roadmap/lang/translations.md)
+* [translations.md](../../../../xot/docs/translations.md)
+* [translations.md](../../../../dental/docs/translations.md)
+* [translations.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
+* [translations.md](../../../../UI/docs/translations.md)
+* [translations.md](#translations-3b00739483)
+* [translations.md](raccolta-funzionalita-parte-c.md#translations-103e91a802)
+* [translations.md](../../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802)
+* [translations.md](../../../../Media/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
+* [translations.md](../../../../Tenant/docs/translations.md)
+* [translations.md](../../../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-a.md#translations-103e91a802)
+* [translations.md](../../../../patient/docs/translations.md)
+* [translations.md](../../../../cms/docs/translations.md)
+* [translations.md](../../../../Chart/docs/translations.md)
+* [translations.md](../../../../Reporting/docs/translations.md)
+* [translations.md](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802)
+* [translations.md](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
+* [translations.md](../../../../Xot/docs/bmad/roadmap/lang/translations.md)
+* [translations.md](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
+* [translations.md](../../../../Dental/docs/translations.md)
+* [translations.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
+* [translations.md](../../../../UI/docs/translations.md)
+* [translations.md](#translations-3b00739483)
+* [translations.md](raccolta-funzionalita-parte-c.md#translations-103e91a802)
+* [translations.md](../../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-c.md#translations-103e91a802)
+* [translations.md](../../../../Media/docs/wiki/reference/raccolta-funzionalita.md#translations-103e91a802)
+* [translations.md](../../../../Tenant/docs/translations.md)
+* [translations.md](../../../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-a.md#translations-103e91a802)
+* [translations.md](../../../../Patient/docs/translations.md)
+* [translations.md](../../../../Cms/docs/translations.md)
+
+##### Versione Incoming
+
+---
+
+
+<a id="packages-e143b3a947"></a>
+
+## Pacchetti del Modulo Lang
+
+Fonte `packages.md` · stato draft
+
+#### Pacchetti Utilizzati
+
+##### Core
+- [laraxot/module_xot_fila3](../../../Xot/docs/packages.md) - Modulo base per funzionalità comuni
+- [laraxot/module_ui](../../../UI/docs/packages.md) - Componenti UI e temi
+- [laraxot/module_tenant_fila3](../../../Tenant/docs/packages.md) - Gestione multi-tenant
+- [laraxot/module_xot_fila5](../../../Xot/docs/packages.md) - Modulo base per funzionalità comuni
+- [laraxot/module_ui](../../../UI/docs/packages.md) - Componenti UI e temi
+- [laraxot/module_tenant_fila3](../../../Tenant/docs/packages.md) - Gestione multi-tenant
+- [laraxot/module_xot_fila5](../../../Xot/docs/packages.md) - Modulo base per funzionalità comuni
+- [laraxot/module_ui](../../../UI/docs/packages.md) - Componenti UI e temi
+- [laraxot/module_tenant_fila5](../../../Tenant/docs/packages.md) - Gestione multi-tenant
+
+##### Localizzazione
+- [mcamara/laravel-localization](https://github.com/mcamara/laravel-localization)
+  - Gestione lingue e traduzioni
+  - Routing multilingua
+  - Middleware per lingua
+- [lara-zeus/spatie-translatable](../../../packages/lara-zeus/spatie-translatable/docs/introduction.md)
+  - Supporto Filament per campi translatable
+  - Pacchetto locale gestito via `path` repository
+
+##### Slug
+- [spatie/laravel-sluggable](https://github.com/spatie/laravel-sluggable)
+  - Generazione slug automatica
+  - Gestione URL friendly
+  - Supporto multilingua
+
+#### Pacchetti di Riferimento
+
+##### Localizzazione
+- [laravel-lang/lang](https://github.com/Laravel-Lang/lang) - Traduzioni ufficiali Laravel
+- [caouecs/laravel-lang](https://github.com/caouecs/Laravel-lang) - Traduzioni community
+- [spatie/laravel-translatable](https://github.com/spatie/laravel-translatable) - Gestione modelli tradotti
+
+##### SEO
+- [spatie/laravel-translatable](https://github.com/spatie/laravel-translatable) - SEO multilingua
+- [spatie/laravel-sitemap](https://github.com/spatie/laravel-sitemap) - Sitemap multilingua
+
+#### Pacchetti Potenziali
+
+##### Traduzioni
+- [spatie/laravel-translation-loader](https://github.com/spatie/laravel-translation-loader) - Caricamento traduzioni da DB
+- [barryvdh/laravel-translation-manager](https://github.com/barryvdh/laravel-translation-manager) - Gestione interfaccia traduzioni
+
+##### Cache
+- [spatie/laravel-translation-loader](https://github.com/spatie/laravel-translation-loader) - Cache traduzioni
+- [spatie/laravel-responsecache](https://github.com/spatie/laravel-responsecache) - Cache risposte per lingua
+
+#### Pacchetti da Non Utilizzare
+
+##### Localizzazione
+- [jenssegers/laravel-date](https://github.com/jenssegers/laravel-date) - Obsoleto, usare Carbon
+- [laravel/framework](https://github.com/laravel/framework) (solo per traduzioni) - Usare pacchetti dedicati
+
+##### Slug
+- [cviebrock/eloquent-sluggable](https://github.com/cviebrock/eloquent-sluggable) - Meno mantenuto di Spatie
+
+#### Documentazione Collegata
+
+- [Localizzazione](raccolta-funzionalita-parte-a.md#localization-93a84db23a)
+- [Traduzioni](#translations-3b00739483)
+- [SEO](raccolta-funzionalita-parte-a.md#seo-8761a3ae58)
+- [Performance](raccolta-interfaccia.md#performance-4bbada0061)
+- [Composer merge plugin](raccolta-funzionalita.md#composer-merge-plugin-47f88d56b1)
+##### Versione HEAD
+
+#### Collegamenti tra versioni di packages.md
+* [packages.md](../../../../../Gdpr/docs/packages.md)
+* [packages.md](../../../../../Notify/docs/packages.md)
+* [packages.md](../../../../../Xot/docs/packages.md)
+* [packages.md](../../../../../User/docs/packages.md)
+* [packages.md](../../../../../UI/docs/packages.md)
+* [packages.md](../../../../../Lang/docs/packages.md)
+* [packages.md](../../../../../Job/docs/packages.md)
+* [packages.md](../../../../../Media/docs/packages.md)
+* [packages.md](../../../../../Tenant/docs/packages.md)
+
+##### Versione Incoming
+
+---
+---
+---
+---
+---
+
+
+<a id="permessi-lang-8e7537b12f"></a>
+
+## Gestione Permessi e Proprietà per File di Lingua (`lang/it/`)
+
+Fonte `permessi_lang.md`
+
+Testo uguale o quasi a [Gestione Permessi e Proprietà per File di Lingua (lang/it/)](raccolta-funzionalita-parte-b.md#permessi-lang-9700c7062a), [Gestione Permessi e Errori Filesystem su File di Lingua (Lang)](raccolta-diagnostica.md#permessi-e-errori-filesystem-e43da69950). Originale: `git cat-file -p 90170268845f65bdaa8e04b038534293f607fcc2`.
+
+Righe presenti solo qui:
+
+
+**Soluzione Definitiva**
+
+     sudo find /var/www/html/ptvx/laravel/Modules/Lang/lang/it/ -type d -exec chmod 775 {} +
+
+
+<a id="product-launch-plan-1eb55b87a8"></a>
+
+## Lang Module - Product Launch Plan
+
+Fonte `product_launch_plan.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Lang Module - Product Launch Plan"
+type: alias
+status: superseded
+canonical: "PRODUCT_LAUNCH_PLAN.md"
+qmd: "product_launch_plan alias superseded"
+~~~
+
+</details>
+
+# Lang Module - Product Launch Plan
+
+Documento identico al canonico: [PRODUCT_LAUNCH_PLAN.md](raccolta-funzionalita.md#product-launch-plan-6cdedae209).
+
+Canonico: `laravel/Modules/Lang/docs/PRODUCT_LAUNCH_PLAN.md`. Qui non ci sono istruzioni: seguire il file collegato.
+
+
+<a id="product-strategy-dbd180c124"></a>
+
+## Lang Module - Product Strategy
+
+Fonte `product_strategy.md`
+
+<details><summary>Metadati della fonte</summary>
+
+~~~yaml
+title: "Lang Module - Product Strategy"
+type: alias
+status: superseded
+canonical: "PRODUCT_STRATEGY.md"
+qmd: "product_strategy alias superseded"
+~~~
+
+</details>
+
+# Lang Module - Product Strategy
+
+Documento identico al canonico: [PRODUCT_STRATEGY.md](raccolta-funzionalita.md#product-strategy-a97632f58f).
+
+Canonico: `laravel/Modules/Lang/docs/PRODUCT_STRATEGY.md`. Qui non ci sono istruzioni: seguire il file collegato.
+
+
+<a id="readme-a876a52fb6"></a>
+
+## README
+
+Fonte `raw/README.md`
+
+# Raw LLM Wiki Sources
+
+Append-only staging area for source material that must be preserved before it is summarized into the local wiki.
+
+Rules:
+- keep raw captures close to the original source;
+- prefer Markdown when possible;
+- do not rewrite raw material to make it look cleaner;
+- promote stable knowledge into `../wiki/`.

@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Lang\Tests\Unit\Actions;
 
+use Illuminate\Support\HtmlString;
 use Modules\Lang\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
@@ -176,10 +177,17 @@ describe('Read Translation File Action', function (): void {
 
         $phpContent = $action->toPhp($translations);
 
-        Assert::assertStringContainsString("'number' => '123'", $phpContent);
-        Assert::assertStringContainsString("'float' => '45.67'", $phpContent);
-        Assert::assertStringContainsString("'boolean_true' => '1'", $phpContent);
-        Assert::assertStringContainsString("'boolean_false' => '0'", $phpContent);
+        Assert::assertStringContainsString("'number' => 123", $phpContent);
+        Assert::assertStringContainsString("'float' => 45.67", $phpContent);
+        Assert::assertStringContainsString("'boolean_true' => true", $phpContent);
+        Assert::assertStringContainsString("'boolean_false' => false", $phpContent);
+    })->group('LANG-READ-INV-4');
+
+    test('un oggetto si salva come testo, un valore senza testo ferma il salvataggio', function (): void {
+        $action = TestCase::makeReadTranslationFileAction();
+
+        Assert::assertStringContainsString("'titolo' => 'Ciao'", $action->toPhp(['titolo' => new HtmlString('Ciao')]));
+        expect(static fn (): string => $action->toPhp(['titolo' => new \stdClass]))->toThrow(\InvalidArgumentException::class);
     })->group('LANG-READ-INV-4');
 
     test('preserves key order in output', function (): void {

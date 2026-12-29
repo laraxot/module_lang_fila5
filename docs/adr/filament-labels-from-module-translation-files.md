@@ -9,7 +9,7 @@ updated: 2026-11-24
 related:
   - ../../app/Actions/Filament/AutoLabelAction.php
   - ../../app/Providers/LangServiceProvider.php
-  - ../contracts/auto-label-action.md
+  - ../contracts/operazioni-generali.md
   - ../../tests/Feature/AutoLabelActionContractTest.php
 superseded_by: ./0004-filament-labels-from-module-translation-files.md
 ---

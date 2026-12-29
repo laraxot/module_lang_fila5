@@ -23,13 +23,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Translation Editor',
+            'label' => 'Crea translation editor',
         ],
         'edit' => [
-            'label' => 'Modifica Translation Editor',
+            'label' => 'Modifica translation editor',
         ],
         'delete' => [
-            'label' => 'Elimina Translation Editor',
+            'label' => 'Elimina translation editor',
         ],
     ],
 ];

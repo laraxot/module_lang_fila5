@@ -19,7 +19,7 @@ Leggili prima di chiamare o modificare una di queste Action. Le invarianti con g
 
 ## Formato del contratto
 
-Un file per Action, nome in kebab-case della classe (`save-trans-action.md`), frontmatter `type: contract`, `action: <FQCN>`, `module`, `status`, `updated`, e queste sei sezioni nell'ordine:
+Le Action sono riunite in un file per dominio, `type: contract-group`, con una sezione per Action: nei metadati della sezione c'è `action: <FQCN>` e i sei titoli sono di terzo livello. Un contratto può anche restare da solo: nome in kebab-case della classe (`save-trans-action.md`), frontmatter `type: contract`, `action: <FQCN>`, `module`, `status`, `updated`, e queste sei sezioni nell'ordine:
 
 ```markdown
 ## Input
@@ -34,37 +34,41 @@ Più, dove serve, `## Limiti noti`. La tabella delle invarianti ha le colonne `|
 
 Ogni invariante ha un ID stabile nel formato `LANG-<AREA>-INV-N` (es. `LANG-SAVETRANS-INV-4`); il test Pest corrispondente usa lo stesso ID come group (`vendor/bin/pest --group=LANG-SAVETRANS-INV-4`). Dove nessun test lo prova, la colonna «Group Pest» dice «— (non dimostrato)». La classe implementatrice contiene `@see docs/contracts/<file>.md` e `@contract docs/contracts/<file>.md` (il marker verificato dai test; la riga legacy `Contratto di comportamento: docs/contracts/<file>.md` può restare); contratto, codice e test cambiano nello stesso commit.
 
-Regola: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md). Nome delle Action: `Get*`, mai `Resolve*` ([Xot ADR 0016](../../../Xot/docs/adr/0016-action-names-get-not-resolve.md)).
+Regola: [action-behavioral-contract](../../../Xot/docs/adr/rules/action-behavioral-contract.md). Nome delle Action: `Get*`, mai `Resolve*` ([Xot ADR 0016](../../../Xot/docs/adr/0016-action-names-get-not-resolve.md)).
+
+## File per dominio
+
+- [Contratti: operazioni generali](operazioni-generali.md): 19 contratti
 
 ## Indice
 
 Le tre Action a maggior rischio:
 
-- [AutoLabelAction](auto-label-action.md) — etichette e testi di ogni componente Filament dal file di lingua del modulo chiamante; salva solo le etichette mancanti.
-- [SaveTransAction](save-trans-action.md) — scrive una chiave nel file di lingua: `execute()` solo dove l'interruttore lo permette, `persist()` sempre (pannello).
-- [CleanPlaceholderTranslationsAction](clean-placeholder-translations-action.md) — toglie dai file «solo dati» i segnaposto uguali al nome del campo; cancella i file `.php` senza nome.
+- [AutoLabelAction](operazioni-generali.md#auto-label-action-09ce570b50) — etichette e testi di ogni componente Filament dal file di lingua del modulo chiamante; salva solo le etichette mancanti.
+- [SaveTransAction](operazioni-generali.md#save-trans-action-26cf0fc7e4) — scrive una chiave nel file di lingua: `execute()` solo dove l'interruttore lo permette, `persist()` sempre (pannello).
+- [CleanPlaceholderTranslationsAction](operazioni-generali.md#clean-placeholder-translations-action-f5874e8615) — toglie dai file «solo dati» i segnaposto uguali al nome del campo; cancella i file `.php` senza nome.
 
 Tutte le Action:
 
 | Contratto | Classe | Invarianti (con group / totali) | Chiamanti in produzione |
 |---|---|---|---|
-| [auto-label-action](auto-label-action.md) | `Actions\Filament\AutoLabelAction` | 3 / 6 | `LangServiceProvider::registerFilamentLabel()` |
-| [clean-placeholder-translations-action](clean-placeholder-translations-action.md) | `Actions\CleanPlaceholderTranslationsAction` | 3 / 4 | comando `lang:clean-placeholders` |
-| [get-all-module-translation-action](get-all-module-translation-action.md) | `Actions\GetAllModuleTranslationAction` | 1 / 1 | nessuno (duplicato del successivo) |
-| [get-all-translation-action](get-all-translation-action.md) | `Actions\GetAllTranslationAction` | 1 / 1 | `Models\Traits\TranslationFileRowLoader` |
-| [get-default-translatable-locale-action](get-default-translatable-locale-action.md) | `Actions\GetDefaultTranslatableLocaleAction` | 3 / 3 | `TranslationFileResource`, `LangBaseResource`, `LocaleSwitcherRefresh` |
-| [get-translatable-locales-action](get-translatable-locales-action.md) | `Actions\GetTranslatableLocalesAction` | 2 / 3 | `TranslationFileResource`, `LangBaseResource`, `EditTranslationFile`, `LocaleSwitcherRefresh` |
-| [get-trans-path-action](get-trans-path-action.md) | `Actions\GetTransPathAction` | 1 / 3 | `SaveTransAction` |
-| [list-locale-options-action](list-locale-options-action.md) | `Actions\ListLocaleOptionsAction` | 2 / 3 | `SettingPage`, `LocaleSwitcherRefresh` |
-| [merge-translations-action](merge-translations-action.md) | `Actions\MergeTranslationsAction` | 1 / 2 | nessuno |
-| [publish-translation-action](publish-translation-action.md) | `Actions\PublishTranslationAction` | 2 / 2 | nessuno |
-| [read-translation-file-action](read-translation-file-action.md) | `Actions\ReadTranslationFileAction` | 4 / 4 | `WriteTranslationFileAction` (solo `toPhp`) |
-| [record-missing-translation-action](record-missing-translation-action.md) | `Actions\Translation\RecordMissingTranslationAction` | 1 / 2 | `TranslatorAdapter` (non registrato) |
-| [save-trans-action](save-trans-action.md) | `Actions\SaveTransAction` | 9 / 9 | `AutoLabelAction`, `EditTranslationFile` |
-| [sync-translations-action](sync-translations-action.md) | `Actions\SyncTranslationsAction` | 1 / 4 | nessuno |
-| [trans-array-action](trans-array-action.md) | `Actions\TransArrayAction` | 3 / 3 | export Xot (`CollectionExport`, `XotBaseExporter`) |
-| [trans-collection-action](trans-collection-action.md) | `Actions\TransCollectionAction` | 2 / 2 | export Xot (`QueryExport`, `LazyCollectionExport`) |
-| [write-translation-file-action](write-translation-file-action.md) | `Actions\WriteTranslationFileAction` | 3 / 4 | nessuno |
+| [auto-label-action](operazioni-generali.md#auto-label-action-09ce570b50) | `Actions\Filament\AutoLabelAction` | 3 / 6 | `LangServiceProvider::registerFilamentLabel()` |
+| [clean-placeholder-translations-action](operazioni-generali.md#clean-placeholder-translations-action-f5874e8615) | `Actions\CleanPlaceholderTranslationsAction` | 3 / 4 | comando `lang:clean-placeholders` |
+| [get-all-module-translation-action](operazioni-generali.md#get-all-module-translation-action-f36c63b9cd) | `Actions\GetAllModuleTranslationAction` | 1 / 1 | nessuno (duplicato del successivo) |
+| [get-all-translation-action](operazioni-generali.md#get-all-translation-action-abdb2030e7) | `Actions\GetAllTranslationAction` | 1 / 1 | `Models\Traits\TranslationFileRowLoader` |
+| [get-default-translatable-locale-action](operazioni-generali.md#get-default-translatable-locale-action-f304cb7f27) | `Actions\GetDefaultTranslatableLocaleAction` | 3 / 3 | `TranslationFileResource`, `LangBaseResource`, `LocaleSwitcherRefresh` |
+| [get-translatable-locales-action](operazioni-generali.md#get-translatable-locales-action-66114d0e5c) | `Actions\GetTranslatableLocalesAction` | 2 / 3 | `TranslationFileResource`, `LangBaseResource`, `EditTranslationFile`, `LocaleSwitcherRefresh` |
+| [get-trans-path-action](operazioni-generali.md#get-trans-path-action-426e79a8cc) | `Actions\GetTransPathAction` | 1 / 3 | `SaveTransAction` |
+| [list-locale-options-action](operazioni-generali.md#list-locale-options-action-97fa62c60e) | `Actions\ListLocaleOptionsAction` | 2 / 3 | `SettingPage`, `LocaleSwitcherRefresh` |
+| [merge-translations-action](operazioni-generali.md#merge-translations-action-b026096332) | `Actions\MergeTranslationsAction` | 1 / 2 | nessuno |
+| [publish-translation-action](operazioni-generali.md#publish-translation-action-29d3ddaac4) | `Actions\PublishTranslationAction` | 2 / 2 | nessuno |
+| [read-translation-file-action](operazioni-generali.md#read-translation-file-action-5ba88e267c) | `Actions\ReadTranslationFileAction` | 4 / 4 | `WriteTranslationFileAction` (solo `toPhp`) |
+| [record-missing-translation-action](operazioni-generali.md#record-missing-translation-action-1074317653) | `Actions\Translation\RecordMissingTranslationAction` | 1 / 2 | `TranslatorAdapter` (non registrato) |
+| [save-trans-action](operazioni-generali.md#save-trans-action-26cf0fc7e4) | `Actions\SaveTransAction` | 9 / 9 | `AutoLabelAction`, `EditTranslationFile` |
+| [sync-translations-action](operazioni-generali.md#sync-translations-action-070aeabbf6) | `Actions\SyncTranslationsAction` | 1 / 4 | nessuno |
+| [trans-array-action](operazioni-generali.md#trans-array-action-b7b4f1b5e2) | `Actions\TransArrayAction` | 3 / 3 | export Xot (`CollectionExport`, `XotBaseExporter`) |
+| [trans-collection-action](operazioni-generali.md#trans-collection-action-83c42de12f) | `Actions\TransCollectionAction` | 2 / 2 | export Xot (`QueryExport`, `LazyCollectionExport`) |
+| [write-translation-file-action](operazioni-generali.md#write-translation-file-action-e9cac47d24) | `Actions\WriteTranslationFileAction` | 3 / 4 | nessuno |
 
 Origine dei numeri: conteggio delle righe `| LANG-…-INV-N |` di ogni file; «con group» = la colonna Group Pest non dice «non dimostrato». Il conteggio si rifà da `laravel/Modules/Lang` con `grep -c "^| LANG-" docs/contracts/*.md` (invarianti) e `grep -rho "group('LANG-[A-Z]*-INV-[0-9]*" tests | sort -u | wc -l` (group distinti nei test).
 
@@ -75,8 +79,8 @@ Contratti di presentazione (non Action): tre documenti sullo stesso componente (
 | Contratto | Classe | Cosa copre | Invarianti (con group / totali) |
 |---|---|---|---|
 | [language-switcher](language-switcher.md) | `View\Components\LanguageSwitcher` (dati alla vista) | In inglese: ogni lingua è un'ancora normale, link dall'URL localizzato del widget, lingua corrente con `aria-current="page"`. | 1 / 2 |
-| [language-switcher-component](language-switcher-component.md) | `View\Components\LanguageSwitcher` (markup della vista) | View Blade stateless con URL preparati dal widget. | 2 / 4 |
-| [language-switcher-view-data](language-switcher-view-data.md) | `Filament\Widgets\LanguageSwitcherWidget` | Cosa restituisce `getAvailableLocales()` (codice, nomi, bandiera, URL già localizzato); la vista non dipende da Livewire. | 5 / 7 |
+| [language-switcher-component](operazioni-generali.md#language-switcher-component-be06a715a4) | `View\Components\LanguageSwitcher` (markup della vista) | View Blade stateless con URL preparati dal widget. | 2 / 4 |
+| [language-switcher-view-data](operazioni-generali.md#language-switcher-view-data-83346e14cb) | `Filament\Widgets\LanguageSwitcherWidget` | Cosa restituisce `getAvailableLocales()` (codice, nomi, bandiera, URL già localizzato); la vista non dipende da Livewire. | 5 / 7 |
 
 I vecchi ID `LANG-SWITCHER-001..003` di `language-switcher.md` non esistono più: sono `LANG-SWITCHER-INV-N`, `LANG-SWITCHVIEW-INV-N` e `LANG-SWITCHWIDGET-INV-N`.
 
@@ -124,7 +128,7 @@ Invarianti con contratto ma senza group Pest (19), da scrivere:
 | `LANG-SWITCHWIDGET-INV-3` | `UnsupportedLocaleException`: URL `/<codice>` |
 | `LANG-SWITCHWIDGET-INV-5` | lingua non supportata: nessun redirect |
 | `LANG-SYNC-INV-1` | un valore già presente nel target non si sovrascrive |
-| `LANG-SYNC-INV-3` | il file target si riscrive sempre |
+| `LANG-SYNC-INV-3` | il file target si riscrive solo se cambia |
 | `LANG-SYNC-INV-4` | `translations_added` conta solo le chiavi di primo livello |
 | `LANG-TRANSLOC-INV-2` | valori non stringa o vuoti scartati |
 | `LANG-WRITE-INV-1` | backup del file esistente in `storage/app/backups/translations/` |

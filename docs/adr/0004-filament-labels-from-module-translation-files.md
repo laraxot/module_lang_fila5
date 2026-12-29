@@ -10,7 +10,7 @@ tags: [adr, lang, filament, labels, translations, configure-using]
 related:
   - ../../app/Actions/Filament/AutoLabelAction.php
   - ../../app/Providers/LangServiceProvider.php
-  - ../contracts/auto-label-action.md
+  - ../contracts/operazioni-generali.md
   - ../../tests/Feature/AutoLabelActionContractTest.php
 qmd: "filament labels from translation files etichette"
 ---
@@ -59,8 +59,8 @@ Questo ADR e [0003](0003-filament-labels-are-autoconfigured-by-lang-provider.md)
 
 ## Conseguenze
 
-- Pro: un campo nuovo ha l'etichetta nelle lingue del modulo senza codice; in locale la chiave mancante viene creata
-  (vedi [ADR chiavi mancanti solo in locale](0007-missing-translations-written-only-in-local.md)).
+- Pro: un campo nuovo ha l'etichetta nelle lingue del modulo senza codice; la chiave mancante si crea solo
+  su richiesta esplicita (vedi [ADR 0010](0010-chiavi-mancanti-mai-scritte-da-una-visita.md)).
 - Contro: `debug_backtrace()` a ogni componente creato; la chiave dipende da quale classe chiama (spostare un form in
   un'altra classe cambia la chiave); un'etichetta mancante in produzione mostra il nome del campo.
 - Debito: esistono due `AutoLabelAction` (Lang, registrata; Xot, con file `.to_lang` accanto) e i `->label(` nel
@@ -70,7 +70,7 @@ Questo ADR e [0003](0003-filament-labels-are-autoconfigured-by-lang-provider.md)
 
 - `cd laravel && vendor/bin/pest Modules/Lang/tests/Feature/AutoLabelActionContractTest.php`: etichetta presa dal file
   del modulo chiamante (`LANG-AUTOLABEL-INV-1`), salvataggio solo delle etichette mancanti (`-INV-2`), testo ausiliario
-  uguale al nome non applicato (`-INV-3`). Contratto: [auto-label-action](../contracts/auto-label-action.md).
+  uguale al nome non applicato (`-INV-3`). Contratto: [auto-label-action](../contracts/operazioni-generali.md#auto-label-action-09ce570b50).
 - Regola di revisione: nessun test vieta `->label()` nelle Resource dei moduli. Proposta: un test d'architettura in
   `Modules/Xot/tests/Arch/` (vedi `AGENTS.md`, sezione Commands) che fallisca su un nuovo `->label(` fuori da una lista
   di debito.

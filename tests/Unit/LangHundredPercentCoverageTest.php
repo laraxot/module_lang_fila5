@@ -34,8 +34,10 @@ use Modules\Lang\Actions\WriteTranslationFileAction;
 use Modules\Lang\Adapters\TranslatorAdapter;
 use Modules\Lang\Casts\LangField;
 use Modules\Lang\Datas\TranslationData;
+use Modules\Lang\Filament\Actions\ActiveLocaleSelect;
 use Modules\Lang\Filament\Actions\LocaleSwitcherRefresh;
 use Modules\Lang\Filament\Forms\Components\NationalFlagSelect;
+use Modules\Lang\Filament\Resources\TranslationFileResource;
 use Modules\Lang\Filament\Resources\TranslationFileResource\Pages\EditTranslationFile;
 use Modules\Lang\Filament\Resources\TranslationFileResource\Pages\ListTranslationFiles;
 use Modules\Lang\Filament\Resources\TranslationFileResource\Tables\TranslationFilesTable;
@@ -602,8 +604,12 @@ describe('Lang 100% — Filament / Livewire / Casts', function (): void {
         Assert::assertIsArray($listHeaderActions);
         Assert::assertArrayHasKey('locale_switcher', $listHeaderActions);
 
-        $table = new TranslationFilesTable;
-        Assert::assertArrayHasKey('locale_switcher', $table->getTableHeaderActions());
+        // La lingua si sceglie in testata: il doppione sopra la tabella e' stato tolto.
+        Assert::assertArrayNotHasKey('locale_switcher', (new TranslationFilesTable)->getTableHeaderActions());
+        // Il file resta sul disco e la riga ricompariva: il comando «Elimina» non c'e' piu'.
+        Assert::assertFalse(TranslationFileResource::canDelete(new TranslationFile));
+        // Le pagine con testi tradotti mostrano una tendina, non il pulsante «Locale» che non faceva niente.
+        Assert::assertSame(ActiveLocaleSelect::SELECT_VIEW, ActiveLocaleSelect::make()->getView());
     });
 
     test('LanguageSwitcherWidget covers changeLanguage urls and view data', function (): void {

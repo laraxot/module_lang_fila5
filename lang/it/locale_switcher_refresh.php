@@ -6,7 +6,7 @@ return [
     'fields' => [
         'locale' => [
             'tooltip' => '',
-            'label' => 'locale',
+            'label' => 'Lingua',
         ],
     ],
     'label' => 'Locale Switcher Refresh',
@@ -24,13 +24,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Locale Switcher Refresh',
+            'label' => 'Crea locale switcher refresh',
         ],
         'edit' => [
-            'label' => 'Modifica Locale Switcher Refresh',
+            'label' => 'Modifica locale switcher refresh',
         ],
         'delete' => [
-            'label' => 'Elimina Locale Switcher Refresh',
+            'label' => 'Elimina locale switcher refresh',
         ],
     ],
 ];

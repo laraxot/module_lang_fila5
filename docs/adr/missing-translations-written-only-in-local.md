@@ -9,7 +9,7 @@ updated: 2026-11-24
 related:
   - ../../app/Actions/SaveTransAction.php
   - ../../app/Actions/Filament/AutoLabelAction.php
-  - ../contracts/save-trans-action.md
+  - ../contracts/operazioni-generali.md
   - ../../tests/Feature/SaveTransActionDefaultTest.php
 superseded_by: ./0007-missing-translations-written-only-in-local.md
 ---

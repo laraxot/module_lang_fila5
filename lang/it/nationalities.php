@@ -277,13 +277,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -291,13 +291,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Nationalities',
+            'label' => 'Crea nationalities',
         ],
         'edit' => [
-            'label' => 'Modifica Nationalities',
+            'label' => 'Modifica nationalities',
         ],
         'delete' => [
-            'label' => 'Elimina Nationalities',
+            'label' => 'Elimina nationalities',
         ],
     ],
 ];
