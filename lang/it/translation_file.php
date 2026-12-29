@@ -172,6 +172,8 @@ return [
         'label' => 'File di traduzione',
         'placeholder' => 'Seleziona file traduzione',
         'helper_text' => 'File di traduzione per la gestione delle lingue',
+        'plural' => 'File di traduzione',
+        'create' => 'Nuovo file di traduzione',
     ],
     'label' => 'File di traduzione',
     'plural_label' => 'File di traduzione',

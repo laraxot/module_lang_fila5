@@ -9,6 +9,7 @@ use Filament\Forms\Components\Field;
 use Filament\Forms\Components\Select;
 use Filament\Infolists\Components\Entry;
 use Filament\Schemas\Components\Section;
+use Filament\Schemas\Components\Tabs\Tab;
 use Filament\Schemas\Components\Wizard\Step;
 use Filament\Support\Components\Component;
 use Filament\Tables\Columns\Column;
@@ -91,6 +92,10 @@ class LangServiceProvider extends XotBaseServiceProvider
         // «Tutti» invece di «-»: il filtro a tre stati spento non restringe l'elenco.
         TernaryFilter::configureUsing(static fn (TernaryFilter $filter): TernaryFilter => $filter->placeholder(__('filament-tables::table.filters.select.placeholder')));
 
+        Tab::configureUsing(function (Tab $component) {
+            return app(AutoLabelAction::class)->execute($component, 'label');
+        });
+
         BaseFilter::configureUsing(function (BaseFilter $component) {
             return app(AutoLabelAction::class)->execute($component);
         });
@@ -113,29 +118,14 @@ class LangServiceProvider extends XotBaseServiceProvider
         Action::configureUsing(function (Action $component) {
             $component = app(AutoLabelAction::class)->execute($component);
             $component = app(AutoLabelAction::class)->execute($component, 'icon');
-            $component = app(AutoLabelAction::class)->execute($component, 'tooltip');
-
-            // if (method_exists($component, 'iconButton')) {
-            //    // $component->iconButton();
-            // }
-            /*
-            dddx([
-            'methods' => get_class_methods($component),
-            'getRecord' => $component->getRecord(),
-            ]);
-            */
-            if (method_exists($component, 'getRecord') && $component->getRecord() === null) {
-                if (method_exists($component, 'button')) {
-                    $component->button();
-                }
-            }
-
-            // if (method_exists($component, 'icon')) {
-            // $component->icon('heroicon-o-plus');
-            // }
-
-            // ->translateLabel()
-            return $component;
+            // Solo etichette, icone e tooltip: l'aspetto resta quello che decide Filament per ogni
+            // contesto. Qui prima si forzava `->button()` "sulle azioni senza record", ma alla
+            // configurazione il record non c'e' mai: ogni azione diventava un pulsante pieno, anche
+            // dove Filament usa un link o una voce di menu (azioni di riga, «Reimposta» dei filtri in
+            // rosso pieno, voci di un ActionGroup, azioni dei campi e delle notifiche). Le azioni
+            // d'intestazione sono gia' pulsanti per default di Filament (`Action::setUp()`).
+            // Vedi Modules/Lang/docs/wiki/contracts-01.md (AutoLabelAction, INV-7).
+            return app(AutoLabelAction::class)->execute($component, 'tooltip');
         });
 
         // Method Filament\Widgets\StatsOverviewWidget\Stat::configureUsing does not exist.

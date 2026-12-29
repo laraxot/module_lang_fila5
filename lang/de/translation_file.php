@@ -72,7 +72,9 @@ return [
         'group' => 'Übersetzungen',
     ],
     'model' => [
-        'label' => 'translation file.model',
+        'label' => 'Übersetzungsdatei',
+        'plural' => 'Übersetzungsdateien',
+        'create' => 'Neue Übersetzungsdatei',
     ],
     'label' => 'Übersetzungsdatei',
     'plural_label' => 'Übersetzungsdateien',
