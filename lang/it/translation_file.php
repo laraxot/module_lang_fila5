@@ -179,7 +179,8 @@ return [
     'plural_label' => 'File di traduzione',
     'notifications' => [
         'not_saved' => 'Traduzioni non salvate',
-        'locale_changed' => 'La lingua è cambiata in un’altra scheda. Qui erano aperti i testi in :locale: ricarica la pagina prima di salvare.',
+        'changed_meanwhile' => 'Qualcun altro ha cambiato questo file mentre era aperto. Copia le tue modifiche, ricarica la pagina e riscrivile.',
+        'read_only' => 'File di sola lettura',
         'contains_code' => 'Il file :file contiene codice (riga :line) e si modifica solo dal repository.',
         'unreadable' => 'Il file non si riesce a leggere: va corretto nel repository.',
     ],

@@ -80,7 +80,8 @@ return [
     'plural_label' => 'Übersetzungsdateien',
     'notifications' => [
         'not_saved' => 'Übersetzungen nicht gespeichert',
-        'locale_changed' => 'Die Sprache wurde in einem anderen Tab gewechselt. Hier waren die Texte auf :locale geöffnet: Seite vor dem Speichern neu laden.',
+        'changed_meanwhile' => 'Diese Datei wurde inzwischen von jemand anderem geändert. Änderungen kopieren, Seite neu laden und erneut eingeben.',
+        'read_only' => 'Schreibgeschützte Datei',
         'contains_code' => 'Die Datei :file enthält Code (Zeile :line) und kann nur im Repository bearbeitet werden.',
         'unreadable' => 'Die Datei kann nicht gelesen werden und muss im Repository korrigiert werden.',
     ],

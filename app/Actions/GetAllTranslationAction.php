@@ -29,7 +29,7 @@ class GetAllTranslationAction
     public function execute(): array
     {
         $lang = session()->get('locale');
-        if (is_string($lang) && in_array($lang, ['it', 'en'], strict: true)) {
+        if (is_string($lang) && in_array($lang, app(GetTranslatableLocalesAction::class)->execute(), strict: true)) {
             app()->setLocale($lang);
         }
 

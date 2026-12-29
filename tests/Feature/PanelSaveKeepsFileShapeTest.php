@@ -7,6 +7,7 @@ use Illuminate\Support\Facades\File;
 use Livewire\Livewire;
 use Modules\Lang\Actions\MergeEditedTranslationsAction;
 use Modules\Lang\Actions\SaveTransAction;
+use Modules\Lang\Actions\WriteTranslationFileAction;
 use Modules\Lang\Filament\Resources\TranslationFileResource\Pages\EditTranslationFile;
 use Modules\Lang\Tests\TestCase;
 use Modules\User\Models\Role;
@@ -82,16 +83,45 @@ test('un file che contiene codice non si riscrive e il motivo si legge nel panne
     Assert::assertSame($source, File::get($this->path));
 });
 
-test('se la lingua cambia in un\'altra scheda il salvataggio si ferma', function (): void {
+test('se la lingua cambia in un\'altra scheda si salva comunque il file aperto', function (): void {
     $page = Livewire::test(EditTranslationFile::class, ['record' => 'lang::'.$this->fileName])
         ->set('data.content.title', 'Dopo');
 
     app()->setLocale('en');
-    session()->put('locale', 'en');
+    $page->call('save')->assertHasNoErrors();
+
+    Assert::assertSame(array_replace($this->content, ['title' => 'Dopo']), File::getRequire($this->path));
+    Assert::assertFileDoesNotExist(module_path('Lang', 'lang/en/'.$this->fileName.'.php'));
+});
+
+test('se qualcun altro ha cambiato il file il salvataggio si ferma e non lo sovrascrive', function (): void {
+    $page = Livewire::test(EditTranslationFile::class, ['record' => 'lang::'.$this->fileName])
+        ->set('data.content.title', 'Mio');
+    $other = "<?php\n\nreturn ".var_export(['title' => 'Di un altro'] + $this->content, true).";\n";
+    File::put($this->path, $other);
+
     $page->call('save')->assertNotified(__('lang::translation_file.notifications.not_saved'));
 
-    Assert::assertSame($this->content, File::getRequire($this->path));
-    Assert::assertFileDoesNotExist(module_path('Lang', 'lang/en/'.$this->fileName.'.php'));
+    Assert::assertSame($other, File::get($this->path));
+});
+
+test('due salvataggi di seguito nella stessa pagina riescono', function (): void {
+    Livewire::test(EditTranslationFile::class, ['record' => 'lang::'.$this->fileName])
+        ->set('data.content.title', 'Uno')
+        ->call('save')
+        ->set('data.content.title', 'Due')
+        ->call('save')
+        ->assertHasNoErrors();
+
+    Assert::assertStringContainsString("'title' => 'Due'", File::get($this->path));
+});
+
+test('un file con nomi di classe e solo dati', function (): void {
+    File::put($this->path, "<?php\n\nuse Modules\\Lang\\Models\\Post;\n\nreturn [Post::class => 'Articolo', \\stdClass::class => 'Vuoto'];\n");
+    Assert::assertNull(WriteTranslationFileAction::codeLine($this->path));
+
+    File::put($this->path, "<?php\n\nreturn ['a' => PHP_EOL];\n");
+    Assert::assertSame(3, WriteTranslationFileAction::codeLine($this->path));
 });
 
 test('raccogliere una chiave mancante in un file con codice non fa cadere la pagina', function (): void {

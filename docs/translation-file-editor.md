@@ -53,7 +53,8 @@ Sono le lingue in cui si **modificano** le traduzioni, distinte dalle lingue del
 
 - Il salvataggio da pannello passa da `SaveTransAction::persist()` e `WriteTranslationFileAction`: controllo della sintassi, copia in `storage/app/backups/translations/`, scrittura atomica. PHP deve poter scrivere nella cartella della lingua, non solo nel file.
 - Comanda il file, non il form: `MergeEditedTranslationsAction` cambia solo i testi modificati. Testi vuoti, gruppi vuoti, numeri, booleani e chiavi con un punto restano com'erano. Prima un salvataggio senza modifiche trasformava ogni testo vuoto in `null`, e `trans()` mostrava la chiave grezza.
-- Un file che non e' "dati puri" (chiama funzioni, usa variabili o include altri file) si legge ma non si salva: `WriteTranslationFileAction` si ferma e il pannello mostra il motivo e la riga. Lo stesso avviso compare per un file illeggibile, una cartella non scrivibile e una lingua cambiata in un'altra scheda.
+- Un file che non e' "dati puri" (chiama funzioni, usa variabili o include altri file) si legge ma non si salva: `WriteTranslationFileAction` si ferma e il pannello mostra il motivo e la riga. L'avviso di sola lettura compare gia' all'apertura. `Classe::class` conta come dato.
+- Il salvataggio scrive nel file aperto, anche se nel frattempo la lingua della sessione e' cambiata, e si ferma se qualcun altro ha modificato quel file.
 - Le etichette dei campi usano `translateLabel(false)`: una chiave come `validation` e' anche un file di lingua, la traduzione restituiva un array e la pagina rispondeva 500.
 
 ## Il form e perche' ha due sezioni

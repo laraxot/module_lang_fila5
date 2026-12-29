@@ -46,7 +46,7 @@ class SaveTransAction
 
         try {
             $this->persist($key, $data);
-        } catch (\RuntimeException $e) {
+        } catch (\Throwable $e) {
             // File con codice o non scrivibile: qui si sta mostrando una pagina, che non deve cadere per un'etichetta.
             report($e);
         }

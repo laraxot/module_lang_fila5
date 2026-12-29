@@ -100,26 +100,54 @@ class WriteTranslationFileAction
         return File::put($tempFile, $phpContent);
     }
 
-    /**
-     * Un file che unisce altri file o chiama funzioni (`merge_translation_files()`, `route()`) non si riscrive dai
-     * valori: al posto del codice resterebbe la sua fotografia di oggi.
-     */
     private function assertPlainData(string $filePath): void
     {
+        $line = self::codeLine($filePath);
+        if ($line !== null) {
+            throw new \RuntimeException(__('lang::translation_file.notifications.contains_code', [
+                'file' => basename($filePath),
+                'line' => $line,
+            ]));
+        }
+    }
+
+    /**
+     * Riga del primo pezzo di codice, null se il file contiene solo dati. Un file che unisce altri file o chiama
+     * funzioni (`merge_translation_files()`, `route()`) non si riscrive dai valori: al posto del codice resterebbe la
+     * sua fotografia di oggi. `Classe::class` e' un dato: vale sempre lo stesso testo.
+     */
+    public static function codeLine(string $filePath): ?int
+    {
         if (! File::exists($filePath)) {
-            return;
+            return null;
         }
 
-        foreach (\PhpToken::tokenize(File::get($filePath)) as $token) {
+        $tokens = array_values(array_filter(
+            \PhpToken::tokenize(File::get($filePath)),
+            static fn (\PhpToken $token): bool => ! $token->isIgnorable(),
+        ));
+        $inImport = false;
+        foreach ($tokens as $index => $token) {
+            if ($token->is(T_USE)) {
+                $inImport = true;
+            }
+            if ($inImport) {
+                $inImport = $token->text !== ';';
+
+                continue;
+            }
+
             $isName = $token->is([T_STRING, T_NAME_QUALIFIED, T_NAME_FULLY_QUALIFIED]);
             $isLiteral = \in_array(mb_strtolower($token->text), ['strict_types', 'true', 'false', 'null'], true);
-            if ($token->is([T_VARIABLE, T_INCLUDE, T_REQUIRE, T_INCLUDE_ONCE, T_REQUIRE_ONCE, T_DIR]) || ($isName && ! $isLiteral)) {
-                throw new \RuntimeException(__('lang::translation_file.notifications.contains_code', [
-                    'file' => basename($filePath),
-                    'line' => $token->line,
-                ]));
+            $isClassName = ($tokens[$index + 1] ?? null)?->is(T_DOUBLE_COLON) === true
+                && ($tokens[$index + 2] ?? null)?->is(T_CLASS) === true;
+            if ($token->is([T_VARIABLE, T_INCLUDE, T_REQUIRE, T_INCLUDE_ONCE, T_REQUIRE_ONCE, T_DIR])
+                || ($isName && ! $isLiteral && ! $isClassName)) {
+                return $token->line;
             }
         }
+
+        return null;
     }
 
     /**

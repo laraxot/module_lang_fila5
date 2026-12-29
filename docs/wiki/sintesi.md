@@ -92,7 +92,7 @@ lista: `config/{tenant}/lang.php`, che un super-admin modifica dalla pagina dell
   l'avviso dice la riga ([editor](../translation-file-editor.md#sicurezza-e-limiti)). Prima di scrivere lascia una copia in
   `storage/app/backups/translations/`, con modulo e lingua nel nome; le copie vecchie non si cancellano da sole.
 - `lang:clean-placeholders` cancella senza chiedere conferma. Solo `--dry-run` lo rende innocuo.
-- La scrittura va nel file della lingua corrente in quel momento. Prima di salvare, controllare il selettore in testata.
+- `SaveTransAction` scrive nel file della lingua corrente. Il pannello la riporta a quella del file aperto prima di salvare.
 - Un'etichetta mancante non dà errori: resta il testo generico di Filament. La lingua di ripiego è `it`, quindi una voce
   assente in inglese appare in italiano. Per trovarla usare `Lang::hasForLocale()`.
 - L'ADR 0004 non descrive lo stato reale: nelle cartelle `app/Filament` dei moduli restano centinaia di `->label()`.

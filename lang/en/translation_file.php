@@ -171,7 +171,8 @@ return [
     'plural_label' => 'Translation files',
     'notifications' => [
         'not_saved' => 'Translations not saved',
-        'locale_changed' => 'The language was changed in another tab. This page was showing the :locale texts: reload it before saving.',
+        'changed_meanwhile' => 'Someone else changed this file while it was open. Copy your changes, reload the page and enter them again.',
+        'read_only' => 'Read-only file',
         'contains_code' => 'The file :file contains code (line :line) and can only be edited in the repository.',
         'unreadable' => 'The file cannot be read: it must be fixed in the repository.',
     ],
