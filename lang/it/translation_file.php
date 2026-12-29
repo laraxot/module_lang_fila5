@@ -177,4 +177,10 @@ return [
     ],
     'label' => 'File di traduzione',
     'plural_label' => 'File di traduzione',
+    'notifications' => [
+        'not_saved' => 'Traduzioni non salvate',
+        'locale_changed' => 'La lingua è cambiata in un’altra scheda. Qui erano aperti i testi in :locale: ricarica la pagina prima di salvare.',
+        'contains_code' => 'Il file :file contiene codice (riga :line) e si modifica solo dal repository.',
+        'unreadable' => 'Il file non si riesce a leggere: va corretto nel repository.',
+    ],
 ];

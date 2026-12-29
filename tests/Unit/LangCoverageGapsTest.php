@@ -29,7 +29,6 @@ use Modules\Lang\Adapters\TranslatorAdapter;
 use Modules\Lang\Filament\Actions\LocaleSwitcherRefresh;
 use Modules\Lang\Filament\Forms\Components\NationalFlagSelect;
 use Modules\Lang\Filament\Forms\Components\TranslationEditor;
-use Modules\Lang\Filament\Resources\TranslationFileResource\Pages\EditTranslationFile;
 use Modules\Lang\Filament\Widgets\LanguageSwitcherWidget;
 use Modules\Lang\Models\Post;
 use Modules\Lang\Models\Translation;
@@ -234,20 +233,12 @@ describe('Lang coverage gaps closeout', function (): void {
         Assert::assertArrayHasKey('IT', $byCode);
     });
 
-    test('TranslationEditor afterStateHydrated and EditTranslationFile schema paths', function (): void {
+    test('TranslationEditor afterStateHydrated keeps the component', function (): void {
         $editor = TranslationEditor::make('c');
         $setUp = new ReflectionMethod($editor, 'setUp');
         $setUp->setAccessible(true);
         $setUp->invoke($editor);
         Assert::assertInstanceOf(TranslationEditor::class, $editor);
-
-        $edit = new EditTranslationFile;
-        Assert::assertNotEmpty($edit->getFormSchema());
-        Assert::assertNotEmpty($edit->makeFromArray(['a' => '1', 'b' => ['c' => '2']], 'content'));
-        Assert::assertSame([], $edit->makeFromArray([]));
-        Assert::assertNotEmpty($edit->schemaFromRecord((object) ['content' => ['a' => '1']]));
-        Assert::assertSame([], $edit->schemaFromRecord(null));
-        Assert::assertSame([], $edit->schemaFromRecord((object) ['content' => 'x']));
     });
 
     test('LanguageSwitcherWidget falls back when getLocalizedURL is not a string', function (): void {

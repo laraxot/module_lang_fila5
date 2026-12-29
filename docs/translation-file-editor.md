@@ -5,7 +5,7 @@ type: reference
 module: Lang
 tags: [documentation, filament, translation-file, sushi]
 created: 2026-11-19
-updated: 2026-11-25
+updated: 2026-12-29
 qmd: "TranslationFileResource editor traduzioni Sushi TranslationFile LangConfigData SettingPage LocaleSwitcherRefresh TranslationEditor policy translation_file permessi lingue editor TranslationFileForm getFormSchema fieldsFromArray file content traduttore name key"
 issues: []
 discussions: []
@@ -27,8 +27,8 @@ Il pannello Lang elenca i file `lang/<locale>/*.php` di tutti i moduli e permett
 | Modello | `Models\TranslationFile` (trait **Sushi**, nessuna tabella) | `getRows()` costruisce le righe da `GetAllTranslationAction` (`id` = chiave `modulo::file`, `name` = nome file, `content` = contenuto); se la lettura fallisce logga un warning e restituisce `[]` |
 | Risorsa | `Filament\Resources\TranslationFileResource` (`XotBaseResource`) | pagine `index`, `create`, `edit`; niente `view` |
 | Lista | `Pages\ListTranslationFiles`, `Tables\TranslationFilesTable` | colonne `name`, `key` ricercabili e ordinabili, `path` nascosta di default; in testata il selettore `LocaleSwitcherRefresh` |
-| Form | `Schemas\TranslationFileForm` | sezione `file` (`name`, `key` in sola lettura) e sezione `content`: una `Section` collassabile per ogni sotto-array, un `TextInput` per ogni testo (un `Textarea` se supera 80 caratteri); la chiave del campo e' il percorso con i punti |
-| Modifica | `Pages\EditTranslationFile` | `mutateFormDataBeforeSave` chiama `SaveTransAction::persist($record->key, $data['content'])`: la scrittura da pannello e' voluta anche in produzione; `afterSave` ricarica il record |
+| Form | `Schemas\TranslationFileForm` | sezione `file` (`name`, `key` in sola lettura) e sezione `content`: una `Section` collassabile per ogni sotto-array, un `TextInput` per ogni testo (un `Textarea` se supera 80 caratteri); la chiave del campo e' il percorso con i punti, e un punto dentro una chiave (`description.required`) diventa `%2E` |
+| Modifica | `Pages\EditTranslationFile` | `mutateFormDataBeforeSave` unisce i testi cambiati al contenuto del file con `MergeEditedTranslationsAction`, poi chiama `SaveTransAction::persist()`: la scrittura da pannello e' voluta anche in produzione; `afterSave` ricarica il record |
 | Campo | `Forms\Components\TranslationEditor` (`XotBaseField`) | editor ricorsivo chiave-valore (`lang::filament.forms.components.translation-editor`) |
 | Policy | `Models\Policies\TranslationFilePolicy` su `LangBasePolicy` | permessi `translation_file.viewAny|view|create|update|delete|restore|forceDelete`; `super-admin` e `lang::admin` passano sempre (`before()`) |
 
@@ -52,7 +52,9 @@ Sono le lingue in cui si **modificano** le traduzioni, distinte dalle lingue del
 ## Sicurezza e limiti
 
 - Il salvataggio da pannello passa da `SaveTransAction::persist()` e `WriteTranslationFileAction`: controllo della sintassi, copia in `storage/app/backups/translations/`, scrittura atomica. PHP deve poter scrivere nella cartella della lingua, non solo nel file.
-- Un file che non e' "dati puri" (chiama funzioni, usa variabili) si puo' leggere ma la sua riscrittura perde quelle espressioni: non salvarlo dal pannello.
+- Comanda il file, non il form: `MergeEditedTranslationsAction` cambia solo i testi modificati. Testi vuoti, gruppi vuoti, numeri, booleani e chiavi con un punto restano com'erano. Prima un salvataggio senza modifiche trasformava ogni testo vuoto in `null`, e `trans()` mostrava la chiave grezza.
+- Un file che non e' "dati puri" (chiama funzioni, usa variabili o include altri file) si legge ma non si salva: `WriteTranslationFileAction` si ferma e il pannello mostra il motivo e la riga. Lo stesso avviso compare per un file illeggibile, una cartella non scrivibile e una lingua cambiata in un'altra scheda.
+- Le etichette dei campi usano `translateLabel(false)`: una chiave come `validation` e' anche un file di lingua, la traduzione restituiva un array e la pagina rispondeva 500.
 
 ## Il form e perche' ha due sezioni
 
@@ -63,3 +65,5 @@ Fino a novembre 2026 il form aveva il solo campo `name`: dal pannello non si pot
 ## Guardia
 
 `Modules/Lang/tests/Unit/LangCoverageBoostTest.php` («translation file schemas and pages build executable structures»): chiavi `file` e `content`, e un campo `content.title` costruito da `fieldsFromArray()`.
+
+`Modules/Lang/tests/Feature/PanelSaveKeepsFileShapeTest.php`: apre, salva e rilegge un file con tutti i casi sopra.

@@ -25,7 +25,7 @@ class SaveTransAction
     use QueueableAction;
 
     /**
-     * @param  array<string, mixed>|int|string|Htmlable|null  $data
+     * @param  array<array-key, mixed>|int|string|Htmlable|null  $data
      */
     public function execute(string $key, int|string|array|Htmlable|null $data): void
     {
@@ -44,7 +44,12 @@ class SaveTransAction
             return;
         }
 
-        $this->persist($key, $data);
+        try {
+            $this->persist($key, $data);
+        } catch (\RuntimeException $e) {
+            // File con codice o non scrivibile: qui si sta mostrando una pagina, che non deve cadere per un'etichetta.
+            report($e);
+        }
     }
 
     /**
@@ -86,7 +91,7 @@ class SaveTransAction
      * Lo usa il pannello Lang quando il traduttore preme "Salva": li' la scrittura e'
      * voluta anche in produzione (prima il salvataggio era ignorato fuori da `local`).
      *
-     * @param  array<string, mixed>|int|string|Htmlable|null  $data
+     * @param  array<array-key, mixed>|int|string|Htmlable|null  $data
      */
     public function persist(string $key, int|string|array|Htmlable|null $data): void
     {

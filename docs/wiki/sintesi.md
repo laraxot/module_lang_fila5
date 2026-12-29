@@ -88,7 +88,8 @@ lista: `config/{tenant}/lang.php`, che un super-admin modifica dalla pagina dell
 ## Trappole
 
 - `LANG_SAVE_MISSING_TRANSLATIONS=1` non accende nulla: il confronto è con `true`.
-- Il salvataggio dal pannello riscrive il file dai valori e perde commenti ed espressioni. Prima lascia una copia in
+- Il salvataggio dal pannello cambia solo i testi modificati, ma perde i commenti; un file con codice non si salva e
+  l'avviso dice la riga ([editor](../translation-file-editor.md#sicurezza-e-limiti)). Prima di scrivere lascia una copia in
   `storage/app/backups/translations/`, con modulo e lingua nel nome; le copie vecchie non si cancellano da sole.
 - `lang:clean-placeholders` cancella senza chiedere conferma. Solo `--dry-run` lo rende innocuo.
 - La scrittura va nel file della lingua corrente in quel momento. Prima di salvare, controllare il selettore in testata.

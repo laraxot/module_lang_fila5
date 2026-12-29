@@ -41,6 +41,7 @@ class WriteTranslationFileAction
         // Verifica la sintassi PHP prima di scrivere
         $this->validatePhpSyntax($phpContent);
 
+        $this->assertPlainData($filePath);
         $this->createBackup($filePath);
 
         if (! $this->putTranslationFile($filePath, $phpContent)) {
@@ -97,6 +98,28 @@ class WriteTranslationFileAction
     protected function writeLangTempContents(string $tempFile, string $phpContent): int|bool
     {
         return File::put($tempFile, $phpContent);
+    }
+
+    /**
+     * Un file che unisce altri file o chiama funzioni (`merge_translation_files()`, `route()`) non si riscrive dai
+     * valori: al posto del codice resterebbe la sua fotografia di oggi.
+     */
+    private function assertPlainData(string $filePath): void
+    {
+        if (! File::exists($filePath)) {
+            return;
+        }
+
+        foreach (\PhpToken::tokenize(File::get($filePath)) as $token) {
+            $isName = $token->is([T_STRING, T_NAME_QUALIFIED, T_NAME_FULLY_QUALIFIED]);
+            $isLiteral = \in_array(mb_strtolower($token->text), ['strict_types', 'true', 'false', 'null'], true);
+            if ($token->is([T_VARIABLE, T_INCLUDE, T_REQUIRE, T_INCLUDE_ONCE, T_REQUIRE_ONCE, T_DIR]) || ($isName && ! $isLiteral)) {
+                throw new \RuntimeException(__('lang::translation_file.notifications.contains_code', [
+                    'file' => basename($filePath),
+                    'line' => $token->line,
+                ]));
+            }
+        }
     }
 
     /**

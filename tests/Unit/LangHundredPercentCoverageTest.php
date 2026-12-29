@@ -544,14 +544,11 @@ describe('Lang 100% — Filament / Livewire / Casts', function (): void {
         // "Salva" nel pannello scrive sempre (persist), anche dove le chiavi mancanti non si salvano.
         $this->mockService(SaveTransAction::class, static function (MockInterface $mock): void {
             $mock->shouldReceive('persist')->once()->with('lang::messages', ['a' => 'b']);
-            $mock->shouldReceive('persist')->once()->with('lang::messages', null);
             // execute() resta permesso: lo chiamano le etichette automatiche dei componenti Filament.
             $mock->allows('execute');
         });
 
         $edit = new EditTranslationFile;
-        $schema = $edit->getFormSchema();
-        Assert::assertNotEmpty($schema);
 
         $header = new ReflectionMethod($edit, 'getHeaderActions');
         $header->setAccessible(true);
@@ -565,10 +562,9 @@ describe('Lang 100% — Filament / Livewire / Casts', function (): void {
         {
             protected $guarded = [];
         };
-        $record->forceFill(['key' => 'lang::messages']);
+        $record->forceFill(['key' => 'lang::messages', 'content' => ['a' => 'x']]);
         $edit->record = $record;
         Assert::assertSame(['content' => ['a' => 'b']], $mutate->invoke($edit, ['content' => ['a' => 'b']]));
-        Assert::assertSame(['content' => null], $mutate->invoke($edit, ['content' => null]));
 
         $editNoKey = new EditTranslationFile;
         $editNoKey->record = new class extends Model

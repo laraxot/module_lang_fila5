@@ -26,7 +26,6 @@ use Modules\Lang\Adapters\TranslatorAdapter;
 use Modules\Lang\Filament\Actions\LocaleSwitcherRefresh;
 use Modules\Lang\Filament\Forms\Components\NationalFlagSelect;
 use Modules\Lang\Filament\Forms\Components\TranslationEditor;
-use Modules\Lang\Filament\Resources\TranslationFileResource\Pages\EditTranslationFile;
 use Modules\Lang\Filament\Widgets\LanguageSwitcherWidget;
 use Modules\Lang\Models\Post;
 use Modules\Lang\Models\TranslationFile;
@@ -73,14 +72,6 @@ function langLocaleAfterApplying(LocaleSwitcherRefresh $action, array $data): st
 
 afterEach(function (): void {
     Mockery::close();
-});
-
-test('EditTranslationFile schemaFromRecord covers both branches', function (): void {
-    $edit = new EditTranslationFile;
-    Assert::assertNotEmpty($edit->schemaFromRecord((object) ['content' => ['hello' => 'world']]));
-    Assert::assertSame([], $edit->schemaFromRecord(null));
-    Assert::assertSame([], $edit->schemaFromRecord((object) ['content' => 'scalar']));
-    Assert::assertSame([], $edit->schemaFromRecord((object) []));
 });
 
 test('LocaleSwitcherRefresh applyLocale covers string and non-string locale', function (): void {

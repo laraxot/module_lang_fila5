@@ -174,10 +174,10 @@ describe('Lang coverage boost — UI and data', function (): void {
         $listPage = new ListTranslationFiles;
         $editPage = new EditTranslationFile;
 
-        $builtFields = $editPage->makeFromArray([
+        $builtFields = TranslationFileForm::fieldsFromArray([
             'title' => 'Hello',
             'meta' => ['description' => 'World'],
-        ]);
+        ], 'content');
 
         $listHeader = new \ReflectionMethod($listPage, 'getHeaderActions');
         $listHeader->setAccessible(true);

@@ -4,18 +4,24 @@ declare(strict_types=1);
 
 namespace Modules\Lang\Filament\Resources\TranslationFileResource\Pages;
 
-use Filament\Forms\Components\TextInput;
-use Filament\Schemas\Components\Section;
-use Illuminate\Contracts\Support\Htmlable;
+use Filament\Notifications\Notification;
+use Filament\Support\Exceptions\Halt;
+use Livewire\Attributes\Locked;
 use Modules\Lang\Actions\GetTranslatableLocalesAction;
+use Modules\Lang\Actions\MergeEditedTranslationsAction;
 use Modules\Lang\Actions\SaveTransAction;
 use Modules\Lang\Filament\Actions\LocaleSwitcherRefresh;
 use Modules\Lang\Filament\Resources\TranslationFileResource;
 use Modules\Xot\Filament\Resources\Pages\XotBaseEditRecord;
+use Throwable;
 
 class EditTranslationFile extends XotBaseEditRecord
 {
     protected static string $resource = TranslationFileResource::class;
+
+    /** Lingua del file aperto. */
+    #[Locked]
+    public ?string $editedLocale = null;
 
     /**
      * @return array<string>
@@ -23,77 +29,6 @@ class EditTranslationFile extends XotBaseEditRecord
     public function getTranslatableLocales(): array
     {
         return app(GetTranslatableLocalesAction::class)->execute();
-    }
-
-    /**
-     * Schema della pagina.
-     *
-     * Niente `#[\Override]`: il metodo del genitore si chiama `getFormSchemaOld()`
-     * ed e' `protected`. Con l'attributo, PHP emetteva un fatal error
-     * («has #[\Override] attribute, but no matching parent method exists») che
-     * impediva perfino a PHPStan di analizzare il modulo.
-     *
-     * @return array<int, Section>
-     */
-    public function getFormSchema(): array
-    {
-        return [
-            Section::make('content')->schema(fn (?object $record): array => $this->schemaFromRecord($record)),
-        ];
-    }
-
-    /**
-     * Costruisce i campi della sezione `content` a partire dal record.
-     *
-     * Estratto dalla closure di {@see getFormSchemaOld()} per renderlo verificabile:
-     * dentro una closure passata a `Section::schema()` la logica e' raggiungibile solo
-     * montando l'intera pagina Filament, e i tre casi che contano — record valido,
-     * record assente, `content` non array — non si distinguono nell'output.
-     *
-     * @return array<int, Section|TextInput>
-     */
-    public function schemaFromRecord(?object $record): array
-    {
-        if ($record === null || ! isset($record->content) || ! \is_array($record->content)) {
-            return [];
-        }
-
-        /** @var array<string, mixed> $content */
-        $content = $record->content;
-
-        return $this->makeFromArray($content, 'content');
-    }
-
-    /**
-     * @param  array<string, mixed>  $array
-     * @return array<int, Section|TextInput>
-     */
-    public function makeFromArray(array $array, string $prefix = ''): array
-    {
-        $fields = [];
-
-        foreach ($array as $key => $value) {
-            $keyStr = (string) $key;
-            $fullKey = $prefix === '' ? $keyStr : ($prefix.'.'.$keyStr);
-
-            if (is_array($value)) {
-                /** @var array<string, mixed> $childArray */
-                $childArray = $value;
-                /** @var array<Htmlable|string> $childSchema */
-                $childSchema = self::makeFromArray($childArray, $fullKey);
-                $fields[] = Section::make($keyStr)
-                    ->label($fullKey)
-                    ->schema($childSchema)
-                    ->columns(2);
-            } else {
-                $fields[] = TextInput::make($fullKey)
-                    // ->label($fullKey)
-                    ->label($keyStr)
-                    ->default($value);
-            }
-        }
-
-        return $fields;
     }
 
     protected function getHeaderActions(): array
@@ -104,41 +39,61 @@ class EditTranslationFile extends XotBaseEditRecord
         );
     }
 
-    protected function mutateFormDataBeforeSave(array $data): array
+    protected function mutateFormDataBeforeFill(array $data): array
     {
-        /*
-         * // Salva le traduzioni nel file
-         * try {
-         * $this->record->saveTranslations($data['content']);
-         *
-         * Notification::make()
-         * ->title('Traduzioni salvate con successo')
-         * ->success()
-         * ->send();
-         *
-         * } catch (\Exception $e) {
-         * Notification::make()
-         * ->title('Errore durante il salvataggio')
-         * ->body($e->getMessage())
-         * ->danger()
-         * ->send();
-         *
-         * // Previeni il salvataggio se c'è un errore
-         * $this->halt();
-         * }
-         */
-        $record = $this->record;
-        if (is_object($record) && isset($record->key)) {
-            /** @var string|int|float|bool|null $recordKeyNarrowed */
-            $recordKeyNarrowed = $record->key;
-            $key = is_string($recordKeyNarrowed) ? $recordKeyNarrowed : (string) $recordKeyNarrowed;
-            /** @var array<string, mixed>|string|int|Htmlable|null $contentNarrowed */
-            $contentNarrowed = $data['content'] ?? null;
-            app(SaveTransAction::class)->persist($key, $contentNarrowed);
+        $this->editedLocale = app()->getLocale();
+        if (\is_array($data['content'] ?? null)) {
+            $data['content'] = app(MergeEditedTranslationsAction::class)->toFormState($data['content']);
         }
 
-        // dddx(['record'=>$this->record,'data'=>$data]);
         return $data;
+    }
+
+    protected function mutateFormDataBeforeSave(array $data): array
+    {
+        $key = $this->record->key ?? null;
+        $content = $this->record->content ?? null;
+        if (! \is_string($key)) {
+            return $data;
+        }
+        // Un file che non si carica arriva senza testi: «Salvato» sarebbe falso.
+        if (! \is_array($content)) {
+            $this->stopSave(__('lang::translation_file.notifications.unreadable'));
+        }
+
+        // La lingua sta nella sessione: cambiata in un'altra scheda, i testi di questa finirebbero nel file dell'altra.
+        if ($this->editedLocale !== null && $this->editedLocale !== app()->getLocale()) {
+            $this->stopSave(__('lang::translation_file.notifications.locale_changed', [
+                'locale' => mb_strtoupper($this->editedLocale),
+            ]));
+        }
+
+        // Un file senza testi non ha campi: il form non restituisce `content`.
+        $edited = \is_array($data['content'] ?? null) ? $data['content'] : [];
+
+        try {
+            app(SaveTransAction::class)->persist(
+                $key,
+                app(MergeEditedTranslationsAction::class)->execute($content, $edited),
+            );
+        } catch (Throwable $e) {
+            report($e);
+            $this->stopSave($e->getMessage());
+        }
+
+        return $data;
+    }
+
+    private function stopSave(string $reason): never
+    {
+        Notification::make()
+            ->danger()
+            ->persistent()
+            ->title(__('lang::translation_file.notifications.not_saved'))
+            ->body($reason)
+            ->send();
+
+        throw new Halt;
     }
 
     protected function afterSave(): void

@@ -169,4 +169,10 @@ return [
     ],
     'label' => 'Translation file',
     'plural_label' => 'Translation files',
+    'notifications' => [
+        'not_saved' => 'Translations not saved',
+        'locale_changed' => 'The language was changed in another tab. This page was showing the :locale texts: reload it before saving.',
+        'contains_code' => 'The file :file contains code (line :line) and can only be edited in the repository.',
+        'unreadable' => 'The file cannot be read: it must be fixed in the repository.',
+    ],
 ];
